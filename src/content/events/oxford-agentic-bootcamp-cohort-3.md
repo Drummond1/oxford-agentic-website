@@ -6,7 +6,7 @@ cohort: Cohort 3
 status: past
 startDate: "2026-11-19T09:00:00+00:00"
 endDate: "2026-11-19T17:00:00+00:00"
-updatedDate: "2026-11-28T09:00:00+00:00"
+updatedDate: "2026-11-28T20:00:00+00:00"
 venue:
   name: Worcester College
   street: Walton Street
@@ -154,12 +154,18 @@ faqs:
       caught people out in Cohort 1, so it is better found now than at 09:30 on the
       day. If your laptop is locked down, email hello@oxfordagentic.com and we will
       work out what you need beforehand.
+  # The closing clause read "Pricing is on the booking page", which was true while
+  # this day was on sale and pointed at nothing the moment it ran: a reader standing
+  # on a passed page reads "the booking page" as this day's, and this day has none.
+  # The replacement is the programme page's own clause, word for word, which is the
+  # version written for a page that does not sell one fixed day. No price either way:
+  # the numbers live on Luma by decision. (28 Nov 2026.)
   - q: How do I justify this to my manager?
     a: >-
       If you need to put it in an email, this is the version that survives being
       forwarded: a day out to build one working agentic workflow on a task we already
       do by hand every week, and come back able to build the next one without help.
-      Pricing is on the booking page, so the numbers are easy to attach.
+      Pricing sits on each event’s booking page, so the numbers are easy to attach.
   # The procurement question, and the only published answer to it was on the
   # homepage FAQ. Nobody books a bootcamp from the homepage: an organisation that
   # cannot put a card through reaches this page, sees a card form and stops.
@@ -173,11 +179,16 @@ faqs:
     a: >-
       Yes. If your organisation would rather pay by invoice than book on a card form,
       email hello@oxfordagentic.com and we will arrange it.
+  # Same correction as the answer above, and this one read worse: "the exact number
+  # of places left is on the booking page" tells a reader there are places left on a
+  # day that has run. The replacement is the programme page's own clause, which says
+  # "the next one" and therefore survives its own day passing. The group size itself
+  # is unchanged and still a published fact. (28 Nov 2026.)
   - q: How big is the cohort?
     a: >-
       Small, and capped. Cohort 1 ran with sixteen. The day is facilitated rather than
-      lectured, which stops working in a large room. The exact number of places left is
-      on the booking page.
+      lectured, which stops working in a large room. The places left in the next one
+      are shown on its booking page.
   # Published on the homepage FAQ and nowhere else, while this is the page that
   # takes the booking. Same wording, with this page's own `whatYoullBuild` recipe
   # line and `assurances` recording line in front of it.

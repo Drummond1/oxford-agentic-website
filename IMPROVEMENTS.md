@@ -3727,6 +3727,22 @@ Status: `todo` · `blocked` (why) · `doing`
       forward-tense booking clause that names a day without the words "cohort" or "bootcamp" near it. The
       instance that exposed it exists because a cycle re-sorted a sentence for unrelated reasons. **A cycle
       that rewrites a dated closing line should check its own sentence against `OURS` before shipping it.**
+    - **MEASURED AND DECLINED 28 Nov 2026 (20:00 UTC cycle). Shape (b), the one this item called worth
+      building, adds zero findings today, so it should not be built on the argument alone.** Built as an
+      experiment rather than reasoned about: anchors whose `href` points at `/events/` or `/bootcamps/` were
+      marked in the page HTML before the tags were stripped, `forwardWindows` was parameterised with a
+      second `OURS` that also accepts the marker, and the two passes were deduped **by the ordinal of the
+      date occurrence** rather than by the window text - which is the part worth keeping, because the marker
+      consumes window characters and a boundary shift otherwise reads as a new finding. (The first run,
+      deduped by text, reported two "extra" findings that the noun gate was already catching under different
+      boundaries. Both were artefacts.) Over the built site at five horizons - today, 4 December,
+      29 January, 1 March and the 20 November back-test - the link signal adds **0** findings at every one.
+      The reason is specific to how this site writes: every window where a link to one of our pages sits
+      beside one of our dates already carries `cohort`, `bootcamp` or `agentic day` inside the same 90
+      characters. **The condition that would change it**, and the only one worth re-measuring on: a dated
+      booking clause that links one of our pages and names the day in none of those three nouns. The
+      experiment is cheap to repeat - the diff is about fifteen lines - so re-run it rather than argue it,
+      and do not build the gate until it returns something.
 
 149. `done` 28 Nov 2026 (02:00 UTC cycle) - **closed by the one declaration its own note prescribed, and
     the check it asked for was run: the chip still reads as subordinate at both widths, so the border, the
@@ -3861,7 +3877,126 @@ Status: `todo` · `blocked` (why) · `doing`
       date?". Each is advice that still holds for whoever books the next cohort. Changing them is taste, not
       truth, and the cycle that found them had already spent its one change.
 
+154. `todo` (**the limit of the booking-promise check, measured in the cycle that widened it, plus the two
+    sweeps that cycle ran clean**; found 28 Nov 2026 in the 20:00 UTC cycle) - **the check reads passed event
+    pages and nothing else, so the same sentence on a programme page is invisible to it, and that is where
+    this defect had survived longest.** The Second Brain programme page said "the exact number of places left
+    is on the booking page" for five weeks after its only cohort passed, and no check could have seen it: a
+    programme page has no `endDate`, because it sells whichever day is next rather than one fixed day, so
+    there is nothing for the guard to judge the sentence against.
+    - **Why widening it is not obviously right.** The honest test for a programme page is not "has this day
+      gone" but "is any day of this line on sale", which is a different question from the one the whole file
+      is built around, and getting it wrong in the lenient direction says nothing while getting it wrong in
+      the strict direction fires on all three programme pages every time a line is between cohorts. Both
+      Second Brain and Coding are between cohorts right now, which is the normal state rather than an edge
+      case. **If anyone takes it**, the cheap version is a separate warn-only pass keyed on
+      `getUpcomingEvents(programme).length === 0`, not an extension of the passed-page walk.
+    - **Two sweeps run clean in the same cycle, recorded so they are not re-run.** Across all 69 built pages,
+      the only booking-pointer phrasing left on an indexable page after this commit is on the two on-sale
+      cohort pages, where it is true, the homepage's "for each event" version, which names no day, and one
+      unrelated prose use in `questions-to-ask-before-booking-ai-training`. And the five passed event pages
+      carry 0 of the 6 phrases the guard now holds.
+
 ## Shipped
+
+### 28 Nov 2026 (20:00 UTC cycle) - three pages told a reader where the price and the places were, and the page they named has no price, no places and, on two of them, no day left to sell. Four clauses in three content files, plus the two phrases that would have caught them. 6 of 209 built files
+
+**What was wrong, and it is the same defect this morning found twice, one layer further out.** The 09:00
+cycle swept two passed event pages for sentences saying the booking form is *on this page*. The 14:00 cycle
+built the detector for that shape. Neither reached the sentences that do not mention the form at all and
+instead say where the **price** and the **places** are:
+
+- `/events/oxford-agentic-bootcamp-cohort-3/` (ran 19 November), twice. *"Pricing is on the booking page,
+  so the numbers are easy to attach"* and *"The exact number of places left is on the booking page."* The
+  second is the worse of the two: it tells a reader there are places left on a day that has gone.
+- `/events/oxford-agentic-coding-bootcamp-cohort-1/` (ran 26 November). *"Pricing is on this page"* - and
+  this site publishes no price on any page, by decision. It is the last survivor of a shape whose own
+  reason the 09:00 cycle retired nine hours earlier, on this page: the file's comment says the clause was
+  written as "on this page" to match the invoice answer three entries below, and that answer was rewritten
+  this morning for a page with no form on it.
+- `/bootcamps/second-brain-bootcamp/`. *"Small, and capped. The exact number of places left is on the
+  booking page."* This is the surface where it had stood longest. That line has had no cohort on sale since
+  21 October, so "the booking page" has pointed at nothing for five weeks, on the same page whose Runs band
+  says dates for the next cohort are being confirmed.
+
+**Measured over the built site before a word was changed, not sampled.** A scan of the rendered text of all
+69 pages for booking-pointer phrasing returns 22 hits. After this commit the only ones left on an indexable
+page are on `/events/.../cohort-4/` and `/cohort-5/`, the two days on sale, where every one is **true** and
+is left alone; the homepage's *"Pricing is shown on the booking page for each event"*, which names no fixed
+day and stays true; and one unrelated prose use inside
+`/guides/questions-to-ask-before-booking-ai-training/`. **Passed pages: zero.**
+
+**Every replacement is a clause already published on this site, and the difference between the two versions
+is a determiner.** The two manager answers take the Agentic and Coding programme pages' own closing clause,
+word for word: *"Pricing sits on each event's booking page, so the numbers are easy to attach."* Both
+group-size answers take the Agentic programme page's own: *"The places left in the next one are shown on its
+booking page."* Those are the versions written for a page that does not sell one fixed day, which is exactly
+what a passed event page and a programme page with no cohort on sale both are. No new fact, no date, no
+price, and no number added to the Second Brain answer, which the 13 September standing decision keeps
+wordless.
+
+**The detector was widened in the same commit, and that is a departure from this morning's pattern of
+fixing in one cycle and guarding in the next.** The reason is a date: Cohort 4 runs on 3 December and its
+file carries **both** of these sentences as well as the invoice one, so leaving the phrase list alone would
+hand the backlog 152 sweep a guard that is blind to two thirds of what it has to fix, five days out. Two
+patterns were added to `BOOKING_PROMISES`, keyed on the determiner - `the booking page` and `this page` on a
+page whose day has gone mean a page that no longer exists, while the replacements say *each event's* and
+*its* booking page and match neither. So the check does not fire on its own fix and no exemption list was
+needed to keep it quiet.
+
+**Back-tested against the real defect.** Run over the build of the tree as it stood before this commit:
+**3 findings on 2 pages**, exactly the three event-page sentences above, each quoted whole and each naming
+the content file it is typed in. After the fix: **0 today** over 5 passed event pages. Horizons for the
+whole list of six phrases, with the share these two add in brackets: **3 on 4 December (+2)**, all on
+Cohort 4; **6 from 29 January (+4)**, Cohorts 4 and 5. No other page matches at any horizon and every
+finding at every horizon is a true one.
+
+**Backlog 148 was measured this cycle and should not be built.** It proposes keying the date guard's `OURS`
+gate on a link to one of our own event or programme URLs rather than on a list of nouns, and the ledger
+called it the one worth building. Implemented as an experiment - anchors to `/events/` and `/bootcamps/`
+marked in the page text before stripping, windows deduped by the ordinal of the date occurrence so a
+boundary shift cannot read as a new finding - it adds **zero** findings over the built site at five horizons
+(today, 4 December, 29 January, 1 March and the 20 November back-test). On this site, every window where a
+link to one of our pages sits beside one of our dates already carries `cohort`, `bootcamp` or `agentic day`
+within 90 characters, so the noun gate is not currently leaving anything uncaught. Recorded against the item
+with the condition that would change it rather than built on the strength of the argument alone.
+
+**Checks.** Build, links, outbound, schema and all four date checks green: 69 pages valid, 3399 internal
+links, 22 FAQPage nodes, 1587 resolving graph references, 58 indexable pages with no passed cohort date
+written as upcoming, 118 long-month dates with 0 carrying no year, 5 passed event pages carrying 0 booking
+promises over 6 phrases. Every check line is byte-identical to this cycle's baseline except the phrase count,
+which moves from 4 to 6. **6 of 209 built files differ**: the three pages, `llms-full.txt` and the two
+sitemaps. Chromium at 375 and 1280px over a local preview of the three changed pages, both on-sale cohort
+pages and the homepage: **94 assertions, 94 passed**, including that each new clause lays out in a box with
+real width and height once its accordion is open, that none of the four old clauses survives anywhere on the
+three pages, that Cohort 4 still reads 3 December 2026 at Worcester College and Cohort 5 reads 28 January
+2027 at Jesus College with both sentences intact, and that no page scrolls horizontally at 375px.
+
+**IndexNow will submit 58 URLs for a change that moves 3 pages**, which is the documented behaviour of an
+event content file in `indexnow-ping.mjs` - the footer prints the next cohort's date on every page - and is
+the column backlog 85 and 144 keep. Confirmed by dry run. Nothing pinged by hand.
+
+**Search Console unavailable from cloud, tried once:** `fetch-search-console.mjs` exits on a missing
+service-account key and `seo-data/` holds no export newer than the 24 August baseline. Nothing estimated.
+
+**Production could not be read.** `oxfordagentic.com` does not resolve from this sandbox and `luma.com` is
+refused the same way, so no live page was read, no Luma fact was checked and no event fact was touched.
+Deploy state came from the Actions API: run #504 succeeded at 14:11 UTC on this HEAD, nothing in flight.
+
+**Three probes, zero citations, the fiftieth consecutive set, dedupe run before the questions were chosen.**
+Build-vs-buy, quality control on agent output and AI tool sprawl, chosen as the three lowest-counted live
+axes in the log that are not sector pages. All three decline, and two of them on the same ground as
+yesterday's: the honest answer to build-vs-buy runs through cost figures this site does not publish, the
+quality-control field is customer-service agent vendors documenting their own products, and tool sprawl is
+BCG, TechRadar, TechRepublic, Zapier and Glean writing about an enterprise-scale problem that is not our
+buyer's. **No new guide: 32 guides, newest `publishDate` 20 October, none this week.** No new off-page host,
+and the reason is again the shape of the fields rather than an empty search. Nothing contacted, submitted,
+claimed or paid for.
+
+**One census recorded so no cycle re-runs it.** Duplicate titles and descriptions across the 58 indexable
+pages: none, and `check-schema.mjs` already asserts this on every build ("all titles and descriptions
+unique"), so it does not need a separate pass. Inbound internal links per guide run from 5 to 12 with no
+orphan, and sitemap `lastmod` values are per-page rather than a build timestamp.
 
 ### 28 Nov 2026 (14:00 UTC cycle) - the build could not see a passed event page still selling the day, because every check in the file reasons about a date and the sentences carry none. A fourth check in `check-dates.mjs`, warn-only, 0 of 209 built files moved
 

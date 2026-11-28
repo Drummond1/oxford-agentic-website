@@ -3,7 +3,7 @@ name: The Oxford Second Brain Bootcamp
 slug: second-brain-bootcamp
 accent: rust
 order: 2
-updatedDate: "2026-11-04T08:20:00+00:00"
+updatedDate: "2026-11-28T20:00:00+00:00"
 shortPitch: A one-day bootcamp in Oxford. Build a second brain - the structured context that turns generic AI answers into ones that sound like you.
 capsule: >-
   The Oxford Second Brain Bootcamp is a one-day, in-person course in Oxford for
@@ -114,9 +114,17 @@ faqs:
     a: >-
       Yes. If your organisation would rather pay by invoice than book on a card form,
       email hello@oxfordagentic.com and we will arrange it.
+  # Same correction as the two passed event pages in this commit, and this is the
+  # surface where it had stood longest: this line has had no cohort on sale since
+  # 21 October, so "the booking page" has pointed at nothing for five weeks while the
+  # Runs band on the same page says dates for the next cohort are being confirmed.
+  # The replacement is the Agentic programme page's own clause, which says "the next
+  # one" and reads correctly whether or not a day is currently on sale. No number,
+  # which is the 13 September standing decision for this line. (28 Nov 2026.)
   - q: How big is the group?
     a: >-
-      Small, and capped. The exact number of places left is on the booking page.
+      Small, and capped. The places left in the next one are shown on its booking
+      page.
   - q: What if I book but cannot make the date?
     a: >-
       Tickets are not refundable, but your place transfers to a future cohort at no

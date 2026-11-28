@@ -409,11 +409,45 @@ const YEAR_CONTEXT = 400;
  * rebuild of the tree as it stood before the 09:00 fix returns exactly the three
  * sentences that cycle found by hand, on the two pages it found them on.
  */
+/*
+ * Widened on 28 November 2026 (20:00 cycle) by the three instances the four
+ * phrases above could not see, all of them live on passed pages while this check
+ * was green. The phrases all ask whether a page says the form is HERE; these three
+ * say where the PRICE and the PLACES are, and they point at "the booking page":
+ *
+ *   - `/events/oxford-agentic-bootcamp-cohort-3/` (ran 19 November), twice:
+ *     "Pricing is on the booking page, so the numbers are easy to attach" and
+ *     "The exact number of places left is on the booking page" - the second one
+ *     telling a reader there are places left on a day that has gone.
+ *   - `/events/oxford-agentic-coding-bootcamp-cohort-1/` (ran 26 November):
+ *     "Pricing is on this page", the last survivor of a shape whose own reason
+ *     the 09:00 cycle retired nine hours earlier, on the page it retired it on.
+ *
+ * The two patterns key on the determiner, and that is what makes them precise
+ * rather than noisy. "The booking page" and "this page" on a page whose day has
+ * gone mean a page that no longer exists; the replacement clauses shipped in this
+ * commit say "each event's booking page" and "its booking page", which stay true
+ * on a passed page and match neither pattern. So the check does not fire on the
+ * fix, and no exemption had to be written to keep it quiet.
+ *
+ * Measured over the built site at three horizons, exactly as the first four were.
+ * Against the build of the tree as it stood before this commit: 3 findings on 2
+ * pages, which are the three sentences above, each quoted whole and each naming
+ * the content file it is typed in. After the fix: 0 today. Both sentences are
+ * still live and TRUE on `/cohort-4/` and `/cohort-5/`, the two days on sale, so
+ * the horizons move with them. Totals for the whole list of six, with the share
+ * these two patterns add in brackets: 3 on 4 December (+2), all on Cohort 4,
+ * which is the backlog 152 sweep and the reason this widening could not wait for
+ * it; 6 from 29 January (+4), Cohorts 4 and 5. No other page matches at any
+ * horizon, and every finding at every horizon is a true one.
+ */
 const BOOKING_PROMISES = [
   /book on this page/i,
   /booking form (?:is|are) on this page/i,
   /registration is open/i,
   /form below/i,
+  /pricing is on (?:this|the booking) page/i,
+  /places left (?:is|are) on (?:this|the booking) page/i,
 ];
 
 const errors = [];

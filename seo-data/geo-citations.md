@@ -5,6 +5,58 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-11-28 (20:00 UTC cycle) - THREE PROBES, ZERO CITATIONS, THE FIFTIETH CONSECUTIVE SET - AND TWO OF THE THREE DECLINE ON THE SAME GROUND AS YESTERDAY'S, WHICH IS THAT THE HONEST ANSWER RUNS THROUGH NUMBERS THIS SITE DOES NOT PUBLISH
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this sandbox and `luma.com` is refused the same way, so no live
+page was read, no Luma fact was checked and no event fact was touched. Deploy state came from the Actions
+API. Every site fact below comes from committed files or built output.
+
+**Dedupe by backlog 136's method, sixteenth use, run BEFORE the questions were chosen.** Seventy-three
+candidate terms were counted against this log first. The lowest live counts were taken, with sector nouns
+excluded on sight because the sector axis has now been declined four times in three days: `build vs buy` 0
+and `off the shelf` 1 (probe 1), `quality control` 0 and `error rate` 0 (probe 2), `tool sprawl` 0 and
+`too many tools` 0 (probe 3). Deliberately not re-probed: the dated-commercial axis in its December and
+January forms, the cost-of-tools axis settled six hours ago, and the maintenance axis run in the same cycle.
+
+| # | Question | oxfordagentic.com cited? | What answered instead |
+|---|---|---|---|
+| 1 | should a small business build its own AI workflow or buy an off-the-shelf AI tool (build-vs-buy axis, **count 0**) | **No** | dev.to x4, techtarget.com x2, cio.com, searchengineland.com, unanet.com, pinggy.io, enterprisedna.co, a.team, techround.co.uk x2, bushe.co, lowcode.agency, startuphub.ai, dialzara.com |
+| 2 | how do you check an AI agent's work before it goes out to a customer, quality control on agent output (verification axis, **count 0**) | **No** | gladly.com x2, fin.ai, telusdigital.com, databricks.com, hirebooth.com, sitepoint.com, skool.com, dev.to, experienceleaguecommunities.adobe.com |
+| 3 | we have too many AI tools and nothing is joined up, what should a business do (tool-sprawl axis, **count 0**) | **No** | techrepublic.com x3, zapier.com x2, bcg.com x2, techradar.com x2, datarobot.com, glean.com, shibumi.com, dev.to x2, hrdive.com, wwt.com, yahoo.com |
+
+**Reading.**
+
+- **Probe 1 is the sharpest of the three, because the field's own conclusion is our positioning and we are
+  still not in it.** The engine's summary of seventeen results is "buy standard tools, and build only where
+  your workflow is unusual", with one source's practical test being whether you can describe the workflow in
+  a single sentence. That is the argument `/guides/how-to-choose-your-first-agentic-task/` has made since
+  4 August. **Declined on both gates anyway.** Winnability: four dev.to posts, TechTarget twice, CIO,
+  Search Engine Land and a row of vendors writing about their own build-or-buy offer, which is the shape the
+  topic-probe rule refuses. Converting: the searcher is scoping a procurement decision and the adjacent
+  result is "hire a consultant", which is the cluster the 13 September standing decision takes off the table.
+  And the decisive objection is yesterday's: every source that answers the question answers it with money
+  (one gives $2,000-$5,000, another £15K-£80K+), and **this site publishes no prices, by decision**.
+- **Probe 2 is a field of vendor documentation, and the gap in it is not ours.** Gladly's and Fin's help
+  pages, a Databricks answer and a TELUS article are platform vendors documenting their own guardrails for a
+  customer-service agent. `/guides/where-the-human-goes-in-an-agentic-workflow/` and
+  `/guides/how-to-notice-when-an-ai-workflow-is-wrong/` cover the same ground for a person building their own
+  workflow, and neither was returned - but the searcher here is specifying a support-agent product, not
+  booking a day in Oxford. **Declined on converting, and worth not re-probing**: the two pages exist, the
+  field is vendor docs, and there is nothing on-site to add.
+- **Probe 3 is an enterprise question wearing a small-business phrasing.** BCG, TechRepublic, TechRadar,
+  DataRobot and Glean, plus a Zapier survey of enterprises running more than ten AI applications. The buyer
+  in that field is consolidating a stack; ours is one person with one task that costs a morning a week.
+  **Declined on both gates.** One fact worth keeping and not publishing: integration cost exceeding licence
+  cost is the field's own repeated claim, which is adjacent to what a build day demonstrates and is not ours
+  to quote second-hand.
+
+**Off-page.** No new host, and for the fourth consecutive cycle the reason is the shape of the fields: a
+build-or-buy field of self-publishing platforms and vendors, a vendor-documentation field, and an
+enterprise-analyst field. `techround.co.uk` placed twice in probe 1 and is already on the review list as
+declined, by name, as a UK competitor. Nothing contacted, submitted, claimed, signed up for or paid for.
+
 ## 2026-11-28 (14:00 UTC cycle) - THREE PROBES, ZERO CITATIONS, THE FORTY-NINTH CONSECUTIVE SET - AND PROBE 3 CLOSES A GUIDE CANDIDATE THAT HAS SAT ON BACKLOG 9 SINCE AUGUST
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

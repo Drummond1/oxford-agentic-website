@@ -11,6 +11,31 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, seventh consecutive cycle, and this time the three fields are a self-publishing platform, a
+  set of vendor help pages and the enterprise analysts.** Found 28 Nov 2026 (20:00 UTC cycle), across three
+  answer-engine probes on the build-vs-buy, agent-quality-control and AI-tool-sprawl axes. **Nothing
+  contacted, submitted, claimed, signed up for or paid for, and none of these hosts resolves from this
+  sandbox**, so everything below comes from what the search returned.
+  - **Nothing in these fields takes a listing.** Probe 1's seventeen results are four `dev.to` posts, two
+    TechTarget slots, CIO, Search Engine Land and a row of vendors writing about their own build-or-buy
+    offer. Probe 2's are product help pages - `gladly.com`, `fin.ai`, `databricks.com`, `telusdigital.com` -
+    which are documentation, not publications. Probe 3's are `bcg.com`, `techrepublic.com`, `techradar.com`,
+    `datarobot.com`, `glean.com` and a `zapier.com` survey. A help page has no submission route and an
+    analyst publication does not list providers.
+  - **Already declined by name, and not re-added.** `techround.co.uk` placed twice in probe 1 and is on this
+    list as a UK competitor; `dev.to`, `techtarget.com`, `cio.com`, `searchengineland.com`, `a.team`,
+    `unanet.com`, `enterprisedna.co` and `pinggy.io` are all on the declined list already, under
+    self-publishing, institutional publishers and platform vendors respectively. New names seen this cycle
+    and declined on the same three rules: `bushe.co`, `lowcode.agency`, `dialzara.com` and `shibumi.com`
+    (vendors on their own offer), `startuphub.ai`, `hrdive.com`, `wwt.com` and `glean.com` (publishers and
+    vendors with no listing route), `skool.com` and `experienceleaguecommunities.adobe.com`
+    (user-generated).
+  - **What it adds, which is one line.** This is the fourth consecutive cycle whose off-page finding is that
+    the constraint is Drummond's approval rather than a shortage of hosts. Backlog 2b has asked for one
+    third-party entity page since 31 July, `Organization.sameAs` is still empty, and the 24 August Search
+    Console baseline's diagnosis of crawl budget on a domain with zero external links has never been
+    overturned.
+
 - **No new host, and the reason is a result rather than an empty search: the dated-commercial field is
   owned end to end by universities describing their own programmes, and a university is a competitor, not a
   listing route.** Found 28 Nov 2026 (02:00 UTC cycle), out of the January-2027 probe. **Nothing contacted,

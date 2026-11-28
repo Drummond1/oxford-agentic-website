@@ -8,7 +8,7 @@ status: past
 # 26 November is GMT, hence +00:00.
 startDate: "2026-11-26T09:00:00+00:00"
 endDate: "2026-11-26T17:00:00+00:00"
-updatedDate: "2026-11-28T09:00:00+00:00"
+updatedDate: "2026-11-28T20:00:00+00:00"
 venue:
   name: Worcester College
   street: Walton Street
@@ -136,11 +136,16 @@ faqs:
   # its programme page and on all four of its event pages. So this line answered it
   # on one of its two surfaces, and the surface it was missing from is the page that
   # takes the booking, seven days out. The answer is the programme page's own, word
-  # for word, with one clause changed: pricing is "on this page" here, which is the
-  # invoice answer's own wording three entries below, rather than the programme
-  # page's "each event's booking page". Placed where the programme page places it,
-  # before the team and invoice pair. Nothing new is asserted - every clause is a
-  # restatement of this file's own promise, whatYoullBuild and whoFor. No price.
+  # for word. Placed where the programme page places it, before the team and invoice
+  # pair. Nothing new is asserted - every clause is a restatement of this file's own
+  # promise, whatYoullBuild and whoFor. No price.
+  # One clause used to differ: pricing was "on this page" here rather than the
+  # programme page's "each event's booking page", because the invoice answer three
+  # entries below said the same thing. That reason was retired on 28 November, when
+  # the 09:00 cycle rewrote the invoice answer for a page with no form on it, and the
+  # clause was left as the last survivor of the retired shape - on a passed page, with
+  # no form and no price anywhere on this site. It now matches the programme page
+  # again. (28 Nov 2026, 20:00 cycle.)
   - q: How do I justify this to my manager?
     a: >-
       If you need to put it in an email, this is the version that survives being
@@ -148,8 +153,8 @@ faqs:
       and a prototype that saves real data - both in your own repository, and to come
       back able to build the next one with a coding agent rather than waiting on a
       developer. You also take away the prompts and commands used on the day, and a way
-      to keep costs under control once you are building on your own. Pricing is on this
-      page, so the numbers are easy to attach.
+      to keep costs under control once you are building on your own. Pricing sits on
+      each event’s booking page, so the numbers are easy to attach.
   # The two questions a buyer asks after deciding and before paying. Both are
   # answered verbatim on the programme page and on both sibling event pages; this
   # is the booking page, which is where they are actually asked.
