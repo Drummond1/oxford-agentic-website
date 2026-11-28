@@ -134,22 +134,17 @@ faqs:
   # its programme page and on all four of its event pages. So this line answered it
   # on one of its two surfaces, and the surface it was missing from is the page that
   # takes the booking, seven days out. The answer is the programme page's own, word
-  # for word. Placed where the programme page places it, before the team and invoice
-  # pair. Nothing new is asserted - every clause is a restatement of this file's own
-  # promise, whatYoullBuild and whoFor. No price.
-  # One clause used to differ: pricing was "on this page" here rather than the
-  # programme page's "each event's booking page", because the invoice answer three
-  # entries below said the same thing. That reason was retired on 28 November, when
-  # the 09:00 cycle rewrote the invoice answer for a page with no form on it, and the
-  # clause was left as the last survivor of the retired shape - on a passed page, with
-  # no form and no price anywhere on this site. It now matches the programme page
-  # again. (28 Nov 2026, 20:00 cycle.)
+  # for word, without its closing pricing sentence: no price is stated or pointed to
+  # in this answer (DRU-21 covers the programme page's clause). Placed where the
+  # programme page places it, before the team and invoice pair. Nothing new is
+  # asserted - every clause is a restatement of this file's own promise,
+  # whatYoullBuild and whoFor.
   - q: How do I justify this to my manager?
     a: >-
       If you need to put it in an email, this is the version that survives being
       forwarded: a day out to build a website in guided sessions, and to come back with
       a real understanding of how software gets built. No coding or technical background
-      is needed. Pricing is on this page, so the numbers are easy to attach.
+      is needed.
   # The two questions a buyer asks after deciding and before paying. Both are
   # answered verbatim on the programme page and on both sibling event pages; this
   # is the booking page, which is where they are actually asked.
