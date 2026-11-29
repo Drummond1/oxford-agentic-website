@@ -712,6 +712,21 @@ if (warnings.length > 0) {
  * window it lists is TRUE today. Failing on a correct sentence because it will be
  * wrong next week would block deploys on copy that is right, which is the trade
  * this file has already refused twice (`at` next to `is`, and bare `agentic`).
+ *
+ * One cost this forecast did not name until 29 November 2026, and it is the only
+ * one that reaches a reader. The gate above is a build step, and `deploy.yml`'s
+ * deploy job `needs: build`, so a red gate skips the publish entirely. The 03:17
+ * scheduled rebuild is the only thing that moves a passed cohort out of the
+ * Upcoming band, drops its Luma embed and marks its own page as run, because
+ * `effectiveStatus()` derives all three from `endDate` at build time. The morning
+ * after a cohort passes is therefore the morning that rebuild fails: measured
+ * with `--now=2026-12-04`, this file exits 1. The typed sentences stay live,
+ * which no rebuild was ever going to fix, and the derived surfaces stay stale
+ * too, which one would have fixed in seconds. That is the 15-23 September 2026
+ * failure the cron was added to prevent, re-created by the guard that fires on
+ * the same morning. Whether the cron should be exempt from the gate is a question
+ * about a deploy safety check rather than about copy, so it is backlog 156 and
+ * Drummond's call rather than this file's.
  */
 if (nextCohort) {
   const windows = forecast.reduce((total, f) => total + f.count, 0);
@@ -732,6 +747,11 @@ if (nextCohort) {
     }
     console.log('\n  Derived cards and summaries heal on the first build after the day.');
     console.log('  Typed prose does not: put it in the past tense, or point it at the next day on sale.\n');
+    console.log('  Sweep it the same morning, because until it lands nothing publishes at all.');
+    console.log('  The gate above fails the build, the deploy job needs the build, and the 03:17');
+    console.log('  rebuild is what would otherwise have moved this day out of the Upcoming band');
+    console.log('  and dropped its booking embed. So production goes on selling a day that has');
+    console.log('  gone, and the derived surfaces stay stale alongside the typed ones.\n');
   }
   forecastLine = `✓ dates: ${windows} window(s) on ${forecast.length} page(s) go stale when ${
     nextCohort.title ?? nextCohort.cohort ?? nextCohort.file

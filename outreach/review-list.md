@@ -11,6 +11,37 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, eighth consecutive cycle, and the one field with a listing route in it is one we have
+  already declined by name.** Found 29 Nov 2026 (08:00 UTC cycle), across four answer-engine probes on the
+  dated-commercial, model-fragility, builder-continuity and own-data axes. **Nothing contacted, submitted,
+  claimed, signed up for or paid for, and none of these hosts resolves from this sandbox**, so everything
+  below comes from what the search returned.
+  - **Already on this list by name, and not re-added.** `wiseowl.co.uk` (recorded in the entry at line 193),
+    `globalknowledge.com` (recorded at 2137, where it took ten result slots) and `cambridgenetwork.co.uk`
+    (recorded at 1301) all placed in probe 1. Cambridge Network is the only one of the three that runs an
+    events board rather than selling its own courses, which is why it was recorded in the first place; it
+    has not been actioned because nothing on this list has.
+  - **Declined on the standing rules.** `imperial.ac.uk` x4, `onlinestore.ucl.ac.uk`,
+    `lifelong-learning.ox.ac.uk` and `theiet.org` are institutions describing their own programmes, which is
+    what the 28 November entry declined `sbs.ox.ac.uk` and `conted.ox.ac.uk` for. `nhimg.org` (seven slots
+    in probe 3), `cio.com`, `techtarget.com`, `informationweek.com`, `searchengineland.com`, `dev.to`,
+    `leaddev.com`, `fastcompany.com` and `towardsdatascience.com` are publishers already declined. Probe 4
+    is a clean sweep of platform vendors on their own product - `mindstudio.ai`, `v7labs.com`, `lyzr.ai`,
+    `stackai.com`, `composio.dev`, `llamaindex.ai`, `nexos.ai`, `knack.com`, `cassidyai.com` - plus two
+    Google Workspace Marketplace listings, which are app-store entries for software we do not sell.
+    New names declined on the same three rules: `activewizards.com`, `unixi.io`, `infonaligy.com`,
+    `nojitter.com`, `viktor.com`, `fourweekmba.com`, `journalism.co.uk` (a sector training provider).
+  - **What it adds, and it is a second independent reading of the January finding rather than a new target.**
+    The 28 November entry found the dated-commercial field owned end to end by universities. This cycle
+    asked the same axis in commercial wording and got the commercial half of the market - and the two agree:
+    **every January 2027 option returned was online**, and the engine stated outright that it found no
+    in-person one-day UK AI course for that month. Cohort 5 is exactly that, on 28 January 2027 at Jesus
+    College. Two independent fields on two consecutive days both describe a gap this site fills and neither
+    cites it. The remedy is unchanged and is not a content one: backlog 2b's single third-party entity page,
+    asked for since 31 July, with `Organization.sameAs` still empty.
+  - Needs: nothing new from Drummond beyond the approval backlog 2b has been waiting on. This entry asks for
+    no decision of its own.
+
 - **No new host, seventh consecutive cycle, and this time the three fields are a self-publishing platform, a
   set of vendor help pages and the enterprise analysts.** Found 28 Nov 2026 (20:00 UTC cycle), across three
   answer-engine probes on the build-vs-buy, agent-quality-control and AI-tool-sprawl axes. **Nothing

@@ -5,6 +5,71 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-11-29 (08:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-SECOND CONSECUTIVE SET - AND PROBE 1 IS A DEDUPE FAILURE OF THIS LOOP'S OWN, KEPT BECAUSE OF WHAT IT RETURNED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this sandbox (`CONNECT tunnel failed, response 403`) and
+`luma.com` is refused the same way, so no live page was read, no Luma fact was checked and no event fact
+was touched. Every site fact below comes from committed files or built output.
+
+**Dedupe by backlog 136's method, eighteenth use, run BEFORE the questions were chosen - and it failed.**
+Thirty candidate terms were counted and the lowest live counts taken: `staff leave` 0 and `January course`
+0 and `new year` 0 and `upgrade` 0, `Obsidian` 2 and `reschedul` 2, `Excel` 3 and `model change` 3. **The
+failure is probe 1.** `January course` and `new year` both scored 0 while `January 2027` scored **29**, and
+the 28 November 02:00 cycle had probed that exact axis the day before. Counting the phrasing is not
+counting the axis. Recorded as a sharpening of 136 rather than buried: **a term can score 0 because the
+wording is novel while the question is yesterday's.**
+
+| # | Question | oxfordagentic.com cited? | What answered instead |
+|---|---|---|---|
+| 1 | AI training course January 2027 UK one day in person (dated-commercial axis, **re-run by accident, see above**) | **No** | wiseowl.co.uk x2, globalknowledge.com x3, imperial.ac.uk x4, cambridgenetwork.co.uk x2, theiet.org, journalism.co.uk, lifelong-learning.ox.ac.uk, onlinestore.ucl.ac.uk |
+| 2 | will my AI workflow break when the model is upgraded to a new version (model-fragility axis, **count 0 on `upgrade`**) | **No** | dev.to, mindstudio.ai x2, activewizards.com, nhimg.org, leaddev.com, fastcompany.com, workato.com, educative.io, towardsdatascience.com, digitalocean.com, n8n community x2, appian community, fourweekmba.com |
+| 3 | what happens to an AI workflow when the person who built it leaves the business (continuity axis, **count 0 on `staff leave`**) | **No** | nhimg.org x7, cio.com, techtarget.com, informationweek.com, searchengineland.com, unixi.io, knime.com, viktor.com, nojitter.com, infonaligy.com |
+| 4 | can an AI agent work with my own spreadsheets and monthly reports without coding (own-data axis, **count 3 on `Excel`**) | **No** | mindstudio.ai, v7labs.com x2, lyzr.ai x2, stackai.com, composio.dev, llamaindex.ai, nexos.ai, knack.com, cassidyai.com, datacamp.com, workspace.google.com x2, producthunt x2, fastcompany.com, n8n.io |
+
+**Reading.**
+
+- **Probe 1 is a repeat question that returned a different field, and that is the only reason it is kept.**
+  Yesterday's version of this axis came back nineteen results deep in universities describing their own
+  courses, eleven of them Oxford-badged. This phrasing came back in **commercial training providers** -
+  Wise Owl, Global Knowledge, the IET - plus Imperial, UCL and Cambridge Network. The two fields agree on
+  the finding: the engine concluded *"I didn't find an in-person, one-day AI course in the UK for January
+  2027"*, and **every January option it listed was online** (Wise Owl's Copilot day, Global Knowledge's AI
+  Essentials on 18 January, Cambridge's three-day winter school, Oxford Continuing Education's multi-week
+  course). Cohort 5 is an in-person one-day UK AI course on 28 January 2027. So the statement is false
+  about a market we are in, from two independent fields on two consecutive days.
+- **And the remedy is still not on-page, which was checked rather than assumed.** The vocabulary is already
+  there: the built Cohort 5 page carries "one-day" and "in-person" and names January six times, the Agentic
+  programme page carries them five and three times, the homepage eight and two. This is not a wording gap,
+  it is the discovery gap the 24 August Search Console baseline diagnosed - crawl budget on a domain with
+  **zero external links** - and the remedy is backlog 2b's one third-party entity page. Writing a
+  January-2027 page would be a dated near-duplicate, which the no-doorway-pages rule refuses.
+- **Probe 2 declines on both gates.** The field is `dev.to`, Temporal via ActiveWizards, Workato's docs,
+  two n8n community threads, an Appian community thread, Towards Data Science, DigitalOcean and educative -
+  developer publishers and platform vendors documenting their own versioning. The searcher is debugging a
+  pipeline, not booking a day. Worth noting what it does *not* change:
+  `/guides/agentic-workflows-fail-quietly/` already argues the monitoring half of this, and was not
+  returned.
+- **Probe 3 is the most single-owner field in this log: `nhimg.org` took seven of seventeen slots**, with
+  CIO, TechTarget, InformationWeek, Search Engine Land, KNIME and two identity vendors around it. The
+  question has been read by the market as **non-human identity offboarding** - credential revocation,
+  orphaned service accounts, access that outlives the person - which is an IT security owner's problem, not
+  a leader deciding whether to spend a day. Declines on both gates, and the reframing is the finding.
+- **Probe 4 is a clean vendor sweep and the only probe of the four with buyer intent.** MindStudio, V7,
+  Lyzr, StackAI, Composio, LlamaIndex, Knack, Cassidy, nexos and two Google Workspace Marketplace listings
+  are all selling the capability they describe; the engine's own caveat was *"the results are mostly vendor
+  pages, so treat their claims as marketing until you test them on your own files"*. Not winnable. The
+  question is a real one for our buyer, and the site answers it where it belongs - the bring-one-real-task
+  framing and the "What do I need to bring?" answer - rather than in a guide competing with Zapier-shaped
+  content.
+
+**Off-page.** No new host, the sixth consecutive cycle. `wiseowl.co.uk`, `globalknowledge.com` and
+`cambridgenetwork.co.uk` are already recorded on the review list; the `.ac.uk` results are competitors
+rather than listing routes, which the 28 November entry already declined by name; `nhimg.org`, `dev.to`,
+`cio.com`, `techtarget.com` and `searchengineland.com` are on the declined list; probe 4's field is product
+pages with no submission route. Nothing contacted, submitted, claimed, signed up for or paid for.
+
 ## 2026-11-29 (02:00 UTC cycle) - THREE PROBES, ZERO CITATIONS, THE FIFTY-FIRST CONSECUTIVE SET - AND PROBE 2 IS THE FIRST FIELD IN THIS LOG WITH NO AI-SPECIFIC SOURCE IN IT AT ALL
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

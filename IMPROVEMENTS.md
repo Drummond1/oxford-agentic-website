@@ -3925,7 +3925,133 @@ Status: `todo` · `blocked` (why) · `doing`
       touching those same six files again on 4 December, when the backlog 152 sweep has to remove the Cohort 4
       clause from them anyway. One sweep, done once, with the information the sweep will have.
 
+156. `todo` **(needs Drummond - a call about a deploy safety gate, and explicitly not the loop's; found
+    29 Nov 2026 in the 08:00 UTC cycle, while reading `check-dates.mjs` against `deploy.yml` for the
+    backlog 152 sweep)** - **on the morning after a cohort passes, the hard date gate blocks the one
+    rebuild that would have fixed half the problem, and production goes on selling the day that has gone.**
+    - **The mechanism, and every step of it is in the repository rather than inferred.** `npm run build`
+      ends in `check:dates`. `deploy.yml`'s `deploy` job is `needs: build`. So a red gate does not publish
+      a partially-correct site; it publishes nothing. The 03:17 UTC cron exists for exactly one reason,
+      written in that file's own header: *"A static site cannot notice that an event has passed:
+      `effectiveStatus()` derives 'past' from endDate AT BUILD TIME"*. It is the only thing that moves a
+      passed cohort out of the Upcoming band, drops its Luma embed and puts "This event has run" on its own
+      page. **The morning that rebuild is needed is the morning it fails.**
+    - **Measured, not argued.** `node scripts/check-dates.mjs --now=2026-12-04T06:00:00Z` exits **1**, on
+      ten findings. By contrast `--now=2026-11-20T06:00:00Z` exits **0**, which is why this has never bitten:
+      when Cohort 3 passed on 19 November the guides had already been pointed forward at Cohort 4, so no
+      typed sentence was stale. **3 December is the first time the gate and a cohort boundary land together.**
+    - **Why blocking is strictly worse than publishing here, which is the whole of the argument.** Eight of
+      the ten findings are hand-typed prose. The cron carries no commit, so it can neither introduce them nor
+      fix them: they are live now and stay live under either outcome. The other two are derived, and a
+      rebuild fixes them in seconds. So blocking keeps 10 surfaces wrong; publishing makes 2 right and leaves
+      8, and takes the booking embed off a day that has gone. The file's own stated trade - *"a wrong date on
+      the page that takes the booking is worse than a blocked deploy"* - is right on a **push**, where the
+      block forces the sweep before anything ships, and inverts on the **cron**, where the block preserves
+      the wrong date instead of preventing it. This re-creates the 15-23 September 2026 failure the cron was
+      added to prevent, by means of the guard that fires on the same morning.
+    - **The fix is about six lines in two files and was deliberately not shipped by the cycle that found it.**
+      `check-dates.mjs` reads `DATE_GATE`, downgrades the gate to a loud warning when and only when it is the
+      exact string `warn`, and blocks otherwise, so the switch fails safe; `deploy.yml` sets
+      `DATE_GATE: ${{ github.event_name == 'schedule' && 'warn' || 'block' }}` on the build step, so push,
+      `workflow_dispatch`, CI and every local run keep the hard gate. **Not shipped** because it downgrades a
+      deploy safety check that a previous cycle made hard-failing on reasoning it wrote down, and because
+      this loop's own autonomy section grants auto-ship on the premise that *"the CI gate prevents breakage"*.
+      A loop that quietly weakens the gate it is trusted under should not do so on its own say-so, however
+      good the argument reads. **One line for Drummond: should the 03:17 scheduled rebuild be exempt from the
+      stale-date gate, so a passed cohort still drops off the site on the morning after it runs?**
+    - **What shipped instead, this cycle.** The forecast block now prints the consequence it was missing, so
+      whoever opens the 4 December build log meets the production cost beside the file list rather than
+      discovering it. That is additive: it removes no check and changes no page.
+    - **If the answer is no**, the sweep simply has to be same-morning rather than same-day, and that is worth
+      writing into backlog 152 as a deadline rather than a task.
+
 ## Shipped
+
+### 29 Nov 2026 (08:00 UTC cycle) - the 3 December forecast named every file to open and not the one cost that reaches a reader: the gate it warns about blocks the rebuild that would have taken a passed day off sale. Five lines of output in `check-dates.mjs`, 0 of 209 built files moved
+
+**The finding is an interaction between two files that are each correct, and it is four days away.** The
+forecast shipped on 28 November prints the ten windows and the ten source files that go false when Cohort 4
+passes at 17:00 on 3 December. It says derived cards heal on the next build and typed prose does not, which
+is true. What it does not say is that **there will be no next build.** `npm run build` ends in
+`check:dates`; `deploy.yml`'s `deploy` job is `needs: build`; so the hard gate does not publish a
+partly-correct site on 4 December, it publishes nothing. And the 03:17 UTC cron is the only mechanism this
+site has for noticing a day has gone - its own header says so - because `effectiveStatus()` derives "past"
+from `endDate` at build time. Moving Cohort 4 out of the Upcoming band, dropping its Luma embed and putting
+"This event has run" on its page are all things that rebuild does and nothing else does. **The morning it is
+needed is the morning it fails.**
+
+**Measured rather than reasoned, and the measurement explains why nobody has met this yet.**
+`--now=2026-12-04T06:00:00Z` exits **1**. `--now=2026-11-20T06:00:00Z` exits **0** - so when Cohort 3 passed
+on 19 November the gate stayed green, because the guide closers had already been pointed forward at Cohort 4
+and no typed sentence was stale. **3 December is the first time a cohort boundary and this gate land on the
+same morning.**
+
+**What shipped is the sentence the forecast was missing, and deliberately not the fix.** The warning block
+now closes with the production cost: sweep it the same morning, because until the sweep lands nothing
+publishes at all, the deploy job needs the build, and the rebuild that would have taken the booking embed
+off a passed day is the one being blocked. The file's docblock records the same thing with the exit codes
+behind it, and points at backlog 156.
+
+**The fix was written, measured and put back down, which is the part worth recording.** It is about six
+lines: `check-dates.mjs` reads `DATE_GATE` and downgrades the gate to a loud warning only on the exact
+string `warn`, blocking otherwise so the switch fails safe; `deploy.yml` sets it on `github.event_name ==
+'schedule'` alone, leaving push, `workflow_dispatch`, CI and every local run hard-failing as now. The
+argument for it is that blocking is **strictly** worse than publishing on that one run - eight of the ten
+findings are hand-typed and stay live under either outcome, the other two are derived and a rebuild fixes
+them in seconds, so blocking keeps ten surfaces wrong where publishing makes two right and stops selling a
+day that has gone. **It was not shipped** because it downgrades a deploy safety check that an earlier cycle
+made hard-failing on reasoning it wrote down, and because this ledger's own autonomy section grants
+auto-ship on the premise that "the CI gate prevents breakage". A loop should not weaken the gate it is
+trusted under on its own say-so. **One line for Drummond, filed as backlog 156.**
+
+**Checks.** Build, links, outbound, schema and all five date checks green: 69 pages valid, 3399 internal
+links, 22 FAQPage nodes, 1587 resolving graph references, 58 indexable pages with no passed cohort date
+written as upcoming, 118 long-month dates with 0 carrying no year, 10 windows forecast for 3 December over
+10 pages and 10 source files, 5 passed event pages carrying 0 booking promises, 2 programme pages with no
+day on sale carrying 0. Every check line is **byte-identical to this cycle's baseline**; the only change to
+the build output is the five added warning lines. `check:flags` green on the all-on and all-off builds.
+**0 of 209 built files differ** against a full rebuild of the pre-change tree, re-verified after
+`check:flags` rebuilt `dist`, which is the proof that an output-only change cannot touch a page. Chromium at
+375 and 1280px over a local preview of the homepage, both on-sale cohort pages, all three programme pages
+and `/events/`: **56 assertions, 56 passed**, including that Cohort 4 still reads Thursday 3 December 2026,
+09:00-17:00, Worcester College with its Book your place control and no "This event has run" banner, that
+Cohort 5 reads 28 January 2027 at Jesus College, that the two programme pages with no day on sale carry no
+booking promise, and that no page scrolls horizontally at 375px.
+
+**IndexNow submits nothing for this push**, established by reading the rule: no changed file maps to a
+public URL. Nothing pinged by hand.
+
+**Search Console unavailable from cloud, tried once:** `fetch-search-console.mjs` exits on a missing
+service-account key and `seo-data/` holds no export newer than the 24 August baseline. Nothing estimated.
+
+**Production could not be read.** `oxfordagentic.com` does not resolve from this sandbox - `curl` gets
+`CONNECT tunnel failed, response 403` - and `luma.com` is refused the same way, so no live page was read, no
+Luma fact was checked and no event fact was touched. Deploy state came from the Actions API: run #506
+succeeded at 02:12 UTC on this HEAD, nothing in flight.
+
+**Four probes, zero citations, the fifty-second consecutive set - and one dedupe failure of this loop's own,
+recorded rather than glossed.** Full detail in `seo-data/geo-citations.md`. Probes 2, 3 and 4
+(model-upgrade fragility, builder-leaves continuity, spreadsheets without coding) all decline on winnability
+against developer publishers, identity-governance vendors and platform vendors writing about their own
+products. **Probe 1 re-ran the January axis by accident**: the candidate terms counted lowest
+(`January course` 0, `new year` 0) while `January 2027` already counted 29, and the 28 November 02:00 cycle
+had probed that axis directly. It is kept because it returned a different field - commercial training
+providers rather than the universities that cycle found - and reached the same conclusion from the other
+side: every January option returned was **online**, and the engine stated it found no in-person one-day UK
+AI course for January 2027, which is a false statement about a market Cohort 5 is in. **The method lesson
+is backlog 136's, sharpened: count the axis, not the phrasing.** A term can score 0 because the wording is
+novel while the question is yesterday's.
+
+**No new guide: 32 guides, newest `publishDate` 20 October, none this week.** No new off-page host, the
+sixth consecutive cycle: `wiseowl.co.uk`, `globalknowledge.com` and `cambridgenetwork.co.uk` are all already
+on the review list, and the rest of probe 1's field is `.ac.uk` programme pages, which are competitors
+rather than listing routes. Nothing contacted, submitted, claimed or paid for.
+
+**Two candidate defects hunted and disproved, recorded so no cycle re-derives them.** (a) *Cohort 5's page
+is thinner than Cohort 4's, and becomes the only day on sale on 4 December* - **no**: 11,680 bytes against
+11,499, same structure, same agenda depth. (b) *`offers.availability` still claims `InStock` on passed event
+pages* - **no**: availability is emitted only for the two on-sale cohorts and dropped on all five passed
+pages, with `eventStatus` and `eventAttendanceMode` correct throughout.
 
 ### 29 Nov 2026 (02:00 UTC cycle) - the booking-promise guard could only read a page that sells one fixed day, and the place this defect survived longest was a page that sells no fixed day at all. A fifth check in `check-dates.mjs`, warn-only, 0 of 209 built files moved
 
