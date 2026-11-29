@@ -5,6 +5,64 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-11-29 (02:00 UTC cycle) - THREE PROBES, ZERO CITATIONS, THE FIFTY-FIRST CONSECUTIVE SET - AND PROBE 2 IS THE FIRST FIELD IN THIS LOG WITH NO AI-SPECIFIC SOURCE IN IT AT ALL
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this sandbox and `luma.com` is refused the same way, so no live
+page was read, no Luma fact was checked and no event fact was touched. Deploy state came from the Actions
+API. Every site fact below comes from committed files or built output.
+
+**Dedupe by backlog 136's method, seventeenth use, run BEFORE the questions were chosen.** Twenty candidate
+terms were counted against this log first and the lowest live counts taken: `one day vs` 0 (probe 1),
+`several staff` 0 and `team of` 2 (probe 2), `first week` 1 and `momentum` 1 (probe 3). Deliberately not
+re-probed: the build-vs-buy, verification and tool-sprawl axes run six hours ago, the sector axis declined
+four times in three days, and the post-workshop *support* axis run on 27 November, which probe 3 sits beside
+without repeating (`week after` already counts 6).
+
+| # | Question | oxfordagentic.com cited? | What answered instead |
+|---|---|---|---|
+| 1 | is a one-day AI workshop enough or do you need a multi-week course to actually build something (format-comparison axis, **count 0**) | **No** | maven.com x6, ecornell.cornell.edu x3, online.cornell.edu, sps.nyu.edu, professional.umb.edu, mentorcruise.com, teamland.com, explainx.ai, blog.nobledesktop.com, asianefficiency.com |
+| 2 | should we send several staff to the same AI training day or one person who teaches the rest (train-the-trainer axis, **count 0**) | **No** | shrm.org x5, plus.uts.edu.au, nicheacademy.com, td.org, workhuman.com, servicenow.com, stoneridgesoftware.com, ctb.ku.edu, acl.gov, blog.cathy-moore.com, a NOAA case study |
+| 3 | what to do in the first week after building an AI workflow so it does not get abandoned (adoption-week axis, **count 1**) | **No** | fastcompany.com, entrepreneur.com, academy.openai.com x2, forum.asana.com, process.st x2, blog.superhuman.com x2, metacto.com, viktor.com, hackernoon.com, phenom.com, canada.ca |
+
+**Reading.**
+
+- **Probe 1 is the sharpest refusal of the three, because the field's own answer argues against the thing we
+  sell and we cannot answer it without a fact we do not hold.** The engine's summary of eighteen results is
+  that a day gets a first project working but *"building something you can rely on ... usually takes more
+  time for iteration, practice, and follow-up"*, and the recommended shape is a short workshop **plus weeks
+  of follow-up with a support channel**. **Declined on winnability**: six Maven cohort pages, three Cornell
+  pages, NYU, UMass Boston and Noble Desktop are platform vendors on their own product and institutional
+  publishers, which is exactly the shape the topic-probe rule refuses. And **the honest reply runs straight
+  into backlog 147**, which has needed one line from Drummond since 27 November: the field sells
+  post-workshop support as a named term of sale and this site does not mention support at all. This is the
+  second probe in three days to land on that same missing sentence, from a different direction. Recorded
+  against 147 rather than used to justify writing one.
+- **Probe 2 is the first field in fifty-one sets with no AI-specific source in it whatsoever**, and that is
+  the finding rather than the miss. SHRM five times, a UTS teaching-resource page, ATD's glossary, the
+  Kansas Community Tool Box, a US National Weather Service case study and a 2000s-era NOAA archive: generic
+  train-the-trainer literature, none of it later than the question "who should learn AI first". **Declined
+  on winnability** - SHRM, two universities and ATD are institutional publishers by definition - and
+  recorded as a field to leave alone rather than a hole to fill. Worth noting what it does *not* change:
+  `/guides/in-house-ai-day-or-send-people-to-a-cohort/` and `/guides/who-should-take-the-seat/` already
+  answer this question for an AI day, neither was returned, and the ledger's own measurement is that a
+  further answer on a question the site already answers has produced no citation in four tries.
+- **Probe 3 is a vendor-blog and business-press field, and its advice is already our curriculum.** The
+  convergence across thirteen sources - one workflow, one named owner, one review at the end of week one,
+  inspect real output rather than usage - is what `/guides/how-to-run-an-ai-pilot-that-survives/` and
+  `/guides/how-to-choose-your-first-agentic-task/` argue. **Declined on winnability** (Fast Company,
+  Entrepreneur, OpenAI Academy, Asana, Superhuman, Process Street) and on converting: the searcher has
+  already built the thing and is managing a rollout, not booking a day.
+
+**Off-page.** No new host, and for the fifth consecutive cycle the reason is the shape of the fields. Every
+name in probe 1 that is not a competitor is already on the review list - `maven.com`, `mentorcruise.com`,
+`nobledesktop.com`, `teamland.com` and `explainx.ai` are all recorded, the last two as roundups - and
+`td.org` from probe 2 is there too. The genuinely new names are the wrong country, the wrong shape or both:
+`shrm.org` is US corporate HR at a scale that does not take a three-bootcamp Oxford operation,
+`nicheacademy.com` sells to libraries, `stoneridgesoftware.com` is an ERP consultancy, and the probe-3 field
+is vendor blogs. Nothing contacted, submitted, claimed, signed up for or paid for.
+
 ## 2026-11-28 (20:00 UTC cycle) - THREE PROBES, ZERO CITATIONS, THE FIFTIETH CONSECUTIVE SET - AND TWO OF THE THREE DECLINE ON THE SAME GROUND AS YESTERDAY'S, WHICH IS THAT THE HONEST ANSWER RUNS THROUGH NUMBERS THIS SITE DOES NOT PUBLISH
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

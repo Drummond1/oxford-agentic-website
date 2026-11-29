@@ -40,6 +40,16 @@
  * evidence, its phrase list and why it must never fail are documented where it
  * is implemented, below.
  *
+ * A fifth check, warn-only, runs that same phrase list over a programme page
+ * when no day of its line is on sale. The fourth one reads `/events/<slug>/` and
+ * nothing wider, because it judges a sentence against the day the page sells -
+ * and a programme page sells whichever day is next, so it has no day to be
+ * judged against. That is where this defect survived longest: the Second Brain
+ * programme page told a reader where the places left were for the five weeks
+ * after its only cohort passed, and no check could have seen it. The question a
+ * programme page needs is not "has this day gone" but "is any day of this line
+ * on sale", which the event collection answers.
+ *
  * Pass `--now=2026-11-20` to prove it fires. That is the flag's only purpose.
  */
 import { readFile, readdir } from 'node:fs/promises';
@@ -47,6 +57,7 @@ import path from 'node:path';
 
 const DIST = path.resolve('dist');
 const EVENTS = path.resolve('src/content/events');
+const PROGRAMMES = path.resolve('src/content/programmes');
 
 const nowArg = process.argv.find((a) => a.startsWith('--now='));
 const now = nowArg ? new Date(nowArg.slice('--now='.length)) : new Date();
@@ -94,6 +105,7 @@ for (const name of (await readdir(EVENTS)).filter((f) => f.endsWith('.md'))) {
   cohorts.push({
     file: name,
     cohort: field(src, 'cohort'),
+    programme: field(src, 'programme'),
     // The forecast names one day and prints it alone, so it uses the full title:
     // two programmes each have a "Cohort 1", and "Cohort 1 passes on 26 November"
     // does not say which. The hard gate prints the page beside the cohort and is
@@ -450,10 +462,64 @@ const BOOKING_PROMISES = [
   /places left (?:is|are) on (?:this|the booking) page/i,
 ];
 
+/**
+ * The phrase list over one page's rendered text, as whole sentences.
+ *
+ * Deduped by the sentence the phrase sits in, not by the phrase, and measured
+ * rather than tidied: "Registration is open - you can book on this page" matches
+ * two entries in the list, and reporting one sentence twice under two headings
+ * reads as two defects. The sentence is also the better quote - a fixed-width
+ * window cuts mid-word and starts mid-clause - and it is the unit someone
+ * actually rewrites. `matchAll`, so a phrase repeated further down the same page
+ * is still seen.
+ *
+ * Lifted out of the passed-page walk on 29 November 2026 rather than copied, so
+ * that the two surfaces this list is run over cannot drift apart. The judgement
+ * about WHICH pages to run it over stays with each caller, because that is the
+ * part that differs: see both call sites below.
+ */
+function bookingPromises(text) {
+  const seen = new Set();
+  const found = [];
+  for (const promise of BOOKING_PROMISES) {
+    for (const match of text.matchAll(new RegExp(promise.source, `${promise.flags.replace('g', '')}g`))) {
+      const at = match.index;
+      const before = text.slice(0, at);
+      const start = before.lastIndexOf('. ');
+      const end = text.indexOf('. ', at + match[0].length);
+      const sentence = text
+        .slice(start === -1 ? 0 : start + 2, end === -1 ? text.length : end + 1)
+        .trim();
+      if (seen.has(sentence)) continue;
+      seen.add(sentence);
+      found.push(sentence);
+    }
+  }
+  return found;
+}
+
+/*
+ * The programme lines, and how many days of each are still on sale.
+ *
+ * Read from `src/content/programmes/`, not inferred from the event files,
+ * because a line with no cohort authored at all is exactly the state this is
+ * here to cover: a programme page that sells nothing is invisible to an events
+ * walk, and it is the page most likely to be telling a reader where the places
+ * are. The count comes off the same event collection the page's own Runs band
+ * reads, keyed on each event's `programme` field.
+ */
+const programmes = new Set(
+  (await readdir(PROGRAMMES)).filter((f) => f.endsWith('.md')).map((f) => f.replace(/\.md$/, '')),
+);
+const upcomingByProgramme = (slug) =>
+  cohorts.filter((c) => c.programme === slug && c.endDate >= now).length;
+
 const errors = [];
 const warnings = [];
 const forecast = [];
 const selling = [];
+const between = [];
+let betweenCohortsRead = 0;
 let forecastLine = '';
 let sellingLine = '';
 let passedPagesRead = 0;
@@ -501,27 +567,47 @@ for (const file of await walk(DIST)) {
   const pageCohort = bySlug.get(page.match(/^\/events\/([^/]+)\/$/)?.[1]);
   if (pageCohort && pageCohort.endDate < now) {
     passedPagesRead += 1;
-    // Deduped by the sentence the phrase sits in, not by the phrase, and
-    // measured rather than tidied: "Registration is open - you can book on this
-    // page" matches two entries in the list, and reporting one sentence twice
-    // under two headings reads as two defects. The sentence is also the better
-    // quote - a fixed-width window cuts mid-word and starts mid-clause - and it
-    // is the unit someone actually rewrites. `matchAll`, so a phrase repeated
-    // further down the same page is still seen.
-    const seen = new Set();
-    for (const promise of BOOKING_PROMISES) {
-      for (const match of text.matchAll(new RegExp(promise.source, `${promise.flags.replace('g', '')}g`))) {
-        const at = match.index;
-        const before = text.slice(0, at);
-        const start = before.lastIndexOf('. ');
-        const end = text.indexOf('. ', at + match[0].length);
-        const sentence = text
-          .slice(start === -1 ? 0 : start + 2, end === -1 ? text.length : end + 1)
-          .trim();
-        if (seen.has(sentence)) continue;
-        seen.add(sentence);
-        selling.push({ page, file: `src/content/events/${pageCohort.file}`, quote: sentence });
-      }
+    for (const quote of bookingPromises(text)) {
+      selling.push({ page, file: `src/content/events/${pageCohort.file}`, quote });
+    }
+  }
+
+  /*
+   * The same phrase list over a programme page with no day of its line on sale.
+   *
+   * This is backlog 154, and the defect that earned it ran for five weeks in
+   * public with no check able to see it: `/bootcamps/second-brain-bootcamp/`
+   * said "the exact number of places left is on the booking page" from
+   * 21 October, when its only cohort passed, until the 28 November 20:00 sweep.
+   * The walk above could not reach it, for the reason written at its head - a
+   * programme page has no `endDate`, because it sells whichever day is next
+   * rather than one fixed day - so there was nothing for that check to judge
+   * the sentence against.
+   *
+   * The test a programme page needs is therefore a different question, and
+   * naming it is most of the work: not "has this day gone" but "is any day of
+   * this line on sale". `upcomingByProgramme` answers it off the event
+   * collection, which is the same source the page's own Runs band reads, so the
+   * check and the page cannot disagree.
+   *
+   * Warn-only, and the strictness is where the risk sits rather than the
+   * leniency: a line between cohorts is the NORMAL state here, not an edge case
+   * - both Second Brain and Coding are between cohorts as this is written - so a
+   * check that fired on the mere absence of a date would fire on two of three
+   * programme pages every time. It does not, because the phrases are keyed on
+   * the determiner: "the booking page" and "this page" presuppose a booking page
+   * that exists, while the clauses now live on all three programme pages say
+   * "each event's booking page" and "its booking page" and match nothing in the
+   * list. Measured, not argued - over the built site today the two programme
+   * pages between cohorts return 0 findings, and over a rebuild of the tree as
+   * it stood before the 28 November 20:00 commit the same check returns exactly
+   * 1, which is the Second Brain sentence above, naming the file it is typed in.
+   */
+  const programmeSlug = page.match(/^\/bootcamps\/([^/]+)\/$/)?.[1];
+  if (programmeSlug && programmes.has(programmeSlug) && upcomingByProgramme(programmeSlug) === 0) {
+    betweenCohortsRead += 1;
+    for (const quote of bookingPromises(text)) {
+      between.push({ page, file: `src/content/programmes/${programmeSlug}.md`, quote });
     }
   }
 
@@ -569,6 +655,24 @@ if (selling.length > 0) {
   }
   console.log('\n  The day has run, so the page has no booking form and no price on it.');
   console.log("  Replace the clause with the programme page's own answer, which names no page.\n");
+}
+
+// Printed with the block above, for the same reason it is printed above the hard
+// gate: both lists are the same sweep seen from two surfaces, and a sweeper
+// should meet them in one build log rather than on a second pass.
+if (between.length > 0) {
+  console.log(
+    `\n! ${between.length} booking promise(s) on ${
+      new Set(between.map((x) => x.page)).size
+    } programme page(s) with no day on sale — not blocking:\n`,
+  );
+  for (const x of between) {
+    console.log(`  ${x.page}`);
+    console.log(`    "${x.quote}"`);
+    console.log(`    typed in ${x.file}`);
+  }
+  console.log('\n  No cohort of this line is on sale, so "the booking page" points at nothing.');
+  console.log('  Say "each event\'s booking page" or "its booking page", which stay true between cohorts.\n');
 }
 
 if (errors.length > 0) {
@@ -646,3 +750,6 @@ console.log(
 );
 if (forecastLine) console.log(forecastLine);
 console.log(sellingLine);
+console.log(
+  `✓ dates: ${betweenCohortsRead} programme page(s) with no day on sale carry ${between.length} booking promise(s) — ${BOOKING_PROMISES.length} phrase(s) checked`,
+);

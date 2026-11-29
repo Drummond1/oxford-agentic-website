@@ -3877,7 +3877,14 @@ Status: `todo` · `blocked` (why) · `doing`
       date?". Each is advice that still holds for whoever books the next cohort. Changing them is taste, not
       truth, and the cycle that found them had already spent its one change.
 
-154. `todo` (**the limit of the booking-promise check, measured in the cycle that widened it, plus the two
+154. `done` 29 Nov 2026 (02:00 UTC cycle) - **closed by the separate warn-only pass it specified, keyed on
+    exactly the gate it named (`upcomingByProgramme(slug) === 0`) and not by extending the passed-page walk.
+    Back-tested against the defect that produced it: run over a rebuild of the tree as it stood before the
+    28 November 20:00 commit, it returns 1 finding on 1 page - the Second Brain sentence, naming the
+    programme file it is typed in. Green today, 0 over the 2 programme pages with no day on sale. The
+    strictness risk the item raised did not materialise and was measured rather than argued: at 29 January,
+    when all three lines are between cohorts at once, it still returns nothing, because the determiner-keyed
+    phrases do not match the "each event's" and "its" clauses now live on all three pages.** Originally filed as: (**the limit of the booking-promise check, measured in the cycle that widened it, plus the two
     sweeps that cycle ran clean**; found 28 Nov 2026 in the 20:00 UTC cycle) - **the check reads passed event
     pages and nothing else, so the same sentence on a programme page is invisible to it, and that is where
     this defect had survived longest.** The Second Brain programme page said "the exact number of places left
@@ -3897,7 +3904,110 @@ Status: `todo` · `blocked` (why) · `doing`
       unrelated prose use in `questions-to-ask-before-booking-ai-training`. And the five passed event pages
       carry 0 of the 6 phrases the guard now holds.
 
+155. `closed with a no` 29 Nov 2026 (02:00 UTC cycle) - **a census that looks like a live conversion defect
+    and is not one, run to a conclusion in the cycle that found it so no later cycle re-derives it.** Measured
+    over the built site: **ten pages name "3 December" and never name "28 January"**, six of them guide
+    closers (`claude-cowork-claude-code-or-codex`, `getting-an-ai-bootcamp-approved`,
+    `getting-an-ai-workflow-past-it-and-legal`, `what-you-can-build-in-one-day-with-ai`,
+    `where-the-human-goes-in-an-agentic-workflow`, `who-should-take-the-seat`), the rest being Cohort 4's own
+    page and the three passed Agentic cohort pages pointing forward to it. Cohort 5 takes exactly **one**
+    inbound guide link, from `when-ai-executive-cohorts-run`, which is the history guide.
+    - **Why it reads as a defect.** On 29 November, Cohort 4 is four days out. `getting-an-ai-bootcamp-approved`
+      closes by sending a reader to a day they cannot plausibly get signed off in four days, which is the
+      exact process that guide exists to describe, and it does not mention the day that could be.
+    - **Declined, and the instrument was the thing that was wrong.** The **footer of all 69 pages** carries an
+      "Upcoming" list with both days and both dates - "Cohort 4, 3 Dec 2026" and "Cohort 5, 28 Jan 2027" - and
+      it is derived from the collection, so it heals on 4 December without anyone touching it. Every guide also
+      closes with a "Which bootcamp this leads to" card pointing at the programme page, which lists both. The
+      January day is one scroll from every page that names the December one. This is the same shape as 151(b):
+      a number that looks alarming next to its neighbours and is not.
+    - **And the alternative costs more than it buys.** Adding a Cohort 5 clause to six closers now means
+      touching those same six files again on 4 December, when the backlog 152 sweep has to remove the Cohort 4
+      clause from them anyway. One sweep, done once, with the information the sweep will have.
+
 ## Shipped
+
+### 29 Nov 2026 (02:00 UTC cycle) - the booking-promise guard could only read a page that sells one fixed day, and the place this defect survived longest was a page that sells no fixed day at all. A fifth check in `check-dates.mjs`, warn-only, 0 of 209 built files moved
+
+**What was missing, and it had been missing in public for five weeks.** The 28 November 20:00 cycle found
+*"the exact number of places left is on the booking page"* on `/bootcamps/second-brain-bootcamp/`, where it
+had stood since 21 October - the day that line's only cohort ran - pointing a reader at a booking page that
+did not exist. The same cycle wrote down why no check could have caught it, and filed it as backlog 154:
+the guard built six hours earlier reads `/events/<slug>/` and nothing wider, because it judges a sentence
+against the day the page sells, and **a programme page has no day of its own.** It sells whichever cohort
+is next. There was nothing for the guard to judge the sentence against.
+
+**The question a programme page needs is a different one, and naming it is most of the work.** Not "has
+this day gone" but **"is any day of this line on sale"**, which the event collection answers off each
+event's `programme` field - the same source the page's own Runs band reads, so the check and the page
+cannot disagree. The programme slugs come from `src/content/programmes/`, not from the events, because a
+line with no cohort authored at all is exactly the state this covers: a page that sells nothing is
+invisible to an events walk and is the one most likely to be telling a reader where the places are.
+
+**Back-tested against the real defect, not against a sample.** A worktree at `533b1a8`, the commit before
+the 20:00 fix, was built with the new check: **1 finding on 1 programme page**, which is the Second Brain
+sentence above, quoted whole and naming `src/content/programmes/second-brain-bootcamp.md`. The passed-page
+check in the same run returned its own 3 on 2 pages, unchanged, so the two passes do not overlap or
+double-count. Over today's build: **0 findings over the 2 programme pages with no day on sale**, which are
+Second Brain and Coding.
+
+**The strictness risk backlog 154 raised was measured rather than argued away.** It warned that firing on
+the mere absence of a date would hit all three programme pages every time a line is between cohorts - and
+being between cohorts is the normal state here, not an edge case. It does not fire, because the phrases are
+keyed on the determiner: *"the booking page"* and *"this page"* presuppose a page that exists, while the
+clauses now live on all three programme pages say *"each event's booking page"* and *"its booking page"* and
+match nothing in the list. Proved at four horizons over the built site - **today 0 over 2 pages, 20 November
+0 over 1 page** (Coding Cohort 1 was still on sale then), and at **4 December and 29 January the warn block
+prints nothing**, the second of those being the horizon where all three lines are between cohorts at once
+and the Agentic page is read for the first time. No exemption list was written, and there is none to keep
+true.
+
+**The scan was lifted out, not reimplemented.** `bookingPromises()` is the existing sentence walk - the
+phrase list, the `matchAll`, the dedupe by sentence rather than by phrase - moved into a function and called
+from both surfaces, so the two cannot drift apart. The judgement about *which* pages to run it over stays
+at each call site, because that is the only part that differs. The phrase list itself is untouched at six.
+
+**Checks.** Build, links, outbound, schema and all five date checks green: 69 pages valid, 3399 internal
+links, 22 FAQPage nodes, 1587 resolving graph references, 58 indexable pages with no passed cohort date
+written as upcoming, 118 long-month dates with 0 carrying no year, 10 windows forecast for 3 December over
+10 pages and 10 source files, 5 passed event pages carrying 0 booking promises. Every pre-existing check
+line is **byte-identical to this cycle's baseline**; the only change to the build output is the one added
+summary line. `check:flags` green on the all-on and all-off builds. **0 of 209 built files differ** against
+a full rebuild of the pre-change tree, which is the proof that a script-only change cannot touch a page.
+Chromium at 375 and 1280px over a local preview of the three programme pages, both on-sale cohort pages and
+the homepage: **104 assertions, 104 passed**, including that no programme page carries any of the six
+phrases, that the Agentic page still carries its *"each event's booking page"* clause, that every
+booking-page answer lays out in a box with real width and height once its own accordion is open, that
+Cohort 4 still reads 3 December 2026 at Worcester College with its true invoice sentence intact and Cohort 5
+reads 28 January 2027 at Jesus College, and that no page scrolls horizontally at 375px. One note for the
+next cycle that writes a browser check: this site's FAQ closes the other accordions when one opens, so
+opening all 24 at once leaves exactly one measurable - open them one at a time.
+
+**IndexNow submits nothing for this push**, established by reading the rule: no changed file maps to a
+public URL. Nothing pinged by hand.
+
+**Search Console unavailable from cloud, tried once:** `fetch-search-console.mjs` exits on a missing
+service-account key and `seo-data/` holds no export newer than the 24 August baseline. Nothing estimated.
+
+**Production could not be read.** `oxfordagentic.com` does not resolve from this sandbox and `luma.com` is
+refused the same way, so no live page was read, no Luma fact was checked and no event fact was touched.
+Deploy state came from the Actions API: run #505 succeeded at 20:19 UTC on this HEAD, nothing in flight.
+
+**Three probes, zero citations, the fifty-first consecutive set, dedupe run before the questions were
+chosen.** Format comparison, train-the-trainer and the first week after a rollout, chosen as the three
+lowest-counted live axes in the log. All three decline on winnability. Probe 1 is the second probe in three
+days to land on **backlog 147** from a different direction - the field sells post-workshop support as a
+named term of sale and this site does not mention support at all - and it is recorded against that item
+rather than used as a reason to write the sentence Drummond has not given. Probe 2 is the first field in
+fifty-one sets with **no AI-specific source in it at all**. **No new guide: 32 guides, newest `publishDate`
+20 October, none this week.** No new off-page host, for the fifth consecutive cycle, and every name in the
+probe-1 field that is not a competitor is already on the review list. Nothing contacted, submitted, claimed
+or paid for.
+
+**One census run to a conclusion and declined, recorded as backlog 155 so no cycle re-derives it**: six
+guide closers name Cohort 4 and never name Cohort 5, with Cohort 4 four days away. It looks like a
+conversion defect and is not one, because the footer of all 69 pages carries both days with their dates.
+
 
 ### 28 Nov 2026 (20:00 UTC cycle) - three pages told a reader where the price and the places were, and the page they named has no price, no places and, on two of them, no day left to sell. Four clauses in three content files, plus the two phrases that would have caught them. 6 of 209 built files
 
