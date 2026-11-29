@@ -3967,6 +3967,58 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 29 Nov 2026 (09:00 UTC cycle) - every event page opened by saying its own name three times: breadcrumb, eyebrow, heading, all character-for-character identical. One conditional in the event template, 7 of 209 built files, one line removed from each
+
+**The defect, and why it is the event pages alone.** The event hero builds its eyebrow as
+`programme.name + ' - ' + cohort`, which is exactly how every event is titled, so on all seven event pages
+the eyebrow rendered `data.title` verbatim - and the breadcrumb's current item, directly above it, prints
+the same string a third time. On `/events/oxford-agentic-bootcamp-cohort-4/` the top of the page read
+"The Oxford Agentic Bootcamp - Cohort 4" in gold small caps, then a gold rule, then the same 38 characters
+again as the heading.
+
+**Measured against the rest of the site, this template is the only one doing it.** A sweep of eyebrow
+against `h1` over all 69 built pages returns exactly seven hits, all of them `/events/`. Every other eyebrow
+labels the parent rather than the page: "Guide" over each of the 32 guides, "Oxford Agentic" over the
+programme and hub pages, the person's own company over their team profile (Novaria, GenieOS, Jenesys AI,
+Coppice Labs, Accelerated Impact Ops), "Oxford Agentic - Events" over the diary itself.
+
+**What shipped.** `showEyebrow` - render the eyebrow only where it differs from the heading. The `<hr
+class="dash">` stays, so the hero now opens on the rule above the heading, which is the pattern the
+homepage's own section heads already use ("Next in Oxford", "What people said", "What we run"). The line is
+kept, not deleted, for any future event whose title is written differently from its programme and cohort.
+
+**The cost it was carrying was worst on a phone.** At 375px the eyebrow wrapped to two lines of
+wide-tracked small caps, 36px plus its 0.9rem margin. Measured in Chromium against a local preview, with
+the change the hero's "Book your place" control moves up **51px at 375px** (587 -> 536), 32px at 768 and
+33px at 1280, and the date, time and venue line moves up with it. The hero loses 51px of height and gains
+nothing else: no copy was written, no fact touched, no heading changed.
+
+**Checks.** Build, links, outbound, schema and all five date checks green and byte-identical to this
+cycle's baseline: 69 pages valid, 3399 internal links, 16 Event nodes, 22 FAQPage nodes, 1587 resolving
+graph references, 58 indexable pages with no passed cohort date written as upcoming, 5 passed event pages
+carrying 0 booking promises. `check:flags` green on the all-on and all-off builds. `astro check` reports
+**87 errors before and 87 after**, all of them pre-existing `implicitly has an 'any' type` noise and none on
+a changed line. **A full rebuild of the pre-change tree differs in exactly 7 files, each by exactly one
+removed line** - the eyebrow span - and nothing else in the built output moved: no title, no meta
+description, no JSON-LD, no other page. Chromium at 375, 768 and 1280px over a local preview: no horizontal
+overflow, no missing alt text, no unlabelled form control, no link without an accessible name, no duplicate
+id, one `h1` per page and no skipped heading level on all seven event pages. Screenshots before and after at
+all three widths on Cohort 4 and at 375px on the passed Cohort 1 page, whose hero has no promise and no
+booking control and reads correctly without the eyebrow. Cohort 4 still reads Thursday 3 December 2026,
+09:00-17:00, Worcester College, with its Luma booking link, its "Register on Luma" fallback and the sticky
+mobile booking bar intact.
+
+**Production could not be read.** `oxfordagentic.com` is refused at CONNECT by this sandbox's egress proxy
+(HTTP 403), as is `luma.com`, so no live page was read, no Luma fact was checked and no event fact was
+touched. Deploy state came from the Actions API: Deploy to GitHub Pages and CI both succeeded on
+`48ecb25` at 08:11 UTC, nothing queued or in progress. Seven open pull requests, none blocking and none
+touched - #1 and #3 the known-stale leftovers, #4 to #8 Drummond's.
+
+**No guide, no probe, no off-page contact, nothing submitted.** 32 guides, unchanged. IndexNow submits the
+full sitemap for this push because a template changed, which is the rule working as written; nothing pinged
+by hand. Search Console still exports nothing from the cloud: `seo-data/` holds no file newer than the
+24 August baseline.
+
 ### 29 Nov 2026 (08:00 UTC cycle) - the 3 December forecast named every file to open and not the one cost that reaches a reader: the gate it warns about blocks the rebuild that would have taken a passed day off sale. Five lines of output in `check-dates.mjs`, 0 of 209 built files moved
 
 **The finding is an interaction between two files that are each correct, and it is four days away.** The

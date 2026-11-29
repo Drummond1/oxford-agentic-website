@@ -140,6 +140,19 @@ const title =
 const eyebrow = [programme.data.name, data.edition ?? data.cohort].filter(Boolean).join(' - ');
 
 /*
+ * The eyebrow earns its line only when it says something the heading does not.
+ * It is built from the programme name and the cohort, which is exactly how
+ * every event is titled, so on all seven event pages it rendered the heading
+ * verbatim - and the breadcrumb directly above it prints the same string a
+ * third time. Every other eyebrow on the site labels the parent rather than
+ * the page: "Guide" over a guide, the person's own company over their profile,
+ * "Oxford Agentic - Events" over the diary. Suppressing it where it matches
+ * leaves the heading to say it once, and keeps the line for an event whose
+ * title is ever written differently from its programme and cohort.
+ */
+const showEyebrow = eyebrow !== '' && eyebrow !== data.title;
+
+/*
  * The hero promise. Falls back to the programme's shortPitch so an event
  * without its own line still says why the day is worth a day, rather than
  * showing a product name and a postcode and nothing else.
@@ -363,7 +376,7 @@ const metaDescription = (() => {
   {/* ---- Hero ---- */}
   <section class="band band--dark event-hero">
     <div class="wrap">
-      <span class="eyebrow">{eyebrow}</span>
+      {showEyebrow && <span class="eyebrow">{eyebrow}</span>}
       <hr class="dash" />
       <h1>{data.title}</h1>
 
