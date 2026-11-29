@@ -3998,7 +3998,115 @@ Status: `todo` · `blocked` (why) · `doing`
       even in aggregate and unnamed?** If the answer is no, this stays open rather than being written
       around, and should be re-read as a reason to collect it after Cohort 4 on 3 December.
 
+158. `todo` **(needs Drummond, one fact and it has a date on it: 3 December; found 29 Nov 2026 in the
+    20:00 UTC cycle, while reading the event files for the llms surfaces)** - **from 17:00 on 3 December,
+    the only Agentic day on sale is one whose room booking the site says is still being finalised.**
+    Cohort 5's file carries `confirmed: false` with a comment from 15 November saying Jesus College is shown
+    on Luma but the room is an open task in the vault. That is honest and was the right call in November,
+    when Cohort 4 was the day carrying the traffic. **What changes on 4 December is which day the qualifier
+    is attached to**: the homepage card, `/events/`, the programme page and `/404/` all move Cohort 5 into
+    the Upcoming slot, and "room booking to confirm" becomes the only availability qualifier a buyer sees,
+    on the day that has to carry the next two months.
+    - **Nothing here is a loop change.** Flipping `confirmed: true` is a venue fact, the repo has recorded
+      twice in writing that the flag must not move until the vault records the booking, and the sandbox
+      cannot read Luma or the vault. The five surfaces that say "room" rather than "venue" are deliberate
+      and correct.
+    - **One line for Drummond, and the useful version of it is a deadline rather than a question:** if
+      Jesus College has confirmed the room, say so before 3 December and the flag flips with the backlog 152
+      sweep in the same commit. If it has not, nothing changes and this item stays open - the qualifier is
+      doing its job.
+
 ## Shipped
+
+### 29 Nov 2026 (20:00 UTC cycle) - the two files built for answer engines describe three bootcamps and list the days on sale, and said nothing about the two lines that have no day at all. One derived sentence in `src/lib/llms.ts`, 2 of 209 built files, 0 HTML pages moved
+
+**The gap, measured rather than assumed.** `llms.txt` and `llms-full.txt` are the surfaces this site
+publishes *for* answer engines, and both describe all three bootcamps. Neither said which lines currently
+have a cohort on sale. `llms.txt` carries a `## Next events` block with Cohorts 4 and 5 in it; the Second
+Brain and Coding lines are simply absent from it, and absence is not a statement. `llms-full.txt` is worse
+for this, because its programme section - URL, last updated, capsule, description, outcomes, who it is
+for, FAQs - runs several hundred lines above the event sections where a `Status: past` line finally
+implies the answer. So an engine asked when the next Second Brain or Coding day runs had to infer it, and
+the two most likely inferences are both wrong in a costly direction: that there is a day and we have not
+said, or that the line has stopped.
+
+**The site itself has answered this all along**, which is why no fact was written here. The Runs band on
+every programme page says *"Dates for the next cohort are being confirmed."* The bootcamps index card says
+*"Next dates being confirmed"*. Two passed event pages and two guides say the same in prose. The machine-
+readable pair was the one surface that did not.
+
+**What shipped.** One constant and one set, in `src/lib/llms.ts`:
+
+> No cohort is currently on sale: dates for the next cohort are being confirmed.
+
+appended to the programme's bullet in `llms.txt` and as its own line in that programme's section of
+`llms-full.txt`, **and only where the line has no upcoming event**. The gate is
+`new Set(upcoming.map((event) => event.data.programme.id))`, read off the same `getEventsForIndex()`
+`upcoming` list that `## Next events` is built from, so the two blocks cannot disagree with each other.
+Today it renders on the Second Brain and Coding bootcamps and not on the Agentic one, which has two days
+on sale.
+
+**Derived, not typed, and that is the whole design.** The sentence appears and disappears on its own as
+cohorts are authored and as they run, so it cannot go stale and no future sweep has to remember it. When
+Cohort 5 passes on 28 January 2027 with nothing authored behind it, the Agentic line gets the same line
+without anyone editing a file.
+
+**The positive case was deliberately not written.** A "Next cohort on sale: Cohort 4, Thursday 3 December
+2026" line would read well and was rejected: `llms.txt`'s `## Next events` and each event's own section in
+`llms-full.txt` already carry those dates, and a second copy of a date is a second thing to be wrong on the
+morning after a day runs. Note the related limit, recorded so nobody files it as a bug: `check-dates.mjs`
+walks `.html` only, so neither of these two files is read by any date guard. That is survivable precisely
+because everything in them is derived; it is a reason to keep adding derived lines and not typed ones.
+
+**Checks.** Build, links, outbound, schema and all five date checks green: 69 pages valid, 3403 internal
+links, 22 FAQPage nodes, 1587 resolving graph references, 58 indexable pages with no passed cohort date
+written as upcoming. **Every check line is byte-identical to the baseline**, which is the proof that a
+change to two text files touched nothing else. `check:flags` green on all-on and all-off, and the diff was
+re-taken after `check:flags` rebuilt `dist`. **2 of 209 built files differ, both of them the intended
+files; 0 HTML pages moved.** The two diffs are 2 changed lines in `llms.txt` and 2 added lines in
+`llms-full.txt`, and nothing else.
+
+**Chromium at 375 and 1280px, plus the two files fetched over HTTP exactly as a crawler would read them:
+51 assertions, 51 passed.** Both files return 200 as `text/plain`; each carries the new sentence exactly
+twice; neither attaches it to the Agentic Bootcamp bullet; both still name 3 December 2026 and 28 January
+2027; neither contains an em dash. In the browser, over both programme pages with no day on sale, the
+Agentic programme page, `/events/` and both on-sale cohort pages: every page 200, the two between-cohorts
+pages still state "Dates for the next cohort are being confirmed" in their own copy, Cohort 4 still reads
+3 December 2026 at Worcester College with no "This event has run" banner, Cohort 5 still reads 28 January
+2027 at Jesus College, and no page gained a horizontal scrollbar at either width.
+
+**IndexNow submits nothing for this push, established by reading the rule rather than assuming it.**
+All four changed paths match the exemption in `indexnow-ping.mjs`: `^src\/lib\/llms\.ts$` is named in it
+explicitly, with a comment saying why - `/llms.txt` and `/llms-full.txt` are real files but neither is in
+the sitemap, so the honest submission for a change to either is nothing at all - and `IMPROVEMENTS.md`,
+`seo-data/` and `outreach/` are exempt for the usual reason. Nothing pinged by hand, and the script was
+not run.
+
+**Search Console: unavailable from cloud, tried once, and this time through the repository's own script.**
+`node scripts/fetch-search-console.mjs` reports no service account key configured and exits 0 by design.
+No export newer than the 24 August baseline exists in `seo-data/`. Nothing estimated.
+
+**Production could not be read.** `oxfordagentic.com` does not resolve from this sandbox and the egress
+proxy refuses it, so no live page was read, no Luma fact was checked and no event fact was touched. Deploy
+state came from the Actions API: run 510 for `848ee9a` completed successfully at 14:12 UTC, nothing queued
+or in progress, and `HEAD` equalled `origin/main` at the start of the cycle.
+
+**Four probes, zero citations, the fifty-fourth consecutive set**, and three of the four fields are a
+platform vendor's own documentation - six versions of one Appian help page, seven locale variants of one
+Microsoft Learn page - which is structurally unwinnable rather than a content gap. **Probe 4 is a dedupe
+miss of this loop's own and is recorded as one**: an axis novel in our vocabulary (`scale`, `more than
+one`) collapsed into the first-task axis in the engine's, returning substantially the field the 14:00
+cycle got six hours earlier. That sharpens backlog 136 a second time and is written up in the GEO log.
+
+**Two new off-page names, both Oxfordshire, the first local pair in some weeks**, after nine consecutive
+cycles with no new host: an Ox Tech Week Luma calendar that appears to take submissions, and Enterprise
+Oxfordshire. Neither host resolves from this sandbox, both are recorded as unverified, and nothing was
+contacted, submitted, claimed or paid for.
+
+**One new backlog item, 158**, with a date on it: from 4 December the only Agentic day on sale is Cohort 5,
+whose room booking the site still says is being finalised.
+
+**No new guide: 32 guides, newest `publishDate` 20 October, none this week.**
 
 ### 29 Nov 2026 (14:00 UTC cycle) - the half of the 3 December sweep that can be shipped four days early: four guide closers now carry the always-current pointer beside the perishable one, so when Cohort 4 passes the sentence degrades to a true one instead of a dead end
 

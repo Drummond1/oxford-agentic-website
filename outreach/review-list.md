@@ -11,6 +11,30 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **Two new names, both Oxfordshire, which is the first local pair this list has taken in some weeks.**
+  Found 29 Nov 2026 (20:00 UTC cycle) by one search for an Oxfordshire business-events calendar with a
+  submission route. **Nothing contacted, submitted, claimed, signed up for or paid for, and neither
+  resolves from this sandbox**, so everything below is what the search returned and nothing more.
+  - **Ox Tech Week - `luma.com/oxtechweek`, a Luma calendar for an Oxford technology and science week.**
+    This is the more interesting of the two and the reason the pair is recorded at all. It is a **calendar**
+    on the platform the bootcamps already sell on, described as taking submissions through an admin
+    approval step, so an accepted cohort would be a third-party listing of an Oxford Agentic day under
+    somebody else's local brand, on a host search engines already crawl for Oxford tech events. That is the
+    shape backlog 2b has asked for since 31 July: the `Organization.sameAs` edge is still empty and a real
+    calendar URL is one of the two cheapest things that would fill it. **Do not read that as a plan to put
+    this URL in `brand.social`** - a calendar we are listed on is not an identity of ours, and the 31 July
+    revert happened because a `sameAs` entry 404'd. It is a listing route, recorded as one.
+  - **Enterprise Oxfordshire - `enterpriseoxfordshire.com`, county business network**, whose events appear
+    on `enspire.ox.ac.uk` (already on the standing list) and which publishes a contact address on its own
+    event pages. The route is an email to a person, not a form, so it is slower than a directory and it is
+    Drummond's call whether it is worth one.
+  - **What is unknown, and it is most of it.** Whether Ox Tech Week's calendar accepts outside events at
+    all, what its next edition's dates are, who approves a submission, whether either host's links are
+    followed, and whether anything costs money. The search result that produced Ox Tech Week carried a
+    date that has already passed, so treat every date around it as unread. Neither host was opened.
+  - Needs: someone with an unblocked browser to open both and decide whether either is worth ten minutes.
+    Nothing contacted, nothing submitted, no account made.
+
 - **No new host, ninth consecutive cycle, and one new name that has a route is a roundup in a category this
   list already holds.** Found 29 Nov 2026 (14:00 UTC cycle), across four answer-engine probes on the
   first-task, who-goes, own-material and bootcamp-versus-exec-education axes. **Nothing contacted,

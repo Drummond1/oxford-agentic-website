@@ -5,6 +5,54 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-11-29 (20:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-FOURTH CONSECUTIVE SET - EVERY FIELD IS A PLATFORM VENDOR'S OWN TROUBLESHOOTING DOCS, AND ONE PROBE EXPOSED A LIMIT IN THE DEDUPE METHOD ITSELF
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this sandbox and the egress proxy refuses it, so no live page was
+read, no Luma fact was checked and no event fact was touched. Every site fact below comes from committed
+files or built output.
+
+**Dedupe by backlog 136's method, twentieth use, run BEFORE the questions were chosen and counted over the
+question column rather than the whole file.** Lowest live counts taken: `hand over` 0, `hand it over` 0,
+`stops working` 0, `chain` 0, `second agent` 0, `handoff` 0, `fails` 0, `teach someone else` 0,
+`more than one` 0, `scale` 1.
+
+| # | Question | oxfordagentic.com cited? | What answered instead |
+|---|---|---|---|
+| 1 | how do I hand an AI workflow I built over to the rest of my team (handover axis, count 0) | **No** | dzone.com x4, academy.openai.com x3, atlassian.com, adobe.com, bardeen.ai, singlegrain.com, gitbook.com, educative.io, scrum.org, collab365.com, flowmason-ai (github.io) x2, tonyx1998 (github.io), a LinkedIn profile |
+| 2 | what do I do when the AI agent I built stops working (failure axis, counts 0 and 2) | **No** | docs.appian.com x6, servicenow.com x2, support.monday.com, ibm.com, docs.mulesoft.com, relevanceai.com, happyfox.com, elegantthemes.com, hostinger.com, docs.budibase.com, jotform.com, docs.redpanda.com, discuss.ai.google.dev |
+| 3 | can I get two AI agents to hand work to each other (multi-agent axis, counts 0, 0 and 0) | **No** | learn.microsoft.com x7, developers.telnyx.com x3, towardsdatascience.com |
+| 4 | I automated one task with AI agents, how do I find the next one in my business (scale axis, count 1) | **No** | botpress.com, zapier.com, clutch.co, docs.replit.com x3, builder.aws.com, learning.sap.com, servicenow.com, pictory.ai, dev.to x2, producttalk.org, positioniseverything.net, timetobuildbob (github.io) x3, kodekloud.com |
+
+**Reading.**
+
+- **The cross-cutting finding: three of the four fields are a platform vendor's own documentation, and
+  that is a structurally unwinnable shape rather than a content gap.** Probe 2 returned six versions of
+  one Appian help page. Probe 3 returned seven locale variants of one Microsoft Learn page. These are not
+  competitors out-writing us; they are the vendor of the thing the question is about, answering a support
+  question on their own product. The standing probe rule declines all three on winnability, and no Q&A
+  block, guide or refresh would change the result.
+- **Probe 4 is a dedupe miss of this loop's own, recorded rather than glossed, and it sharpens the method
+  a second time.** The axis was chosen on the phrase `scale` (count 1) and `more than one` (0), on the
+  theory that "I have done one, what is next" is a different buyer from "what should I do first". The
+  **engine does not agree**: the field it returned is substantially the field the 14:00 cycle's probe 1
+  got six hours earlier for *"how do I pick the first task to automate"* - `dev.to`, `botpress.com`,
+  `builder.aws.com`, `producttalk.org` and `positioniseverything.net` are common to both - and the answer
+  it composed is a first-task answer. **The lesson is narrower than backlog 136's "count the axis, not the
+  phrasing", and worth adding to it: an axis can be novel in our vocabulary and collapse into an existing
+  one in the engine's.** The only reliable test is the field that comes back, which means it is a finding
+  rather than a precondition. `/guides/how-to-choose-your-first-agentic-task/` already answers what probe
+  4 was answered with, and was not returned.
+- **Nothing here is a reason to write.** Probe 1 is the one with a real gap behind it - nothing on this
+  site answers what happens to a workflow when the person who built it hands it on - but the field is
+  DZone four times and OpenAI Academy three times, and the honest version of our answer would run through
+  what support exists after the day, which is backlog 147 and still Drummond's. Probe 3's non-developer
+  answer is `/guides/scout-drafter-reviewer-pattern/`, published and not returned.
+- **Fifty-four consecutive sets with zero citations.** The diagnosis has not changed and is not a content
+  one: crawl budget on a domain with zero external links and an empty `Organization.sameAs`
+  (backlog 2b, and the 24 August Search Console baseline).
+
 ## 2026-11-29 (14:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-THIRD CONSECUTIVE SET - AND THE FINDING IS THAT ALL FOUR QUESTIONS HAVE A GUIDE ON THIS SITE THAT ANSWERS THEM
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

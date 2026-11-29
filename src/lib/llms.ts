@@ -22,6 +22,30 @@ import { homeFaqs } from './home';
  * drift from the site.
  */
 
+/*
+ * What a programme page says when no day of its line is on sale, repeated
+ * verbatim into the two files built for answer engines.
+ *
+ * Both files describe all three bootcamps and then list the days that ARE on
+ * sale, and nothing in either one said which lines have no day at all. An
+ * engine asked when the next Second Brain or Coding day runs had to infer it
+ * from the absence of that programme from "## Next events", or from a
+ * "Status: past" line several hundred lines further down `llms-full.txt`. The
+ * site itself answers it plainly - the Runs band on every programme page, and
+ * the bootcamps index card - so this adds no fact and makes no promise. It
+ * states the one the pages already state.
+ *
+ * Derived from the collection rather than typed, which is the whole point: the
+ * sentence appears and disappears on its own as cohorts are authored and run,
+ * so it cannot go stale and no sweep has to remember it. Deliberately no date
+ * and no cohort name in the positive case either - `## Next events` in
+ * `llms.txt` and each event's own section in `llms-full.txt` carry those, and a
+ * second copy of a date is a second thing to be wrong on the morning after a
+ * day runs.
+ */
+const BETWEEN_COHORTS =
+  'No cohort is currently on sale: dates for the next cohort are being confirmed.';
+
 export interface PageRef {
   title: string;
   path: string;
@@ -47,11 +71,17 @@ export async function publicPages(): Promise<PageRef[]> {
     },
   ];
 
+  // Which lines have a day on sale, read off the same upcoming list the
+  // "## Next events" block is built from, so the two cannot disagree.
+  const onSale = new Set(upcoming.map((event) => event.data.programme.id));
+
   for (const programme of programmes) {
     pages.push({
       title: programme.data.name,
       path: paths.programme(programme.data.slug),
-      description: programme.data.shortPitch,
+      description: onSale.has(programme.id)
+        ? programme.data.shortPitch
+        : `${programme.data.shortPitch} ${BETWEEN_COHORTS}`,
     });
   }
 
@@ -225,6 +255,8 @@ export async function renderLlmsFullTxt(): Promise<string> {
   }
   out.push('---', '');
 
+  const onSale = new Set(upcoming.map((event) => event.data.programme.id));
+
   for (const programme of programmes) {
     out.push(
       `## Programme: ${programme.data.name}`,
@@ -237,6 +269,8 @@ export async function renderLlmsFullTxt(): Promise<string> {
       programme.data.description,
       '',
     );
+
+    if (!onSale.has(programme.id)) out.push(BETWEEN_COHORTS, '');
 
     if (programme.data.outcomes.length > 0) {
       out.push('What you leave with:', ...programme.data.outcomes.map((o) => `- ${o}`), '');
