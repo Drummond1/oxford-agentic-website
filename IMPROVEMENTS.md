@@ -3843,6 +3843,16 @@ Status: `todo` · `blocked` (why) · `doing`
       sweep will appear in the log from 3 December, not before. (b) It cannot tell a derived surface from a
       typed one in `dist`, which is why it prints the source files beside the pages and leaves the judgement
       to whoever opens them. The only complete answer is still the one backlog 85 keeps: read what changed.
+    - **Four of the six closers were half-swept on 29 Nov 2026 (14:00 UTC cycle), and what is left on them
+      is one word.** `getting-an-ai-workflow-past-it-and-legal`, `where-the-human-goes-in-an-agentic-workflow`,
+      `what-you-can-build-in-one-day-with-ai` and `who-should-take-the-seat` now read "Cohort 4 runs on
+      [3 December 2026 at Worcester College](...), and [the events page](/events/) carries the dates currently
+      on sale" - the durable clause taken word for word from the two Coding-cohort closers already swept into
+      the past tense. On those four the 3 December edit is `runs` to `ran` and nothing else. **The gate is
+      unaffected and that was measured**: 10 findings at 4 December before and after. The two left whole are
+      `claude-cowork-claude-code-or-codex`, which already carries that clause two paragraphs below for the
+      Coding bootcamp and would read as repetition, and `when-ai-executive-cohorts-run`, the history guide
+      whose subject is the dates themselves.
     - **One sentence the forecast cannot see, added 28 Nov 2026.** Cohort 4's file also carries
       "Pricing and the booking form are on this page", which has no date in it and so appears in no
       date scan, and which goes false at the same moment the ten windows do. Sweep it with them; the
@@ -3965,7 +3975,104 @@ Status: `todo` · `blocked` (why) · `doing`
     - **If the answer is no**, the sweep simply has to be same-morning rather than same-day, and that is worth
       writing into backlog 152 as a deadline rather than a task.
 
+157. `todo` **(needs Drummond - he is the only source of the evidence, and the loop is barred from
+    inventing it; found 29 Nov 2026 in the 14:00 UTC cycle, probe 3)** - **in fifty-three consecutive probe
+    sets this is the first field where the answer engine reported that *nobody* has the evidence, and the
+    claim it is missing is this site's central one.** Asked for AI training that works on your own real
+    work rather than sample exercises, the engine returned MetaCTO, myAIcademy, Ivee, General Assembly
+    three times, ClickUp twice and two Product Hunt listings, then concluded: *"The search didn't surface
+    independent evidence on whether training on real work produces better outcomes than sample
+    exercises."*
+    - **Why this is not a writing task.** The vocabulary is already on the site and was checked rather than
+      assumed: `/guides/what-hands-on-ai-training-actually-means/` makes exactly this argument, and the
+      programme pages carry "bring one real task" throughout. What the field has no source for is the
+      *outcome*, and neither do we. There is no published comparison, no measured retention figure and no
+      follow-up data from any cohort on this site. Writing the claim harder without evidence is the thing
+      the accuracy rules forbid, and the engine would be right to ignore it.
+    - **What would close it, and only Drummond can supply it.** Anything real and attributable from the
+      cohorts that have run: how many attendees still had the workflow running a month later, what they
+      built, what it replaced. One honest paragraph of measured follow-up would be the only sourced answer
+      in a field of vendor assertion, on the question this business turns on. The alumni follow-up that
+      already happens after each cohort is where it would come from.
+    - **One line for Drummond: is there any follow-up data from Cohorts 1 to 3 that could be published,
+      even in aggregate and unnamed?** If the answer is no, this stays open rather than being written
+      around, and should be re-read as a reason to collect it after Cohort 4 on 3 December.
+
 ## Shipped
+
+### 29 Nov 2026 (14:00 UTC cycle) - the half of the 3 December sweep that can be shipped four days early: four guide closers now carry the always-current pointer beside the perishable one, so when Cohort 4 passes the sentence degrades to a true one instead of a dead end
+
+**What this is, and what it deliberately is not.** Backlog 152 holds a sweep that cannot run until
+3 December: six guide closers and Cohort 4's own page say the day is still to come, and they are **true
+today**, so nothing here rewrites them. What shipped is the other half of those sentences - the clause that
+points at a surface which cannot go stale - added now, to four of the six.
+
+Before, on four pages: *"Cohort 4 runs on [3 December 2026 at Worcester College](...)."* After:
+*"Cohort 4 runs on [3 December 2026 at Worcester College](...), and [the events page](/events/) carries the
+dates currently on sale."*
+
+**The replacement is not new copy. It is this site's own already-shipped answer, taken word for word.**
+`claude-cowork-claude-code-or-codex` and `why-the-code-an-agent-wrote-is-not-live` already close with
+*"Cohort 1 ran on [26 November 2026 at Worcester College](...), and [the events page](/events/) carries the
+dates currently on sale"* - the Coding cohort, swept into the past tense when it ran three days ago. So the
+pattern the 3 December sweep is going to apply was already written, approved and live on two pages. This
+cycle puts its durable half on four more, four days before it is needed. No fact was added, no date was
+written, no price, no number, no claim.
+
+**Why four and not six.** `claude-cowork-claude-code-or-codex` already carries that exact clause two
+paragraphs below, for the Coding bootcamp, and a second identical sentence in one closing section is the
+repetition the 09:00 cycle spent itself removing from the event hero. `when-ai-executive-cohorts-run` is
+the history guide: naming dates is its subject, and its sentence is a diary of what is on sale rather than
+a closer. Both are left, recorded, and remain backlog 152's.
+
+**What it buys on 4 December, which is the point.** The gate still fires - this changes no finding, and
+that was measured, not assumed: `--now=2026-12-04T06:00:00Z` returns the same 10 stale windows before and
+after, and `--now=2027-01-29T06:00:00Z` the same 12. So backlog 156's question for Drummond stands
+untouched. What changes is the cost of the morning it fires. Until the sweep lands, a reader on any of
+these four guides meets a sentence naming a day that has gone **and, in the same breath, a link to the
+diary that lists the day that has not**. The diary is derived from the collection, so it is right the
+moment the next build runs and is right now. Before this commit those four closers pointed only at Cohort
+4's own page, which after 3 December is a passed event page: the stale sentence and the stale link were
+the reader's only two exits.
+
+**And it shortens the sweep itself.** On those four files the 3 December edit is now one word, `runs` to
+`ran`, with the clause already correct beside it.
+
+**Measured.** 7 of 209 built files differ: the four guides, `llms-full.txt` and the two sitemaps - which is
+the proof a content-only change touched no template. Internal links 3399 to 3403, exactly the four new
+`/events/` links, and every other check line in the build log is byte-identical to the baseline: 69 pages
+valid, 22 FAQPage nodes, 1587 resolving graph references, all five date checks green, `check:flags` green
+on the all-on and all-off builds. `/events/` was linked from 4 of 32 guides and is now linked from 8; it
+is the one index on this site that lists every day on sale and cannot go stale.
+
+**Inspected.** Chromium at 375 and 1280px over the four changed guides: 82 assertions, 82 passed, including
+that each closer reads as one sentence with its original trailing clause intact, that the new link resolves
+to `/events/` by clicking it, that no page gained a horizontal scrollbar and that the footer still carries
+both days. Three assertions failed on the first run and were **not** a defect: the footer uppercases its
+dates in CSS, so `3 Dec 2026` reads `3 DEC 2026` in `innerText` and a case-sensitive check missed it.
+Re-run case-insensitively, 10 of 10 pass. Recorded because the next cycle to assert on footer text will
+meet it too.
+
+**IndexNow** will submit the four guide URLs. No event or programme file changed, so the 58-URL fan-out an
+event content file triggers does not apply here. Nothing pinged by hand.
+
+**Search Console unavailable from cloud, tried once**: no service-account key (`fetch-search-console.mjs`
+reports none configured) and no export in `seo-data/` newer than the 24 August baseline. Nothing estimated.
+**Production could not be read** - `oxfordagentic.com` does not resolve from this sandbox and the egress
+proxy refuses it - so no live page was read, no Luma fact was checked and no event fact was touched. Deploy
+state came from the Actions API: run 509 succeeded at 11:53 UTC on `60109d3`, nothing in progress.
+
+**Four probes, zero citations, the fifty-third consecutive set**, dedupe run before the questions were
+chosen and counted over the 324 logged questions rather than the whole file, which is the sharpening the
+08:00 cycle's own dedupe failure asked for. The finding is cross-cutting: **all four questions are answered
+by a guide already published here, and none of the four guides was returned in any field.** Axes were
+chosen for novelty, not for which guides exist, so four from four is not selection. That is the discovery
+gap, not a content gap, and no new guide would close it. Probe 4's field is `emeritus.org` seven times over
+with Stanford, Kellogg, Berkeley, MIT xPRO and Henley around it, the least winnable field in recent memory.
+Probe 3 is the one absence worth owning and **we cannot own it honestly today**, filed as backlog 157. No
+new off-page host, ninth consecutive cycle; one new name with a route, `hackceleration.com`, recorded in a
+category this list already holds. Nothing contacted or paid for. **No new guide: 32 guides, newest
+`publishDate` 20 October, none this week** (Mon 23 to Sun 29 Nov, Europe/London).
 
 ### 29 Nov 2026 (09:00 UTC cycle) - every event page opened by saying its own name three times: breadcrumb, eyebrow, heading, all character-for-character identical. One conditional in the event template, 7 of 209 built files, one line removed from each
 

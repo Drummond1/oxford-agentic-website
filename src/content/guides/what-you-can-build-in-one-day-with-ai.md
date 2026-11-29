@@ -12,7 +12,7 @@ capsule: >-
   unwatched.
 author: drummond-gilbert
 publishDate: "2026-10-12T08:00:00+01:00"
-updatedDate: "2026-11-21T08:40:00+00:00"
+updatedDate: "2026-11-29T14:25:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - agentic-coding-bootcamp
@@ -120,4 +120,4 @@ You find that out before lunch, which is what the three passes are for. The firs
 
 Three things, if the day has gone well: a workflow running against a real task from your own work, a review step inside it that checks its own output, and a written recipe so you can rebuild and extend it on Monday. The recipe is the part people underrate. A workflow you cannot rebuild is a demo you happened to attend.
 
-That is a smaller claim than "transform your business in a day", and a much more useful one. Cohort 4 runs on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and the task you bring decides most of what you get.
+That is a smaller claim than "transform your business in a day", and a much more useful one. Cohort 4 runs on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and [the events page](/events/) carries the dates currently on sale. The task you bring decides most of what you get.

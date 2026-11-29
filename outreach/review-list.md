@@ -11,6 +11,39 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, ninth consecutive cycle, and one new name that has a route is a roundup in a category this
+  list already holds.** Found 29 Nov 2026 (14:00 UTC cycle), across four answer-engine probes on the
+  first-task, who-goes, own-material and bootcamp-versus-exec-education axes. **Nothing contacted,
+  submitted, claimed, signed up for or paid for, and none of these hosts resolves from this sandbox**, so
+  everything below comes from what the search returned.
+  - **One new name with a plausible route, recorded rather than actioned.** `hackceleration.com` published
+    "AI training for executives in 2026: the 6 best programs for business leaders", which is a roundup
+    rather than a seller of its own programme, so unlike the rest of probe 4's field it could in principle
+    carry an entry. It is logged as a name, not as a new category: course-roundup and comparison sites are
+    already a standing target in `outreach/off-page-listings.md`, with copy drafted, and have not been
+    actioned because nothing on this list has.
+  - **Declined on the standing rules.** `emeritus.org`, which took seven of seventeen slots in probe 4, is
+    an aggregator that sells the programmes it ranks, so a listing there is a competitor's shelf.
+    `gsb.stanford.edu`, `kellogg.northwestern.edu`, `henleysa.ac.za`, `ee.whu.edu` x2 and `fisher.osu.edu`
+    are institutions describing their own programmes, declined for the reason the 28 November entry
+    declined `sbs.ox.ac.uk`. `generalassemb.ly` (six prior mentions on this list), `mentorcruise.com`
+    (five), `datacamp.com` (two), `nobledesktop.com` (three), `clutch.co` (one), `producttalk.org` (one),
+    `asianefficiency.com` (one) and `cambridgenetwork.co.uk` (two) are already here and not re-added.
+    `dev.to`, `techtarget.com`, `towardsdatascience.com`, `techradar.com` and `enterprisedna.co` are
+    publishers already declined. New names declined on the same three rules: `botpress.com`,
+    `builder.aws.com`, `indiehackers.com`, `martech.org`, `bardeen.ai`, `skool.com`, `azbigmedia.com`,
+    `eseospace.com`, `amworldgroup.com`, `positioniseverything.net`, `vincentschmalbach.com`,
+    `metacto.com`, `clickup.com`, `ivee.jobs`, `eesel.ai`, `elearningindustry.com`, `you.com`,
+    `aisally.substack.com`, `xebia.com`, `seerinteractive.com`, `atdintensive.td.org`, `atlassian.com`.
+  - **What it adds, and it is the strongest version yet of the argument backlog 2b has been making.** All
+    four questions this cycle are answered by a guide already published on this site, and **none of the
+    four guides was returned in any field**. The axes were chosen for novelty against 324 logged questions,
+    not for which guides exist, so landing four from four on published answers is not selection. On-page
+    work cannot fix a page that is never reached. `Organization.sameAs` is still empty, which is the one
+    thing a third-party listing would change.
+  - Needs: nothing new from Drummond beyond the approval backlog 2b has been waiting on since 31 July.
+    This entry asks for no decision of its own.
+
 - **No new host, eighth consecutive cycle, and the one field with a listing route in it is one we have
   already declined by name.** Found 29 Nov 2026 (08:00 UTC cycle), across four answer-engine probes on the
   dated-commercial, model-fragility, builder-continuity and own-data axes. **Nothing contacted, submitted,

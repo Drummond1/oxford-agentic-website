@@ -5,6 +5,61 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-11-29 (14:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-THIRD CONSECUTIVE SET - AND THE FINDING IS THAT ALL FOUR QUESTIONS HAVE A GUIDE ON THIS SITE THAT ANSWERS THEM
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this sandbox and the egress proxy refuses it, so no live page was
+read, no Luma fact was checked and no event fact was touched. Every site fact below comes from committed
+files or built output.
+
+**Dedupe by backlog 136's method, nineteenth use, run BEFORE the questions were chosen, and counted over the
+324 probe questions already logged rather than over the whole file.** That is the sharpening the 08:00 cycle
+asked for after its own dedupe failure: counting the prose counts this log's commentary, counting the
+question column counts the axis. Lowest live counts taken: `first task` 0, `demo data` 0, `real task` 0,
+`executive education` 0, `who should` 1, `which task` 2, `choose` 2.
+
+| # | Question | oxfordagentic.com cited? | What answered instead |
+|---|---|---|---|
+| 1 | how do I pick the first task to automate with an AI agent in my business (first-task axis, count 0) | **No** | dev.to x2, botpress.com, builder.aws.com, indiehackers.com, producttalk.org, asianefficiency.com x2, enterprisedna.co x2, martech.org, bardeen.ai, skool.com, azbigmedia.com, eseospace.com, amworldgroup.com, positioniseverything.net, vincentschmalbach.com |
+| 2 | should I go myself or send someone from my team to AI training (who-goes axis, count 1) | **No** | mentorcruise.com x2, generalassemb.ly, datacamp.com x3, atdintensive.td.org, nobledesktop.com, atlassian.com, xebia.com, clutch.co, techradar.com, seerinteractive.com |
+| 3 | AI training where you build on your own real work instead of sample exercises (own-material axis, counts 0 and 0) | **No** | metacto.com, generalassemb.ly x3, clickup.com x2, producthunt x2, ivee.jobs, eesel.ai, elearningindustry.com, towardsdatascience.com, you.com, aisally.substack.com, vincentschmalbach.com |
+| 4 | AI bootcamp or executive education, which is better for a senior business leader (comparison axis, count 0) | **No** | emeritus.org x7, techtarget.com x2, gsb.stanford.edu, kellogg.northwestern.edu, henleysa.ac.za, ee.whu.edu x2, fisher.osu.edu, hackceleration.com |
+
+**Reading.**
+
+- **The cross-cutting finding, and it is the reason to keep this set together rather than report four
+  declines.** Every one of these four questions is answered by a guide already published here:
+  `/guides/how-to-choose-your-first-agentic-task/` (probe 1), `/guides/who-should-take-the-seat/` (probe 2),
+  `/guides/what-hands-on-ai-training-actually-means/` (probe 3) and
+  `/guides/ai-bootcamp-vs-course-vs-exec-education/` (probe 4). **None was returned in any field.** Four
+  probes chosen on axis novelty, not on which guides exist, and all four landed on a published answer. That
+  is not a content gap and no new guide would close it. It is the discovery gap the 24 August Search Console
+  baseline diagnosed and backlog 2b has asked about since 31 July: crawl budget on a domain with zero
+  external links and an empty `Organization.sameAs`.
+- **Probe 4 is the least winnable field in recent memory and says so in one number: `emeritus.org` took
+  seven of seventeen slots**, with Stanford GSB, Kellogg, Berkeley, MIT xPRO, Henley, WHU and Ohio State
+  around it. A course aggregator that sells the programmes it ranks, plus institutions describing their
+  own. Declines on winnability by the topic-probe rule, twice over.
+  - Worth recording, because the engine reached this site's own argument without this site: it noted that
+    *"'bootcamp' is used loosely; many of the 'AI bootcamps' are simply short executive education
+    programs"*, and advised checking *"whether you need a hands-on technical component"*. That is the
+    thesis of `/guides/ai-bootcamp-vs-course-vs-exec-education/`, arrived at independently. The guide is
+    right and unread, which is a distribution problem.
+- **Probe 2 is the most converting of the four and still declines.** The searcher is a buyer deciding who
+  takes a seat, which is exactly our purchase. But the field is corporate L&D vendors with a stake -
+  MentorCruise twice, General Assembly, DataCamp three times, ATD, Noble Desktop - and the engine flagged
+  them as such itself, twice. A Q&A block does not outrank that field.
+- **Probe 3 is the only one of the four where the engine reported an absence, and the absence is ours to
+  fill but not today.** It concluded: *"The search didn't surface independent evidence on whether training
+  on real work produces better outcomes than sample exercises."* That is this site's central claim and the
+  field has no evidence for it. We cannot supply any either: there is no published outcome data comparing
+  the two, and inventing or estimating one is barred. **Recorded as backlog 157** - the one answer-engine
+  gap in fifty-three sets that post-cohort outcome data would let this site own, and which needs Drummond
+  rather than the loop.
+- **Probe 1 declines on converting, not on winnability.** The field is DIY: two DEV posts, Botpress, AWS
+  Builder Center, Indie Hackers, two Asian Efficiency posts, a Skool thread. Someone logging a week of
+  their own tasks to find an automation is not booking a day in Oxford; they are doing it themselves.
 ## 2026-11-29 (08:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-SECOND CONSECUTIVE SET - AND PROBE 1 IS A DEDUPE FAILURE OF THIS LOOP'S OWN, KEPT BECAUSE OF WHAT IT RETURNED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
