@@ -5,6 +5,80 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-11-30 (14:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-SEVENTH CONSECUTIVE SET - AND THE ONE THAT MATTERS IS A DATED LOCAL BUYER QUERY THREE DAYS BEFORE COHORT 4, ANSWERED OFF TWO OF OUR OWN PASSED LUMA LISTINGS WITH THE ENGINE REPORTING A VENUE CONFLICT
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` is refused at CONNECT by this sandbox's egress proxy (HTTP 403), so no live page, no
+`build.txt` and no Luma fact was read, and **no event fact was touched**. Every site fact below comes from
+committed files or built output.
+
+**Dedupe by backlog 136's method, twenty-third use, run BEFORE the questions were chosen and counted over
+the 839 logged question rows.** Counts on the axis word: `meeting notes` 0, `minutes` 0, `senior team` 0,
+`offsite` 0, `off-site` 0, `data entry` 0, `social media` 0, `scheduling` 0, `stocktake` 0, against
+`away day` 7, `one day enough` 5, `leadership team` 9 and `one person` 9, which were left alone. **A limit
+of the count, worth recording**: run case-insensitively over question rows, short tokens match inside
+longer words (`VAT` inside "private", `blog` inside nothing useful), so a non-zero count on a short token
+is not evidence the subject was probed. Only the zero counts are safe to act on.
+
+**Two of the four probes deliberately break the "can AI do task X" shape**, because the last fifteen probe
+sets have all returned the same answer to it - a field of platform vendors selling the thing the question
+asks about - and the standing rule calls that structurally unwinnable. Probes 1 and 2 ask a judgement
+question instead, of the kind two of our guides already answer.
+
+| # | Question | oxfordagentic.com cited? | What answered instead |
+|---|---|---|---|
+| 1 | which person in a small company should learn to build AI agents first (seat-choice shape; tests `who-should-take-the-seat`) | **No** | salesforce.com x4, clickup.com, botpress.com, upwork.com, sage.com, bitrix24.com, jitterbit.com, claude.com x2, entrepreneur.com, axios.com, smallbiztrends.com, enterprisenation.com, pctechmag.com, intelligencebriefing.substack.com |
+| 2 | what should I not trust an AI agent to do on its own in my business (capability-ceiling shape; tests `agentic-workflows-fail-quietly` and `where-the-human-goes-in-an-agentic-workflow`) | **No** | forrester.com, fortune.com x2, sifted.eu, insight.com x3, informaconnect.com, itpro.com, geordie.ai |
+| 3 | can AI turn my meeting notes into the follow-up actions my team actually does (meeting-notes axis, count 0) | **No** | zapier.com x7, asana.com x3, clickup.com, fireflies.ai, fellow.ai, tactiq.io, taskade.com, zoom.com, dev.to |
+| 4 | AI bootcamp Oxford December 2026 one day in person (dated local buyer query, three days before Cohort 4) | **No page of this site** - the brand appeared only through two **passed** Luma listings | luma.com/oxfordagentic2, luma.com/k7c2rm5s, lifelong-learning.ox.ac.uk x9, conted.ox.ac.uk, sbs.ox.ac.uk, economics.web.ox.ac.uk, eventbrite.com |
+
+**Reading.**
+
+- **Probe 4 is the finding, and it is the sharpest version of backlog 2b this log has recorded.** The query
+  is the buyer this business wants on the week it wants them: a dated, local, in-person, one-day search,
+  three days before Cohort 4. The engine named **The Oxford Agentic Bootcamp as the best match** - and
+  reached it entirely through Luma. It then said *"the search results don't show its date, so I couldn't
+  confirm it runs in December 2026"*, and warned of a **venue conflict**, because one cited listing gives
+  Worcester College and the other gives St Anne's. Both are ours and **both have run**:
+  `luma.com/oxfordagentic2` is Cohort 2 (16 September, Worcester) and the St Anne's one is Cohort 1
+  (21 July). `/events/oxford-agentic-bootcamp-cohort-4/` states Thursday 3 December 2026 at Worcester
+  College in its `<title>`, its meta description, its `h1` region, its key facts and its `Event` node, and
+  was not reachable by this query at all. So the engine held two stale facts of ours and none of the
+  current one, and told the buyer to check before booking.
+- **This also closes an unknown the 24 November entry left open.** That cycle recorded an unidentified
+  `luma.com` short id carrying this brand's name and said which cohort it was could not be checked. Today's
+  probe returns `luma.com/k7c2rm5s` with **St Anne's College**, which is Cohort 1's venue and no other
+  cohort's. Recorded as a strong match, still not verified: `luma.com` does not resolve from this sandbox.
+- **No on-site change is warranted by probe 4 and one was looked for before that was concluded.** The
+  obvious candidate - that our passed cohort pages fail to point at the day on sale - was measured on the
+  built site and is false: all three passed Agentic pages carry *"The next cohort runs the same format"*
+  above a primary control reading **"Cohort 4 - 3 December 2026"**, and the header prints *"Next Bootcamp -
+  3 Dec 2026"* on every page. The second candidate - that our dated pages do not carry the date where an
+  engine would read it - is also false, measured across five pages: every title and meta description on the
+  event, programme and index pages names 3 December 2026 or 28 January 2027. The gap is reach, not copy,
+  and it is the remedy the 24 August Search Console baseline already named: one external link.
+- **Probes 1, 2 and 3 are declined, each for its own reason rather than as a group.** Probe 3 is the
+  familiar vendor field - Zapier seven times, plus Asana, ClickUp, Fireflies, Fellow, Tactiq and Taskade,
+  every one selling meeting-to-task automation - and is unwinnable. Probe 2 is held by **institutional
+  publishers and analysts** on their own subject (Forrester, Fortune, Sifted, ITPro, and a Five Eyes
+  government report), which is the other half of the same rule. Probe 1 is the interesting decline: its
+  field has **no training provider in it at all**, only vendors and business press, and the engine
+  concluded there is no single right answer. We have a guide on exactly that question. It is still
+  declined, because the field is a vendor field by composition and because the honest prize is a citation
+  on a question whose searcher is choosing a person to upskill, not booking a day - it fails CONVERTING
+  more clearly than it fails WINNABLE. **Re-measure it if the field ever shows a training provider.**
+- **No new off-page host, twelfth consecutive cycle.** Every name in probes 1 to 3 is a platform vendor, a
+  publisher or an analyst. Probe 4's non-Luma names are competitors publishing their own catalogue
+  (`lifelong-learning.ox.ac.uk` nine times, `conted.ox.ac.uk`, `sbs.ox.ac.uk`, `economics.web.ox.ac.uk`),
+  which is the same institutional wall the 24 November entry described, plus one `eventbrite.com` page that
+  is a third party's own event. The Luma pages are ours. Nothing contacted, submitted, claimed or paid for.
+  One non-duplicative note went to `outreach/review-list.md`: the short id above, and the venue conflict.
+- **One thing probe 4 shows about the instrument.** It read two of our listings, noticed they disagreed on
+  venue, and surfaced that to the buyer as a caution rather than resolving it. An engine will not pick the
+  current fact out of two of ours; it will report the conflict. That is an argument for the passed listings
+  being tidy, which is off-page and Drummond's, not for more on-page copy.
+
 ## 2026-11-30 (08:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-SIXTH CONSECUTIVE SET - THREE UNWINNABLE VENDOR FIELDS AND ONE THAT IS THE HR VERTICAL ARRIVING BY A NEW DOOR, ALREADY DECLINED ON 29 OCTOBER
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

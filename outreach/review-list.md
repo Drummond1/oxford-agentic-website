@@ -11,6 +11,31 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, twelfth consecutive cycle - but the 24 November entry's one open unknown is now very
+  probably closed, and there is a new, concrete two-minute job in it for Drummond.** Found 30 Nov 2026
+  (14:00 UTC cycle) by one dated local buyer probe, *"AI bootcamp Oxford December 2026 one day in person"*,
+  run three days before Cohort 4. **Nothing contacted, submitted, claimed, signed up for or paid for, and
+  `luma.com` does not resolve from this sandbox**, so everything below is what the search returned.
+  - **The engine named The Oxford Agentic Bootcamp as the best match for the query and reached it entirely
+    through Luma.** No page of this site appeared. It cited **`luma.com/oxfordagentic2`** (Cohort 2,
+    Worcester College) and **`luma.com/k7c2rm5s`** (St Anne's College), then told the reader it could not
+    confirm a December date and warned of a **venue conflict** between the two, advising them to check
+    before booking.
+  - **`k7c2rm5s` is almost certainly Cohort 1.** St Anne's is Cohort 1's venue and no other cohort's, and
+    the short id is not one of the vanity slugs on record (`oxfordagentic2` to `oxfordagentic5`,
+    `agenticcoding`, `secondbrain`). That is the listing the 24 November entry recorded as unidentified.
+    **Still unverified** - the page could not be opened from here.
+  - **The job, and it is Drummond's because it is off this domain.** The two Luma listings an engine
+    currently answers this brand's own dated query from are both for days that have run, and they disagree
+    with each other on venue. Whether a passed Luma listing can be edited, closed, or given a line pointing
+    at the day on sale is a question only someone logged in to Luma can answer. Nothing here asks for a new
+    listing anywhere; it asks whether the two that already rank should still read the way they do.
+  - **Why it is not a site change.** Both candidate on-site causes were measured on the built site and both
+    are false: every passed Agentic cohort page already carries "Cohort 4 - 3 December 2026" as its primary
+    control, and every event, programme and index page already names the date in its title and meta
+    description. See the 30 Nov 14:00 entry in `seo-data/geo-citations.md`.
+  - Needs: two minutes in Luma by someone logged in. No account to make, nothing to pay, nothing to submit.
+
 - **Two new names, both Oxfordshire, which is the first local pair this list has taken in some weeks.**
   Found 29 Nov 2026 (20:00 UTC cycle) by one search for an Oxfordshire business-events calendar with a
   submission route. **Nothing contacted, submitted, claimed, signed up for or paid for, and neither

@@ -125,19 +125,47 @@ export async function getSuccessorEvent(event: EventEntry, now = new Date()) {
 
 /**
  * For an UPCOMING event page: the most recent completed run of the same
- * programme. The mirror of getSuccessorEvent, and it exists for one reason —
- * everything proving the day is real (attendee counts, photographs) belongs to
- * the run that has already happened, and lived only on that run's page, which
- * nobody deciding whether to book the next one has any reason to open.
+ * programme that has something to show. The mirror of getSuccessorEvent, and
+ * it exists for one reason — everything proving the day is real (attendee
+ * counts, photographs) belongs to the run that has already happened, and lived
+ * only on that run's page, which nobody deciding whether to book the next one
+ * has any reason to open.
  *
  * Same-programme only, and never a fallback to some other programme: a Second
  * Brain buyer is not reassured by an agentic bootcamp having gone well.
+ *
+ * "That has something to show" was added 30 Nov 2026, because without it this
+ * helper returned the newest past run and the proof band then went dark unless
+ * that particular run had been written up. It had been dark on every upcoming
+ * Agentic page since 17:00 on 16 September 2026 — the moment Cohort 2 passed
+ * with no `outcomes` and took the predecessor slot off Cohort 1, whose three
+ * stats, capsule and four consent-cleared photographs are the evidence the
+ * band was built to carry. Cohort 3 passed on 19 November in the same state.
+ * So the page taking the next booking showed nothing, while the material sat
+ * two clicks away, which is the exact failure the band was built to end. (The
+ * date of that day is deliberately not typed here: `check-dates.mjs` forecasts
+ * the files that type it, and a code comment in that list is a false lead.)
+ *
+ * Evidence means the run's own `outcomes` or a consent-cleared photograph of
+ * it: the two things the band renders. Consent is filtered inside getPhotos
+ * before anything else, so a held-back frame cannot make a run count as
+ * evidenced. The heading names the run and its own date, so skipping a
+ * later, unwritten-up cohort claims nothing about which ran last.
+ *
+ * If no past run is evidenced the newest is returned unchanged, which keeps
+ * today's behaviour — and a dark band — for the Second Brain and Coding lines,
+ * whose single past cohorts each have no `outcomes` and no cleared photograph.
  */
 export async function getPredecessorEvent(event: EventEntry, now = new Date()) {
   const { past } = await getEventsForIndex(now);
-  return past.find(
+  const candidates = past.filter(
     (e) => e.data.programme.id === event.data.programme.id && e.data.status !== 'cancelled',
   );
+  for (const candidate of candidates) {
+    if (candidate.data.outcomes.length > 0) return candidate;
+    if ((await getPhotos('event', candidate.id)).length > 0) return candidate;
+  }
+  return candidates[0];
 }
 
 export async function getEventsForProgramme(programmeId: string, now = new Date()) {

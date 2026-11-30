@@ -4078,6 +4078,125 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 30 Nov 2026 (14:00 UTC cycle) - the proof band built in August to put evidence on the page taking the money had been dark on every upcoming Agentic page since 17:00 on 16 September, because it asked the newest past cohort for evidence instead of the newest past cohort that has any. 2 of 210 built files, and the two that moved are the pages selling 3 December and 28 January
+
+**The defect, measured on the built site before anything was changed.** `#proof` appears on **no event page
+at all**: `grep` over all 210 built files returns it only on `/` and `/home-photos/`, which are the
+homepage's own band. On `/events/oxford-agentic-bootcamp-cohort-4/` - the page taking the booking for the
+day three days from now - the strings `Cohort 2`, `Cohort 3`, `16 September`, `19 November` and
+`21 July` each appear **zero** times, and `Cohort 1` appears only inside four FAQ answers and one
+`whoFor` line. So the page asking for money showed no photograph of the room, no attendee count and no
+account of a day that has happened, while three cohorts have run.
+
+**The cause, and it is one line of selection.** `getPredecessorEvent` returned the **newest** completed run
+of the same programme; `[slug].astro` then set
+`showProof = predecessor && (outcomes.length > 0 || predecessorPhotos.length > 0)`. Cohort 1 carries three
+`outcomes` stats, a capsule and four consent-cleared photographs. **Cohort 2 and Cohort 3 carry neither**,
+each by an explicit comment in its own file saying nothing about the day has been confirmed yet. So the
+band worked while Cohort 1 was the newest past run, and went dark the moment Cohort 2 passed - **17:00 on
+16 September 2026** - and has been dark for the seventy-five days since, through Cohort 3 passing on
+19 November in the same state. Nothing announced it, because an absent band looks exactly like a page that
+was built without one.
+
+**This is the band's own stated purpose failing.** Its comment, written in cycle 78 on 17 August when
+Drummond asked directly for conversion work on the Cohort 2 page: *"An upcoming event page asks for money
+for something that has never visibly happened ... Nobody deciding whether to book September opens the July
+page."* The material it was built to move had gone back to sitting only on the July page.
+
+**The change, and it writes no copy.** `getPredecessorEvent` now walks the past runs of the same programme
+newest first and returns the first one that **has something to show** - its own `outcomes`, or a
+consent-cleared photograph of it - falling back to the newest if none has. Nine lines in `src/lib/site.ts`,
+one file, no component touched and no page file touched.
+
+**Every word and number it renders is already published on this site**, which is the rule the band was
+built under and is unchanged: the heading is the run's own cohort label and its own start date, the
+paragraph is Cohort 1's own `capsule` verbatim, the three stats are its own `outcomes`, and the photographs
+come through `getPhotos`, which filters on `consentCleared` before anything else. **No consent flag was
+read, written or reasoned around**, and the two frames it picks are the same two the 17 August entry
+recorded it picking - `seminar-room-working` and `room-and-cohort` - and still not the St Anne's
+registration desk.
+
+**The honesty question was asked before the code was written, not after.** Showing Cohort 1 when Cohort 3
+is the most recent run must not imply Cohort 1 was the last one. It does not: the heading reads **"Cohort 1
+ran on 21 July 2026"**, naming the run and dating it, and the link beneath reads "How the day ran, in full"
+and goes to that cohort's page. Nothing anywhere in the band says "last", "latest" or "most recent". The
+alternative - leaving it dark - says nothing at all, which is the worse of the two answers to "has this
+ever happened?".
+
+**Deliberately not done: writing `outcomes` for Cohorts 2 and 3.** That is the better fix and it is not the
+loop's: it needs facts only Drummond holds, and it is already backlog 22 and 37, re-stated in the 15 Oct
+entry on the three-card label. **Today's change raises what that ask is worth** - the day those two files
+get their stats, this band moves from July to November on its own, with no further code change. Until then
+it carries the evidence that exists rather than none.
+
+**Checks.** Build, links, outbound, schema and all five date checks green. `check:flags` green on the
+all-on and all-off builds. Against this cycle's own baseline, **every check line is byte-identical except
+the two the change is supposed to move**: internal links **3403 to 3405** - the two new "How the day ran,
+in full" links, one per page - and long-month dates in rendered copy **118 to 124**, of which the six added
+are "21 July 2026" three times on each of the two pages, **all six carrying a year**. Schema unchanged to
+the character: 69 pages valid, 21 Event nodes (9 top-level, 12 nested entity), 22 FAQPage nodes, 128
+offset-bearing publication dates, 1612 resolving graph references, 59 breadcrumb trails, all titles and
+descriptions unique. The 3 December forecast still prints the same 10 windows on 10 pages from the same 10
+source files. **`astro check` was not run**, for the reason the 08:00 cycle recorded: `@astrojs/check` is
+not a dependency of this repository and the command asks to install it interactively.
+
+**One self-inflicted finding, caught by the gate and fixed before the commit.** The first draft of the new
+comment typed the string "3 December". `check-dates.mjs` duly listed `src/lib/site.ts` as an **eleventh**
+source file for the 3 December sweep, which would have sent whoever runs backlog 152 on 3 December into a
+code comment. The date came out of the comment and the list is back to 10. **Worth keeping: a code comment
+is in scope for that scan, so do not date one.**
+
+**Before and after, built both ways and diffed rather than eyeballed.** 210 files before, 210 after, and
+`diff -rq` names **exactly two**: `events/oxford-agentic-bootcamp-cohort-4/index.html` and
+`events/oxford-agentic-bootcamp-cohort-5/index.html`. Every other page, every asset and both llms files are
+byte-identical.
+
+**Inspected in Chromium at 375px and 1280px over five event pages: 96 assertions, 96 passed.** On the two
+upcoming Agentic pages the band is present, has non-zero height, is headed "Cohort 1 ran on 21 July 2026",
+renders 3 stats, 2 figures, no image without `alt`, and links to
+`/events/oxford-agentic-bootcamp-cohort-1/`. On the three controls - the passed Cohort 1 page, the Second
+Brain Cohort 1 page and the Coding Cohort 1 page - **no band appears**, which is the intended no-change:
+those two programmes have one past cohort each, with no `outcomes` and no cleared photograph, so the
+fallback returns them and `showProof` is false exactly as before. Across all five pages at both widths:
+every page 200, no horizontal overflow, no image without `alt`, every `ld+json` block parses **in the
+browser**, no duplicate `id`, no heading-level skip, and no page error. Read at 375px after scrolling the
+band into view: the two photographs stack full width (332px each) rather than sitting two-up, and the link
+reveals.
+
+**IndexNow will over-submit on this push, read off the script rather than run.** `src/lib/site.ts` is not
+in `SINGLE_PAGE_SOURCES`, is not a page route, is not content and is not in the exemption regex, so it
+falls to the whole-site bucket and the job will submit every sitemap URL although two pages moved. That is
+the defensible default for the module nearly every page imports, and it is the same over-submission the
+09:00 cycle recorded for the card route. The job is `continue-on-error` and a submission is a hint, not a
+claim. **Nothing was pinged by hand and the script was not run**, not even with `--dry-run`.
+
+**Search Console: unavailable, tried once through the repository's own script.**
+`node scripts/fetch-search-console.mjs` reports no service account key configured and exits 0 by design.
+`seo-data/` holds no export newer than the 24 August baseline. Rule 4 did not run; nothing was estimated.
+
+**Production could not be read.** `oxfordagentic.com` is refused at CONNECT by this sandbox's egress proxy
+(HTTP 403), so no live page and no `build.txt` was read, no Luma fact was checked and **no event fact was
+touched** - no date, venue, capacity, price or availability. Deploy state came from the Actions API:
+Deploy and CI both success on `5034d0bb`, the most recent Deploy completing at **13:32 UTC**, nothing
+queued or in progress, and `HEAD` equalled `origin/main` at the start of the cycle, so step 0's trap did
+not bite this time.
+
+**Four probes, zero citations, the fifty-seventh consecutive set - and the dated local buyer query is the
+one that matters.** Asked for a one-day in-person AI bootcamp in Oxford in December 2026, three days before
+Cohort 4, the engine named this bootcamp as the best match and reached it **entirely through two of our own
+passed Luma listings**, then said it could not confirm a December date and warned of a venue conflict
+between them. No page of this site appeared. Both on-site explanations were measured and both are false -
+the passed cohort pages already point at 3 December, and every relevant title and meta description already
+carries the date - so this is reach, not copy, and it is backlog 2b restated by the instrument. Full
+write-up, including why the other three probes were declined and the limit of the dedupe count that was
+found while running it, in the GEO log. **No new off-page host, twelfth consecutive cycle**; one
+non-duplicative note to `outreach/review-list.md`, which closes the unidentified Luma short id the
+24 November entry left open. Nothing contacted, submitted, claimed or paid for.
+
+**No new guide, no Q&A refresh.** 32 guides, newest `publishDate` 20 October, none this week (Mon 24 to
+Sun 30 Nov, Europe/London), so both of today's allowances are unspent. **Backlog 152's 3 December sweep is
+untouched and still cannot run**: those sentences are true today.
+
 ### 30 Nov 2026 (09:00 UTC cycle) - the site's only page of named, attributed proof shared as the homepage's sales headline. `/testimonials/` was one of two indexable pages with no Open Graph card of its own. One entry in the card route, 1 of 209 built files, 3 lines of head, and the page byte-identical at all three widths
 
 **The defect, measured on the built site before anything was changed.** `BaseHead.astro` falls back to
