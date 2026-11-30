@@ -5,6 +5,70 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-11-30 (02:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-FIFTH CONSECUTIVE SET - AND THE ONE FIELD WITH NO VENDOR IN IT IS MADE OF EVENTBRITE AND LUMA LISTINGS, WHICH IS BACKLOG 2B ANSWERING ITS OWN QUESTION
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this sandbox and the egress proxy refuses it at CONNECT, so no
+live page was read, no Luma fact was checked and no event fact was touched. Every site fact below comes
+from committed files or built output.
+
+**Dedupe by backlog 136's method, twenty-first use, run BEFORE the questions were chosen and counted over
+the 331 logged questions rather than the whole file.** Counts taken on the axis word, not the phrasing,
+which is what that item asks for: `proposal` 0, `quote` 0, `pricing` 0, `CRM` 0, `sales pipeline` 0,
+`trustee` 0, `contract` 0, `stock` 0, `customer service` 0, `complaints` 0, `hiring` 0, `accountant` 0,
+against `invoice` 5, `spreadsheet` 4 and `measure` 4, which were left alone.
+
+| # | Question | oxfordagentic.com cited? | What answered instead |
+|---|---|---|---|
+| 1 | can AI write client proposals and quotes using my own past proposals and pricing (proposal/quote/pricing axis, counts 0, 0 and 0) | **No** | clickup.com x2, taskade.com x4, jeffbullas.com x2, lilachbullock.com x2, ae.studio x2, lindy.ai, oneflow.com, fueler.io, fabric.so, osher.com.au, agorapulse.com, techloy.com |
+| 2 | how do I keep my CRM updated automatically after client meetings (CRM axis, count 0) | **No** | intercom.help/tldv x2, enterprisedna.co x4, zapier.com x3, demodesk.com x2, mixmax.com, lowcode.agency, getmagical.com, wealthbox.com, unique.ai, oliv.ai, usecarly.com |
+| 3 | practical AI training day for charity and non-profit leaders UK in person (charity/trustee axis, counts 1 and 0) | **No** | eventbrite.co.uk x4, luma.com x2, dsc.org.uk x4, charitydigital.org.uk, cambridgenetwork.co.uk x2, techup.ac.uk x2, mediatrust.org, ukstories.microsoft.com |
+| 4 | can an AI agent read my supplier contracts and flag the renewal dates (contract axis, count 0) | **No** | g2.com x3, capterra.ca, legittai.com, ironcladapp.com, pandadoc.com, juro.com, hyperstart.com, contractsafe.com, clio.com, signeasy.com, contracko.com, taskade.com, topai.tools, peoplemanagingpeople.com, enterprisedna.co, fitgap.com |
+
+**Reading.**
+
+- **Probe 3 is the find, and it is not a content find.** It is the only one of the four whose field holds
+  no platform vendor selling the thing the question is about, and what holds it instead is **event
+  listings**: four Eventbrite pages and two Luma pages, alongside sector publishers. Our three bootcamps
+  sell on Luma. The engine still answered *"I didn't find a single definitive in-person 'AI day' for UK
+  charity leaders with a confirmed upcoming date"* while returning six listings from the two platforms a
+  day of ours would be listed on. That is **backlog 2b stated by the instrument rather than argued**: in a
+  field where the citable unit is a third-party event listing, a day that exists only on its own domain
+  and one unlinked Luma page is not in the running. It is the clearest reading of that item since the
+  24 August Search Console baseline, and nothing on-page would change it.
+- **Probe 3 is also not an invitation to write a charity page, and the reason is already in this log.**
+  The 18 November 02:00 cycle probed this sector, checked `dsc.org.uk` and `charitydigital.org.uk` and
+  declined both - DSC runs its own free AI courses for charities, so it is a competitor rather than a
+  directory - and recorded the deeper reason as the buyer: *"the engine's recommended route for a small
+  charity was a free TechSoup course, so the field's own answer undercuts a paid day in an Oxford college
+  before any listing of ours would be read."* Twelve days later, independently, the same field returned
+  the same two hosts plus TechUP and Media Trust, and the free and online options again. **The 18 November
+  decline holds, re-measured rather than re-reasoned.** An "AI for charities" page would also be an
+  audience doorway page, which this repo has ruled out since 30 July.
+- **Probes 1, 2 and 4 decline on the platform-vendor clause, and 2 and 4 are reach failures rather than
+  coverage gaps.** Probe 2's field is tool vendors end to end, and the one piece of non-vendor advice in
+  the answer - decide which fields an agent may write, which it may only propose, and which need a human -
+  is the subject of `/guides/where-the-human-goes-in-an-agentic-workflow/`, which was not returned. Probe
+  4's two caveats are that the tools misread dates so a person must check them, and that uploading
+  contracts sends confidential terms to a third party: the first is that same guide, the second is the
+  Agentic programme page's own *"What if my task is confidential?"* FAQ. Both published, neither returned.
+- **Probe 1 is the one with a real absence, and we cannot fill it honestly.** The engine closed with
+  *"Sources are mostly vendor marketing pages and blog posts, so treat the feature claims as unverified.
+  I didn't find independent testing of how accurately these tools reproduce your specific rates."* The
+  missing thing is independent evidence of accuracy, and this repo holds none, so writing it would be
+  inventing it. Same shape as backlog 157, and filed nowhere new for that reason.
+- **Fifty-five consecutive sets with zero citations.** The diagnosis has not changed and is not a content
+  one: crawl budget on a domain with zero external links and an empty `Organization.sameAs`
+  (backlog 2b, and the 24 August Search Console baseline).
+
+**Off-page: no new host, tenth consecutive cycle, and the two sector names this set produced were checked
+and declined twelve days ago.** `mediatrust.org` and `techup.ac.uk` are new names in this log and neither
+is a listing route - both run their own training - so neither was added to `outreach/review-list.md`, which
+already holds `dsc.org.uk`, `charitydigital.org.uk` and `cambridgenetwork.co.uk` under the 18 November
+decline. Nothing contacted, submitted, claimed, signed up for or paid for, and no host was opened: none
+resolves from this sandbox.
+
 ## 2026-11-29 (20:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-FOURTH CONSECUTIVE SET - EVERY FIELD IS A PLATFORM VENDOR'S OWN TROUBLESHOOTING DOCS, AND ONE PROBE EXPOSED A LIMIT IN THE DEDUPE METHOD ITSELF
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

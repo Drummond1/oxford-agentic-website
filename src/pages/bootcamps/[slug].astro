@@ -8,6 +8,7 @@ import NewsletterForm from '../../components/NewsletterForm.astro';
 import Quote from '../../components/Quote.astro';
 import config from '../../../site.config';
 import {
+  absoluteUrl,
   createRhythm,
   formatDate,
   formatShortDate,
@@ -19,7 +20,7 @@ import {
   paths,
   showSection,
 } from '../../lib/site';
-import { courseSchema, eventSeriesSchema, faqSchema } from '../../lib/schema';
+import { courseSchema, eventListingItem, eventSeriesSchema, faqSchema } from '../../lib/schema';
 import { ogPathFor } from '../../lib/og';
 
 /**
@@ -143,7 +144,15 @@ const bands = {
       publishes it too under this same `@id`. */}
   schemaNodes={[
     courseSchema(programme, upcoming, facilitatorsByEvent),
-    eventSeriesSchema(programme, upcoming),
+    /* The cohorts that have run are passed as whole nodes rather than as the
+       `@id` stubs the scheduled ones get, because only a scheduled cohort has a
+       `CourseInstance` on this page for a bare `@id` to resolve against. Same
+       builder and same `@id` as `/events/` and `/` use for every cohort. */
+    eventSeriesSchema(
+      programme,
+      upcoming,
+      past.map((event) => eventListingItem(event, absoluteUrl(ogPathFor(paths.event(event.data.slug))))),
+    ),
     showFaq ? faqSchema(data.faqs, path) : null,
   ]}
   footerSignup={footerSignup}

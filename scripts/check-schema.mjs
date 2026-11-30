@@ -143,26 +143,37 @@ function isEventNode(value) {
  * engines taking a passed date off someone else's crawl, and nothing validated
  * the result.
  *
- * Two independent tests, and today they agree exactly on all 34: skip anything
- * reached through a `subEvent` key, and require both `@id` and `url`, which is
- * what a node claiming to be an entity in its own right carries. All 5 entities
- * have both; none of the 29 agenda rows has either. A nested node with neither
- * is left alone rather than guessed at.
+ * One test, and it is the second of the two this rule used to carry: require
+ * both `@id` and `url`, which is what a node claiming to be an entity in its
+ * own right carries. A nested node with neither is left alone rather than
+ * guessed at.
+ *
+ * The first test - skip anything reached through a `subEvent` key - was dropped
+ * on 30 November 2026, and dropping it changed nothing that day: the two tests
+ * agreed on all 34 nested nodes because all 5 entities had `@id` and `url` and
+ * none of the 29 agenda rows had either, so the key the node hangs off was
+ * never doing any work the shape test was not already doing. It was removed
+ * because the same cycle gave `eventSeriesSchema` the cohorts that have already
+ * run, as `eventListingItem` nodes under `subEvent` - entity-level nodes in the
+ * one position this rule could not see. Keying on the shape rather than on the
+ * key means a node that claims to be an entity is validated wherever it sits,
+ * and the agenda rows keep their exemption for the reason they always had it:
+ * a row with no `@id` and no `url` is not claiming to be anything.
  */
-function* nestedEventEntities(value, trail = '', viaSubEvent = false, depth = 0) {
+function* nestedEventEntities(value, trail = '', depth = 0) {
   if (Array.isArray(value)) {
     for (const [i, item] of value.entries()) {
-      yield* nestedEventEntities(item, `${trail}[${i}]`, viaSubEvent, depth + 1);
+      yield* nestedEventEntities(item, `${trail}[${i}]`, depth + 1);
     }
     return;
   }
   if (!value || typeof value !== 'object') return;
-  if (depth > 0 && !viaSubEvent && isEventNode(value) && value['@id'] && value.url) {
+  if (depth > 0 && isEventNode(value) && value['@id'] && value.url) {
     yield [trail, value];
   }
   for (const [key, child] of Object.entries(value)) {
     const here = trail ? `${trail}.${key}` : key;
-    yield* nestedEventEntities(child, here, viaSubEvent || key === 'subEvent', depth + 1);
+    yield* nestedEventEntities(child, here, depth + 1);
   }
 }
 

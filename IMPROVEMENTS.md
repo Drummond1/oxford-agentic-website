@@ -4018,6 +4018,108 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 30 Nov 2026 (02:00 UTC cycle) - every programme page published an `EventSeries` listing only the cohorts still to come, directly below a "Previous cohorts" band naming the ones that had run. Two of the three series claimed no cohort at all. 3 of 209 built files, and the visible HTML on all three is byte-identical
+
+**The defect, measured on the built site before anything was changed.** `eventSeriesSchema` took the
+`upcoming` list and nothing else, so `subEvent` enumerated the future and only the future:
+
+- `/bootcamps/second-brain-bootcamp/` - **no `subEvent` at all**, its Cohort 1 having run on 21 October.
+- `/bootcamps/agentic-coding-bootcamp/` - **no `subEvent` at all**, its Cohort 1 having run on 26 November.
+- `/bootcamps/oxford-agentic-bootcamp/` - **2 of its 5 cohorts**, Cohorts 4 and 5, and nothing about July,
+  September or November.
+
+**All five passed cohorts declare `superEvent` membership of their series by resolvable `@id`** - read off
+the built pages, not inferred - naming the very node that was leaving them out. So five of the seven edges
+resolved in one direction only: the ninth instance of the shape this ledger has been closing since
+22 November, and the one that erases the only thing this business can say that a competitor cannot, which
+is that these days have actually happened. **And the page was already saying it**: every programme page
+renders a "Previous cohorts" band with each passed cohort's name, date and venue, sitting directly below a
+series node that did not mention them. Nothing here is a new fact. It is the band, in the graph.
+
+**What shipped, in two parts that belong together.**
+
+1. `eventSeriesSchema(programme, upcoming, pastCohorts)`. The scheduled cohorts stay the bare `@id` stubs
+   they already were; the passed ones arrive as whole `eventListingItem` nodes, built at the call site
+   exactly as `/events/` and `/` build them for every cohort.
+2. `nestedEventEntities` in `check-schema.mjs` now keys on the node's **shape** rather than on the key it
+   hangs off: the `!viaSubEvent` test is gone and `@id` + `url` is the whole rule.
+
+**Why the two halves are asymmetric, which is the only judgement in this change.** A bare `@id` is the
+right reference when something else in the same page's graph describes it, and for a scheduled cohort
+something does: the `Course` node above gives it a `CourseInstance` under that same `@id`. A passed cohort
+has none - `hasCourseInstance` is the bookable instances, and a day that has run is not one, which is a
+distinction worth keeping rather than fixing - so a bare `@id` for it would resolve to nothing on the page
+and **be** the dangling reference this change exists to remove. The browser check asserts both halves
+directly: each upcoming stub has exactly one key and a matching `CourseInstance` on the same page; each
+passed cohort carries all eleven fields `checkEventNode` requires.
+
+**The checker change was measured alone, before the data change, and it moved nothing**: 69 pages valid,
+16 Event nodes (9 top-level, 7 nested), 1587 graph references - byte-identical to the baseline. That is
+the proof the `subEvent` skip was doing no work the `@id` + `url` test was not already doing, and that no
+agenda row claims to be an entity. Without it the five new nodes would have shipped unvalidated, because
+the old rule could not see anything under `subEvent`.
+
+**Checks.** Build, links, outbound and all five date checks green and **byte-identical to this cycle's
+baseline**; the schema line is the only one that moved, and it moved exactly as predicted: **16 Event
+nodes to 21** (nested entity 7 to 12, the five passed cohorts) and **1587 graph references to 1612**, all
+resolving. 69 pages valid, 3403 internal links, 22 FAQPage nodes, 59 breadcrumb trails, 58 indexable pages
+with no passed cohort date written as upcoming, 5 passed event pages carrying 0 booking promises.
+`check:flags` green on the all-on and all-off builds, and the diff was re-taken after `check:flags` rebuilt
+`dist`. `astro check` reports **87 errors before and 87 after**, all pre-existing `implicitly has an 'any'
+type` noise, none on a changed line and none in `src/lib/schema.ts`. **3 of 209 built files differ - the
+three programme pages - and on each of them the HTML with the JSON-LD block removed is byte-identical to
+the baseline, to the byte.** No sitemap entry moved, no `lastmod` changed, no page title, description or
+OG card moved.
+
+**Inspected in Chromium at 375 and 1280px: 305 assertions, 305 passed.** Over all three programme pages at
+both widths: 200, one `ld+json` block that parses **in the browser**, the `EventSeries` present with the
+expected `subEvent` count, every passed cohort's `@type`, `name`, absolute `url`, `startDate` with a
+numeric offset, venue and `addressLocality`, all eleven required fields, **`offers` with no `availability`
+and no price** - a day that has run is not on sale, and no price ever reaches this site - and `sameAs`
+naming its Luma listing. Plus: no horizontal overflow, no em dash in the emitted graph, the "Previous
+cohorts" band still rendering and still naming each date in prose, 3 December 2026 at Worcester College and
+28 January 2027 at Jesus College both intact on the Agentic page, and every one of the 7 URLs the three
+series nodes now reference served at 200. Five assertions failed on the first run and **none was a defect**:
+the cards uppercase their dates in CSS, so `innerText` returns "21 OCTOBER 2026" and a case-sensitive check
+missed it - the same trap the 29 November 14:00 cycle recorded on the footer, met again twelve hours later
+in a second place, so it is now worth treating as the default for any text assertion on this site.
+
+**A second thing the change buys, and it is the one the GEO log has been asking for.** `eventListingItem`
+carries `sameAs` with the cohort's own Luma URL, and the 25 October note explains why that matters: probe
+after probe read this bootcamp off an **expired** Luma listing and gave buyers a passed date, the wrong
+college and a price in the wrong currency. Until today the three programme pages - the commercial hubs -
+bound none of those listings to anything. Each now binds its passed cohorts' Luma URLs to a node whose
+dates say the day ran.
+
+**IndexNow submits the full sitemap for this push, established by reading the rule rather than assuming
+it.** `src/lib/schema.ts` is in no exemption and in no single-page map, and `src/pages/bootcamps/[slug].astro`
+is a dynamic route, so both set `wholeSite`. Against a change that moved 3 HTML pages that over-submits by
+about 55 URLs. It is not re-litigated here: `src/lib/schema.ts` genuinely is template-wide in general, and
+backlog 85 already records that the only complete answer is reading what changed in `dist`. Nothing pinged
+by hand, and the script was not run.
+
+**Search Console: unavailable from cloud, tried once, through the repository's own script.**
+`node scripts/fetch-search-console.mjs` reports no service account key configured and exits 0 by design.
+`seo-data/` holds no export newer than the 24 August baseline. Nothing estimated, and rule 4 did not run.
+
+**Production could not be read.** `oxfordagentic.com` does not resolve from this sandbox and the egress
+proxy refuses it at CONNECT, so no live page was read, no Luma fact was checked and no event fact was
+touched. Deploy state came from the Actions API: run 511 for `65fb905` completed successfully at
+20:11 UTC on 29 November, nothing queued or in progress, and `HEAD` equalled `origin/main` at the start of
+the cycle. The daily 03:17 UTC rebuild had not yet fired when this cycle began at 01:59.
+
+**Four probes, zero citations, the fifty-fifth consecutive set**, and the one field of the four with no
+platform vendor in it is made of **four Eventbrite listings and two Luma listings** - which is backlog 2b
+stated by the instrument rather than argued. Full write-up in the GEO log, including why that field is not
+an invitation to write a charity page: this log checked and declined that sector on 18 November, and the
+same two hosts came back twelve days later for the same reason. **No new off-page host, tenth consecutive
+cycle**; the two new names this set produced both run their own training, so neither is a listing route and
+neither was added. Nothing contacted, submitted, claimed or paid for.
+
+**No new guide: 32 guides, newest `publishDate` 20 October, none this week** (Mon 24 to Sun 30 Nov,
+Europe/London). **Backlog 152's 3 December sweep is untouched and still cannot run**: those sentences are
+true today.
+
 ### 29 Nov 2026 (20:00 UTC cycle) - the two files built for answer engines describe three bootcamps and list the days on sale, and said nothing about the two lines that have no day at all. One derived sentence in `src/lib/llms.ts`, 2 of 209 built files, 0 HTML pages moved
 
 **The gap, measured rather than assumed.** `llms.txt` and `llms-full.txt` are the surfaces this site

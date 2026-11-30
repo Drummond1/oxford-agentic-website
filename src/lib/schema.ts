@@ -719,19 +719,58 @@ export function courseSchema(
  * publishes, which is also the `@id` the `Course` node on this same page gives
  * its `CourseInstance` for that cohort - so these resolve on this page rather
  * than pointing away from it, and the series enumerates its cohorts rather than
- * merely being named. It is omitted rather than empty between cohorts, for the
- * reason `hasCourseInstance` is: `subEvent: []` claims the series has instances
- * and then supplies none.
+ * merely being named. It is omitted rather than empty when the series has no
+ * cohort at all, for the reason `hasCourseInstance` is: `subEvent: []` claims
+ * the series has instances and then supplies none.
+ *
+ * **The cohorts that have already run are in it too, since 30 November 2026, and
+ * they are the half this node was missing.** Until then `subEvent` took the
+ * `upcoming` list alone, so the node described a series as having only the days
+ * still to come. Measured on the built site that morning: the Second Brain and
+ * Coding series each published no `subEvent` at all, their one cohort each
+ * having run on 21 October and 26 November, and the Agentic series listed 2 of
+ * its 5. All five passed cohorts declare `superEvent` membership of their series
+ * by the `@id` of the very node that was leaving them out, so five of the seven
+ * edges resolved in one direction only - the ninth instance of the shape this
+ * ledger has been closing since 22 November. And the page itself was already
+ * saying it: every programme page renders a "Previous cohorts" band naming each
+ * passed cohort, its date and its venue, directly below a series node that did
+ * not mention them. Nothing new is asserted here either; what is published is
+ * what that band publishes.
+ *
+ * **Why the passed cohorts carry a whole node and the scheduled ones stay `@id`
+ * stubs.** A bare `@id` is the right reference only when something else in the
+ * same page's graph describes it, which is exactly the case for a scheduled
+ * cohort: the `Course` node above gives it a `CourseInstance` under this same
+ * `@id`. A passed cohort has no `CourseInstance` - `hasCourseInstance` is the
+ * bookable instances, and a day that has run is not one - so a bare `@id` for it
+ * would resolve to nothing on this page and be the dangling reference this
+ * change exists to remove. So they take `eventListingItem`, the lighter event
+ * node `/events/` and `/` already publish for every cohort past and upcoming,
+ * built by the caller exactly as those two pages build it. Same builder, same
+ * `@id`, nothing typed, no price: `eventOffer` drops `availability` on a day
+ * that has run.
  *
  * `EventSeries` is not `Event` or `EducationEvent`, so `isEventNode` in
  * `scripts/check-schema.mjs` does not count it and the Event-node totals are
- * unchanged by design - assert that on the built site rather than assume it.
+ * unchanged by design - assert that on the built site rather than assume it. The
+ * passed cohorts it now holds *are* counted, because the same cycle keyed that
+ * checker's nested-entity rule on the node's shape rather than on the key it
+ * hangs off; before that it skipped everything under `subEvent` and these five
+ * would have shipped unvalidated.
  */
-export function eventSeriesSchema(programme: ProgrammeEntry, upcoming: EventEntry[]) {
+export function eventSeriesSchema(
+  programme: ProgrammeEntry,
+  upcoming: EventEntry[],
+  pastCohorts: object[] = [],
+) {
   const url = absoluteUrl(paths.programme(programme.data.slug));
-  const cohorts = upcoming.map((event) => ({
-    '@id': `${absoluteUrl(paths.event(event.data.slug))}#event`,
-  }));
+  const cohorts = [
+    ...upcoming.map((event) => ({
+      '@id': `${absoluteUrl(paths.event(event.data.slug))}#event`,
+    })),
+    ...pastCohorts,
+  ];
 
   return {
     '@type': 'EventSeries',
