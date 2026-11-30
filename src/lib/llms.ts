@@ -217,6 +217,57 @@ export async function renderLlmsTxt(): Promise<string> {
   return lines.join('\n');
 }
 
+/*
+ * A guide's own body headings, demoted one level so they nest under the
+ * "## Guide: ..." title they belong to.
+ *
+ * `guide.body` is the only raw markdown this file pastes - programmes and
+ * events are assembled from structured fields, and every FAQ is emitted as an
+ * explicit "### " - so it arrived at whatever level the guide's prose happened
+ * to use. Measured on the built file, 30 Nov 2026: 182 level-2 and 35 level-3
+ * headings across 32 guides, no code fence anywhere and no level-1. So a
+ * guide's sections sat at the SAME level as "## Guide: ...", "## Programme: ...",
+ * "## Event: ..." and "## People". Nothing in the file marked where one guide
+ * ended and the next began, and the glossary's fifteen terms ("## Agent",
+ * "## Prompt", "## Context") read as top-level sections of the site rather than
+ * entries inside one guide. Demoting by one gives every guide exactly one "##"
+ * and puts its prose underneath it.
+ *
+ * Structure only: not one word of any guide changes, and no page is touched.
+ *
+ * Fence-aware although no guide currently has a fence, because the day one does
+ * a "# comment" line inside it must not be read as a heading. The two guards
+ * throw rather than emit an ambiguous file: a level-1 heading would collide with
+ * the guide's own title after demotion, and a level-6 cannot be demoted at all.
+ */
+function demoteGuideHeadings(body: string, slug: string): string {
+  let inFence = false;
+  return body
+    .split('\n')
+    .map((line) => {
+      if (/^\s*(```|~~~)/.test(line)) {
+        inFence = !inFence;
+        return line;
+      }
+      if (inFence) return line;
+      const heading = line.match(/^(#{1,6})\s/);
+      if (!heading) return line;
+      const level = heading[1].length;
+      if (level === 1) {
+        throw new Error(
+          `llms-full.txt: guide "${slug}" has a level-1 heading, which would collide with its own "## Guide:" title`,
+        );
+      }
+      if (level === 6) {
+        throw new Error(
+          `llms-full.txt: guide "${slug}" has a level-6 heading, which cannot be demoted any further`,
+        );
+      }
+      return `#${line}`;
+    })
+    .join('\n');
+}
+
 export async function renderLlmsFullTxt(): Promise<string> {
   const { upcoming, past } = await getEventsForIndex();
   const programmes = await getProgrammes();
@@ -381,7 +432,7 @@ export async function renderLlmsFullTxt(): Promise<string> {
         '',
         guide.data.capsule,
         '',
-        guide.body ?? '',
+        demoteGuideHeadings(guide.body ?? '', guide.data.slug),
         '',
         '---',
         '',

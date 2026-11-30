@@ -4016,7 +4016,149 @@ Status: `todo` · `blocked` (why) · `doing`
       sweep in the same commit. If it has not, nothing changes and this item stays open - the qualifier is
       doing its job.
 
+159. `todo` (loop-actionable but **low value, and deliberately not taken in the cycle that found it**;
+    found 30 Nov 2026 in the 08:00 UTC cycle, during a canonical census over the built site) - **the 404
+    page's `canonical` and `og:url` both name `https://oxfordagentic.com/404/`, which the build does not
+    produce.** `dist/404.html` is the only 404 file - there is no `dist/404/index.html` - so GitHub Pages
+    serves it at `/404.html` and as the body of any missing path. Measured against the built site over
+    HTTP: **`/404.html` returns 200 and `/404/` returns 404**, so the page's own canonical points at a URL
+    that does not resolve. The census that found it checked all 69 canonicals and this is the only one;
+    it was missed because the naive file test falls back to `<path>.html`, which exists.
+    - **Why it was not shipped.** The page is `noindex, follow`, and a canonical on a noindex page is
+      inert: no engine is being told to consolidate anything. The honest value is tidiness, not ranking,
+      and this cycle had a measured GEO defect in front of it. Worth folding into any cycle that is already
+      touching `BaseHead.astro` or the canonical helper, not worth a commit of its own.
+    - **The one thing to check before fixing it:** whether the right answer is `/404.html` or simply
+      omitting both tags on this page. Astro derives the canonical from the page path, so the fix is a
+      special case either way, and a special case for an inert tag needs the cheaper of the two.
+
+160. `todo` (**three censuses run clean and one deliberate exclusion confirmed, all recorded so no cycle
+    re-derives them as gaps**; measured 30 Nov 2026 in the 08:00 UTC cycle on the built site) - the sweeps
+    that came back with nothing, which is worth as much written down as a finding.
+    - **The FAQ-coverage census.** Every page carrying two or more question-shaped headings publishes a
+      `FAQPage` node, with exactly one exception, and that exception is correct.
+      `/guides/is-it-safe-to-put-company-documents-in-a-second-brain/` has three `##` headings ending in a
+      question mark and does not set `faqFromHeadings`. Its headings are *"Question one: which account is
+      it going into?"*, *"Question two: what kind of information is it?"* and *"Question three: whose
+      information is it?"* - structural signposts, not buyer questions, and extracting them would publish
+      three FAQ entries nobody would ever search. **Leave it off.**
+      `/guides/second-brain-for-ai-vs-note-taking/` has one such heading and the helper requires two, so it
+      cannot qualify and is not a candidate. The 12 guides that do set the flag were read end to end and
+      every extracted question is a real one.
+    - **The `offers.availability` census on every Event node.** All 7 event pages, both homepage nodes and
+      all 12 nested nodes: the 2 cohorts on sale carry `InStock`, the 5 that have run carry an `Offer` with
+      no `availability` and no price. Nothing anywhere offers a passed day for sale.
+    - **The `sameAs` census.** All 7 cohorts bind their own Luma listing, on their own page, in `/events/`'s
+      `ItemList` and in each programme's `EventSeries`. The `CourseInstance` nodes carry no `sameAs` of
+      their own and do not need one: they share an `@id` with the `EducationEvent`, so they are the same
+      node in the graph. The `Organization` node still has **no `sameAs` at all** - that is backlog 2b and
+      it remains the one thing the entity lacks.
+    - **One measurement that looks like a defect and is not, recorded so it is not refiled.** Two of the
+      three `Course` nodes publish no `hasCourseInstance`, because the Second Brain and Coding lines have
+      no day on sale. That is the 30 Nov 02:00 cycle's own distinction - `hasCourseInstance` is the
+      bookable instances, and a day that has run is not one - and it is deliberate. Do not fill them with
+      passed cohorts.
+
+
 ## Shipped
+
+### 30 Nov 2026 (08:00 UTC cycle) - the file built for answer engines pasted every guide's body in raw, so 217 of its headings sat at or above the level of the guide they belonged to. The glossary's fifteen terms read as top-level sections of the site. 1 of 209 built files, 0 HTML pages moved
+
+**The defect, measured on the built file before anything was changed.** `renderLlmsFullTxt()` assembles
+programmes, events and people from structured fields and emits every FAQ as an explicit `### `. Guides are
+the one exception: `guide.body ?? ''` is pasted in raw, at whatever level the guide's own prose happens to
+use. Counted across the 32 guides: **182 level-2 and 35 level-3 headings**, no code fence anywhere, no
+level-1 and nothing deeper than 3. So each guide's own sections sat at **the same level as its own
+`## Guide: ...` title**, and at the same level as `## Programme: ...`, `## Event: ...`, `## People` and
+`## Frequently asked questions`.
+
+Two consequences, both read off the built file rather than reasoned about:
+
+- **Nothing marked where one guide ended and the next began.** A reader - human or machine - walking the
+  level-2 headings of `llms-full.txt` got 227 of them in a flat row, of which only 45 were real sections.
+- **The glossary is the clearest case.** `## Agent`, `## Prompt`, `## Context`, `## Orchestration` and
+  eleven more sat at top level, so the fifteen entries of one guide presented as fifteen sections of the
+  site. The same shape ran through `## What the programme gave you`, `## The work that suits it` and
+  `## Where this gets practical`, the last of which appears in several guides at once.
+
+This is the surface the GEO log has recorded **fifty-six consecutive zero-citation probe sets** against.
+`llms.txt` and `llms-full.txt` exist for answer engines and for nothing else, and the one structural job a
+plain-text file has is to say what belongs to what.
+
+**What shipped.** One pure function in `src/lib/llms.ts`, `demoteGuideHeadings(body, slug)`, applied to
+`guide.body` at the single call site. Every heading in a guide body moves down one level: 182 level-2
+become level-3, 35 level-3 become level-4. Nothing else in the file changes.
+
+**Structure only, and that is the whole point.** Not one word of any guide moved, no fact was written, no
+page was touched and no date was read. The built diff proves it: **1 of 209 built files differ, it is
+`llms-full.txt`, and of its 434 changed lines every single one is a heading line - 217 removed, 217 added,
+0 non-heading changes.** The diff was re-taken after `check:flags` rebuilt `dist` and came back identical.
+
+**Two guards, because the measurement that makes this safe is true today and not by construction.** The
+walker is fence-aware although no guide currently holds a code fence, so the day one does, a `# comment`
+inside it is not read as a heading. And it throws rather than emit an ambiguous file: a level-1 heading in
+a guide body would collide with that guide's own `## Guide:` title after demotion, and a level-6 cannot be
+demoted at all. Neither fires today; both exist so that the day a guide is written differently the build
+says so instead of the file quietly going wrong.
+
+**Deliberately not done: the same treatment for the heading *text*.** Several guides share a section name -
+`## Where this gets practical` appears in four - and prefixing each with its guide would make every heading
+globally unique. It was rejected: the nesting already disambiguates them, and rewriting headings that the
+rendered page also uses would put a second copy of each guide's wording in a second place.
+
+**Checks.** Build, links, outbound, schema and all five date checks green, and **every check line is
+byte-identical to this cycle's baseline**: 69 pages valid, 3403 internal links, 21 Event nodes (9 top-level,
+12 nested entity), 22 FAQPage nodes, 1612 resolving graph references, 59 breadcrumb trails, 58 indexable
+pages with no passed cohort date written as upcoming, 5 passed event pages and 2 between-cohort programme
+pages carrying 0 booking promises. `check:flags` green on the all-on and all-off builds. The 3 December
+forecast still prints the same 10 windows on 10 pages from the same 10 source files, unchanged.
+**`astro check` was not run: `@astrojs/check` is not a dependency of this repository and the command asks
+to install it interactively.** Adding it would have put two unrelated files in the change set, so it was
+left alone and is recorded here rather than claimed.
+
+**Inspected over HTTP exactly as a crawler reads it, and in Chromium at 375 and 1280px: 108 assertions,
+108 passed.** On the files: both return 200 as `text/plain`; `llms-full.txt` has exactly one level-1
+heading; **every one of its 45 level-2 headings is now a real section** - 32 `## Guide:` titles, 3
+`## Programme:`, 7 `## Event:` and the three site sections - with zero strays; 308 level-3 and 35 level-4
+headings and nothing deeper; no empty heading anywhere; the glossary's 15 terms all nested at level 3
+inside their guide with no level-2 surviving in that region; all 32 guide URLs from the sitemap still
+present; both files still carry 3 December 2026, 28 January 2027 and the between-cohorts sentence, and
+neither contains an em dash. In the browser, over the homepage, `/guides/`, two guides, `/events/`, the
+Cohort 4 page and the Agentic programme page at both widths: every page 200, every `ld+json` block parses
+**in the browser**, no horizontal overflow, the glossary still renders its terms, and Cohort 4 still reads
+3 December 2026 at Worcester College with a live booking band and no "this event has run" banner. Text
+assertions were written case-insensitively from the start, per the trap this ledger recorded twice in the
+previous twenty-four hours.
+
+**IndexNow submits nothing for this push, established by reading the rule rather than assuming it.** All
+three changed paths match the exemption in `indexnow-ping.mjs`: `^src\/lib\/llms\.ts$` is named in it
+explicitly, with a comment saying why - `/llms.txt` and `/llms-full.txt` are real files but neither is in
+the sitemap - and `IMPROVEMENTS.md` and `seo-data/` are exempt for the usual reason. Nothing pinged by
+hand, and the script was not run.
+
+**Search Console: unavailable from cloud, tried once, through the repository's own script.**
+`node scripts/fetch-search-console.mjs` reports no service account key configured and exits 0 by design.
+`seo-data/` holds no export newer than the 24 August baseline. Nothing estimated, and rule 4 did not run.
+
+**Production could not be read.** `oxfordagentic.com` does not resolve from this sandbox and the egress
+proxy refuses it at CONNECT, so `build.txt` could not be read, no live page was read, no Luma fact was
+checked and no event fact was touched. Deploy state came from the Actions API: run **512 for `e99804d`
+completed successfully at 02:14 UTC**, nothing queued or in progress, and `HEAD` equalled `origin/main`
+at the start of the cycle. CI run 480 at 07:48 is on
+`drummondgilbert/dru-13-coding-bootcamp-pages-promise-more`, not on `main`.
+
+**Four probes, zero citations, the fifty-sixth consecutive set.** Three fields are platform vendors selling
+the thing the question asks about and are structurally unwinnable. The fourth is the only one made of
+training providers rather than vendors - and it is **the HR vertical arriving through a new axis word,
+declined on 29 October after two probes, and declined again here rather than re-derived**. Full write-up in
+the GEO log, including the limit of the dedupe method it exposed (a zero axis count is not evidence that a
+subject is new) and the finding about the instrument: the engine answered an explicitly "in person" query
+with courses that are not in person, so being genuinely in a room in Oxford is not a difference it can see.
+**No new off-page host, eleventh consecutive cycle**; nothing contacted, submitted, claimed or paid for.
+
+**No new guide: 32 guides, newest `publishDate` 20 October, none this week** (Mon 24 to Sun 30 Nov,
+Europe/London). Not a Q&A refresh either, so both of today's are unspent. **Backlog 152's 3 December sweep
+is untouched and still cannot run**: those sentences are true today.
 
 ### 30 Nov 2026 (02:00 UTC cycle) - every programme page published an `EventSeries` listing only the cohorts still to come, directly below a "Previous cohorts" band naming the ones that had run. Two of the three series claimed no cohort at all. 3 of 209 built files, and the visible HTML on all three is byte-identical
 

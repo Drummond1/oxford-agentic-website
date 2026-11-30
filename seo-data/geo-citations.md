@@ -5,6 +5,58 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-11-30 (08:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-SIXTH CONSECUTIVE SET - THREE UNWINNABLE VENDOR FIELDS AND ONE THAT IS THE HR VERTICAL ARRIVING BY A NEW DOOR, ALREADY DECLINED ON 29 OCTOBER
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this sandbox and the egress proxy refuses it at CONNECT, so no
+live page was read, no Luma fact was checked and no event fact was touched. Every site fact below comes
+from committed files or built output.
+
+**Dedupe by backlog 136's method, twenty-second use, run BEFORE the questions were chosen and counted over
+the 335 logged questions rather than the whole file.** Counts taken on the axis word, not the phrasing:
+`SOP` 0, `standard operating procedure` 0, `board pack` 0, `forecast` 0, `tender` 0, `bid` 0, `onboard` 0,
+`rota` 0, `payroll` 0, `appraisal` 0, `job description` 0, `risk register` 0, `sign-off` 0, `margin` 0,
+against `approval` 3, `GDPR` 2, `audit` 2 and `budget` 2, which were left alone.
+
+| # | Question | oxfordagentic.com cited? | What answered instead |
+|---|---|---|---|
+| 1 | can AI turn the way I do a task into a written procedure my team can follow (SOP axis, counts 0 and 0) | **No** | taskade.com x5, clickup.com x2, process.st x2, programminginsider.com, one unattributed Google Doc |
+| 2 | can AI build my monthly board pack from the spreadsheets we already have (board pack/forecast axis, counts 0 and 0) | **No** | thebricks.com x6, zapier.com x2, polaranalytics.com, getaleph.com, agentfm.ai, taskade.com, powerdrill.ai, fitgap.com, datastudios.org, workwisesolutions.org, jeffbullas.com, ai.icai.org |
+| 3 | use AI to write a tender or bid response from our past submissions UK (tender/bid axis, counts 0 and 0) | **No** | autogenai.com x3, responsive.io x3, fiverr.com x3, sifthub.io, xait.com, tussell.com, localgovernmentlawyer.co.uk, crowncommercial.gov.uk, contractsadvance.co.uk, building.co.uk, contractormag.co.nz, buzzsprout.com |
+| 4 | in person training day to build an AI workflow that onboards a new starter (onboarding axis, count 0) | **No** | maven.com x5, brainstation.io x4, generalassemb.ly, rework.com, td.org, knowledgecity.com, prosci.com, disco.co, atlassian.com, luma.com (one third-party listing) |
+
+**Reading.**
+
+- **Probes 1, 2 and 3 are the same shape and it is not a content gap.** In each, the field is made of
+  platform vendors selling the exact thing the question asks about - SOP generators, board-report
+  generators, bid-writing platforms - writing about their own product. Probe 3 adds two institutional
+  holders on top (Crown Commercial Service, Local Government Lawyer) and three Fiverr gigs. By the standing
+  topic-probe rule these are structurally unwinnable rather than unwritten, and nothing on-page would
+  change any of them. No action, and none proposed.
+- **Probe 4 is the only field of the four with no platform vendor in it, and we are absent from it.** What
+  holds it is other training providers: five Maven course pages, four BrainStation city pages and General
+  Assembly, alongside HR publishers. On the face of it that is winnable and converting - a searcher looking
+  for a one-day in-person build day is the buyer this business wants. **It is declined, because it is the
+  HR vertical reached through a new axis word, and this log probed that vertical twice and declined it on
+  29 October** (see the 29 Oct 13:00 entry: one-day in-person UK AI-for-HR courses already selling, with
+  CIPD, HR Magazine and Personnel Today holding the subject, and what the engine could not find being an
+  HR-specific agentic day, which we do not run). Nothing in today's field changes that. `onboard` counted 0
+  because the dedupe counts axis words and not verticals, which is a limit of the method worth recording:
+  **a zero count is not on its own evidence that a subject is new.** Re-derived, same answer, no new guide.
+- **One thing probe 4 shows that is new, and it is about the instrument rather than the site.** The query
+  said "in person" explicitly, and two of the five Maven pages the engine returned and summarised as the
+  answer are not in-person days. The engine did not distinguish, and described one of them as a format in
+  which "each person has shipped a working people-ops workflow they made themselves" - which is our own
+  promise, from a course that does not put anyone in a room. **Being genuinely in-person in Oxford is not a
+  differentiator this instrument can see**, so it cannot be the lever that gets us cited here. Recorded,
+  not acted on.
+- **No new off-page host, eleventh consecutive cycle.** Every name probe 4 produced runs its own training
+  (Maven, BrainStation, General Assembly, Prosci, Disco) or publishes about HR (ATD, Rework, KnowledgeCity),
+  so none is a listing route. The single `luma.com` hit is a third party's own event, not a calendar we
+  could be listed on. Nothing added to `outreach/review-list.md`, nothing contacted, submitted, claimed or
+  paid for.
+
 ## 2026-11-30 (02:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-FIFTH CONSECUTIVE SET - AND THE ONE FIELD WITH NO VENDOR IN IT IS MADE OF EVENTBRITE AND LUMA LISTINGS, WHICH IS BACKLOG 2B ANSWERING ITS OWN QUESTION
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
