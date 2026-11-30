@@ -4075,8 +4075,166 @@ Status: `todo` · `blocked` (why) · `doing`
     - **`/privacy/` is now the only indexable page taking the generic homepage card**, left there on purpose
       in the same cycle. See that cycle's entry for why.
 
+162. `todo` **(needs Drummond, a positioning call about naming a vendor's product on the pages that sell the
+    day; found 30 Nov 2026 in the 20:00 UTC cycle, by the probe that produced the GEO entry and a census
+    run before anything was concluded)** - **the field that answers the single query describing this
+    product almost word for word is selected on the tool name, and this site publishes the tool name
+    almost nowhere an engine selects on.** Asked *"in-person class to learn building AI agents with Claude
+    for someone who is not a developer UK"* - not dated, not Oxford-anchored, no vendor and no institutional
+    publisher in the result - the engine returned seven bookable UK sessions and **six of the returned pages
+    name Claude in their own `<title>`**. Census over all 69 built pages of this site: **Claude appears in
+    exactly 1 `<title>`** (`/guides/claude-cowork-claude-code-or-codex/`), in **2 meta descriptions** (both
+    the Coding Bootcamp's, `/bootcamps/agentic-coding-bootcamp/` and its Cohort 1 event page), and in the
+    **body of 27 pages**. So the tools taught are published prose and are near-absent from the two fields
+    selection actually reads.
+    - **Why the loop must not take it.** The message house sets the Agentic Bootcamp's headline verbatim and
+      the loop does not rewrite it. More than that, putting a vendor's product name into the title and meta
+      description of the programme page and the event pages is a decision about what this business sells and
+      how coupled it wants to look to one vendor - it invites "what if you move off Claude?" on the page
+      taking the money. That is a positioning call, not a metadata tidy, and the honest version of this item
+      is the census plus the question, not a proposed rewrite.
+    - **The cheapest thing that would need no headline change, if Drummond wants a middle option**: the
+      Coding Bootcamp already names Claude in its meta description and nowhere else does, so the asymmetry
+      between the two product lines is itself a question worth putting to him before anything wider.
+    - **What this item is not.** It is not evidence that a title change would win probe 4. That field is
+      seven listings on platforms this site is not on, which is backlog 2b, and the 14:00 cycle of the same
+      day measured both on-site explanations for the December version of the query and found both false.
+      Read this as "the handle is the tool name and we do not use it", not as "a rewrite fixes retrieval".
+
+163. `todo` (**a method note for any cycle that measures dates or copy in a browser, learned by getting a
+    measurement wrong and checking it**; found 30 Nov 2026 in the 20:00 UTC cycle) - **`innerText` does not
+    see collapsed FAQ answers, so a browser-side text sweep under-reports every dated sentence inside a
+    `<details>`.** This cycle's inspection harness asserted on `document.body.innerText` and reported that
+    `/bootcamps/oxford-agentic-bootcamp/` does **not** name "3 December 2026". It does, three times: in the
+    meta description, in the derived Upcoming card, and in the venue FAQ answer that backlog 152 names as
+    sound. `innerText` returns rendered text only, and a closed `<details>` renders none, which is exactly
+    where this site keeps its FAQ copy - 22 `FAQPage` nodes' worth. **Use `textContent`, or read the built
+    HTML, for any sweep whose answer matters**; `check-dates.mjs` already reads the HTML and is unaffected.
+    The same harness also mis-targeted `#proof`, which is the id of the band's `<h2>` and not of its
+    `<section>`, so a `querySelector('#proof')` measures a 67px heading and finds no figures inside it. Both
+    were harness faults and neither was a site defect, which is the point of recording them.
+
 
 ## Shipped
+
+### 30 Nov 2026 (20:00 UTC cycle) - NO SITE CHANGE, deliberately. Four probes found the query that describes this product almost word for word, and it is answered by seven bookable UK listings with no page of ours and no Luma page of ours in it. The handle the field is selected on is the tool name, which this site publishes in 1 title of 69. That is a positioning call and backlog 2b, not a metadata tidy. Evidence, one off-page note and two backlog entries committed; 0 of 210 built files moved
+
+**Nothing shipped to the site, and this entry says why before it says anything else.** The cycle's one
+commit carries `seo-data/geo-citations.md`, `outreach/review-list.md` and this file. **No page, component,
+content file, schema module, script or config was touched**, so `dist` is byte-identical to the tree the
+14:00 cycle published: 210 files before, 210 after, `diff -rq` names none. The rule this follows is the
+standing one - a cycle may legitimately make no change, and the quality threshold does not drop because the
+loop has run.
+
+**What was looked at before concluding that, so no cycle re-derives the search.** The loop-actionable items
+left on a 163-entry backlog are each recorded as low-value-and-declined by the cycle that found them
+(**138** fires only when a quote file changes, which consent has blocked since August; **144** needs the
+ping script to know which field changed; **148** had its own prescribed experiment built and measured to 0
+findings on 28 November; **159** is a canonical on a `noindex` page, which its own note calls "not worth a
+commit of its own"). Five censuses were run fresh over the built site and **all five came back clean**:
+58 sitemap URLs with no `noindex` page among them and per-page content-derived `lastmod` rather than build
+time; 67 of 69 pages carrying `og:image:width`/`height`, the two without being the redirect stubs; one
+`lang`/`inLanguage` value, `en-GB`; both redirect stubs carrying `noindex` and a canonical at their
+destination; and the structured data already holding everything this cycle went looking for - `Course` with
+`teaches`, `audience`, `hasCourseInstance` and `instructor`, `EducationEvent` with `eventStatus`,
+`eventAttendanceMode`, `offers`, `sameAs`, `superEvent` and `performer`, and an `Organization` carrying a
+`disambiguatingDescription`. **The one structured-data field the hunt turned up as genuinely absent was
+`Organization.sameAs`**, which is backlog 2b and needs a third-party identity this business does not yet
+have.
+
+**Backlog 159 was the nearest thing to a shippable item and was declined on the trade, not on the merits.**
+Its own note says it is worth folding into a cycle already touching `BaseHead.astro`. This cycle had no
+other reason to touch that file, and `BaseHead.astro` is imported by all 69 pages, so the change would put
+every page in the diff to fix an inert tag on a `noindex` page **three days before the most commercially
+important date on the calendar**. The value does not carry the blast radius. Recorded so the next cycle
+that opens that file for another reason takes it then - and the open question in it is answerable:
+`dist/404.html` is served at `/404.html` **and** as the body of every missing path, so it has no single
+canonical URL and **omitting** both tags is more honest than naming one.
+
+**Four probes, zero citations, the fifty-eighth consecutive set - and probe 4 removes the two excuses the
+earlier findings left standing.** Asked *"in-person class to learn building AI agents with Claude for
+someone who is not a developer UK"* - this product's own description, with no date, no city and no sector
+in it - the engine answered from **seven bookable UK sessions**: three `eventbrite.co.uk` listings
+(including the same competitor London day recorded on 26 November), a competitor's `luma.com` page, two
+`tickettailor.com` listings and two City Lit courses, plus provider course pages. **No page of this site
+appeared and nor did any Luma page of ours**, which is a step down from the morning's December query, where
+the brand at least reached the answer through two of our own passed listings. The field contains **no
+platform vendor and no institutional publisher on its own subject** - the two compositions this log calls
+structurally unwinnable - and it is not the university wall either: `lifelong-learning.ox.ac.uk` appears
+**once** against nine times at 14:00. What wins is being listed where a buyer can book.
+
+**The handle is the tool name, and that was censused rather than asserted.** Six of the returned pages name
+Claude in their own `<title>`. Over all 69 built pages of this site, **Claude appears in exactly 1
+`<title>`** (`/guides/claude-cowork-claude-code-or-codex/`), in **2 meta descriptions** (both the Coding
+Bootcamp's), and in the **body of 27**. **No change was proposed from it**, because the message house sets
+the Agentic Bootcamp's headline verbatim and putting a vendor's product name on the pages that take the
+money is a decision about what this business sells and how coupled it wants to look to one vendor. Filed as
+**backlog 162** for Drummond with the census attached, which is the honest form of it.
+
+**Probes 1, 2 and 3 declined, each on its own field, and probe 2 is the interesting one.** Probe 1 (training
+bought, nothing changed) is held by L&D providers and consultancies writing about why training fails, which
+is the same self-interested composition as a platform vendor, plus Oracle, HR Dive, InformationWeek and
+SaaStr. Probe 3 (hire an assistant or learn to build agents) is twenty vendor and staffing pages selling
+the comparison, with no training provider in it at all. Probe 2 is an **intent mismatch rather than a hard
+field**: asked for a course where you build instead of sitting through theory - this site's own promise
+almost word for word - the engine returned nine Udemy listings and freeCodeCamp and read "build something"
+as "train a model in Python". **The phrase that distinguishes this business lands in the developer-course
+vertical on this instrument.**
+
+**One thing from probe 1 that belongs to conversion and not to SEO, recorded and not acted on.** The field
+answering it asserts as its central claim that **a single training day changes nothing** - one page puts it
+as "a single training day changes nothing three months later" and prescribes repetition, one task and a
+named champion instead. That is the objection a one-day bootcamp has to answer, and this site does answer it
+(you leave with the thing running, not with notes). It is an argument about what the booking pages say,
+which is Drummond's, not a gap a guide would fill.
+
+**No new guide, and the probes are why the allowance stayed unspent rather than the loop being short of
+ideas.** 32 guides, newest `publishDate` 20 October, **none this week** (Mon 24 to Sun 30 Nov,
+Europe/London), so both of today's allowances were available and both were left. Probes 2 and 4 are queries
+this business should win and **neither is losing for want of a page**: probe 2's field is a marketplace SEO
+wall on a mismatched intent, probe 4's is seven listings on platforms this site is not on. No Q&A refresh
+either, for the same reason - the standing rule only allows one where an answer-engine check shows a real
+gap, and today's four show a reach problem.
+
+**Checks, run on the unchanged tree so the record is a measurement of production's source rather than of a
+diff.** `npm ci` then `npm run build`: build, internal links (3405), outbound links, schema (**69 pages
+valid, 21 Event nodes (9 top-level, 12 nested entity), 22 FAQPage nodes, 128 offset-bearing publication
+dates, 1612 resolving graph references, 59 breadcrumb trails, all titles and descriptions unique**) and all
+five date checks green. The 3 December forecast still prints the same **10 windows on 10 pages from the same
+10 source files**. `astro check` was not run, for the reason earlier cycles record: `@astrojs/check` is not
+a dependency and the command asks to install it interactively.
+
+**Inspected in Chromium at 375px and 1280px over four pages - 64 assertions, 64 passed - and the
+inspection was spent on something only this sandbox can do.** Production is unreachable, so the built tree
+is the only readable copy of what is live. The two pages taking bookings, the Agentic programme page and the
+homepage: every page 200, no horizontal overflow, no image without `alt`, no duplicate `id`, no
+heading-level skip, exactly one `h1`, every `ld+json` block parsing **in the browser**, and no page error,
+at both widths. **It also independently confirms the 14:00 cycle's change three days before the day it
+sells**: `/events/oxford-agentic-bootcamp-cohort-4/` carries the proof band, headed
+`<h2 id="proof">Cohort 1 ran on 21 July 2026</h2>`, with Cohort 1's capsule verbatim, its three `outcomes`
+stats and its two consent-cleared photographs, and it links to that cohort's own page. Two harness faults
+were found and are **backlog 163**, because both look like site defects and neither is: `innerText` does not
+see collapsed `<details>`, so a browser-side text sweep under-reports every dated sentence in an FAQ
+answer, and `#proof` is the id of the band's `<h2>` rather than of its `<section>`.
+
+**Search Console: unavailable, tried once through the repository's own script.**
+`node scripts/fetch-search-console.mjs` reports no service account key configured and exits 0 by design.
+`seo-data/` holds no export newer than the 24 August baseline, so **rule 4 did not run and nothing was
+estimated**. Worth stating plainly, because the scheduled job looks healthy and is not producing data: the
+**Search Console export** workflow has run and gone green on each of the last five days (most recently run
+46471982484 at 17:19 UTC today) while writing **no file**, which is its designed behaviour without the
+`GSC_SERVICE_ACCOUNT_KEY` secret. **Backlog 2 and STATE.md task 4 are still the single input that would
+move this loop from rule 5 to rule 4.**
+
+**Production could not be read.** `oxfordagentic.com` does not resolve from this sandbox and the egress
+proxy refuses it at CONNECT (HTTP 403), so no live page, no `build.txt` and no Luma fact was read, and **no
+event fact was touched** - no date, venue, capacity, price or availability. Deploy state came from the
+Actions API: Deploy and CI both success on `1b108bb`, the Deploy completing at **14:14 UTC**, nothing queued
+or in progress, and `HEAD` equalled `origin/main` at the start of the cycle, so step 0's trap did not bite.
+
+**Backlog 152's 3 December sweep is untouched and still cannot run**: those ten sentences are true today.
+The cycle positioned to do it is the **20:00 UTC cycle on 3 December**, the first scheduled run after Cohort
+4 ends at 17:00, and the forecast prints the inventory in every build log until then.
 
 ### 30 Nov 2026 (14:00 UTC cycle) - the proof band built in August to put evidence on the page taking the money had been dark on every upcoming Agentic page since 17:00 on 16 September, because it asked the newest past cohort for evidence instead of the newest past cohort that has any. 2 of 210 built files, and the two that moved are the pages selling 3 December and 28 January
 

@@ -5,6 +5,84 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-11-30 (20:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-EIGHTH CONSECUTIVE SET - AND THE ONE QUERY THAT DESCRIBES THIS PRODUCT ALMOST WORD FOR WORD RETURNED SEVEN BOOKABLE UK LISTINGS, NONE OF THEM OURS
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this sandbox and the egress proxy refuses it at CONNECT (HTTP
+403), so no live page, no `build.txt` and no Luma fact was read, and **no event fact was touched**. Every
+site fact below comes from committed files or built output.
+
+**Dedupe by backlog 136's method, twenty-fourth use, run BEFORE the questions were chosen and counted over
+the 930 logged question rows.** Counts on the axis word: `waste of money` 0, `regret` 0, `didn't work` 0,
+`stalled` 0, `momentum` 0, `theory` 0, `sit through` 0, `powerpoint` 0, `watch a demo` 0,
+`virtual assistant` 0, `temp` 0, `graduate` 0, `prompt library` 0, `translation` 0, `expenses` 0,
+`receipts` 0, `due diligence` 0, `research` 0, against `worth it` 25, `prove` 8, `pilot` 8, `adoption` 6,
+`leave with` 8 and `stick` 6, which were left alone. **The zero on `research` is a check on the method
+rather than a surprise**: the word appears 40 times in this file and none of them is in a question row, so
+the count is reading the right column.
+
+**Three of the four probes deliberately avoid the "can AI do task X" shape**, which the last sixteen sets
+have all answered with a field of platform vendors writing about their own product. Probe 1 asks a
+diagnosis question, probe 2 asks for a format, probe 3 asks a build-or-hire question.
+
+| # | Question | oxfordagentic.com cited? | What answered instead |
+|---|---|---|---|
+| 1 | we paid for AI training and nothing changed six months later, what should we do differently (`waste of money`, `didn't work`, `stalled`, `momentum`, all 0) | **No** | infoprolearning.com x2, armanino.com, enterprisedna.co, sfailabs.com, improving.com, dataart.com, lilachbullock.com x2, oracle.com x2, hrdive.com, informationweek.com, saastr.com, knime.com, dev.to, pocketcasts.com |
+| 2 | AI course where you actually build something instead of sitting through theory (`theory`, `sit through`, `powerpoint`, `watch a demo`, all 0) | **No** | udemy.com x9, freecodecamp.org x2, tutorialspoint x2, oreilly.com, extension.ucr.edu, community.mis.temple.edu, medium.com |
+| 3 | should I hire a part-time assistant or learn to build AI agents for the admin work in my small business (`virtual assistant`, `temp`, `graduate`, all 0) | **No** | dev.to x5, wingassistant.com x2, lilachbullock.com x2, wishup.co, virtalent.com, getmagic.com, marblism.com, remoteopenclaw.com, hermify.io, tryellie.com, sagnikbhattacharya.com, contra.com, thereistalent.com, ud.hk |
+| 4 | in-person class to learn building AI agents with Claude for someone who is not a developer UK | **No** | eventbrite.co.uk x3, luma.com (a competitor's), citylit.ac.uk x2, nobleprog.co.uk x2, tickettailor.com x2, meetup.com x2, lifelong-learning.ox.ac.uk, udemy.com, online.cornell.edu, jellyfish.com, targetinternet.com, digital.je |
+
+**Reading.**
+
+- **Probe 4 is the finding, and it is the most on-the-nose version of backlog 2b this log has recorded.**
+  The query is this product's own description: in person, one class, build AI agents, with Claude, not a
+  developer, UK. It is not a dated query and not an Oxford query, so none of the usual excuses apply. The
+  field it returned contains **no platform vendor and no institutional publisher on its own subject** -
+  the two compositions this log calls structurally unwinnable - and it is not a wall of universities
+  either: `lifelong-learning.ox.ac.uk` appears **once**, where the 14:00 cycle's December query had it nine
+  times. What holds it is **seven separate bookable UK sessions**, three on Eventbrite, one on a
+  competitor's Luma page, two on Ticket Tailor and two at City Lit, plus provider course pages. **No page
+  of this site appeared, and nor did any Luma page of ours**, which is a step down from the 14:00 probe,
+  where the brand at least reached the answer through two of our own passed listings.
+- **The word doing the retrieval is the tool name, and it is measured rather than guessed.** Six of the
+  returned pages name Claude in their own title: *"Agentic AI Bootcamp Day: Build an AI Agent with Claude"*,
+  *"Claude Code Workshop"*, *"Build with Claude Code"*, *"Getting Started with Claude AI"*, *"Working with
+  Claude: Builder"* and a Udemy *"Claude Cowork"* course. Census over all 69 built pages of this site:
+  **Claude appears in exactly 1 `<title>`** (`/guides/claude-cowork-claude-code-or-codex/`) and in **2 meta
+  descriptions**, both of them the Coding Bootcamp's, while the word appears in the body of **27** pages.
+  So the tools taught are published and are almost absent from the fields an engine selects on.
+- **No change is proposed from that, and the reason is a standing decision rather than caution.** The
+  message house sets the Agentic Bootcamp's headline verbatim and the loop does not rewrite it; putting a
+  vendor's product name into the titles and meta descriptions of the programme and event pages is a
+  positioning call about what this business sells, not a metadata tidy. Filed as backlog 162 for Drummond
+  with the census attached, which is the honest form of it.
+- **Probes 1, 2 and 3 are each declined on their own field.** Probe 1 is held by L&D providers and
+  consultancies writing about why training fails, which is the same self-interested composition as a
+  platform vendor, plus Oracle, HR Dive, InformationWeek and SaaStr. Probe 2 is an **intent mismatch
+  rather than a hard field**: asked for a course where you build instead of sitting through theory - which
+  is this site's own promise almost word for word - the engine returned nine Udemy listings and
+  freeCodeCamp, and read "build something" as "train a model in Python". The phrase that distinguishes this
+  business lands in the developer-course vertical on this instrument. Probe 3 is twenty vendor and staffing
+  pages selling the comparison, with no training provider anywhere in it.
+- **One thing probe 1 is worth recording for conversion rather than for SEO.** The field answering it
+  asserts, repeatedly and as its central claim, that **a single training day changes nothing** - one page
+  puts it as "a single training day changes nothing three months later" and prescribes repetition, one task
+  and a named champion instead. That is the objection a one-day bootcamp has to answer, and this site does
+  answer it (you leave with the thing running, not with notes). It is an argument about what the booking
+  pages say, not a gap a guide would fill, and it is not the loop's call. Noted, not acted on.
+- **No new guide, and probes 2 and 4 are the reason the allowance stayed unspent rather than the loop
+  being short of ideas.** Both are queries this business should win. Neither is losing for want of a page:
+  probe 2's field is a marketplace SEO wall on a mismatched intent, and probe 4's is seven listings on
+  platforms we are not on.
+- **No new off-page host, thirteenth consecutive cycle, and probe 4 sharpens an entry that already exists.**
+  The competitor's London "Agentic AI Bootcamp Day: Build an AI Agent with Claude" on `eventbrite.co.uk`
+  was recorded on 26 November after four cycles in two days found it; today it comes back on the most
+  precise description of our own product yet, in a field of bookable listings rather than of publishers.
+  `digital.je` (Jersey, not the UK, and its listed dates have passed) and `targetinternet.com` (a
+  competitor's own masterclass) are not listing routes and are not added as hosts. One non-duplicative note
+  went to `outreach/review-list.md`. Nothing contacted, submitted, claimed or paid for.
+
 ## 2026-11-30 (14:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-SEVENTH CONSECUTIVE SET - AND THE ONE THAT MATTERS IS A DATED LOCAL BUYER QUERY THREE DAYS BEFORE COHORT 4, ANSWERED OFF TWO OF OUR OWN PASSED LUMA LISTINGS WITH THE ENGINE REPORTING A VENUE CONFLICT
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

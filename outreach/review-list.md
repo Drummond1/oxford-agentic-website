@@ -3207,3 +3207,27 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
     unknown.
   - Needs: someone with an unblocked browser to open it and decide whether it is worth ten minutes. Nothing
     contacted, nothing submitted, no account made.
+
+- **Not a new host. The query that describes this product almost word for word returned seven bookable UK
+  listings and none of them was ours, and that is the strongest form of the Eventbrite evidence so far.**
+  Found 30 Nov 2026 (20:00 UTC cycle), probe 4. Recorded here rather than only in the GEO log because it
+  is direct evidence for the top item in `off-page-listings.md`, and because it removes the two excuses
+  the earlier findings left standing.
+  - What happened: asked *"in-person class to learn building AI agents with Claude for someone who is not a
+    developer UK"*, the engine answered from **three `eventbrite.co.uk` listings** (including the same
+    competitor London day, *"Agentic AI Bootcamp Day: Build an AI Agent with Claude"*, recorded on
+    26 November), **a competitor's `luma.com` page**, two `tickettailor.com` listings and two City Lit
+    courses, alongside provider course pages. **No page of oxfordagentic.com appeared, and nor did any
+    Luma page of ours** - a step down from the 14:00 probe the same day, where the brand at least reached
+    the answer through two of our own passed listings.
+  - **Why it is stronger than the 25 and 26 November findings.** Those were on sector phrasings, an
+    evening/weekend phrasing and a career question. This one is not dated, not sector-specific and not
+    Oxford-anchored: it is the product description. And the field is neither platform vendors nor the
+    institutional wall - `lifelong-learning.ox.ac.uk` appears **once** here against nine times in the
+    morning's December query. What wins is being listed somewhere a buyer can book.
+  - **Two hosts deliberately not added.** `digital.je` is Jersey rather than the UK and its listed dates
+    have passed; `targetinternet.com` is a competitor's own masterclass page. Neither is a listing route,
+    so this cycle records **no new host, the thirteenth consecutive one**.
+  - **Nothing was contacted, submitted, claimed or paid for, and no account was made.** The Eventbrite
+    listing and the LinkedIn Company Page both still need Drummond's go-ahead; copy for both is already
+    drafted in `outreach/submission-drafts.md`, so the only missing input is his yes.
