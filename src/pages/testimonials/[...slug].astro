@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Hero from '../../components/Hero.astro';
 import Quote from '../../components/Quote.astro';
 import config from '../../../site.config';
+import { ogPathFor } from '../../lib/og';
 import { getProgrammes, getTestimonials, paths } from '../../lib/site';
 
 /**
@@ -48,6 +49,7 @@ const usedProgrammes = programmes.filter((p) => testimonials.some((t) => t.data.
   pageTitle="What attendees said"
   description={`What people who attended ${config.brand.name} events in Oxford said afterwards - named and attributed, never anonymous.`}
   path={paths.testimonials()}
+  ogImage={ogPathFor(paths.testimonials())}
   breadcrumbs={[{ name: 'Outcomes', path: paths.testimonials() }]}
 >
   {/* The subline and the description above both said "named, dated and

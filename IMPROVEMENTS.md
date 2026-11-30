@@ -4060,7 +4060,100 @@ Status: `todo` · `blocked` (why) · `doing`
       passed cohorts.
 
 
+161. `todo` (**measured and deliberately not taken, recorded so no cycle re-derives it as a gap**; found
+    30 Nov 2026 in the 09:00 UTC cycle, by the Open Graph census that produced that cycle's change) - **not
+    one of the 67 pages that publish an `og:image` publishes an `og:image:alt` or a `twitter:image:alt`.**
+    It is a real omission against the Open Graph spec, it is two lines in `BaseHead.astro`, and it was still
+    declined. **The reason is that the only honest alt text would repeat the card.** These cards are text
+    only: eyebrow, title, meta. A platform that renders the alt renders `og:title` and `og:description`
+    beside it as text, so a screen-reader user would hear the page title, then an image description that is
+    the page title again. The accessible outcome is noise, not information. **If it is ever taken**, the
+    version worth having is an alt that names what the card *is* rather than what it says - the card text is
+    already in the share - and that is a one-line decision about wording, not a defect to fix.
+    - **The other two pages have no `og:image` at all and that is correct**: `/team/josh-lawman/` and
+      `/home-original/` are redirect stubs, neither is in the sitemap, and nothing shares a redirect.
+    - **`/privacy/` is now the only indexable page taking the generic homepage card**, left there on purpose
+      in the same cycle. See that cycle's entry for why.
+
+
 ## Shipped
+
+### 30 Nov 2026 (09:00 UTC cycle) - the site's only page of named, attributed proof shared as the homepage's sales headline. `/testimonials/` was one of two indexable pages with no Open Graph card of its own. One entry in the card route, 1 of 209 built files, 3 lines of head, and the page byte-identical at all three widths
+
+**The defect, measured on the built site before anything was changed.** `BaseHead.astro` falls back to
+`/og/index.png` for any page that passes no `ogImage`. A census over all 69 built pages found **12 taking that
+fallback and exactly two of them in the sitemap**: `/testimonials/` and `/privacy/`. So sharing the one page of
+named, attributed quotes posted a card reading *"Build impactful agentic AI workflows"* over *"PRACTICAL
+AGENTIC AI TRAINING IN OXFORD"* - the homepage's pitch, on the page whose whole job is evidence. The same URL
+rode into `twitter:image` and into the page's own `WebPage.primaryImageOfPage`, so the proof page also told
+crawlers that the homepage's card was its primary image.
+
+**The rule this applies was already written in the file it was missing from.** `src/pages/og/[key].png.ts`
+gives every guide a card "so a shared article gets its own headline rather than the generic index card", and
+every team member one because "announcing a new facilitator is one of the few things anyone actively posts
+about this site - the single share where the name is the whole point". `/testimonials/` is nav-level
+("Outcomes"), and the 24 November 02:00 cycle gave it its first contextual inbound link from the homepage
+proof band precisely so readers go there. It was the page the rule had been written for and never reached.
+
+**The change, and it writes no new copy.** One entry in the card route plus
+`ogImage={ogPathFor(paths.testimonials())}` on the page. The eyebrow follows the house pattern of every other
+index card (`Oxford Agentic - Outcomes`, which is the nav label and the breadcrumb); the title is the page's
+own `h1`, *"What came out of the room"*; the meta is its own subline, *"Named and attributed. Specific beats
+polished."* Both verbatim, so the card claims nothing the page does not already publish. Gated on
+`showSection('testimonials')` - the same flag the page's own `getStaticPaths` checks - so a flagged-off build
+produces no orphan card, which is that file's own stated rule and the thing `check:flags` would otherwise
+catch.
+
+**`/privacy/` was left alone deliberately**, and it is now the only indexable page on the fallback. Nobody
+shares a privacy notice, a card for it would be a second entry carrying no information, and the fallback is
+doing no harm there.
+
+**Checks.** Build, links, outbound, schema and all five date checks green, and **every check line is
+byte-identical to this cycle's baseline**: 69 pages valid, 3403 internal links, 21 Event nodes (9 top-level,
+12 nested entity), 22 FAQPage nodes, 1612 resolving graph references, 59 breadcrumb trails, all titles and
+descriptions unique. `check:flags` green on the all-on and all-off builds. The 3 December forecast still
+prints the same 10 windows on 10 pages from the same 10 source files. **`astro check` was not run**, for the
+reason the 08:00 cycle recorded: `@astrojs/check` is not a dependency of this repository and the command asks
+to install it interactively, which would put two unrelated files in the change set.
+
+**Before and after, built both ways and diffed rather than eyeballed.** `dist` went from 209 files to 210.
+The only existing file that moved is `dist/testimonials/index.html`, by exactly three lines - `og:image`,
+`twitter:image` and the `primaryImageOfPage` URL inside the JSON-LD. **Full-page screenshots of
+`/testimonials/` at 375, 768 and 1280px are byte-identical before and after** (SHA-256 of each pair matches),
+because the change is head-only. The new card was read: 1200x630, ink ground, Quad lockup, gold rule,
+Newsreader title on one line, mono eyebrow and meta, nothing overflowing. Over HTTP `/og/testimonials.png`
+returns 200 as `image/png`. In Chromium at all three widths the page has no horizontal overflow, renders its
+four quotes, and twelve tabs deep every focused control carries a visible outline or box-shadow.
+
+**A sweep that came back clean, recorded so it is not re-derived.** Layout and markup over all 58 indexable
+pages at 375, 768 and 1280px: zero horizontal overflow, zero images with no `alt`, zero form controls with no
+label, zero heading-level skips, zero duplicate `id`s, zero empty headings. The naive link-name and
+tap-target checks fire and both are the false positives this ledger already records - the header's collapsed
+dropdown links, which have text but are not rendered when measured, and the guides' `#` heading handles,
+which carry `pointer-events: none`.
+
+**Production could not be read.** `oxfordagentic.com` is refused at CONNECT by this sandbox's egress proxy
+(HTTP 403), as are `www.oxfordagentic.com` and `drummond1.github.io`, so no live page, no `build.txt` and no
+Luma fact was read, and **no event fact was touched** - no date, venue, capacity, price or availability.
+Deploy state came from the Actions API: Deploy run **46379728267** and CI run **46379728215** both success on
+`652cfca` at 08:12 UTC, nothing queued or in progress. Step 0's trap bit again - the checkout arrived on a
+detached HEAD at `652cfca` with the local `main` branch and `origin/main` both 32 commits behind at `bcd268f`
+- and was cleared with a fetch and a fast-forward before anything was measured. Seven open pull requests,
+none blocking and none touched: #1 and #3 the known-stale leftovers, #4 to #8 Drummond's branches.
+
+**IndexNow will over-submit on this push, checked rather than assumed, and left alone.**
+`node scripts/indexnow-ping.mjs --dry-run` on the three changed files answers **58 URLs** - the whole site.
+`IMPROVEMENTS.md` is exempt and the page file maps to `/testimonials/`, but `src/pages/og/[key].png.ts` is a
+route the script cannot map to one page, so it falls back to everything. Only `/testimonials/` actually
+moved. The job is `continue-on-error` and a full submission is a hint, not a claim, so nothing was changed to
+avoid it and nothing was pinged by hand. Worth knowing for the next cycle that touches the card route.
+
+**Search Console: unavailable, tried once through the repository's own script.**
+`node scripts/fetch-search-console.mjs` reports no service account key configured and exits 0 by design.
+`seo-data/` holds no export newer than the 24 August baseline. Rule 4 did not run.
+
+**No new guide, no Q&A refresh, no off-page host.** 32 guides, newest `publishDate` 20 October.
+**Backlog 152's 3 December sweep is untouched and still cannot run**: those sentences are true today.
 
 ### 30 Nov 2026 (08:00 UTC cycle) - the file built for answer engines pasted every guide's body in raw, so 217 of its headings sat at or above the level of the guide they belonged to. The glossary's fifteen terms read as top-level sections of the site. 1 of 209 built files, 0 HTML pages moved
 

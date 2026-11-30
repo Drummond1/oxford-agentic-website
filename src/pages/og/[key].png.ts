@@ -119,6 +119,27 @@ export const getStaticPaths: GetStaticPaths = async () => {
     }
   }
 
+  /*
+   * The proof page, which is the one nav-level page that had no card of its
+   * own. It fell through to `/og/index.png`, so sharing the page of named,
+   * attributed quotes posted the homepage's sales headline, and its WebPage
+   * node named that same card as `primaryImageOfPage`. Same reasoning as the
+   * guide and team cards above: whoever shares this page is sharing the proof,
+   * so the card should carry it. The title is the page's own h1 and the meta
+   * is its own subline, both verbatim - no new claim is made here. Gated on
+   * the same flag as the page, so an all-off build produces no orphan card.
+   */
+  if (showSection('testimonials')) {
+    entries.push({
+      path: paths.testimonials(),
+      options: {
+        eyebrow: `${config.brand.name} - Outcomes`,
+        title: 'What came out of the room',
+        meta: 'Named and attributed. Specific beats polished.',
+      },
+    });
+  }
+
   if (showSection('guides')) {
     entries.push({
       path: paths.guides(),
