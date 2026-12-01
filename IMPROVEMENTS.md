@@ -4123,8 +4123,172 @@ Status: `todo` · `blocked` (why) · `doing`
       cased** text in the other. **Match case-insensitively and prefer `textContent`, or read the built
       HTML.**
 
+164. `todo` (**a method note for any cycle that writes a code comment, learned by tripping the build's own
+    forecast with one**; found 1 Dec 2026 in the 08:00 UTC cycle) - **a date typed inside a source comment
+    enters `check-dates.mjs`'s stale-date forecast as a file the next sweep must edit.** The checker lists
+    *source files* that type the passing cohort's date, because a typed date is where a prose fix goes.
+    It reads the file, not the rendered page, so it cannot tell a sentence a visitor sees from a comment
+    explaining why the code exists. This cycle's first draft explained the new `otherDates` block by naming
+    "3 December" and "28 January" in its own note, and the forecast went straight from **10 source files
+    to 11**, adding `src/pages/events/[slug].astro` to the list of files the 3 December sweep must open -
+    for two comments no reader will ever see. Caught by reading the build output before committing and
+    fixed by naming the cohorts instead.
+    - **The precedent was already in the codebase and is worth copying rather than re-deriving**:
+      `getPredecessorEvent` in `src/lib/site.ts` carries the line *"The date of that day is deliberately
+      not typed here"* for this exact reason. Both notes now say why, so the next person to delete the
+      hedge as pedantry has the cost in front of them.
+    - **Rule, cheap to follow**: in a comment, name the cohort, not the day. If a date genuinely must be
+      typed, run `npm run build` and check the forecast's file count before committing - the number is
+      printed on every build and a change to it is a one-line read.
+    - **Not a checker change, deliberately.** Teaching `check-dates.mjs` to skip comments means parsing
+      five file syntaxes to find them, and the false positive is visible on every build and costs one
+      wasted file-open at worst. The note is cheaper than the parser, and the same reasoning put down
+      backlog 41 and 85.
+
 
 ## Shipped
+
+### 1 Dec 2026 (08:00 UTC cycle) - every PAST event page carries a route to another cohort and neither page that is actually selling carried one at all. Nine links inside `<main>` on the Cohort 4 page, four of them to Luma, and none to the other day on sale. One sentence in the facts card, 2 of 210 built files, and the two that moved are the pages taking the money
+
+**The defect, measured rather than reasoned about.** Counting anchors inside `<main>` on all seven built
+event pages, with `ld+json` stripped:
+
+| Page | Links in `<main>` | Route to another cohort? |
+|---|---|---|
+| Cohort 1 (past) | 5 | **yes** - "Cohort 4 - 3 December 2026", plus "All events" |
+| Cohort 2 (past) | 5 | **yes** - same pair |
+| Cohort 3 (past) | 5 | **yes** - same pair |
+| Second Brain C1 (past) | 5 | **yes** - register interest, plus "All events" |
+| Coding C1 (past) | 5 | **yes** - "All events" and the new-dates mailto |
+| **Cohort 4 (selling)** | **9** | **no** |
+| **Cohort 5 (selling)** | **9** | **no** |
+
+Of the nine on each selling page, **four go to Luma**, one is the `hello@` mailto, one is Cohort 1's
+write-up ("How the day ran, in full"), one is the programme and two are breadcrumbs. **No link to the other
+day on sale, and no link to `/events/`.**
+
+**Why that is worse than it looks on the page selling Thursday.** The assurance line sitting directly above
+the booking form promises *"your place transfers to a future cohort at no charge"* - it names no cohort and
+links nothing. So a visitor who has decided they want this and cannot make the Thursday was being offered a
+transfer to a day the page would not name, with the only route to it being the footer. The day they would
+transfer to is Cohort 5, which is the day that needs demand.
+
+**It is the recurring shape this ledger keeps recording: a treatment applied to one branch of a template
+and silently absent from its sibling.** `events/[slug].astro` has a past branch and an upcoming branch. The
+past branch answers "where next?" as its primary action, in the "This event has run" band. The upcoming
+branch had no equivalent, and nobody noticed because the pages that get read in review are the past ones.
+Same family as the `footerSignup` duplication (27 Nov), the `EventSeries` omission (30 Nov) and the proof
+band that was dark on every upcoming Agentic page for eleven weeks (30 Nov 14:00).
+
+**What shipped.** One sentence, appended to the facts card's existing `facts__programme` paragraph on
+**upcoming event pages only**:
+
+> Part of **The Oxford Agentic Bootcamp**. Other date: **Cohort 5 - 28 January 2027**.
+
+and, on the Cohort 5 page, the mirror of it pointing at Cohort 4. Derived from
+`getEventsForProgramme(...).upcoming`, same programme only - for the reason `getSuccessorEvent` and
+`getPredecessorEvent` both record, that a Second Brain buyer is not served by an agentic date - minus the
+page itself. The label takes a singular or plural form, so a third day on sale extends the list rather than
+needing new code.
+
+**Four decisions inside a one-sentence change, each with a reason.**
+- **In the facts card, not the hero or the final CTA.** The facts card is the "does this day work for me?"
+  block - Date, Time, Venue - which is exactly where someone who has just read "Thursday 3 December" and
+  cannot make it is looking. The hero and the gold band exist to sell this day; putting a competing date in
+  either would trade a booking for a browse.
+- **In the existing paragraph, not a new band or a new `dl` row.** `.facts__programme` is the card's one
+  slot of reading copy and the only class on this page carrying the house inline-link treatment (rust,
+  underlined, gold on hover). A new `dd` would have needed a `.facts dd a` rule, and the facts band is
+  `band--cream` today but is placed by `createRhythm`, so a rust link there could land on a dark band if a
+  band above it ever disappears. Zero new CSS was the safer answer as well as the smaller one.
+- **"Other date:", not a question and not an urgency line.** No "Cannot make it?", no "last chance", no
+  places and no price. The visitor is told a fact they went looking for - whether another day exists - in
+  the register the rest of the card is written in.
+- **Direction-agnostic wording, because one of the two pages points backwards.** From Cohort 5, the other
+  day on sale is *earlier*. "The next date" would have been false there; "Other date" is true from both
+  ends and stays true whatever order a future pair runs in.
+- **`data-analytics-event="next_event_cta_click"`**, the name the three existing cohort-to-cohort links
+  already use (header, homepage, the past page's successor button), so the route is measurable from day one
+  rather than being a sentence nobody can tell is working.
+
+**It degrades correctly on 3 December without anyone touching it**, which is the test this change was
+written to pass. At 17:00 Cohort 4 passes; the first rebuild drops it from `upcoming`, so the Cohort 5 page
+loses the sentence entirely (nothing else is on sale) and the Cohort 4 page switches to the past branch,
+where the "This event has run" band already offers Cohort 5 by name. No typed date, no stale sentence, and
+**the 3 December forecast is unchanged at 10 windows on 10 pages from 10 source files** - confirmed below.
+
+**A self-inflicted fault, caught by the build and fixed before the commit, and worth recording because the
+next cycle writing a comment will hit it.** The first draft of the `otherDates` note in the frontmatter
+typed "3 December" and "28 January" to explain itself. `check-dates.mjs` scans *source files* for a typed
+date, so the forecast immediately went from **10 source files to 11**, listing `events/[slug].astro` as a
+file the 3 December sweep must edit - for two code comments no reader ever sees. The comment now names the
+cohorts instead and says why, following the precedent already in `lib/site.ts`, where `getPredecessorEvent`
+deliberately does not type its date for this same reason. **Rule for any cycle: a date typed in a comment
+costs a future cycle a file to open.**
+
+**Checks.** `npm ci` then `npm run build`, green. Internal links **3407** across 69 pages, all resolving -
+**+2 on the 3405 the 02:00 cycle measured**, which is exactly the two links this change adds and nothing
+else. Outbound: 12 third-party warnings, every one of them the sandbox's egress proxy rather than the site
+(`luma.com`, `linkedin.com`, `arxiv.org`, `ico.org.uk` do not resolve from here); 67 absolute self-links
+resolve. Schema unchanged and still **69 pages valid - 21 Event nodes (9 top-level, 12 nested entity), 22
+FAQPage nodes, 128 offset-bearing publication dates, 1612 resolving graph references, 59 breadcrumb trails,
+all titles and descriptions unique**. All five date checks green. `astro check` not run, for the standing
+reason: `@astrojs/check` is not a dependency and the command asks to install it interactively.
+
+**Built-output diff: 210 files before, 210 after, and `diff -rq` names exactly two** -
+`events/oxford-agentic-bootcamp-cohort-4/index.html` and
+`events/oxford-agentic-bootcamp-cohort-5/index.html`. The five past event pages, the homepage, `/events/`
+and all three programme pages are byte-identical, which is the check that the `isPast` guard holds.
+
+**Inspected in Chromium at 375px and 1280px over four pages - 98 assertions, 98 passed.** `/`, the two
+selling pages and Cohort 3 (the control). Every page 200, no horizontal overflow, exactly one `h1`, no
+image without `alt`, no duplicate `id`, every `ld+json` block parsing in the browser, no page error, at
+both widths. On both selling pages the sentence renders, sits inside the card with its right edge inside
+the viewport at 375px (the paragraph measures 285x48px there, wrapping to two lines), both links are
+non-zero in size, both compute to `rgb(154, 123, 35)` underlined - the house inline-link treatment,
+inherited with no new CSS - and **clicking the new link navigates to the other cohort's page**, asserted
+rather than eyeballed. On Cohort 3 the paragraph reads "Part of The Oxford Agentic Bootcamp." and carries
+no "Other date", which is the guard proving itself. Screenshots taken at `deviceScaleFactor: 2`.
+
+**Search Console: unavailable, tried once.** `seo-data/` holds no export newer than the 24 August baseline
+and `scripts/fetch-search-console.mjs` is unchanged, so **rule 4 did not run and nothing was estimated**.
+**Backlog 2 and STATE.md task 4 remain the single input that would move this loop from rule 5 to rule 4.**
+
+**Production could not be read, and neither could Luma.** `oxfordagentic.com` is refused at CONNECT by this
+sandbox's egress proxy (HTTP 403) and `luma.com` does not resolve, so no live page, no `build.txt` and **no
+Luma fact was read - no date, venue, capacity, price or availability was touched**. Deploy state came from
+the Actions API: Deploy and CI both success on `967c8f0`, 2026-12-01T02:09 UTC, nothing queued or running,
+and `HEAD` equalled `origin/main` at the start of the cycle, so step 0's detached-HEAD trap did not bite.
+
+**Four probes, zero citations, the sixtieth consecutive set, and the one that matters was dated to January
+rather than December for the first time.** Full detail in `seo-data/geo-citations.md`. Asked for a
+hands-on Oxford day in **January 2027**, the engine named this product as its best match and reached it
+through `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s`, **both passed** - the same two listings the last
+two cycles returned on December wording. **Neither Cohort 5's page here nor `luma.com/oxfordagentic5`
+appeared**, and the answer closed by offering the Saïd Business School's **online** programme as the
+alternative. Three cycles, three phrasings, two different months, one finding: an engine asked for any
+dated Oxford day of this kind reaches this brand only through listings that have expired. That is backlog
+2b and it is Drummond's to unblock. The other three probes declined on their own fields - agency timelines
+(platform-vendor), what-to-bring (the site already publishes both FAQs on every selling page, and the axis
+was already the log's most-worked at 43 hits on `laptop`), and in-person-versus-online (Noble Desktop holds
+five of eighteen results on five domain variants of its own articles).
+
+**No new off-page host, the fourteenth consecutive set without one, and the OX1 2JL postcode error
+deliberately not re-filed.** The engine again gave Worcester College's postcode as OX1 2JL; this site
+publishes **OX1 2HB**, re-verified this cycle against the college's own pages, the University's graduate
+admissions page and the Charity Commission register (charity 1143479), and `OX1 2JL` appears nowhere in
+this repository. It is already recorded four times in `outreach/review-list.md`, so **nothing was added
+there this cycle**: duplicating a known third-party defect is not new evidence, and that file's own
+instruction is not to duplicate.
+
+**No new guide and no Q&A refresh; both allowances were open and both were left.** 32 guides, newest
+`publishDate` 20 October, **none this week** (Mon 30 Nov to Sun 6 Dec, Europe/London). Probe 3 was the only
+one of the four to pass the winnability gate and it fails CONVERTING outright - somebody asking what to
+bring has already booked something.
+
+**Backlog 152's 3 December sweep is untouched and still cannot run**: those ten sentences are true today.
+The cycle positioned to do it is the **20:00 UTC cycle on 3 December**, the first scheduled run after
+Cohort 4 ends at 17:00. This cycle's change is written so that it needs no part of that sweep.
 
 ### 1 Dec 2026 (02:00 UTC cycle) - NO SITE CHANGE, deliberately, and five fresh censuses are why rather than a shortage of ideas. Four probes decline on their own fields; the one that matters reproduces yesterday's finding on different words two days before Cohort 4, off the same two PASSED Luma pages, with one of them apparently still advertising places. Evidence, one review-list confirmation and one method note committed; 0 of 210 built files moved
 

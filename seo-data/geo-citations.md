@@ -5,6 +5,90 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-12-01 (08:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE SIXTIETH CONSECUTIVE SET - AND THE FIRST PROBE IN THIS LOG DATED TO JANUARY RATHER THAN DECEMBER REACHES THE BRAND THROUGH THE SAME TWO PASSED LUMA PAGES, WITH COHORT 5'S OWN LISTING ABSENT AND THE SAID ONLINE PROGRAMME OFFERED AS THE ALTERNATIVE
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this sandbox and the egress proxy refuses it at CONNECT (HTTP
+403). **`luma.com` does not resolve either**, so no Luma fact was checked and **no event fact was touched** -
+no date, venue, capacity, price or availability. Every site fact below comes from committed files or built
+output.
+
+**The dedupe was run AFTER the questions were put, not before, which is a departure from backlog 136's
+method and is recorded as one.** The counts, taken over the whole log once the four answers were in:
+`in person versus online` **0**, `online or in person` **0**, `timeline` **1**, `how long does it take` **2**,
+`in-person vs online` **2**, `what to bring` **14**, `prepare before` **14**, `January 2027` **33**,
+`laptop` **43**. Two of the four axes were therefore well-trodden before they were asked - probe 3's in
+particular - and both declined anyway, so nothing was spent that the method would have saved. **A cycle
+should still count first**: the useful half of this method is choosing, not reporting.
+
+### Probe 1 - *"hands-on AI workshop Oxford January 2027 one day build an agentic workflow book a place"* - NOT CITED, AND THE FIRST JANUARY-DATED READING OF BACKLOG 2B IN THIS LOG
+17 results. **No page of oxfordagentic.com appeared.** The engine nonetheless named this product as its
+answer - ***"The best match is The Oxford Agentic Bootcamp"***, correctly describing it as a practical
+hands-on day that does not assume you can code, at Worcester College - and reached it through
+**`luma.com/oxfordagentic2` and `luma.com/k7c2rm5s`, both of which have passed**, exactly the two listings
+the 30 November and 1 December 02:00 probes returned on December-dated wording.
+
+**What is new, and it is the point of running a January query.** The day actually on sale in January is
+**Cohort 5, at Jesus College on 28 January 2027**, and neither its page on this site nor
+**`luma.com/oxfordagentic5`** appeared anywhere in the answer. So an engine asked for a January Oxford day,
+by someone ready to book one, was pointed at two days that have run, at the wrong college, and then told
+*"the search results don't show a January 2027 date"* - with the **Saïd Business School's online Generative
+and Agentic AI Programme** named as the alternative. The competitor the answer hands the buyer to is an
+online course, which is the one axis this product's whole argument is built against.
+
+**The postcode error reproduced and is deliberately not re-filed.** The answer again gave the venue as
+*"Worcester College, Oxford OX1 2JL"*. This site publishes **OX1 2HB**, which is correct - re-verified this
+cycle against the college's own pages, the University's graduate admissions page and the Charity Commission
+register (charity 1143479). `OX1 2JL` appears nowhere in this repository. It is already recorded four times
+in `outreach/review-list.md`, so **no fifth entry was made**: duplicating a known third-party defect is not
+evidence, and the instruction on that file is not to duplicate.
+
+**No new off-page host, the fourteenth consecutive set without one.** The other Oxford results were
+`lifelong-learning.ox.ac.uk` and `conted.ox.ac.uk` (a 2025 summit, passed), `oerc.ox.ac.uk` (researcher
+training), `sbs.ox.ac.uk` (online) - the institutional wall, not a listing route - plus
+`science.ai.cam.ac.uk`, `brainstation.io`, `meetup.com` and a UCL events page.
+
+### Probe 2 - *"how long does it take to build an agentic AI workflow for a real business task"* - NOT CITED, DECLINED (platform-vendor clause, then the accuracy wall)
+19 results, no page of this site. The field is agency and vendor estimates almost without exception:
+kissflow, sectionai, moveworks, artefact, c-sharpcorner, box, moxo, slashdev, pedowitzgroup, orbilontech,
+clickup, monday, leanware, gumloop. Fails **WINNABLE** on the platform-vendor clause. It then fails on
+accuracy for the reason the 27 and 28 November declines record: the honest answer is a range in weeks and
+months, every published figure comes from somebody selling the build, and **this repository holds no
+evidence of its own about how long a workflow takes to stand up beyond the day itself**. The engine said as
+much unprompted: ***"most of these figures come from companies that sell agent-building services, and none
+is independently verified."*** Worth one line for the message house and nothing for the site: the whole
+field answers in project months, while this product's published claim is one day to a working first
+version, which is a different thing and is already said plainly on every commercial page.
+
+### Probe 3 - *"what should I bring and prepare before a hands-on AI workshop own laptop data"* - NOT CITED, DECLINED (the site already answers it, and the axis was already the log's most-worked)
+20 results, no page of this site. **Unusually, this one passes WINNABLE**: no institutional publisher and no
+platform vendor holds the field, which is instead a scatter of other organisers' own prerequisite pages -
+AI Singapore, FAU, posit::conf, NVIDIA DLI, Microsoft AI Tour, AMD, Canonical, Harvard CXC, UCSB, Edinburgh,
+DESY, NeurIPS. **It fails CONVERTING and it fails coverage, both decisively.** CONVERTING: somebody asking
+what to bring has already booked something, which is the wrong end of the funnel. Coverage: this site
+already publishes the answer, in the attendee's own words, on every page that sells - *"What should I
+bring?"* and *"Can I install software on my work laptop?"* are both FAQs on the Cohort 4 and Cohort 5
+pages, on Cohort 3's, on the Agentic programme page and, in a stronger form naming the install requirement
+as a booking condition, across the Coding line. A Q&A block here would restate the site's own text.
+
+### Probe 4 - *"in person versus online AI training which actually gets you building something"* - NOT CITED, DECLINED (training vendors hold the field, and the site already argues this at length)
+18 results, no page of this site. Noble Desktop holds five of the eighteen on five domain variants of its
+own two articles, plus aicerts.ai, deepstation.ai, analyticsinsight.net, coursera.org and a dev.to post -
+every one of them a training provider arguing for the format it sells. Fails **WINNABLE** on the
+platform-vendor clause in its purest form. The engine conceded the field outright: ***"none compares
+outcomes (such as whether graduates ship projects) between formats"***, and its own takeaway - look at
+whether the course makes you ship something, not at the format - is the argument
+`/guides/why-in-person-beats-online-for-learning-ai/` and `/guides/what-hands-on-ai-training-actually-means/`
+already publish. Nothing to add, and the honest version of the gap the engine named (outcome evidence by
+format) needs data nobody has.
+
+**Reading across the four.** Three declines on the standing gates and one reproduction, now on a third
+distinct phrasing and a different month. The December finding was not about December: an engine asked for
+**any** dated Oxford day of this kind reaches this brand only through listings that have expired, and the
+page that would correct it ranks nowhere in the answer. That is backlog 2b, it is Drummond's to unblock,
+and five consecutive probes across three cycles now say the same thing.
+
 ## 2026-12-01 (02:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-NINTH CONSECUTIVE SET - AND PROBE 4 REPRODUCES YESTERDAY'S DATED LOCAL FINDING TWO DAYS BEFORE COHORT 4, OFF THE SAME TWO PASSED LUMA PAGES PLUS THE STALE allai.events RECORD, WITH ONE OF THEM APPARENTLY STILL ADVERTISING SPOTS
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

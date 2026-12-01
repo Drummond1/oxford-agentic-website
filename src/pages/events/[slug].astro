@@ -14,6 +14,7 @@ import {
   formatMonthYear,
   formatTimeRange,
   getEvents,
+  getEventsForProgramme,
   getFacilitators,
   getPhotos,
   getPredecessorEvent,
@@ -43,6 +44,47 @@ const isPast = status === 'past' || status === 'cancelled';
 const programmes = await getProgrammes();
 const programme = programmes.find((p) => p.id === data.programme.id)!;
 const successor = isPast ? await getSuccessorEvent(event) : undefined;
+
+/*
+ * The programme's other days that are still on sale, for the facts card below.
+ *
+ * No date is typed in this note, for the reason `getPredecessorEvent` records
+ * in `lib/site.ts`: `check-dates.mjs` scans source files for a typed date and
+ * lists every one of them as a file the next cohort's sweep must edit. A
+ * comment is not prose a reader sees, so typing one here would send a future
+ * cycle to this file for nothing. The cohorts are named instead.
+ *
+ * Measured 1 Dec 2026, two days before Cohort 4: every PAST event page carries
+ * a route to another cohort - the "This event has run" band offers the
+ * successor by name and date, with "All events" beside it - and neither page
+ * that is actually selling carries one at all. Counting the links inside
+ * `<main>`, the Cohort 4 and Cohort 5 pages each had nine, of which four went
+ * to Luma, one to the mailto, one to Cohort 1's write-up and one to the
+ * programme. No link to the other day on sale, and no link to `/events/`.
+ *
+ * So the page taking the money for Cohort 4 told a visitor who cannot make
+ * that Thursday to email, and the assurance line directly above the form
+ * promised that "your place transfers to a future cohort at no charge" while
+ * naming no cohort and linking nothing. Cohort 5 - the day that needs demand -
+ * was reachable from it only through the footer.
+ *
+ * It is the recurring shape in this codebase: a treatment applied to one
+ * branch of a template and silently absent from the sibling. The past branch
+ * answers "where next?"; the upcoming branch did not.
+ *
+ * Upcoming only. On a past page the "This event has run" band already makes
+ * this offer as its primary action, and a second copy of it inside a
+ * historical facts card would be the same link twice.
+ *
+ * Same programme only, for the reason `getSuccessorEvent` and
+ * `getPredecessorEvent` both record: a Second Brain buyer is not served by an
+ * agentic date. Derived from `isUpcoming`, so a day that has passed leaves
+ * this line on its own and the sentence can never go stale.
+ */
+const otherDates = isPast
+  ? []
+  : (await getEventsForProgramme(data.programme.id)).upcoming.filter((e) => e.data.slug !== data.slug);
+
 const testimonials = await getTestimonials(programme.id);
 const photos = await getPhotos('event', event.id);
 
@@ -646,8 +688,37 @@ const metaDescription = (() => {
           }
         </dl>
 
+        {/* The second sentence is the only route from a selling page to the
+             programme's other day on sale - see the `otherDates` note in the
+             frontmatter for the count that found it missing. It shares this
+             paragraph rather than taking one of its own because `.facts__programme`
+             is the card's one slot of reading copy, and it is the only class on
+             this page carrying the house inline-link treatment. Plain label, no
+             urgency, no price: the visitor is being told a fact they went looking
+             for, which is whether another date exists. */}
         <p class="facts__programme">
           Part of <a href={paths.programme(programme.data.slug)}>{programme.data.name}</a>.
+          {
+            otherDates.length > 0 && (
+              <Fragment>
+                {' '}
+                {otherDates.length === 1 ? 'Other date:' : 'Other dates:'}{' '}
+                {otherDates.map((other, i) => (
+                  <Fragment>
+                    {i > 0 && ', '}
+                    <a
+                      href={paths.event(other.data.slug)}
+                      data-analytics-event="next_event_cta_click"
+                      data-analytics-slug={other.data.slug}
+                    >
+                      {other.data.cohort ?? other.data.title} - {formatDate(other.data.startDate, { weekday: undefined })}
+                    </a>
+                  </Fragment>
+                ))}
+                .
+              </Fragment>
+            )
+          }
         </p>
       </div>
 
