@@ -4181,8 +4181,160 @@ Status: `todo` · `blocked` (why) · `doing`
       finding the 16 Oct sweep left alone for the same reason. All three are the same component, and
       one consent-UI pass would close them together.
 
+166. `todo` (**a method fix for this loop's own GEO probes, learned by getting it wrong twice in one
+    cycle - and a cheap non-leading experiment it leaves behind**; found 1 Dec 2026 in the 14:00 cycle) -
+    **two of this cycle's four probes contained the phrase "bring your own task", and the engine then
+    reported that no competitor advertises a "bring your own task" format. That is an echo of the query,
+    not a reading of the market - and the phrase is one this site never publishes.**
+    - **Measured, not argued.** `grep -ril "bring your own task" dist/` returns **zero of 69 built
+      pages**. The site's actual wording is **"bring one real task"**, on **24** pages. So probe 4 put an
+      exact-phrase query for a string we do not publish, and probe 3 put the same string unquoted; the
+      engine's *"none explicitly advertises a 'bring your own task' format"* is the words it was handed
+      coming back.
+    - **Why it matters beyond one cycle.** "No competitor offers the thing we offer" is the most
+      flattering sentence an answer-engine probe can return, and a leading question manufactures it for
+      free. It would have gone into this log as a finding. The 26 Oct entry already retired a conclusion
+      for being read off an unreliable instrument; this is the same failure one layer earlier, in the
+      question rather than the reading.
+    - **Rule to follow, one line:** never put a phrase in a probe that the cycle intends to draw a
+      conclusion about. Describe the buyer's situation, and let the engine choose the vocabulary.
+      Backlog 136's dedupe already makes a cycle count its phrases before asking - this adds *which*
+      phrases may appear at all.
+    - **The experiment it leaves, and it is genuinely open.** Whether **"bring your own ..."** is live
+      buyer vocabulary in this category is a real question and this cycle cannot answer it, having
+      contaminated its own instrument. One data point survives because it came from the engine
+      unprompted: an Eventbrite competitor listing titled ***"Agentic AI in Business - bring your own
+      dev"***, which is the construction in the wild, from someone selling into the same room. The
+      honest test is a probe that **does not contain the phrase** - describe the format ("one day
+      workshop where I work on my own real job rather than a sample exercise") and count how many
+      results in the field reach for a "bring your own X" construction unprompted. If several do, the
+      question becomes whether to add that vocabulary to pages that already make the promise in other
+      words, which is **a copy call on commercial pages and therefore Drummond's**, not a cycle's: the
+      message house sets the register these pages are written in. If none do, the item closes.
+    - **Deliberately not shipped as a copy change in the cycle that found it**, for that reason and for
+      one more: production could not be read this cycle, so a wording change on the two pages taking
+      the money could not have been inspected live even if it had been warranted.
+
 
 ## Shipped
+
+### 1 Dec 2026 (14:00 UTC cycle) - NO SITE CHANGE. Four GEO probes, zero citations, and the most quotable line in the set was the loop's own words coming back: two probes contained a phrase this site never publishes. The brand's entire retrieved representation is still the same two passed Luma listings, now on a fourth distinct wording. One backlog entry, 0 of 210 built files moved
+
+**Nothing shipped to `src/`, and the reason is the finding rather than a shortage of looking.** The
+probes that found a real gap found an off-page one, which backlog 2b has had blocked on Drummond since
+July; the probe that found the most striking line found an artefact of its own question, which is now
+backlog 166 with the non-leading experiment written out. The two files this commit touches are the GEO
+log and this ledger.
+
+**The reason to read this entry even though nothing shipped: the loop nearly recorded a false finding
+about its own competitive position.** Probes 3 and 4 both contained the phrase *"bring your own task"*,
+and the engine duly reported that *"none explicitly advertises a 'bring your own task' format"* - the
+single most flattering sentence an answer-engine probe can return about this product, since
+bring-your-own-task is the promise the whole offer rests on. It is the query echoing. Worse, the phrase
+is **not one this site uses**: zero of 69 built pages carry "bring your own task"; **24** carry
+**"bring one real task"**. So probe 4's exact-phrase "not cited" is close to the expected result and
+does **not** reproduce the 26 Oct exact-phrase retrieval failure, which was a page that did carry its
+phrase. Full detail and the rule in backlog 166; the surviving half of probe 4 is below.
+
+**What does stand, and it is the fourth consecutive reading of it on a fourth distinct wording.** Asked
+a question naming this product's own promise and Oxford, the engine led with *"the closest match is the
+Oxford Agentic Bootcamp"* and described the day accurately - and reached every word of it through
+**`luma.com/k7c2rm5s` and `luma.com/oxfordagentic2`, both passed**. That is the **identical pair** the
+30 November, 1 December 02:00 and 1 December 08:00 probes returned. Four questions, four wordings, the
+same two dead listings as this brand's whole retrieved presence, with no page of `oxfordagentic.com`
+and no listing for either day on sale.
+- **The stale pair is now contradicting itself inside answers about us.** The engine's own caveat:
+  *"The listing I found places it at St Anne's College, though a second listing for the same title
+  names Worcester College, so check the event page for the current venue and date."* Both halves are
+  true of the past (Cohort 1 at St Anne's, Cohort 2 at Worcester) and **neither answers where the day
+  on sale is** - Worcester for Cohort 4, Jesus for Cohort 5, stated on the event pages, in `llms.txt`
+  and in the `EducationEvent` nodes, on a site the answer never opened. **No site defect: the
+  contradiction is between two of our own passed third-party listings, and the authoritative page is
+  the one not retrieved.**
+- **The substitute offered was an Oxford course, online.** Oxford Lifelong Learning's *Agentic
+  Workflows: Design, Build, and Deploy Enterprise AI Agents*, dated 30 Nov - 11 Dec 2026, no
+  attendance in Oxford required. Already on the review list and in the GEO log, so **not re-filed** -
+  but it is the first time it has been handed to a buyer *in our place* on a query naming our promise,
+  and online is the axis this product argues against.
+- **And the national category query is made of aggregator listings, not articles.** Probe 3, on the
+  UK field for a one-day hands-on agentic workshop for a team: of 18 results, **three Eventbrite
+  listings, six Luma listings and two Meetup events** - eleven of eighteen - plus BrainStation,
+  MentorCruise, Salesforce's own invite and Essex's two-day workshop. **Ours were not among them**,
+  including on Luma, the platform this product already sells through. Cohort 4 sells in two days and
+  `luma.com/oxfordagentic4` did not appear on a national query for precisely what it is. **The lever
+  there is a listing, not a page**, which is why no content idea came out of it.
+
+**The other two probes declined on the topic gates, and one of them confirmed a blocked item from the
+demand side.**
+- **Employer/IT approval to bring work data to a training day** - the field is employment-law and HR
+  publishing (Bloomberg Law, Brightmine, LexisNexis, a Harvard teaching site) answering the *inverse*
+  question, employers training models on staff data. Fails WINNABLE on the institutional-publisher
+  clause, fails CONVERTING (policy check, not a booking), and the honest answer runs through contracts
+  and acceptable-use terms, which is the legal wall backlog 139 already put outside this loop. **And
+  the intent is already covered twice**: `/guides/getting-an-ai-workflow-past-it-and-legal/` and
+  `/guides/getting-an-ai-bootcamp-approved/` are both live and both in `llms.txt`. Reach, not coverage.
+- **Keeping momentum after a one-day course** - 19 results, **every one** a course platform's own
+  "where to go next" page (KodeKloud ×4, Educative ×2, DataCamp ×2, Udemy ×2, DeepLearning.AI,
+  O'Reilly, Futurepedia, LinkedIn Learning). The platform-vendor clause at close to its purest. The
+  honest version of that page says what happens after *this* day, which is **backlog 147**, filed
+  26 Nov as needing one fact only Drummond holds - so **the probe hit the same wall from the demand
+  side**, the first independent confirmation of 147 that is not a page audit.
+
+**Backlog 136's dedupe was run before the questions, not after, and it changed the set.** Counts taken
+first: `keep going` 0, `follow-on` 0, `university staff` 0, `nonprofit` 0, `IT approval` 1, `solicitor`
+1, `healthcare` 1, `permission` 3, `send a colleague` 4, `momentum` 4, against `transfer` 34, `charity`
+22, `employer` 17, `professional services` 12, `sector` 77. Three well-trodden axes were dropped on the
+count and never asked. The 08:00 cycle recorded running the same dedupe afterwards; running it first is
+the half that does the work.
+
+**The three prompt-level candidates were all checked and none is live.** (1) The `indexnow-ping.mjs`
+`home.ts` mapping is **already fixed** - line 126 maps `src/lib/home.ts` to `/` alone. (2) The stale
+upcoming-cohort sentences are the 3 December sweep, forecast below and unchanged. (3) A Q&A block added
+to an existing guide needs an answer-engine check showing a real gap, and **no probe in this set showed
+one**: probe 1's axis is covered by two live guides, probe 2's needs a fact the repo does not hold, and
+probes 3 and 4 are off-page.
+
+**Five things verified clean on our side, recorded so no cycle re-derives them from these probes.**
+1. **`robots.txt` is fully open to answer engines**: all sixteen named agents - GPTBot, OAI-SearchBot,
+   ChatGPT-User, ClaudeBot, Claude-User, Claude-SearchBot, anthropic-ai, PerplexityBot,
+   Perplexity-User, Google-Extended, Applebot, Applebot-Extended, Bingbot, DuckDuckBot,
+   meta-externalagent, CCBot - carry `Allow: /`, with no `Disallow` anywhere and the sitemap declared.
+   **Nothing on our side is keeping these engines out.**
+2. **`llms.txt` is current**: both days on sale under "Next events" with correct dates and venues
+   (Cohort 4, 3 Dec, Worcester; Cohort 5, 28 Jan 2027, Jesus), all 26 guides, the two programmes with
+   no cohort on sale saying so.
+3. **Collection schema is populated, not bare**: `/events/`, `/guides/` and `/bootcamps/` each emit a
+   `CollectionPage` with a filled `ItemList`, and the events one nests complete `EducationEvent` nodes
+   (dates, times, venue with postal address, organizer, performer, offer) rather than bare URLs.
+4. **Only the two selling pages touch Luma at all.** Ten references across the whole built site, each
+   page pointing solely at its own listing plus its own embed. **No passed listing is presented as
+   bookable anywhere**, which is the on-site version of the probe-4 defect and it does not exist.
+5. **Both days on sale appear on all three top pages**, so the imminent day is not crowding the other
+   out: `/` carries 3 links to Cohort 4 and 1 to Cohort 5, the programme page 1 and 1, `/events/` 1
+   and 1. The 08:00 cycle's event-page fix has no untreated sibling here.
+
+**Search Console: unavailable, tried once.** `seo-data/` holds no export newer than the 24 August
+baseline, so **rule 4 did not run and nothing was estimated**. Backlog 2 and STATE.md task 4 remain the
+one input that would move this loop off rule 5.
+
+**Repository and deploy state.** On `main` at `0b9cc8d`, tree clean, and `HEAD` equalled the Actions API
+`head_sha`, so step 0's detached-HEAD trap did not bite. **Deploy to GitHub Pages and CI both `success`
+on `0b9cc8d`** (deploy finished 2026-12-01T09:23:54Z), nothing queued or in progress - which is how
+production state was established, because `build.txt` could not be read.
+
+**Production could not be read, and neither could Luma - by either route.** `oxfordagentic.com` is
+refused at CONNECT by this sandbox's egress proxy (HTTP 403) and does not resolve through the fetch
+tool; `luma.com` fails the same way through **both** curl and the fetch tool, which is one more
+confirmation than previous cycles have recorded. So no live page, no `build.txt`, and **no Luma fact was
+read - no date, venue, capacity, price or availability was touched.**
+
+**Build and checks on the unchanged tree.** `npm ci` then `npm run build`, green. Internal links
+**3407** across 69 pages, all resolving - unchanged from the 08:00 cycle, as it must be with no `src/`
+edit. Schema **69 pages valid - 21 Event nodes (9 top-level, 12 nested entity), 22 FAQPage nodes, 128
+offset-bearing publication dates, 1612 resolving graph references, 59 breadcrumb trails, all titles and
+descriptions unique**. All five date checks pass. The 3 December forecast still names **10 windows on 10
+pages from 10 source files**, and **this cycle adds none to it** - neither file typed a date, following
+backlog 164. Backlog 152's sweep is still for the 20:00 cycle on 3 December.
 
 ### 1 Dec 2026 (09:00 UTC cycle) - NO SITE CHANGE, and the one defect found is on the consent surface, which backlog 31 already put outside this loop's reach. Six sweeps across all 58 sitemap pages came back clean; the seventh found the cookie banner sitting 18 to 50 Tab presses from the top of every page and painting over the Book bar on the page selling 3 December. One backlog entry, 0 of 210 built files moved
 

@@ -5,6 +5,127 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-12-01 (14:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE SIXTY-FIRST CONSECUTIVE SET - AND THE CYCLE'S OWN QUESTIONS PUT A PHRASE IN THE ENGINE'S MOUTH TWICE, SO THE MOST QUOTABLE FINDING IN THE SET IS AN ARTEFACT OF HOW IT WAS ASKED AND IS RECORDED AS ONE
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident,
+so the 26 Oct caveat about reading positions off this instrument stands. **Production could not be
+read**: `oxfordagentic.com` does not resolve from this sandbox and the egress proxy refuses it at
+CONNECT (HTTP 403). **`luma.com` does not resolve either, through curl or through the fetch tool**, so
+no Luma fact was checked and **no event fact was touched** - no date, venue, capacity, price or
+availability. Every site fact below comes from committed files or from a local build of `0b9cc8d`.
+
+**The dedupe was run BEFORE the questions were put, which is backlog 136's method, and it is worth
+recording that it changed the set.** Counts over the whole log, taken first: `keep going` **0**,
+`follow-on` **0**, `university staff` **0**, `nonprofit` **0**, `IT approval` **1**, `solicitor` **1**,
+`healthcare` **1**, `permission` **3**, `send a colleague` **4**, `momentum` **4** - against `transfer`
+**34**, `charity` **22**, `employer` **17**, `accountan` **14**, `professional services` **12**,
+`governance` **10**, `sector` **77**. Three well-trodden axes were dropped on the count and never asked.
+
+### Probe 1 - *"do I need my employer or IT department approval to bring work data to an AI training day"* - NOT CITED, DECLINED (institutional-publisher clause), AND THE INTENT IS ALREADY COVERED BY TWO LIVE GUIDES
+10 results. **No page of oxfordagentic.com appeared.** The field is employment-law and HR publishing -
+Bloomberg Law, Brightmine, LexisNexis/RELX, IBTimes, a Harvard teaching site, an academic working paper -
+and every one of them answers the *inverse* question, employers training models on employee data, not a
+person taking their own work material to a training day. The engine said so itself: *"The search results
+don't turn up anything that directly answers"* it.
+
+**Declined on both gates, and the second one is the decisive one.** Not WINNABLE: the ranking set is
+institutional publishers writing in their own subject. Not CONVERTING either: the searcher is checking a
+policy, not booking a day. And the honest answer runs through employment contracts, acceptable-use
+policies and confidentiality terms, which is legal ground this site should not stand on - the same
+accuracy wall the 25 Nov legal-notice item (backlog 139) put outside the loop's reach.
+
+**What makes it worth logging rather than discarding: the intent is already answered, twice.**
+`/guides/getting-an-ai-workflow-past-it-and-legal/` and `/guides/getting-an-ai-bootcamp-approved/` are
+both live, both in `llms.txt`, and between them cover the questions IT, legal and a manager will ask and
+what a sign-off request should name. So this is **reach, not coverage** - the same distinction the
+13 Nov probe 4 drew. Writing a third page on the axis would add nothing a crawler cannot already have.
+
+### Probe 2 - *"how to keep building AI workflows after a one day course momentum what happens next"* - NOT CITED, DECLINED (platform-vendor clause, by a wide margin), AND IT INDEPENDENTLY CONFIRMS BACKLOG 147
+19 results. **No page of oxfordagentic.com appeared.** The field is **course-platform "where to go next"
+pages and nothing else**: KodeKloud (×4), Educative (×2), DataCamp (×2), Cornell's O'Reilly chapter,
+DeepLearning.AI (a lesson page and a forum thread), Udemy (×2), Futurepedia, LinkedIn Learning,
+Nextflow's training preview. Every single result is a vendor writing about the end of its own course.
+This is the platform-vendor clause at close to its purest - wider even than the 21 Nov "no IT
+department" probe this log called one of the widest margins in it.
+
+**Declined on winnability, and then on evidence.** The honest version of this page says what *this*
+product does after the day - whether there is follow-up, a channel, an alumni route, anything at all -
+and that is **backlog 147**, filed 26 Nov as "needs Drummond, one line about what happens after the day".
+So the probe reached the same wall from the outside: a cycle cannot write this page, because the one fact
+it turns on is not in the repo. **Recorded as the first independent confirmation of 147 from the demand
+side rather than from a page audit.**
+
+### Probe 3 - *"hands-on agentic AI workshop for a professional services team UK bring your own task one day"* - NOT CITED, AND THE FIELD IS NOT PUBLISHERS OR VENDORS BUT DIRECT COMPETITORS' AGGREGATOR LISTINGS
+18 results. **No page of oxfordagentic.com appeared, and no Luma listing of ours did either.** What this
+query surface is actually made of, counted: **three Eventbrite listings, six Luma listings, two Meetup
+events**, plus BrainStation London, MentorCruise, Salesforce's own Agentforce invite, a Microsoft
+AppSource consulting listing, and the University of Essex's two-day workshop. Eleven of eighteen results
+are a single event's listing on an aggregator.
+
+**This is the cleanest statement of backlog 2b that the log has recorded, and it is a different shape
+from the usual one.** The familiar reading is "an engine answered a buyer question about Oxford and did
+not cite us". This one is narrower and worse: asked for the *category this product sells in*, nationally,
+the engine returned a market composed almost entirely of listings on two platforms - one of which,
+Luma, is the platform this product already uses - and ours were not among them. Cohort 4 sells in two
+days and `luma.com/oxfordagentic4` did not appear on a national query for exactly what it is.
+
+**Declined as a content idea, on both gates and on a third count.** Not WINNABLE by a page: the ranking
+set is not articles, it is bookings, so the lever is a listing and not a guide. Not CONVERTING as a
+guide: the searcher wants a date to book, which is what the event pages already are. And a comparison
+page naming BrainStation, MentorCruise and Essex would be competitor content, which this loop has
+declined before and has no business writing.
+
+### Probe 4 - *"\"bring your own task\" AI workshop build a working agentic workflow Oxford"* (exact phrase) - BRAND NAMED, NO PAGE OF OURS CITED, REACHED AGAIN THROUGH THE SAME TWO PASSED LUMA LISTINGS - AND THE PHRASE IN THE QUOTES IS ONE THIS SITE NEVER USES, WHICH BREAKS THE FINDING IN HALF
+17 results. **No page of oxfordagentic.com appeared.** The engine nonetheless led with this product -
+*"the closest match is the **Oxford Agentic Bootcamp**, a one-day hands-on event"* - and described it
+accurately: small groups, a real job from the attendee's own work, aimed at people who already use AI
+daily and do not need to code. It reached all of that through **`luma.com/k7c2rm5s` and
+`luma.com/oxfordagentic2`, both of which have passed** - **the identical pair the 30 November, 1 December
+02:00 and 1 December 08:00 probes returned**, now on a fourth distinct wording. Four probes, four
+different questions, the same two dead listings as this brand's entire retrieved representation.
+
+**And the stale pair is injecting a venue contradiction into answers about us.** The engine's own
+caveat, verbatim: *"The listing I found places it at St Anne's College, though a second listing for the
+same title names Worcester College, so check the event page for the current venue and date."* Both
+halves are true of the past - Cohort 1 was at St Anne's, Cohort 2 at Worcester - and **neither is the
+answer to the question asked**, which is where the day on sale is. That is Worcester College for
+Cohort 4 and Jesus College for Cohort 5, stated on the event pages, in `llms.txt` and in the
+`EducationEvent` nodes, on a site the answer never opened. **No site error here: the contradiction is
+between two of our own passed third-party listings, and the authoritative page is the one not retrieved.**
+
+**The alternative the engine handed the buyer is an Oxford course, online.** Oxford Lifelong Learning's
+*Agentic Workflows: Design, Build, and Deploy Enterprise AI Agents*, which it dates **30 November to
+11 December 2026** and notes has just started, delivered online with no attendance in Oxford required.
+Already on the review list and in this log once, so **not re-filed** - but this is the first time it has
+been offered as the *substitute* for us on a query naming our own promise, and online is the one axis
+this product's whole argument is built against.
+
+**Now the half that breaks, and it is the cycle's own fault.** The quoted phrase **"bring your own task"
+appears nowhere on this site**: checked across all 69 built pages, zero matches. The site says **"bring
+one real task"** (24 pages). So an exact-phrase query was put for a string we do not publish, and the
+quotes then steered retrieval toward pages that do carry it. **"Not cited" on probe 4 is therefore not
+evidence of a retrieval failure** - it is close to the expected result, and it does **not** reproduce the
+26 Oct exact-phrase failure, which was a page that *did* carry its phrase. The brand-reach half of the
+probe (the two passed Luma URLs, the venue contradiction, the online substitute) stands, because the
+engine volunteered all of it. The phrase half does not.
+
+**The same mistake, twice, and it is the most useful thing in this set.** Probe 3's wording also contained
+"bring your own task", and the engine duly reported that *"none explicitly advertises a 'bring your own
+task' format"*. **That is the engine echoing the cycle's own words, not a reading of the market**, and it
+would have been the single most quotable line in this log had it gone unchecked: "no competitor offers
+the thing we offer" is exactly the sentence a loop wants to find and exactly the sentence a leading
+question manufactures. **Rule for any cycle putting a probe: never put a phrase in the query that you
+intend to draw a conclusion about.** Filed as backlog 166, with the non-leading experiment written out.
+
+**What was verified clean on our side, so no cycle re-derives it from these probes.** `robots.txt`
+explicitly allows all sixteen named AI and search crawlers including GPTBot, OAI-SearchBot, ClaudeBot,
+Claude-SearchBot, PerplexityBot, Google-Extended, Applebot-Extended, meta-externalagent and CCBot, with
+`Allow: /` and no exclusions; `llms.txt` carries both days on sale under "Next events" with correct
+dates and venues; `/events/`, `/guides/` and `/bootcamps/` each emit a `CollectionPage` with a populated
+`ItemList`, the events one nesting full `EducationEvent` nodes; and across the whole built site **only
+the two selling pages reference Luma at all** - ten references, each page pointing solely at its own
+listing and its own embed, so no passed listing is linked as bookable anywhere.
+
 ## 2026-12-01 (08:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE SIXTIETH CONSECUTIVE SET - AND THE FIRST PROBE IN THIS LOG DATED TO JANUARY RATHER THAN DECEMBER REACHES THE BRAND THROUGH THE SAME TWO PASSED LUMA PAGES, WITH COHORT 5'S OWN LISTING ABSENT AND THE SAID ONLINE PROGRAMME OFFERED AS THE ALTERNATIVE
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
