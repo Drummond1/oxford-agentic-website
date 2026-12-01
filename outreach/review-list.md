@@ -11,6 +11,37 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new contactable host, thirteenth consecutive cycle - and the strongest single argument this list has
+  for the item at the top of it, because this time the query the brand lost was the one it is best placed
+  in the world to answer.** Found 1 Dec 2026 (20:00 UTC cycle) by the probe *"choosing an external AI
+  training provider for a small leadership team what to ask before booking"*. **Nothing contacted,
+  submitted, claimed, signed up for or paid for**, and `oxfordagentic.com` and `luma.com` both fail to
+  resolve from this sandbox, so everything below is what the search returned.
+  - **This site has published the answer to that query since 26 July and it did not appear.**
+    `/guides/questions-to-ask-before-booking-ai-training/` is titled *"Ten questions to ask before booking
+    AI training"*, that string sits on 11 of 69 built pages, and the page carries a ten-question `FAQPage`
+    node. Eighteen results came back and not one was ours. Previous entries on this list measured the
+    absence on dated booking queries, where a listing is the obvious remedy. This one measures it on an
+    evergreen advice query with no date, no venue and no availability in it, where the only possible
+    remedy is that someone else links to or cites the page.
+  - **The field is other providers marketing themselves**: `profiletree.com` three times,
+    `sagnikbhattacharya.com` twice, `rws.com` twice, `trainingindustry.com` twice, plus `inc.com`,
+    `reworked.co`, `trainingmag.com`, `svitla.com`, `teamland.com`, `aismartventures.com`,
+    `lilachbullock.com` and a CUNY Pressbooks chapter. The engine's own verdict was that it
+    *"didn't find an authoritative, independent checklist in these results"*.
+  - **A competitor's price range was quoted to our buyer and ours was not**: £2,000 to £8,000 for a team of
+    10 to 20, sourced to `profiletree.com`, which the engine itself called *"a single vendor's estimate,
+    not a market benchmark"*. Recorded as a fact about the field, not as a reason to publish a price here.
+  - **Two names checked and declined, so no later cycle spends a probe on them.** `reworked.co` (a digital
+    workplace publication) and `trainingmag.com` (a US corporate-training trade title) are both new to
+    these logs and both take contributed articles, but both are US-centric and both reach corporate L&D
+    buyers rather than the owner-operators and directors this product sells to. Neither is a listing route.
+    `aismartventures.com` and `missiveapp.com` are vendor blogs and are not routes either.
+  - **Nothing here is new work for Drummond beyond what is already at the top of this list.** It is one
+    more reading of the same lever: a citable third-party mention of the entity. It is recorded because it
+    is the first time the lever has been measured on an advice query rather than a booking one, which means
+    a listing alone would not have fixed it.
+
 - **CONFIRMATION of the item immediately below, not a new find - the same thing happened again a day later
   on different words, and there is one new detail in it.** Found 1 Dec 2026 (02:00 UTC cycle) by the dated
   local probe *"one day agentic AI bootcamp Oxford December 2026 book a place"*, run **two days before

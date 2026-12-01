@@ -5,6 +5,112 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-12-01 (20:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE SIXTY-SECOND CONSECUTIVE SET - AND PROBE 4 IS THE ONE THE 14:00 CYCLE COULD NOT GET: A QUERY ALMOST WORD FOR WORD THE TITLE OF A PAGE THIS SITE HAS PUBLISHED SINCE JULY, ON 11 BUILT PAGES, RETURNING EIGHTEEN PROVIDER BLOGS AND NOT THAT PAGE. IT IS ALSO WHERE THIS CYCLE'S ONE CHANGE CAME FROM
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident,
+so the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read,
+and it was tested both ways this cycle**: `oxfordagentic.com` is refused at CONNECT by the egress proxy
+(HTTP 403) and does not resolve through the fetch tool (`getaddrinfo ENOTFOUND`). **`luma.com` fails
+identically on both routes**, and `getent hosts` returns nothing for either. So no live page, no
+`build.txt`, and **no Luma fact was read - no date, venue, capacity, price or availability was touched.**
+Every site fact below comes from committed files or from a local build of `7103550`.
+
+**The dedupe was run before the questions, which is backlog 136's method, and it dropped more axes than it
+kept.** Counts over the whole log, taken first: `agent fail` **0**, `homework` **0**, `staff training`
+**0**, `external course` **0**, `team day` **0**, `estate agent` **0**, `email triage` **1**, `note-taking`
+**1**, `prompt engineering course` **1**, `proof of concept` **1**, `fractional` **1**, `university staff`
+**1** - against `review` **232**, `in-person` **132**, `measure` **111**, `pilot` **81**, `January` **67**,
+`Zapier` **59**, `worth it` **46**, `laptop` **44**, `hire` **43**, `n8n` **28**, `no-code` **23**,
+`evening` **21**, `NHS` **19**, `ROI` **18**, `cancel` **17**, `away day` **17**, `refund` **15**,
+`certificate` **14**, `alternative` **13**, `group booking` **13**. The hire-versus-train axis, the
+January-anchored commercial query and the online-versus-in-person axis were all dropped on the count
+rather than asked, and the eighth consecutive Cohort 5 commercial probe was dropped with them: a ninth
+reading of backlog 2b from the same direction would have added nothing this list does not already hold.
+
+**Backlog 166, the rule the 14:00 cycle wrote after putting its own phrase in the engine's mouth, was
+applied and then found to cut both ways.** Probes 1, 2 and 3 carry no phrase this site publishes.
+**Probe 4 does**, and deliberately so, because that is the measurement: `questions to ask before booking
+AI training` is the title and `h1` of a live guide and appears on **11 of 69 built pages**. The echo
+risk 166 warns about is a risk when the engine *agrees* with the phrase. Here the engine never saw it,
+which is the opposite failure and a much harder one to explain away.
+
+### Probe 1 - *"what to do when an AI agent makes a mistake in a live business process"* - NOT CITED, DECLINED (platform-vendor clause), AND THE INTENT IS ALREADY COVERED BY TWO LIVE GUIDES
+10 results. **No page of oxfordagentic.com appeared.** Six of the ten are Salesforce writing about
+Salesforce: three `salesforce.com` blog posts and four `trailhead.salesforce.com` copies of one module in
+four locales (English, Spanish, French, Italian). The remainder is a consultant's Buttondown newsletter and
+`twig.so`, a support-automation vendor. Fails **WINNABLE** on the platform-vendor clause by a wide margin.
+It also fails on coverage: `/guides/how-to-notice-when-an-ai-workflow-is-wrong/` and
+`/guides/where-the-human-goes-in-an-agentic-workflow/` are both live, both in `llms.txt`, and between them
+answer detection and human fallback, which is most of what the field returned. **Reach, not coverage.**
+
+### Probe 2 - *"automate email triage for a small team without writing code"* - NOT CITED, DECLINED (platform-vendor clause at close to its purest)
+18 results, no page of this site. Four Zapier template pages, three Taskade pages, two Missive posts, plus
+Lyzr, Tonkean, ClickUp, eesel.ai, contra.com, whoffagents.com, lilachbullock.com and two dev.to posts. The
+engine flagged its own sources without being asked: ***"Most results are vendor marketing pages, so treat
+their claims as product pitches rather than independent evidence"***, and then ***"the Lyzr and Taskade
+pages are sales pages, so verify any performance claims"***. Fails **WINNABLE**. Worth one line for the
+message house rather than for a guide, because it is the same shape probe 1 of 23 Nov recorded: the field
+answers "without code" with "buy this builder", where this site's published argument is that the day is
+about the workflow around the tools rather than the tool.
+
+### Probe 3 - *"is a prompt engineering course still worth doing or should I learn AI agents instead"* - NOT CITED, DECLINED on both gates
+13 results, no page of this site, and the cleanest single-category field in this log: five Coursera pages,
+four Udemy pages, three CodeSignal pages and one edX page. Every result is a course marketplace selling the
+thing the question asks about. Fails **WINNABLE** on the platform-vendor clause, and fails **CONVERTING**
+independently of it - the searcher is choosing between two online courses and weighing a subscription, not
+booking a day in Oxford. The engine's own closing caveat, ***"The search did not include independent
+job-market data"***, names the gap, and filling it would need labour-market evidence this repo does not hold.
+
+### Probe 4 - *"choosing an external AI training provider for a small leadership team what to ask before booking"* - NOT CITED, AND IT REPRODUCES THE 26 OCTOBER EXACT-PHRASE RETRIEVAL FAILURE ON A PAGE THAT GENUINELY CARRIES THE PHRASE
+18 results. **No page of oxfordagentic.com appeared.** This site publishes
+`/guides/questions-to-ask-before-booking-ai-training/`, live since 26 July 2026, last updated 26 November,
+whose `h1` is *"Ten questions to ask before booking AI training"*; that exact string sits on **11 of 69
+built pages**, and the guide carries a 10-question `FAQPage` node. The query is that title in a buyer's
+words. **It returned eighteen other people's answers and none of ours.** That is the failure the 26 October
+cycle recorded and the 1 December 14:00 cycle explicitly could not reproduce, because its probe used a
+phrase this site does not use. This one does not have that defect.
+
+**The field, and it is provider marketing almost without exception**: `profiletree.com` three times,
+`sagnikbhattacharya.com` twice, `rws.com` twice, `trainingindustry.com` twice, plus `inc.com`,
+`reworked.co`, `trainingmag.com`, `svitla.com`, `teamland.com`, `aismartventures.com`, `lilachbullock.com`
+and one CUNY Pressbooks chapter. The engine's own verdict: ***"mostly vendor blogs and guides, so treat
+their advice as a starting checklist rather than neutral research"***, and then, decisively,
+***"I didn't find an authoritative, independent checklist in these results."*** **Fails WINNABLE for a new
+guide** - and that is the correct reading, because the page that would win it is already written.
+
+**What the field asked that our ten questions already ask**, checked question by question rather than
+asserted: the hands-on share of the day (our question 4, which asks for it in minutes), which tools you
+build on and whether you connect your own accounts (question 6, added 26 November off a probe), the cap on
+the room (question 3), what you get afterwards and for how long (question 10), the cancellation and
+transfer terms (question 9), and what the day deliberately leaves out (question 8). On six of the field's
+items this site's page is the stronger answer and is not retrieved.
+
+**The one item with weight that our checklist did not ask, and it is this cycle's change.** The field's
+own strongest point is that the fee is the smaller half of the cost: ***"Staff hours away from work often
+cost more than the provider's fee"***, with the suggestion to compare quotes on cost per useful
+learner-hour including wages and cover, and to ask for running times. Ten questions about what the day
+*is*, and not one about what it *costs you in hours*. **Shipped as one paragraph inside question 6**, which
+is already the "what does this ask of me beyond the fee" question, and which `faqFromHeadings` therefore
+carries into that question's `acceptedAnswer` without an eleventh heading, retitling the guide or touching
+its capsule. Verified in the built output: the `FAQPage` node still has 10 questions and question 6's
+answer now runs 1356 characters and contains the clause. No price is stated, nothing is claimed about any
+named provider, and the arithmetic point (a course spread over weeks can cost more hours than one day at a
+higher headline fee) is the site's published in-person, one-day argument stated in the buyer's own units.
+
+**And a price anchor was handed to our buyer, off a provider's own blog.** The engine quoted
+***"£2,000 to £8,000"*** for training a team of 10 to 20, sourced to `profiletree.com`, and flagged it
+itself as ***"a single vendor's estimate, not a market benchmark"***. This is the first probe in this log
+to put a number on what our buyer is told a day costs, and it was set by someone else, on a query our own
+page is named for, on a site that publishes no prices by decision. **Recorded, not acted on**: the
+standing rule that prices live on Luma is not in question, and nothing on this site was changed because of
+a number read off a vendor blog.
+
+**Verdict for the set: four probes, four fields, zero citations.** Three declined on the topic gates
+before relevance came into it. The fourth found the page already written, already schema-marked, already
+linked from a sibling guide, and unreachable - which is backlog 2b again, now measured on the query this
+site is best placed in the world to answer rather than on a dated booking query. The lever is still a
+citable third-party mention, and it is still Drummond's.
+
 ## 2026-12-01 (14:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE SIXTY-FIRST CONSECUTIVE SET - AND THE CYCLE'S OWN QUESTIONS PUT A PHRASE IN THE ENGINE'S MOUTH TWICE, SO THE MOST QUOTABLE FINDING IN THE SET IS AN ARTEFACT OF HOW IT WAS ASKED AND IS RECORDED AS ONE
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident,

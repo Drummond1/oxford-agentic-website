@@ -4218,6 +4218,107 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 1 Dec 2026 (20:00 UTC cycle) - the page this site has published since July, titled almost word for word the query a buyer types, returned eighteen other people's answers and none of ours - and reading the field's checklist against our own ten questions found the one question we never asked. One paragraph inside question 6, 1 of 32 guide files, 4 of 210 built files
+
+**What shipped:** one paragraph added to question 6 of
+`/guides/questions-to-ask-before-booking-ai-training/`, plus its `updatedDate`, the comment above
+`faqFromHeadings` and this cycle's two logs. No other source file moved. The four probes behind it are in
+`seo-data/geo-citations.md` under today's 20:00 entry; the off-page half is in `outreach/review-list.md`.
+
+**The evidence, and it is one probe rather than an argument.** Asked *"choosing an external AI training
+provider for a small leadership team what to ask before booking"*, an answer engine returned **18 results
+and no page of oxfordagentic.com**. This site publishes `/guides/questions-to-ask-before-booking-ai-training/`,
+live since 26 July 2026, whose `h1` is *"Ten questions to ask before booking AI training"*; **that string
+is on 11 of the 69 built pages** and the guide carries a ten-question `FAQPage` node. **This reproduces the
+26 October exact-phrase retrieval failure on a page that genuinely carries the phrase** - the thing the
+14:00 cycle six hours ago looked for and explicitly could not get, because its probe used a phrase this
+site does not use. The field was eighteen providers marketing themselves (`profiletree.com` ×3,
+`sagnikbhattacharya.com` ×2, `rws.com` ×2, `trainingindustry.com` ×2, `inc.com`, `reworked.co`,
+`trainingmag.com`, `svitla.com`, `teamland.com`, `aismartventures.com`, `lilachbullock.com`, a CUNY
+Pressbooks chapter), with the engine's own verdict that it *"didn't find an authoritative, independent
+checklist in these results"*.
+
+**Why a reach failure produced a content change anyway, which is not this loop's usual answer.** Reading
+the field's checklist item by item against our ten questions, **six of its points are already ours and
+answered better**: the hands-on share in minutes (question 4), which tools you build on and whose accounts
+(question 6), the cap on the room (3), what you get afterwards and for how long (10), cancellation and
+transfer (9), and what the day deliberately leaves out (8). **One was not ours at all, and it is the
+field's own strongest point**: *"Staff hours away from work often cost more than the provider's fee"*, with
+the advice to compare on cost per useful learner-hour and to ask for running times. Ten questions about
+what the day *is*, none about what it *costs you in hours*. That is a coverage gap inside a live page,
+found by an answer-engine check, which is exactly the condition the standing instructions set for adding a
+block to an existing guide rather than writing a new one.
+
+**Why it is one paragraph inside question 6 and not an eleventh question.** The guide's title, `seoTitle`,
+capsule and `h1` all say ten, and `faqFromHeadings` takes everything under a heading as that question's
+`acceptedAnswer` - so prose inside question 6 reaches the structured answer without an eleventh heading,
+without retitling a page that has been live for four months and without touching the capsule. This is the
+same mechanism the 26 November tooling clause used, and the comment above `faqFromHeadings` now records
+both. **Verified in the built output**: the `FAQPage` node still carries exactly 10 questions, question 6's
+`acceptedAnswer` now runs 1356 characters and contains the new clause.
+
+**Accuracy, checked before it was written.** No price is stated and none is implied. Nothing is claimed
+about any named provider. The only comparative sentence is arithmetic - a course spread over several weeks
+can cost more hours than a single day at a higher headline fee - which is this site's published
+one-day, in-person argument restated in the buyer's own units. No event fact was touched: `luma.com` does
+not resolve from this sandbox by either route, so no date, venue, capacity, price or availability was read
+or changed.
+
+**A price anchor was handed to our buyer and it is recorded rather than answered.** The same probe had the
+engine quote **£2,000 to £8,000** for training a team of 10 to 20, sourced to a provider's own blog and
+flagged by the engine itself as *"a single vendor's estimate, not a market benchmark"*. First time a probe
+in this log has put a number on what our buyer is told a day costs. The standing rule that prices live on
+Luma is not in question and nothing here changed because of it.
+
+**The other three probes all declined on the topic gates, and the dedupe that chose them ran first.**
+Counts taken before any question was put: `agent fail` **0**, `homework` **0**, `staff training` **0**,
+`external course` **0**, `team day` **0**, `email triage` **1**, `prompt engineering course` **1**,
+`proof of concept` **1**, against `review` **232**, `in-person` **132**, `measure` **111**, `pilot` **81**,
+`January` **67**, `hire` **43**. The hire-versus-train axis, the online-versus-in-person axis and a ninth
+January-anchored Cohort 5 commercial probe were all dropped on the count rather than asked.
+- **An agent making a mistake in a live business process** - 10 results, six of them Salesforce writing
+  about Salesforce (three blog posts, one Trailhead module in four locales). Platform-vendor clause, and
+  the intent is already covered twice by `/guides/how-to-notice-when-an-ai-workflow-is-wrong/` and
+  `/guides/where-the-human-goes-in-an-agentic-workflow/`.
+- **No-code email triage for a small team** - 18 results, four Zapier templates, three Taskade pages, two
+  Missive posts, plus Lyzr, Tonkean, ClickUp, eesel.ai and two dev.to posts. The engine volunteered that
+  *"most results are vendor marketing pages"*. Platform-vendor clause at close to its purest.
+- **Prompt-engineering course versus learning agents** - 13 results, five Coursera, four Udemy, three
+  CodeSignal, one edX. Fails WINNABLE on the vendor clause and fails CONVERTING independently: the searcher
+  is choosing between two online courses, not booking a day in Oxford.
+
+**Checks.** `npm ci` then `npm run build`, green. Internal links **3407 across 69 pages**, all resolving.
+Schema **69 pages valid - 21 Event nodes (9 top-level, 12 nested entity), 22 FAQPage nodes, 128
+offset-bearing publication dates, 1612 resolving graph references, 59 breadcrumb trails, all titles and
+descriptions unique**. All five date checks pass, and the 3 December forecast still names **10 windows on
+10 pages from 10 source files** - **this cycle adds none to it**, because the paragraph types no date,
+following backlog 164. Outbound checker warns on 12 third-party links and reaches none of them, which is
+the sandbox's egress policy rather than a site defect. **Inspected in Chromium against a local server at
+375px and 1280px**: no horizontal overflow at either width, one `h1`, no page errors, and the new
+paragraph renders in the same 18px/28.8px body style as its neighbours. (The mobile screenshot also shows
+the consent banner over the foot of the viewport, which is backlog 165 and not this cycle's to touch.)
+
+**Two open PRs were avoided by design.** PR #7 (DRU-13) is in `src/pages/events/[slug].astro` and PR #8
+(DRU-22) is in Cohort 4's content file. This change is in a guide neither touches, and neither is in the
+3 December sweep list.
+
+**Search Console: unavailable, tried once.** `seo-data/` holds no export newer than the 24 August
+baseline, so **rule 4 did not run and nothing was estimated**. Backlog 2 and STATE.md task 4 remain the one
+input that would move this loop off rule 5.
+
+**Repository and deploy state.** Fresh checkout arrived on a detached HEAD at `7103550`, which **equals the
+Actions API `head_sha`**, so step 0's trap did not bite. **CI and Deploy to GitHub Pages both `success` on
+`7103550`** (deploy finished 2026-12-01T14:09:27Z, nearly six hours before this cycle), nothing queued or
+in progress. That is how production state was established, because **`build.txt` could not be read**:
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403) and does not resolve through the
+fetch tool either, and `luma.com` fails identically on both routes.
+
+**One thing for Drummond with a date on it, unchanged and now two days out.** Backlog 158: from 17:00 on
+3 December the only Agentic day on sale is Cohort 5, whose file carries `confirmed: false` because the
+Jesus College room is an open task in the vault. If the room is confirmed, saying so before 3 December
+lets the flag flip inside the backlog 152 sweep in one commit. If not, nothing changes and the qualifier
+is doing its job.
+
 ### 1 Dec 2026 (14:00 UTC cycle) - NO SITE CHANGE. Four GEO probes, zero citations, and the most quotable line in the set was the loop's own words coming back: two probes contained a phrase this site never publishes. The brand's entire retrieved representation is still the same two passed Luma listings, now on a fourth distinct wording. One backlog entry, 0 of 210 built files moved
 
 **Nothing shipped to `src/`, and the reason is the finding rather than a shortage of looking.** The

@@ -11,7 +11,7 @@ capsule: >-
   worth the day. Vagueness on the first two is the warning sign.
 author: drummond-gilbert
 publishDate: "2026-07-26T09:00:00+01:00"
-updatedDate: "2026-11-26T14:30:00+00:00"
+updatedDate: "2026-12-01T20:15:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - second-brain-bootcamp
@@ -21,8 +21,9 @@ relatedProgrammes:
 # `faqsFromQuestionHeadings` takes everything under a heading as its answer, so
 # prose added inside a question reaches that `acceptedAnswer` without a new
 # heading - which is why the tooling clause added to question 6 on 26 Nov 2026
-# is two paragraphs rather than an eleventh question. The probe behind it is in
-# `seo-data/geo-citations.md` under that date.
+# is two paragraphs rather than an eleventh question, and the time clause added
+# on 1 December 2026 one paragraph. The probes behind both are in
+# `seo-data/geo-citations.md` under those dates.
 faqFromHeadings: true
 ---
 
@@ -63,6 +64,8 @@ Two things worth knowing early: whether you need a paid AI subscription, and whe
 A third is worth adding, because almost no booking page answers it: which tools you will actually be building on, and whether you connect your own accounts to them or work against sample data. The answers range from a vendor's own sandbox to your own machine with your own logins, and the difference decides how much of what you build is still useful the week after.
 
 It also tells you whether your laptop is a problem. Anything that needs installing, or a new sign-in, can be blocked outright on a corporate or government device, and that is easier to sort out now than on the morning.
+
+One more thing belongs under this question, because it is the half of the cost most comparisons leave out: your time. Ask for the running times, and for the hours expected before you arrive, then add them up and put them beside the fee. A fee is easy to compare and a working day out of the business for each person is not, so a course spread across several weeks can cost more in hours than a single day at a higher headline price. A straight answer is a start time, a finish time and a number for the preparation, given before you book rather than in the joining email.
 
 ## 7. Who else will be in the room?
 
