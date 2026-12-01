@@ -4146,7 +4146,149 @@ Status: `todo` · `blocked` (why) · `doing`
       backlog 41 and 85.
 
 
+165. `todo` **(needs Drummond - it is the consent surface, which backlog 31 already records as his
+    call; found 1 Dec 2026 in the 09:00 cycle)** - **the cookie banner is the last thing on every
+    page in the keyboard tab order, and on the page selling 3 December it covers the Book bar the
+    whole time it is up.**
+    - **Measured at 375px on twelve pages**, counting Tab presses from page load to the first
+      control inside `.consent`: `/testimonials/` 18, `/about/` 22, `/privacy/` 24, `/events/` 25,
+      `/team/` 32, `/` 38, Cohort 5 38, Cohort 4 39,
+      `/guides/questions-to-ask-before-booking-ai-training/` 44, `/guides/agentic-ai-glossary/` 45,
+      `/bootcamps/oxford-agentic-bootcamp/` 48, `/guides/` 50. `<ConsentBanner />` is rendered last
+      in `src/layouts/Base.astro` (line 93, after the header, the page, the footer and
+      `<BackToTop />`), so a keyboard-only visitor is shown a panel asking for a decision and has to
+      walk the entire page before they can give one or clear it off the screen. The rule it reads
+      against is WCAG 2.4.3 Focus Order, Level A. The banner shows once per visitor, so the cost is
+      paid on the first page they land on, whichever that is.
+    - **It also sits in front of the Book button.** `.consent` and `.sticky-bar` are both
+      `z-index: 60` and both pin to the bottom edge, so DOM order settles which paints on top and
+      the banner wins. Measured on the Cohort 4 page: at 375px the banner occupies y 627-800 and the
+      sticky bar y 733-800, and `document.elementFromPoint` at the bar's centre returns
+      `.consent__actions`. The same at 768px. So on a phone the sticky "Book" bar is entirely behind
+      the banner until the visitor accepts or declines.
+    - **Why it is recorded rather than shipped.** Backlog 31 settled the principle: "the loop will
+      not touch it - it is the consent surface, and changes affecting tracking or consent are his
+      call, not a cycle's." That still holds. It is also not a one-line move: lifting
+      `<ConsentBanner />` above `<Header />` in `Base.astro` fixes the tab order but hands the
+      stacking contest to the sticky bar, so the banner would need a z-index above 60 as well (80
+      clears the sticky bar at 60 and the assistant panel at 70 and stays under the skip link at
+      100) to keep painting where it paints today. Two edits on the consent component, wanting their
+      own screenshots at 375, 768 and 1280 on a selling page and on a plain one.
+    - **Nothing in the script would move** under either edit: the `oa-consent` key, the Consent Mode
+      v2 update, the Meta and LinkedIn loaders and the denied-by-default behaviour are all untouched
+      by a DOM position and a z-index.
+    - Pairs with backlog 31 (the banner's buttons clip at enlarged text) and with the axe `region`
+      finding the 16 Oct sweep left alone for the same reason. All three are the same component, and
+      one consent-UI pass would close them together.
+
+
 ## Shipped
+
+### 1 Dec 2026 (09:00 UTC cycle) - NO SITE CHANGE, and the one defect found is on the consent surface, which backlog 31 already put outside this loop's reach. Six sweeps across all 58 sitemap pages came back clean; the seventh found the cookie banner sitting 18 to 50 Tab presses from the top of every page and painting over the Book bar on the page selling 3 December. One backlog entry, 0 of 210 built files moved
+
+**Nothing shipped to the site, and the finding is why rather than a shortage of looking.** Six
+censuses were run over every page the sitemap lists and came back empty, which is recorded below so
+no cycle re-runs them for nothing. The seventh is a real defect with a measured cost, and it is on
+the consent component, where backlog 31 already records the rule: "the loop will not touch it - it
+is the consent surface, and changes affecting tracking or consent are his call, not a cycle's." It
+goes to the backlog as item 165 with the measurement and the two-edit fix written out, not to
+`src/`.
+
+**The defect, measured rather than reasoned about.** Tab presses from page load to the first control
+inside `.consent`, at 375px, in Chromium:
+
+| Page | Tabs to reach the cookie choice |
+|---|---|
+| `/testimonials/` | 18 |
+| `/about/` | 22 |
+| `/privacy/` | 24 |
+| `/events/` | 25 |
+| `/team/` | 32 |
+| `/` | 38 |
+| Cohort 5 (selling) | 38 |
+| **Cohort 4 (selling 3 December)** | **39** |
+| `/guides/questions-to-ask-before-booking-ai-training/` | 44 |
+| `/guides/agentic-ai-glossary/` | 45 |
+| `/bootcamps/oxford-agentic-bootcamp/` | 48 |
+| `/guides/` | 50 |
+
+`<ConsentBanner />` is the last thing in `src/layouts/Base.astro` (line 93), after the header, the
+page, the footer and `<BackToTop />`. So a keyboard-only visitor arrives, is shown a panel asking
+for a decision, and has to walk the whole page before they can give one or get it off the screen.
+WCAG 2.4.3 Focus Order, Level A. Second measurement on the same component: `.consent` and
+`.sticky-bar` are both `z-index: 60` and both pin to the bottom edge, so DOM order decides and the
+banner wins - on the Cohort 4 page at 375px the banner occupies y 627-800, the sticky bar y 733-800,
+and `elementFromPoint` at the bar's centre returns `.consent__actions`. The same at 768px. The
+sticky "Book" bar is entirely behind the banner until the visitor answers it. Full detail, including
+why the fix is two edits rather than one, in backlog 165.
+
+**Six sweeps over all 58 sitemap pages, all clean, so they are not worth re-running soon.**
+
+1. **Layout and accessibility at 375, 768 and 1280px**, 174 page-loads: no horizontal overflow, no
+   `img` without `alt`, no link or button without an accessible name, no form control without a
+   label, no duplicate `id`, exactly one `h1` per page, every `ld+json` block parsing in the
+   browser, no page error. Repeated on seven of the ten pages that build but stay out of the sitemap
+   (`/404.html`, `/apply/`, `/ceo-roundtable/`, `/second-brain-interest/`, both
+   `/first-workflow-picker/` pages, `/home-photos/`): clean at all three widths. The two voice
+   pages and `/home-original/` were left out, the voice pages because they are Drummond's and
+   unlisted.
+2. **Narrow viewports, 320 and 360px**, 116 further page-loads: `scrollWidth` never exceeded
+   `innerWidth` on any page at either width. The loop has been checking 375 and up; 320 is the
+   narrowest width still in real use and it holds.
+3. **Focus indicators.** Every focusable element on ten pages at 375 and 1280px, focused and its
+   computed style compared before and after. One apparent miss, the sticky bar's Book link, and it
+   is **a false positive worth recording**: focusing the elements above it scrolls the final CTA
+   into view, the bar parks and takes `inert`, and an inert element cannot be focused at all. The
+   `inert` is deliberate (see the comment in `[slug].astro`). No element on the site lacks a focus
+   ring.
+4. **Heading hierarchy.** Every `h1`-`h6` in all 69 built HTML files, in document order: **zero
+   level skips**.
+5. **Images.** 31 `img` tags across the built site: **all 31 carry `width`, `height` and `loading`**,
+   so none of them can shift layout or block paint. Largest asset is a 371KB Cohort 1 JPEG with a
+   242KB WebP beside it, on a past event page.
+6. **Page weight**, measured with every response body counted: `/` 194KB over 19 requests,
+   Cohort 4 232KB over 21, a guide 158KB over 21, `/team/` 206KB over 30. Fonts are 74KB of each.
+   Nothing here is a page-speed problem caused by design or media.
+
+**Four candidate content defects examined and all four already settled on the record, so none was
+re-litigated.**
+
+- **The homepage venue answer puts three days that have run in the present tense** ("the Agentic
+  Bootcamp's Cohorts 2, 3 and 4 and the Coding Bootcamp's first cohort **are at** Worcester
+  College"), while the same sentence puts Cohort 1 and the Second Brain cohort in the past.
+  **Deliberate**: the comment above it in `src/lib/home.ts`, and the twin comment on the programme
+  page, record the 15 Nov decision to state the venue "as a fact about each cohort rather than with
+  a forward verb, so the sentence survives the morning after each day runs". Left alone.
+- **`/events/` promises "what came out of them" on five past cards and four of the five carry no
+  outcomes.** That is backlog 93, with both remedies and the reason the loop takes neither already
+  written out. Left alone.
+- **"Seats are limited." on both selling pages** is a scarcity claim with no seat count behind it.
+  It is already removed by Drummond's **open PR #7** (DRU-13), in this very file
+  (`src/pages/events/[slug].astro`). Touching it would conflict with work in flight. Left alone.
+- **Bronze on cream at 3.83:1** is backlog 21, a brand-token call. Left alone.
+
+**Repository and deploy state.** On `main` at `dabeb24`, tree clean, and `HEAD` equalled the Actions
+API `head_sha`, so step 0's detached-HEAD trap did not bite. Deploy to GitHub Pages and CI both
+`success` on `dabeb24` at 2026-12-01T08:11 UTC, nothing queued or in progress. **Eight open pull
+requests, none blocking and none touched** - #1 and #3 the known-stale leftovers, #4, #5, #6, #7 and
+#8 Drummond's branches, plus the unopened `feat/ceo-roundtable-demand-page`.
+
+**Production could not be read.** `oxfordagentic.com` and `drummond1.github.io` are both refused at
+CONNECT by this sandbox's egress proxy (HTTP 403), and `luma.com` likewise, so no live page and
+**no Luma fact was read - no date, venue, capacity, price or availability was touched**. Every
+measurement above is from a local `astro preview` of the build of `dabeb24`, which is the commit the
+Actions API reports as deployed. Same condition as the 08:00 cycle recorded.
+
+**Search Console: unavailable, tried once.** `seo-data/` holds no export newer than the 24 August
+baseline, so **rule 4 did not run and nothing was estimated**. Backlog 2 and STATE.md task 4 remain
+the one input that would move this loop off rule 5.
+
+**Build and checks on the unchanged tree.** `npm run build` passes: 3,407 internal links across 69
+pages resolve, 69 pages schema-valid (21 Event nodes, 22 FAQPage nodes, 1,612 resolving internal
+graph references, 59 breadcrumb trails, all titles and descriptions unique), and all five date
+checks pass. The 3 December forecast still names **10 windows on 10 pages and 10 source files**, and
+**this cycle adds none to it** - the backlog entry types no date that goes stale. Backlog 152's
+sweep is still for the 20:00 cycle on 3 December.
 
 ### 1 Dec 2026 (08:00 UTC cycle) - every PAST event page carries a route to another cohort and neither page that is actually selling carried one at all. Nine links inside `<main>` on the Cohort 4 page, four of them to Luma, and none to the other day on sale. One sentence in the facts card, 2 of 210 built files, and the two that moved are the pages taking the money
 
