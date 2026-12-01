@@ -4113,9 +4113,114 @@ Status: `todo` · `blocked` (why) · `doing`
     The same harness also mis-targeted `#proof`, which is the id of the band's `<h2>` and not of its
     `<section>`, so a `querySelector('#proof')` measures a 67px heading and finds no figures inside it. Both
     were harness faults and neither was a site defect, which is the point of recording them.
+    - **A THIRD fault of the same family, found 1 Dec 2026 (02:00 UTC cycle), and it is the one most likely
+      to catch the next cycle out.** `innerText` applies **`text-transform`**. This site sets
+      `text-transform: uppercase` on its event meta lines, buttons and footer rows, so a browser-side sweep
+      for `/3 December 2026/` fails on the homepage and the Cohort 4 page while a visible `<span>` on each
+      renders *"THURSDAY, 3 DECEMBER 2026"*. Four assertions failed that way before the regex was made
+      case-insensitive, after which the same harness returned **88 of 88**. Taken with the `<details>`
+      fault above: a browser sweep sees **less** text than the HTML in one direction and **differently
+      cased** text in the other. **Match case-insensitively and prefer `textContent`, or read the built
+      HTML.**
 
 
 ## Shipped
+
+### 1 Dec 2026 (02:00 UTC cycle) - NO SITE CHANGE, deliberately, and five fresh censuses are why rather than a shortage of ideas. Four probes decline on their own fields; the one that matters reproduces yesterday's finding on different words two days before Cohort 4, off the same two PASSED Luma pages, with one of them apparently still advertising places. Evidence, one review-list confirmation and one method note committed; 0 of 210 built files moved
+
+**Nothing shipped to the site, and this entry says why before it says anything else.** The cycle's one
+commit carries `seo-data/geo-citations.md`, `outreach/review-list.md` and this file. **No page, component,
+content file, schema module, script or config was touched.** The rule this follows is the standing one - a
+cycle may legitimately make no change, and the quality threshold does not drop because the loop has run.
+
+**Five censuses were run fresh over the built site this cycle and all five came back clean. Recorded in
+full so no cycle re-derives them.**
+- **Inbound internal links per page, and the orphan question with it.** Counted over all 69 built pages:
+  every one of the **58 indexable** pages has at least one inbound internal link, and every page with
+  **zero** is `noindex` and absent from the sitemap - `/404.html`, `/ceo-roundtable/`, `/home-original/`,
+  `/first-workflow-picker/`, `/find-your-bootcamp/`, `/office-hours/` and `/team/josh-lawman/`. **There is
+  no orphan.** `/team/josh-lawman/` looked like one (zero inbound where every other team page has one from
+  `/team/`) and is not: it is `noindex`, out of the sitemap, and has no file in `src/content/team/`.
+- **Canonicals.** All 58 indexable pages carry a self-referential absolute canonical matching their own
+  URL exactly. **0 mismatches.**
+- **Metadata lengths.** Over the same 58: **0** titles over 60 characters, **0** descriptions over 160 or
+  under 70, **0** pages missing either.
+- **`Person.sameAs`, which looked like a gap and is already decided in the source.** Every team member who
+  publishes a LinkedIn profile carries it as `sameAs` on their `Person` node, and `src/lib/schema.ts:54`
+  **deliberately filters `linkedin.com/in/` out of the Organization**, with the reasoning written beside
+  it: a personal profile identifies a person, not the organisation. **The only `sameAs` genuinely absent is
+  the Organization's**, which is backlog 2b and needs a third-party identity this business does not have.
+- **The two programme pages with no day on sale.** Second Brain and Coding each say *"Dates for the next
+  cohort are being confirmed"*, offer a register-interest route by email, link `/events/`, and carry the
+  footer's two Agentic days on sale. Neither strands a visitor.
+
+**Four probes, zero citations, the fifty-ninth consecutive set - and probe 4 is a reproduction, which is
+worth more than a new finding.** Yesterday's 14:00 cycle asked a dated local buyer query three days before
+Cohort 4 and reached the brand only through **passed** Luma listings. Asked again today in different words
+(*"one day agentic AI bootcamp Oxford December 2026 book a place"*), **two days out**, the instrument
+returned the **same two passed Luma pages** - `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s` - added the
+**stale `allai.events` record dated 21 Jul 2026**, and closed with *"I couldn't find a December 2026 date
+... so I can't confirm a session you can book for that month."* **No page of this site appeared.** Two
+independent phrasings a day apart agreeing is the strongest form this log's reach finding has taken.
+**One new detail**, unverified because `luma.com` does not resolve from here: the engine reported that of
+the two listings, *"one lists Worcester College as the venue, and the other shows only five spots left"*.
+A passed day still advertising places, to a buyer an engine has just sent there. It is off this domain, so
+it went to `outreach/review-list.md` as a confirmation of the 30 November item rather than as a new ask.
+
+**Probes 1, 2 and 3 decline on their own fields, and probe 3 declines twice over.** Probe 1 (a team all
+using ChatGPT their own way) is **OpenAI's and Atlassian's own documentation**, eight of sixteen results -
+the platform-vendor composition the standing rule refuses. Probe 2 (which tool to learn first) is consultant
+listicles and carries the decisive objection of the 27 and 28 November declines: **the honest answer runs
+through monthly prices**, and this site publishes none by decision. Probe 3 (who signs off a day of training
+for a team of five) **passed the winnability gate** - the engine admitted outright that *"the search didn't
+turn up a universal answer"* - and still produces nothing, because **this site already answers it**:
+`/guides/getting-an-ai-bootcamp-approved/` carries sections headed *"If you are the one who signs it off"*
+and *"The four questions that come back"*, and the true answer for a reader in someone else's organisation
+is *"whoever owns your AI or data-handling policy"*, which is what the engine itself said. A Q&A block
+restating that would add a wrapper and no fact.
+
+**No new guide and no Q&A refresh, and the allowances were available rather than spent.** 32 guides, newest
+`publishDate` 20 October, **none this week** (Mon 30 Nov to Sun 6 Dec, Europe/London; 1 December is a
+Tuesday, so the four 30 November cycles sit in this week too and none of them published either). Both of
+today's allowances were open and both were left.
+
+**Checks, run on the unchanged tree, so the record measures production's source rather than a diff.**
+`npm ci` then `npm run build`: build, internal links (**3405** across 69 pages), outbound links (12
+third-party warnings, all of them the sandbox's egress proxy rather than the sites - `luma.com`,
+`linkedin.com`, `arxiv.org` and `ico.org.uk` do not resolve from here), schema (**69 pages valid, 21 Event
+nodes (9 top-level, 12 nested entity), 22 FAQPage nodes, 128 offset-bearing publication dates, 1612
+resolving graph references, 59 breadcrumb trails, all titles and descriptions unique**) and all five date
+checks green. The 3 December forecast still prints the same **10 windows on 10 pages from the same 10
+source files**. `astro check` was not run, for the reason earlier cycles record: `@astrojs/check` is not a
+dependency and the command asks to install it interactively.
+
+**Inspected in Chromium at 375px and 1280px over five pages - 88 assertions, 88 passed** - spent on the
+pages that sell, because production is unreachable and the built tree is the only readable copy of what is
+live. `/`, `/events/`, `/bootcamps/oxford-agentic-bootcamp/` and the two on-sale event pages: every page
+200, no horizontal overflow, no image without `alt`, no duplicate `id`, no heading-level skip, exactly one
+`h1`, every `ld+json` block parsing **in the browser**, and no page error, at both widths. The Cohort 4
+page - the one taking the booking for Thursday - prints "3 December 2026" and offers a booking route at
+both widths; the homepage prints both 3 December 2026 and 28 January 2027. **Four of those assertions
+failed on the first run and none was a site defect**: `innerText` applies `text-transform`, and this site
+uppercases its event meta lines, so a case-sensitive sweep misses a date that renders as
+"THURSDAY, 3 DECEMBER 2026". Added to **backlog 163** as the third harness fault of that family.
+
+**Search Console: unavailable, tried once.** `seo-data/` holds no export newer than the 24 August baseline
+and the repository's own `scripts/fetch-search-console.mjs` path is unchanged, so **rule 4 did not run and
+nothing was estimated**. The **Search Console export** workflow went green again yesterday at 17:19 UTC
+having written no file, which is its designed behaviour without the `GSC_SERVICE_ACCOUNT_KEY` secret.
+**Backlog 2 and STATE.md task 4 are still the single input that would move this loop from rule 5 to rule 4.**
+
+**Production could not be read, and neither could Luma.** `oxfordagentic.com` does not resolve from this
+sandbox and the egress proxy refuses it at CONNECT (HTTP 403); `luma.com` does not resolve either. So no
+live page, no `build.txt` and no Luma fact was read, and **no event fact was touched** - no date, venue,
+capacity, price or availability. Deploy state came from the Actions API: Deploy and CI both success on
+`bde0e8a`, completing 2026-11-30T20:12 UTC, nothing queued or in progress, and `HEAD` equalled `origin/main`
+at the start of the cycle, so step 0's detached-HEAD trap did not bite.
+
+**Backlog 152's 3 December sweep is untouched and still cannot run**: those ten sentences are true today.
+The cycle positioned to do it is the **20:00 UTC cycle on 3 December**, the first scheduled run after
+Cohort 4 ends at 17:00.
 
 ### 30 Nov 2026 (20:00 UTC cycle) - NO SITE CHANGE, deliberately. Four probes found the query that describes this product almost word for word, and it is answered by seven bookable UK listings with no page of ours and no Luma page of ours in it. The handle the field is selected on is the tool name, which this site publishes in 1 title of 69. That is a positioning call and backlog 2b, not a metadata tidy. Evidence, one off-page note and two backlog entries committed; 0 of 210 built files moved
 

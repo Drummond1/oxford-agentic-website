@@ -5,6 +5,70 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-12-01 (02:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-NINTH CONSECUTIVE SET - AND PROBE 4 REPRODUCES YESTERDAY'S DATED LOCAL FINDING TWO DAYS BEFORE COHORT 4, OFF THE SAME TWO PASSED LUMA PAGES PLUS THE STALE allai.events RECORD, WITH ONE OF THEM APPARENTLY STILL ADVERTISING SPOTS
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this sandbox and the egress proxy refuses it at CONNECT (HTTP
+403). **`luma.com` does not resolve either**, so no Luma fact was checked and **no event fact was touched** -
+no date, venue, capacity, price or availability. Every site fact below comes from committed files or built
+output.
+
+**Dedupe by backlog 136's method, twenty-fifth use, run BEFORE the questions were chosen and counted over
+the 1056 logged question rows.** Counts on the axis word: `shadow` 0, `everyone using` 0,
+`chatgpt for everything` 0, `which tool first` 0, `learn first` 0, `sign off` 0, `five people` 0,
+`what does a day look like` 0, `run sheet` 0, `near london` 0, `outside london` 0, `london or oxford` 0,
+against `bring` 44, `group` 58, `enough` 19, `travel` 11, `laptop` 9, `colleague` 6, `week after` 5,
+`hour by hour` 5, `agenda` 5, which were left alone. The geography axis (`near london`, `outside london`)
+scored 0 and was **deliberately not probed**: the only page it could produce is a location page, which is a
+standing decision against, so spending a probe on it would buy nothing.
+
+| # | Question | oxfordagentic.com cited? | What answered instead |
+|---|---|---|---|
+| 1 | my team all use ChatGPT their own way and nothing is standardised, how do we get one agreed AI workflow (`shadow`, `everyone using`, `chatgpt for everything`, all 0) | **No** | academy.openai.com x5, cdn.openai.com, sites.google.com/openai.com, atlassian.com x2, learning.atlassian.com, gend.co x3, balsamiq.com, convinceandconvert.com, hashnode.com |
+| 2 | which AI tool should a non-technical business owner learn first (`which tool first`, `learn first`, both 0) | **No** | lilachbullock.com x4, clickup.com x3, sage.com x2, mindstudio.ai, uschamber.com, dynamicbusiness.com, cbtnuggets.com, skillshare.com, squarespace blog, irrigreen.com |
+| 3 | who needs to sign off on a day of AI training for a team of five (`sign off`, `five people`, both 0) | **No** | maven.com x4, atlassian.com x4 (+aibw.atlassian.com), ivee.jobs x3, newhorizons.com, mentorcruise.com, zapier.com, metacto.com, lilachbullock.com, scaledagile.com, a GitHub Pages blueprint |
+| 4 | one day agentic AI bootcamp Oxford December 2026 book a place | **No page of this site** - but the brand was reached through `luma.com/oxfordagentic2` (Cohort 2, passed) and `luma.com/k7c2rm5s` (Cohort 1, passed) and the `allai.events` record | lifelong-learning.ox.ac.uk x7 / conted.ox.ac.uk x2, sbs.ox.ac.uk, imperial.ac.uk, eventbrite.co.uk (the competitor London Claude day), nobleprog.co.uk/agentic-ai/training/oxford, allai.events |
+
+**Reading.**
+
+- **Probe 4 is the finding and it is a reproduction, not a new one - which is the point.** Yesterday's
+  14:00 cycle asked *"AI bootcamp Oxford December 2026 one day in person"* three days out and got the brand
+  reached entirely through two **passed** Luma pages. Asked again today in different words, two days out,
+  the instrument returns **the same two passed Luma pages**, adds the **stale `allai.events` record dated
+  21 Jul 2026**, and closes with *"I couldn't find a December 2026 date for the Oxford one-day agentic AI
+  bootcamp, so I can't confirm a session you can book for that month."* **There is one on sale on
+  3 December and one on 28 January, both published on this site with full `EducationEvent` schema, and
+  neither was reachable.** Two independent phrasings a day apart agreeing is worth more than either alone.
+- **One new detail, and it belongs to Drummond rather than to this repository.** Of the two passed Luma
+  listings the engine cited, it reported that *"one lists Worcester College as the venue, and the other
+  shows only five spots left"*. **Unverified** - `luma.com` does not resolve from here, so this is a search
+  snippet and not a reading of the page. If it is accurate, a listing for a day that has run is still
+  advertising remaining places, to a buyer the engine has just sent there. Added to the existing
+  `outreach/review-list.md` item rather than filed as a new one, because it sharpens the 30 November ask
+  instead of replacing it.
+- **The field in probe 4 is the university wall again, nine citations of it**, which the 30 Nov 14:00 entry
+  already called structurally unwinnable on a dated Oxford query, plus one competitor Eventbrite day and
+  NobleProg's Oxford agentic page. **No change is proposed from it.** The site's own December page is
+  correct, complete and well linked - 67 inbound internal links, self-referential canonical, full event
+  schema with `offers`, `performer`, `superEvent` and `subEvent`. This is reach, and reach off this domain
+  is backlog 2b.
+- **Probes 1, 2 and 3 each decline on their own field, and all three fail the WINNABLE half.** Probe 1 is
+  **OpenAI's and Atlassian's own documentation** - eight of sixteen results - which is the platform-vendor
+  composition this log refuses by standing rule. Probe 2 is consultant and vendor listicles, and carries
+  the same decisive objection as the 27 and 28 November declines: **the honest answer runs through monthly
+  prices** (the top source answers in "£20/month"), and this site publishes none by decision. Probe 3 is
+  course vendors and consultancies selling the governance comparison.
+- **Probe 3 also closes itself on the CONVERTING half from the other direction, and that is worth
+  recording.** The engine admitted no authoritative answer exists - *"The search didn't turn up a universal
+  answer... these are vendor and consultant sources, not an authoritative rule"* - which normally passes the
+  winnability gate. It still produces nothing to write, for two reasons. **This site already answers it**:
+  `/guides/getting-an-ai-bootcamp-approved/` carries a section headed *"If you are the one who signs it
+  off"* and another on *"The four questions that come back"*. And the true answer for a reader in someone
+  else's organisation is *"whoever owns your AI or data-handling policy"*, which is what the engine already
+  said. A Q&A block restating it would add a question-shaped wrapper and no fact. **No guide, no Q&A
+  refresh.**
+
 ## 2026-11-30 (20:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE FIFTY-EIGHTH CONSECUTIVE SET - AND THE ONE QUERY THAT DESCRIBES THIS PRODUCT ALMOST WORD FOR WORD RETURNED SEVEN BOOKABLE UK LISTINGS, NONE OF THEM OURS
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

@@ -11,6 +11,26 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **CONFIRMATION of the item immediately below, not a new find - the same thing happened again a day later
+  on different words, and there is one new detail in it.** Found 1 Dec 2026 (02:00 UTC cycle) by the dated
+  local probe *"one day agentic AI bootcamp Oxford December 2026 book a place"*, run **two days before
+  Cohort 4**. **Nothing contacted, submitted, claimed, signed up for or paid for, and `luma.com` does not
+  resolve from this sandbox**, so everything below is what the search returned, not a reading of a page.
+  - **The same two passed Luma listings answered for the brand again** - `luma.com/oxfordagentic2` and
+    `luma.com/k7c2rm5s` - with **no page of this site** in the answer, and the engine again closing that it
+    *"couldn't find a December 2026 date ... so I can't confirm a session you can book for that month"*
+    while 3 December and 28 January are both on sale and both published here.
+  - **The stale `allai.events` record is back in the answer**, still dated **21 Jul 2026**, which is the
+    standing ask already on this list.
+  - **NEW, and the reason this is worth two minutes rather than nothing:** the engine reported that of the
+    two Luma listings, *"one lists Worcester College as the venue, and the other shows only five spots
+    left"*. **Unverified from here.** If it is accurate, a listing for a day that has already run is still
+    showing remaining places to a buyer an answer engine has just sent to it. That is a worse version of
+    the venue-conflict problem recorded yesterday, and it is fixed in the same place: on the Luma pages, by
+    whoever owns the account.
+  - **Still Drummond's, and nothing about it is doable from this repository.** The site's December page is
+    correct, complete and well linked. What an engine finds instead lives on luma.com and allai.events.
+
 - **No new host, twelfth consecutive cycle - but the 24 November entry's one open unknown is now very
   probably closed, and there is a new, concrete two-minute job in it for Drummond.** Found 30 Nov 2026
   (14:00 UTC cycle) by one dated local buyer probe, *"AI bootcamp Oxford December 2026 one day in person"*,
