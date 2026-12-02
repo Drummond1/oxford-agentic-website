@@ -5,6 +5,109 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+## 2026-12-02 (02:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, AND THE ONE OF THEM THAT MATTERS CLOSES BACKLOG 166 WITH A MEASURED NO: ASKED WITHOUT THE PHRASE, NOT ONE OF NINETEEN LISTINGS IN THIS FIELD REACHES FOR A "BRING YOUR OWN X" CONSTRUCTION. NO SITE CHANGE SHIPPED, AND THE OFF-PAGE DEDUPE CAME BACK EMPTY TOO
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident,
+so the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read,
+and it was tested both ways.** `oxfordagentic.com` and `luma.com` each fail at DNS (`getent hosts` returns
+nothing for either) and `luma.com` is refused at CONNECT by the egress proxy (HTTP 403). So no live page,
+no `build.txt`, and **no Luma fact was read - no date, venue, capacity, price or availability was touched.**
+**Deployment state was read the other way the standing rules allow**, through the Actions API: `Deploy to
+GitHub Pages` is `completed/success` for `57fcb26`, which is `origin/main`'s HEAD, the newest commit is five
+hours old, and the working tree is clean. Every site fact below comes from committed files or from a local
+build of `57fcb26`.
+
+**The dedupe ran before the questions, by backlog 136's method rather than by grepping the prose.** The
+question column extracts to **348** distinct strings, which were read before any axis was chosen. Four were
+picked that the list does not hold: the non-leading format probe backlog 166 left as an open experiment, a
+credentials-and-permissions axis, a mixed-ability axis, and a sold-out-and-waitlist axis. The eight-times-run
+January commercial probe for Cohort 5 was dropped on the count rather than asked for a ninth time.
+
+| Question | oxfordagentic.com cited? | What else ranks |
+|---|---|---|
+| one day workshop where I work on my own real job rather than a sample exercise AI UK in person | **No** (0 of 19) | BrainStation London and Toronto, Cambridge (`training.cam.ac.uk`, `science.ai.cam.ac.uk`), UCL, City Lit, LSBU, Brinsbury, Activate Learning, Curtin (AU) ×2, OERC Oxford, Eventbrite ×2, Ticket Tailor, Cademy, Internshala, journalism.co.uk |
+| how do I give an AI agent access to my work email and files without sharing passwords small business | **No** (0 of 20) | `proton.me` **11 of 20** (one credentials post in nine locales, plus two more Proton pages), 1Password ×2, Nylas developer docs, Microsoft Learn ×2, PCWorld ×2, LinkedIn, Skool forum thread |
+| my team are all at different levels with AI will a hands-on workshop work for mixed ability UK | **No** (0 of 19) | gov.uk "Skills for AI" ×3, Cambridge ×3, UCL, OERC Oxford, Warwick, Loughborough, Imperial, NHS England, Atlassian, BrainStation ×2, Neon Futures (schools) ×2, MentorCruise, a Luma listing |
+| UK one day AI workshop sold out is there a waiting list how to hear about the next date | **No** (0 of 15) | Cambridge course catalogue **6 of 15**, INSEAD UK alumni blog, codebreak.co.uk, a JotForm sign-up, Turing AI UK FAQs, Eventbrite, UCL, Meetup, BrainStation, a Luma listing |
+
+### Probe 1 closes backlog 166, and the measurement is the whole of it
+
+Backlog 166 was written on 1 December after a cycle put *"bring your own task"* into two of its own probes and
+then read the engine's *"none explicitly advertises a 'bring your own task' format"* as a finding about the
+market. It left one experiment: ask again **without** the phrase, describe the format instead, and count how
+many results in the field reach for a "bring your own X" construction unprompted. Its own closing rule was
+**"If several do, the question becomes whether to add that vocabulary ... If none do, the item closes."**
+
+**None do. Zero of nineteen.** Not one listing title, page title or URL in that field carries the
+construction - the field names itself "AI Fundamentals", "Hands on AI", "AI in the Workplace", "AI for the
+Workplace: practical skills for work", "AI for professionals: building everyday capability", "Transferable
+skills for working with AI", "Practical AI for Business". The single unprompted instance the item recorded
+(an Eventbrite competitor's *"Agentic AI in Business - bring your own dev"*) stays a single instance. **So the
+item closes with a no, and no copy change to the commercial pages is warranted** - which is the outcome that
+needed no decision from Drummond, since the alternative was a copy call on the pages that take the money.
+
+**One honest caveat, recorded because it is the same failure one notch weaker.** The engine's own synthesis
+said *"Only some of them clearly let you bring your own job into the session"*. That sentence is traceable to
+the query, which said *"my own real job"* - it is the engine's paraphrase of what it was asked, not vocabulary
+read off a listing. The finding above is stated over the **listings**, which is the only part of the result
+the query cannot have written.
+
+**What the same probe found instead, and it is a reach failure rather than a coverage one.** Three of the four
+options the engine recommended came with its own admission that it could not tell from the listing whether
+you work on your own task: *"the snippet doesn't say whether participants use their own work tasks, so ask the
+provider before booking"*, *"It's not clear from the listing whether you'd work on your own real job"*, *"The
+snippet doesn't say it uses your own tasks"*. This site answers that question in plain words on **24 of 69
+built pages** ("bring one real task", measured in `dist/` this cycle; `bring your own task` is on **0**). So
+the differentiator is published, the field does not state it, the engine told the buyer to go and ask - and no
+page of ours was in the nineteen. That is backlog 2b, the empty `Organization.sameAs` and the absent external
+link, not a sentence anyone can write on this domain.
+
+### Probes 2 and 3 were declined on the topic gates
+
+- **Credentials and permissions** - 20 results, **11 of them `proton.me`**, of which **nine are the same
+  credentials post served in nine locales** (`/th/`, `/nb/`, `/it/`, `/hi/`, base, `/ru/`, `/ro/`, `/sv/`,
+  `/es-419/`). The rest are 1Password ×2, Nylas's developer docs, Microsoft Learn ×2 and PCWorld ×2. Platform
+  and password-vendor marketing almost without remainder, so it fails WINNABLE; and the searcher is
+  configuring OAuth scopes rather than booking a day in Oxford, so it fails CONVERTING independently.
+  The honest answer also runs through a vendor's own consent screens, which this site does not control.
+  (Worth noting against backlog 67, which asks a neighbouring question: the field's answer is delegated
+  OAuth, a dedicated agent account, one revocable credential per agent and starting on non-sensitive
+  content. Nothing here needs writing to know that.)
+- **Mixed ability in a team** - 19 results, **12 of them institutional publishers on their own subject**:
+  gov.uk's "Skills for AI: what works for AI upskilling in the UK" ×3, Cambridge ×3, OERC Oxford, UCL,
+  Warwick, Loughborough, Imperial and NHS England. That is the institutional-publisher clause at its
+  clearest, the same shape that killed the charity vertical on 16 Oct and the legal vertical on 22 Oct. The
+  engine did volunteer a gap - *"None of the results studied a mixed-ability adult team directly"* - but a
+  gap inside a field owned by gov.uk and four universities is not one this domain wins, and the level-fit
+  axis is already answered on the programme pages (backlog 9's declined "is this too basic?" candidate).
+
+### Probe 4 raises a coverage question and deliberately does not answer it
+
+The field's answer to "it is sold out, how do I hear about the next date" is consistent and practical: a
+waiting list (INSEAD's *"please add your name to the waiting list and we will contact you if a space becomes
+available"*), an early-bird list opened before the public date, "register your interest" against unscheduled
+dates (Cambridge), and the warning that an unconfirmed place may be reallocated to someone waiting. The
+engine closed that it *"didn't find a single general answer"*.
+
+**This site half-answers it and the half it is missing is not the loop's to write.** What is published and
+true: the capacity answer on both programme pages and three event pages says the number of places left is on
+the booking page, and the "Hear about new dates first" capture renders in the footer of every page. What is
+**not** published anywhere in prose: what a buyer does when there are none left. The site's own code already
+takes a position - `EventCard.astro` and `events/[slug].astro` both render **"Join the waitlist"** for a
+`soldout` status, and Cohort 2's file records that it did sell out - but **whether Luma actually operates a
+waiting list on these events is an event fact, and `luma.com` does not resolve from this sandbox by either
+route**. Writing "the booking page will offer you a waitlist" tonight would be asserting a third party's
+behaviour unverified. Filed as backlog 167 rather than shipped.
+
+### Off-page: the dedupe came back empty, which is worth recording
+
+Every aggregator and listing route in all four fields was already in `outreach/review-list.md`: Cademy (31
+mentions), Ticket Tailor (4), Meetup (10), MentorCruise (6), Eventbrite, City Lit, BrainStation and the Luma
+calendars all long recorded. **Nothing new was added, nothing was contacted, submitted, claimed, signed up
+for or paid for, and no account was made.** Two of tonight's fields placed a `luma.com` listing that is not
+ours while no page of ours appeared, which is the pattern the 30 November and 1 December entries already
+describe and which backlog 2b holds.
+
 ## 2026-12-01 (20:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THE SIXTY-SECOND CONSECUTIVE SET - AND PROBE 4 IS THE ONE THE 14:00 CYCLE COULD NOT GET: A QUERY ALMOST WORD FOR WORD THE TITLE OF A PAGE THIS SITE HAS PUBLISHED SINCE JULY, ON 11 BUILT PAGES, RETURNING EIGHTEEN PROVIDER BLOGS AND NOT THAT PAGE. IT IS ALSO WHERE THIS CYCLE'S ONE CHANGE CAME FROM
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident,

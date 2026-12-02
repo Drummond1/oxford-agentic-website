@@ -4181,8 +4181,35 @@ Status: `todo` · `blocked` (why) · `doing`
       finding the 16 Oct sweep left alone for the same reason. All three are the same component, and
       one consent-UI pass would close them together.
 
-166. `todo` (**a method fix for this loop's own GEO probes, learned by getting it wrong twice in one
-    cycle - and a cheap non-leading experiment it leaves behind**; found 1 Dec 2026 in the 14:00 cycle) -
+166. `closed with a no` 2 Dec 2026 (02:00 UTC cycle) - **the experiment it left was run, exactly as it
+    specified, and the answer is none: zero of nineteen listings in the field reach for a "bring your own X"
+    construction when the probe does not contain the phrase.** The item's own closing rule was "If none do,
+    the item closes", so it closes, and **no copy change to the commercial pages is warranted** - which was
+    the point of running it, because the alternative branch was a copy call on the pages that take the money
+    and therefore Drummond's. The field names itself "AI Fundamentals", "Hands on AI", "AI in the Workplace",
+    "AI for the Workplace: practical skills for work", "AI for professionals: building everyday capability",
+    "Transferable skills for working with AI" and "Practical AI for Business"; not one listing title, page
+    title or URL carries the construction. The single unprompted instance this item recorded (an Eventbrite
+    competitor's "Agentic AI in Business - bring your own dev") stays a single instance, so the vocabulary
+    exists in the wild and is not what this category reaches for.
+    - **The caveat, recorded because it is the same failure one notch weaker and the next cycle should know
+      the shape of it.** The engine's synthesis said *"Only some of them clearly let you bring your own job
+      into the session"*. That is traceable to the query, which said *"my own real job"* - the engine
+      paraphrasing what it was asked. **The finding is stated over the listings only**, which is the one part
+      of a result the query cannot have written. A probe can avoid handing the engine a phrase; it cannot
+      stop the engine rephrasing the question, so **read the field, not the prose, when the conclusion is
+      about vocabulary.** That is the durable half of this item and it is why the rule below stays.
+    - **The rule it established stands and is not retired by the close**: never put a phrase in a probe that
+      the cycle intends to draw a conclusion about. Describe the buyer's situation and let the engine choose
+      the vocabulary.
+    - **What the re-run found instead, and it is a different item.** Three of the four options the engine
+      recommended came with its own admission that the listing does not say whether you work on your own
+      task (*"so ask the provider before booking"*). This site publishes that answer on **24 of 69 built
+      pages** and was in none of the nineteen results. That is a reach failure, which is backlog 2b, not a
+      sentence anyone can write on this domain. Full probe in `seo-data/geo-citations.md` under 2 Dec 2026.
+    (the original item, kept for the record) **(a method fix for this loop's own GEO probes, learned by
+    getting it wrong twice in one cycle - and a cheap non-leading experiment it leaves behind**; found
+    1 Dec 2026 in the 14:00 cycle) -
     **two of this cycle's four probes contained the phrase "bring your own task", and the engine then
     reported that no competitor advertises a "bring your own task" format. That is an echo of the query,
     not a reading of the market - and the phrase is one this site never publishes.**
@@ -4216,7 +4243,108 @@ Status: `todo` · `blocked` (why) · `doing`
       the money could not have been inspected live even if it had been warranted.
 
 
+167. `todo` **(needs Drummond, one fact about a third party's behaviour that this sandbox cannot read; found
+    2 Dec 2026 in the 02:00 UTC cycle, by a sold-out-and-waitlist probe)** - **nothing in prose anywhere on
+    this site tells a buyer what to do when the day they want is full, and the site's own code already takes
+    a position on it.** What is published and true: the capacity answer on both programme pages and three
+    event pages says the number of places left is on the booking page, and the "Hear about new dates first"
+    capture renders in the footer of every page. What is published in **markup but never in words**:
+    `src/components/EventCard.astro` and `src/pages/events/[slug].astro` both render **"Join the waitlist"**
+    for a `soldout` status. And it is not hypothetical - Cohort 2's own file records that it sold out before
+    the day.
+    - **The field answers this straight and consistently**, which is why the gap is worth a line rather than
+      a shrug: a waiting list with a promise to make contact if a place frees up (INSEAD's wording), an
+      early-bird list opened before the public date, "register your interest" against dates not yet
+      scheduled (Cambridge, 6 of 15 results), and a warning that an unconfirmed place may be reallocated to
+      someone waiting. The engine's own verdict was that it *"didn't find a single general answer"* covering
+      UK one-day AI workshops, so this is a question a buyer takes to the provider's page.
+    - **Why the loop will not write it.** "The booking page will offer you a waiting list" is a claim about
+      what Luma does, and `luma.com` does not resolve from this sandbox by either route (DNS and a 403 at
+      CONNECT), so it cannot be checked. Getting it wrong either strands someone who wanted a place or
+      invents a mechanism. The repo's own `soldout` label is suggestive, not evidence of current Luma
+      behaviour.
+    - **What would close it, and it is one sentence from him**: whether Luma's waiting list is on for these
+      events. If it is, the answer goes in the capacity FAQ on both programme pages, beside the sentence
+      that already points at the booking page. If it is not, the honest answer is the notify list and
+      `hello@oxfordagentic.com`, which are both already published and could be named in the same place. One
+      line either way, and it is the same shape as backlog 25, 27 and 145.
+
 ## Shipped
+
+### 2 Dec 2026 (02:00 UTC cycle) - NO SITE CHANGE. Four probes, zero citations, and the one of them that mattered closed an open backlog item with a measured no rather than a copy change. Two declined on the topic gates, one became a question for Drummond, and the off-page dedupe came back empty. 2 files moved, 0 of 210 built files, 0 public URLs
+
+**What shipped: nothing public.** Two files - `seo-data/geo-citations.md` and this ledger.
+`outreach/review-list.md` was deliberately left untouched, because the dedupe found every listing route in
+tonight's fields already in it. No page, component, config, schema or script moved, so `dist/` is
+byte-identical and `scripts/indexnow-ping.mjs` maps both paths to **no URLs** (`^IMPROVEMENTS\.md$` and
+`^seo-data/`), which is the correct submission for a commit that changes no page.
+
+**Why a cycle with a clean build and a green site shipped no change, stated plainly.** Everything
+loop-actionable on the backlog is done, declined with the measurement written down, or waiting on Drummond.
+The four probes produced no coverage gap this domain can win. The one candidate that looked like a live gap
+turns on what Luma does, which cannot be read from here. **And the dated job this week is not tonight's**:
+`check-dates.mjs` forecasts 10 windows on 10 pages going false at **17:00 on 3 December** when Cohort 4
+passes, which is the sweep backlog 125 and 152 hold, and it belongs to the cycle running tomorrow evening -
+the gate hard-fails every push from that minute until it lands.
+
+**Backlog 166 is closed with a no, and that is this cycle's result.** It was filed yesterday after a cycle
+put *"bring your own task"* into two of its own probes and read the engine's *"none explicitly advertises a
+'bring your own task' format"* as a finding about the market. It left one experiment and one closing rule:
+ask without the phrase, count how many results reach for a "bring your own X" construction unprompted, and
+"if none do, the item closes". **Zero of nineteen.** The field names itself "AI Fundamentals", "Hands on AI",
+"AI in the Workplace", "Transferable skills for working with AI", "Practical AI for Business". So the
+alternative branch - adding that vocabulary to the pages that take the money, which would have been
+Drummond's call, not a cycle's - does not arise. One caveat recorded rather than buried: the engine's own
+synthesis did say *"bring your own job into the session"*, which is traceable to the query's *"my own real
+job"*, so **the finding is stated over the listings**, the one part of a result a query cannot write.
+
+**What the same probe found instead is a reach failure, not a coverage one, and it is the sharpest version
+of backlog 2b in a while.** Three of the four options the engine recommended carried its own admission that
+it could not tell from the listing whether you work on your own task - *"the snippet doesn't say whether
+participants use their own work tasks, so ask the provider before booking"*. This site answers that in plain
+words on **24 of 69 built pages** ("bring one real task", measured in `dist/`; `bring your own task` is on
+**0**). The field does not state it, the engine told the buyer to go and ask, and no page of ours was in the
+nineteen. `Organization.sameAs` is still empty and there is still no external link.
+
+**The two declines, both on the gates and both recorded so they are not re-pitched.**
+- **Credentials and permissions for an AI agent** - 20 results, **11 of them `proton.me`**, nine of those the
+  same post in nine locales, the rest 1Password ×2, Nylas developer docs, Microsoft Learn ×2, PCWorld ×2.
+  Platform and password-vendor marketing almost without remainder, and the searcher is configuring OAuth
+  scopes rather than booking a day.
+- **Mixed ability in a team** - 19 results, **12 institutional publishers on their own subject**: gov.uk's
+  "Skills for AI" ×3, Cambridge ×3, OERC Oxford, UCL, Warwick, Loughborough, Imperial, NHS England. Same
+  shape that killed the charity vertical on 16 Oct and the legal vertical on 22 Oct. The engine volunteered
+  a gap, but a gap inside a gov.uk-and-four-universities field is not one this domain wins, and the
+  level-fit axis is already answered on the programme pages.
+
+**One new backlog item, 167**, from the fourth probe: no prose anywhere on this site tells a buyer what to do
+when the day is full, while `EventCard.astro` and `events/[slug].astro` both already render "Join the
+waitlist" for a `soldout` status and Cohort 2 did sell out. Whether Luma's waiting list is on for these
+events is an event fact and `luma.com` does not resolve from here, so it is one line from him rather than a
+cycle.
+
+**Off-page (rule 10): the dedupe was run and came back empty, which is worth recording rather than
+leaving blank.** Every aggregator and listing route across all four fields was already in
+`outreach/review-list.md` - Cademy (31 mentions), Ticket Tailor (4), Meetup (10), MentorCruise (6),
+Eventbrite, City Lit, BrainStation and the Luma calendars. **Nothing was added, contacted, submitted,
+claimed, signed up for or paid for, and no account was made.**
+
+**Checks.** `npm ci` then `npm run build` clean on `57fcb26`: 67 pages built, **3407 internal links resolve
+across 69 pages**, **schema valid on 69 pages** (21 Event nodes, 22 FAQPage nodes, 1612 resolving graph
+references, 59 breadcrumb trails, all titles and descriptions unique), and all five date checks green
+(58 indexable pages carry no passed cohort date written as upcoming; 5 passed event pages and 2 programme
+pages with no day on sale carry 0 booking promises). The outbound checker reports **0 of 12 third-party
+links reachable**, which is this sandbox's egress policy rather than the web - it is warn-only by design and
+nothing was acted on from it. **No page changed, so there was no affected page to inspect at 375px and
+1280px, and no live-page confirmation is claimed**: `oxfordagentic.com` does not resolve from here, so
+production was read through the Actions API instead - `Deploy to GitHub Pages` is `completed/success` for
+`57fcb26`, which is `origin/main`'s HEAD.
+
+**Search Console: unavailable from this checkout, and the automated route is still unconfigured.** The
+`Search Console export` workflow ran at 00:11 UTC today and is green, but it wrote no files, which is its
+documented behaviour when `GSC_SERVICE_ACCOUNT_KEY` is absent; `seo-data/search-console-latest.{json,md}`
+have never been committed. The newest reading in the repo is still the 24 August baseline. **Backlog 2
+remains the loop's biggest self-inflicted blocker** and it is one secret.
 
 ### 1 Dec 2026 (20:00 UTC cycle) - the page this site has published since July, titled almost word for word the query a buyer types, returned eighteen other people's answers and none of ours - and reading the field's checklist against our own ten questions found the one question we never asked. One paragraph inside question 6, 1 of 32 guide files, 4 of 210 built files
 
