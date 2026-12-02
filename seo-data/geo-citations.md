@@ -17,6 +17,75 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-02 (14:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, AND ONE OF THE FOUR FOUND A REAL GAP ON OUR OWN PAGE RATHER THAN IN THE FIELD: THE CONFIDENTIALITY ANSWER REASSURED ON THE TOOLING AND SAID NOTHING ABOUT THE SHOWCASE THE SAME PAGE PUTS IN ITS AGENDA. SHIPPED ON THE ONE AGENTIC DAY THAT STAYS ON SALE AFTER TOMORROW
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read:**
+`oxfordagentic.com` does not resolve from this session and is refused at CONNECT by the egress proxy
+(HTTP 403); `www.oxfordagentic.com` and `drummond1.github.io` fail the same way, so there was no live page
+and no `build.txt`. `luma.com` is unreachable on the same policy, so **no Luma fact was read - no date,
+venue, capacity, price or availability was touched.** Deployment state came from the Actions API:
+`Deploy to GitHub Pages` is `completed/success` for `0e51f0d`, which is `origin/main`'s HEAD, with no run in
+flight. Every site fact below comes from committed files or from a local build.
+
+**The dedupe was run the right way round, and it is why these four axes are new.** Backlog 136's command was
+run **before** choosing anything, the 348 distinct question strings were read in full, and the axes were
+picked from what is absent from that list rather than from counts over this file's prose. For the record,
+the concepts checked against the column and found absent: *being seen by the room* (every prior
+confidentiality probe asks about the tools or the data, never about other attendees), *inbox and email
+triage* as a task (the task column holds CRM, board pack, meeting notes, SOP, proposals, contracts, tenders,
+the weekly report and onboarding, but not email), *whether a workflow tool is a prerequisite at all* (tool
+choice has been probed as ChatGPT against Claude against Copilot, and as agents against Zapier or Make, but
+never as "do I need one of these platforms"), and *customer enquiries and bookings* as a task. Concepts
+considered and rejected as already worked: progression after the day, cohort composition, travel to Oxford,
+mixed-ability teams, evening and weekend formats. Concepts rejected on the standing decisions before being
+asked: anything turning on a certificate or CPD hours, and step-free access.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| will I have to share my company's real work in front of other attendees at a hands-on AI workshop confidential | **No** (0 of 17) | `lewissilkin.com`, `iapp.org` (twice), `webucator.com`, `confidentialcomputing.io` (twice), `accelevents.com` (five of the seventeen, one event), `ibm.com`, `scai.sorbonne-universite.fr`, `atlseccon2025.sched.com`, `databricks.com`, `eclipse.org`, `research.lancs.ac.uk` | **The only one of the four worth anything, and the finding is about our page.** The engine declined the general question - *"The search didn't turn up anything that answers this for a specific workshop, since it depends on the organizer's own rules"* - and closed by telling the buyer to *"email the organizer before attending and ask whether you'll be expected to present your actual work, whether materials are shared with other attendees, and whether you can use sanitized or sample data instead."* We publish an FAQ on exactly this and it did not answer the first of those three. Change shipped, below. |
+| can an AI agent sort my inbox and draft replies for my small business without me checking every one | **No** (0 of 14) | `salesforce.com`, `shopify.com` (three locales), `jotform.com` (twice), `superhuman.com`, `taskade.com` (twice), `zapier.com`, `stripo.email`, `pipedrive.com`, `whop.com` | **Declined on both gates.** The field is fourteen product pages and vendor round-ups, so it is not winnable; the searcher is shopping for an email tool, not booking a day in Oxford, so it does not convert. Same shape as the tool-comparison declines of 28 November. |
+| do I need n8n or a workflow tool to build an AI agent for my business or can I do it without one | **No** (0 of 19) | `hostinger.com` (five, including API endpoints), `n8n.io`, `datacamp.com` (twice), `docs.n8n.io`, `enterprisedna.co`, `gadgetreview.com`, `dev.to` (three), `interviewkickstart.com`, `rework.com`, `rapidevelopers.com`, `lowcode.agency` | **Declined: not winnable.** The platform writing about its own product takes two of the nineteen and the rest are tutorials written to rank for it. The one useful reading is that the field's honest answer (*"workflow tools are not always needed"*, *"reliability is your job either way"*, *"wire error handling yourself"*) is the position this site already publishes in `/guides/agentic-workflows-fail-quietly-here-is-how-you-would-notice/`, and that guide was not reached. Reach, not coverage: backlog 2b. |
+| can an AI agent handle customer enquiries and bookings for a small service business UK | **No** (0 of 17) | `bt.com` / `business.bt.com`, `fasthosts.co.uk` (four), `bluehost.com` (twice), `techradar.com`, `sage.com`, `elfsight.com`, `moneypenny.com` (twice), `oncehub.com`, `click4assistance.co.uk`, `techround.co.uk` (twice), `lilachbullock.com` | **Declined: not winnable and the intent is wrong.** This is the AI-receptionist product category, held by telecoms and hosting companies selling their own. The buyer wants a bought service, not a day learning to build one. |
+
+**The one change this cycle, and why it counts as restating rather than claiming.**
+`/events/oxford-agentic-bootcamp-cohort-5/` answers *"What if my task is confidential?"* with the
+external-supplier test, the rule about credentials and other people's personal data, *"you build on your own
+machine"* and *"the day is not recorded"*. Those are the two risks a buyer can picture - the tooling and a
+recording - and the answer settles both. It said nothing about the third, which **the same page states in
+its own agenda two sections above**: at 15:30, *"Showcase and debrief - Everyone runs what they built, and
+says what they will use it for next week."* `/guides/what-is-an-agentic-bootcamp/` says it in prose too, in
+public: the day *"closes with a showcase at 15:30 where everyone runs what they made and says what they will
+use it for"*. So a buyer with a confidentiality worry could read the FAQ, take *"not recorded"* and *"your
+own machine"* as a promise that the task stays between them and the laptop, and be surprised at half past
+three. The clause added names the showcase and points the test at it - *"It does close with a showcase, where
+you describe your own workflow to the room, so apply the supplier test to what you will say out loud as well
+as to what you type."* **No product fact is asserted that this page does not already publish**, and it makes
+the supplier test read as what it is - the right test for a day that ends in front of the room - rather than
+a precaution about software.
+
+**Why only that one file, and why it is the right one.** The same answer sits on
+`src/content/programmes/oxford-agentic-bootcamp.md` (Drummond's open **PR #7**, rebased onto `main` at 03:35
+today) and on `src/content/events/oxford-agentic-bootcamp-cohort-4.md` (his open **PR #8**). Both were left
+alone, as on 26 November and again this morning: an edit there moves `updatedDate`, which both PRs move, and
+hands him a conflict. Cohort 3 has run. That leaves **Cohort 5, 28 January 2027**, which is the only Agentic
+day still on sale from 17:00 tomorrow, so the one file the loop may touch is also the one that matters.
+The programme page and Cohort 4 are filed as backlog **170** for after the PRs land.
+
+**Off-page (rule 10): one new domain, checked and judged a misfit rather than added.** Of the sixty-seven
+results across the four probes, the only domain absent from `outreach/review-list.md` that is any kind of
+event route is **`accelevents.com`**, and all five of its results are pages of one conference it hosts rather
+than a discovery listing - it is ticketing and event-management software, not a directory a buyer browses.
+Same judgement as `classcentral.com` this morning. `techround.co.uk` (2) and `lilachbullock.com` (9) are
+already on the list. **Nothing was added, contacted, submitted, claimed, signed up for or paid for, and no
+account was made.** `Organization.sameAs` is still empty.
+
+**A method note for the next cycle that inspects an FAQ in a browser.** The event page's FAQ is an
+accordion that closes the others: setting `open` on every `<details>` from script leaves exactly **one**
+open, so `innerText` reports the answer missing while `textContent` and the built HTML both carry it. The
+first pass here read `newSentencePresent=false` on a change that was demonstrably in `dist` twice. **Click
+the `<summary>`**, then assert on `innerText`. Filed with backlog 163's other browser-measurement traps.
+
 ## 2026-12-02 (08:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, AND THE FINDING IS ABOUT THIS LOOP RATHER THAN THE SITE: ALL FOUR AXES HAD BEEN PROBED BEFORE IN OTHER WORDS, WHICH IS BACKLOG 136'S FAILURE MODE REPRODUCED IN FULL. ONE MEASURED DEFECT ON THE PAGES THAT SELL THE AGENTIC DAY, AND IT GOES TO DRUMMOND. NO SITE CHANGE
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

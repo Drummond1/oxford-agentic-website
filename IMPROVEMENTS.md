@@ -4343,7 +4343,110 @@ Status: `todo` · `blocked` (why) · `doing`
     - **Do not re-run the census to find this again.** Its method and its four results are written
       into this cycle's Shipped entry.
 
+170. `blocked` (loop-actionable on its evidence, **blocked by two open pull requests rather than by a
+    decision**; found 2 Dec 2026 in the 14:00 UTC cycle, from that cycle's confidentiality probe) -
+    **the same confidentiality clause shipped on Cohort 5 is still owed to the Agentic programme page
+    and to Cohort 4.** `What if my task is confidential?` publishes the identical answer on
+    `src/content/programmes/oxford-agentic-bootcamp.md`, `src/content/events/oxford-agentic-bootcamp-cohort-4.md`
+    and `src/content/events/oxford-agentic-bootcamp-cohort-5.md`. Only the last was touched: the
+    programme file is one of the eight in **PR #7 (DRU-13)** and the Cohort 4 file is the single file in
+    **PR #8 (DRU-22)**, and any edit here moves `updatedDate`, which both PRs move.
+    - **The evidence, so it is not re-derived.** The answer reassures on the tooling (*"you build on your
+      own machine"*) and on a recording (*"the day is not recorded"*) and is silent on the showcase that
+      the same pages put in their own `agenda` at 15:30, *"Everyone runs what they built, and says what
+      they will use it for next week."* An answer engine asked the buyer's version of this question
+      returned none of our pages and closed by telling the reader to ask the organiser *"whether you'll be
+      expected to present your actual work"* - the exact thing our answer omits. Detail and the full probe
+      table are in `seo-data/geo-citations.md` under 2 Dec, 14:00.
+    - **The fix when the PRs land**, verbatim, because it is already live on Cohort 5 and the three answers
+      should stay identical: after *"and the day is not recorded."* insert *"It does close with a showcase,
+      where you describe your own workflow to the room, so apply the supplier test to what you will say out
+      loud as well as to what you type."*
+    - Cohort 4 passes at 17:00 on 3 December, so if PR #8 is still open then, that half of this item
+      expires with it and only the programme page remains.
+
+
 ## Shipped
+
+### 2 Dec 2026 (14:00 UTC cycle) - the confidentiality answer on the only Agentic day that stays on sale after tomorrow named the two risks a buyer can picture and stayed silent on the one its own agenda publishes. One clause, from facts already on the page. 3 files, 1 of 210 built files, 1 public URL
+
+**The defect, and an answer engine found it rather than a census.** This cycle's probe
+*"will I have to share my company's real work in front of other attendees at a hands-on AI workshop
+confidential"* returned **0 of 17** for this domain, and the engine declined the general question because
+*"it depends on the organizer's own rules"*. It then told the buyer what to do instead: *"email the
+organizer before attending and ask whether you'll be expected to present your actual work, whether
+materials are shared with other attendees, and whether you can use sanitized or sample data instead."*
+We publish an FAQ written for precisely this buyer - `What if my task is confidential?` - and it answers
+the second and third of those three and not the first.
+
+**What the answer said, and what the same page says two sections above it.** The FAQ gave the
+external-supplier test, the rule that credentials, keys and other people's personal data do not belong in
+an AI workflow in any form, *"you build on your own machine"* and *"the day is not recorded"*. Those
+settle the tooling and the recording. The `agenda` on the same page, at 15:30, reads **"Showcase and
+debrief - Everyone runs what they built, and says what they will use it for next week."**
+`/guides/what-is-an-agentic-bootcamp/` publishes the same fact in prose. So the page was not hiding
+anything; the answer a worried buyer opens simply did not carry the part of the day that worries them, and
+*"not recorded"* plus *"your own machine"* reads as a promise the task stays private.
+
+**The change.** After *"the day is not recorded."*: *"It does close with a showcase, where you describe
+your own workflow to the room, so apply the supplier test to what you will say out loud as well as to what
+you type."* Thirty words in, **no new product fact**: it restates this page's own agenda and turns the
+supplier test from a precaution about software into the right test for a day that ends in front of the
+room. `updatedDate` moved to today. The YAML comment above the answer records why, so the next cycle does
+not read it as hedging.
+
+**Why one file and not three, and why that file is the right one.** The identical answer is on
+`src/content/programmes/oxford-agentic-bootcamp.md` (Drummond's open **PR #7**, rebased onto `main` at
+03:35 today) and `src/content/events/oxford-agentic-bootcamp-cohort-4.md` (his open **PR #8**). Both left
+alone, for the reason the 26 November and 09:00 cycles left them alone: an edit moves `updatedDate`, which
+both PRs move, and hands him a conflict. Cohort 3 has run. **Cohort 5, 28 January 2027, is the only
+Agentic day still on sale from 17:00 tomorrow**, so the one file the loop may touch is the one that
+matters. Filed as backlog **170** with the clause written out verbatim, so the three answers can be made
+identical again in one edit after the PRs land.
+
+**The other three probes all declined, and the axes were new.** Backlog 136's command was run **before**
+choosing, and the 348 question strings read in full - the first cycle to do it in that order after two
+that did not. Inbox and email triage as a task (0 of 14, a field of email-tool vendors), whether a
+workflow tool such as n8n is needed at all (0 of 19, the platform and tutorials written to rank for it),
+and customer enquiries and bookings (0 of 17, the AI-receptionist category held by BT, Fasthosts,
+Bluehost and Moneypenny). All three fail the winnable gate, and two fail the converting gate as well: the
+searcher is buying software, not a day in Oxford. **A cycle that correctly declines three of four is the
+intended outcome, and it is recorded in full so none is re-pitched.**
+
+**Checks.** `npm ci` then `npm run build` clean: 67 pages built, **3407 internal links resolve across 69
+pages**, **schema valid on 69 pages** (21 Event nodes, 22 FAQPage nodes, 1612 resolving graph references,
+59 breadcrumb trails, all titles and descriptions unique), and all five date checks green. `npm run
+check:flags` passes both the all-on and all-off builds. `npm run check` (astro check) **did not run**:
+`@astrojs/check` is not a dependency and the command stops on an interactive install prompt, so it was
+skipped rather than answered - the change is YAML content with no TypeScript in it. The changed FAQ was
+opened in headless Chromium at **375, 768 and 1280px**: the answer renders, the sentence matches
+character for character, **zero horizontal overflow** at every width, and the accordion still closes its
+siblings. The outbound checker reports 0 of 12 third-party links reachable, which is this sandbox's
+egress policy rather than the web - warn-only, nothing acted on. **Production could not be read**:
+`oxfordagentic.com` does not resolve from this session and is refused at CONNECT (HTTP 403), and
+`www.` and the Pages host fail the same way, so deploy state was taken from the Actions API.
+
+**What IndexNow will submit, stated rather than assumed.** Exactly **2 of 210 built files** differ -
+`dist/events/oxford-agentic-bootcamp-cohort-5/index.html` and `dist/llms-full.txt`, which is not in the
+sitemap. `scripts/indexnow-ping.mjs` nonetheless maps any `src/content/events/` change to the **whole
+site**, by the deliberate decision recorded in that file on 22 Oct: an event file is the only thing that
+can move the header CTA and footer date on every page, measured then at 61 of 63 pages. For an
+FAQ-body-only edit that is an over-submission of roughly 57 URLs. **Left alone**: telling a body edit from
+a date edit means reading the diff's content, which is the dependency backlog 41, 85 and 144 were each put
+down on, and the failure mode it would risk - submitting nothing after a real date change - is far worse
+than the noise. The ledger and the GEO log map to no URLs, as before.
+
+**A method note worth more than the change, filed with backlog 163.** The first browser pass reported the
+new sentence **absent** from a page whose built HTML carries it twice. The event FAQ is an accordion that
+closes its siblings, so setting `open` on every `<details>` from script leaves exactly one open and
+`innerText` drops the rest. **Click the `<summary>`.** Asserting on `textContent` hides the opposite bug,
+so click and then assert on `innerText`.
+
+**The dated job is still tomorrow's.** `check-dates.mjs` forecasts 10 windows on 10 pages going false at
+**17:00 on 3 December** when Cohort 4 passes, and the gate hard-fails every push from that minute until
+the sweep lands. Backlog 125 and 152, and it belongs to the first cycle after 17:00 tomorrow. Nothing was
+pre-written for it: Cohort 4 has not run yet.
+
 
 ### 2 Dec 2026 (09:00 UTC cycle) - the site's first repetition census, run over the rendered body of all 69 pages, and the one instance of it that no open pull request owns is fixed. Two near-identical sentences eight paragraphs apart on one guide become one. 2 files, 1 of 210 built files, 1 public URL
 

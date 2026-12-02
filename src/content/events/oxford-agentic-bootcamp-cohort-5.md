@@ -9,7 +9,7 @@ cohort: Cohort 5
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-11-15T15:10:00+00:00"
+updatedDate: "2026-12-02T14:20:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -133,13 +133,24 @@ faqs:
   # the page never said what to do if that work is confidential. Its Second Brain
   # sibling answers the same question on both its pages; the wording and the
   # external-supplier test are that answer's, adapted from material to task.
+  # 2 Dec 2026: the showcase clause was added. The answer reassured on the two
+  # risks a buyer can see (the tooling and a recording) and said nothing about
+  # the one this page states in its own agenda two sections above, at 15:30:
+  # everyone runs what they built in front of the room. A worried buyer could
+  # read "you build on your own machine, and the day is not recorded" as a
+  # promise the task stays private, and be surprised at half past three. No new
+  # fact is asserted here; it restates the agenda this page already publishes,
+  # and it is what makes the supplier test the right test rather than a
+  # precaution about tools.
   - q: What if my task is confidential?
     a: >-
       You choose the task, so a useful test is to bring one you would be comfortable
       describing to an external supplier, and leave the rest out. Credentials, keys and
       other people’s personal data do not belong in an AI workflow in any form. You
-      build on your own machine, and the day is not recorded. That still leaves most of
-      the tasks that cost you a morning every week.
+      build on your own machine, and the day is not recorded. It does close with a
+      showcase, where you describe your own workflow to the room, so apply the supplier
+      test to what you will say out loud as well as to what you type. That still leaves
+      most of the tasks that cost you a morning every week.
   - q: Can I install software on my work laptop?
     a: >-
       Worth checking before you book. Corporate and government devices often block new
