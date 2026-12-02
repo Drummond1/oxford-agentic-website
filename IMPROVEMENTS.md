@@ -4315,7 +4315,96 @@ Status: `todo` · `blocked` (why) · `doing`
       cohort, say so and the item closes with the slot left bare on purpose - which is worth recording,
       because otherwise some future cycle will file this again.
 
+169. `blocked` (loop-actionable on its evidence, **blocked by an open pull request rather than by a
+    decision**; found 2 Dec 2026 in the 09:00 UTC cycle, by the repetition census that cycle ran) -
+    **the Agentic programme page publishes the same 24-word definition of "agentic" twice, in two
+    different FAQ answers, and the two answers share about forty words in all.**
+    *"Agentic means several narrow AI steps handed off to each other in a pipeline: a scout that
+    gathers, a drafter that produces, a reviewer that checks."* appears verbatim under **"I already
+    use ChatGPT every day. What does the day add?"** (`src/content/programmes/oxford-agentic-bootcamp.md`
+    line ~75) and under **"What does 'agentic' actually mean here?"** (line ~101), and both answers
+    open on *"Most people use AI one question at a time - one prompt, one tab"* immediately before it.
+    A second pair on the same page scores 0.80: the *"part of the day goes on where these workflows
+    break, how you would notice and what you constrain so a bad run cannot do damage"* clause runs in
+    both the technicality answer and the reviewer answer. This is the page that sells the flagship
+    bootcamp and it carries 22 of the site's FAQ nodes' worth of weight, so the duplication is also
+    two `FAQPage` entries with the same body for anything extracting Q&A pairs.
+    - **Why it was not fixed in the cycle that found it.** That file is one of the eight in Drummond's
+      open **PR #7 (DRU-13)**, which he rebased onto `main` at 03:35 on 2 December and which the API
+      reports `mergeable: true`, `clean`. Any edit here has to move `updatedDate`, which PR #7 also
+      moves, so it would hand him a conflict on a branch he is actively maintaining. The loop has
+      avoided PR-owned files by design before (26 Nov, cycle note on PRs #7 and #8) and did so again.
+    - **The fix when the PR lands**, so it is not re-derived: keep the definition in the answer whose
+      question asks for it (*"What does 'agentic' actually mean here?"*) and cut it out of the ChatGPT
+      answer, which can make its own point - the step up from a chatbot to a workflow - without
+      restating the definition the page gives two answers below. Same shape as the fix shipped on
+      `/guides/in-house-ai-day-or-send-people-to-a-cohort/` this cycle: keep the instance whose
+      surrounding sentence needs it, cut the one that merely repeats it.
+    - **Do not re-run the census to find this again.** Its method and its four results are written
+      into this cycle's Shipped entry.
+
 ## Shipped
+
+### 2 Dec 2026 (09:00 UTC cycle) - the site's first repetition census, run over the rendered body of all 69 pages, and the one instance of it that no open pull request owns is fixed. Two near-identical sentences eight paragraphs apart on one guide become one. 2 files, 1 of 210 built files, 1 public URL
+
+**The defect.** `/guides/in-house-ai-day-or-send-people-to-a-cohort/` makes the same point twice in
+its own body, in almost the same words. Mid-page, answering *"Should we send two people to a cohort
+first?"*: *"And if two of you come, bring the same task, so one workflow goes back with both of you."*
+Eight paragraphs later, in the closing call to action: *"Teams are welcome, and if two of you come,
+bring the same task so the same workflow goes back to work with both of you."* Jaccard similarity
+0.75 on content words. A reader who has read the page reaches the end and is told the same thing
+again in a near-identical sentence, which reads as padding rather than emphasis.
+
+**The change, and why it fell on the closing line rather than the mid-page one.** The mid-page
+instance is load-bearing: it is the second of *"Two things make it work"*, so removing it breaks the
+sentence that introduces it. The closing line is not - it already carries *"Teams are welcome"* and
+the email that arranges it, which is the actionable half and the half that mirrors the homepage's
+*"Can I bring my team?"* answer. So the closer now reads *"Teams are welcome. Email
+hello@oxfordagentic.com and we will arrange it."* Twenty words out, no fact out: the advice itself
+still stands on the page, in the place where it is being given. `updatedDate` moved to today.
+
+**The census, recorded so it is not re-derived.** Method: load every built page in headless Chromium,
+take `main.innerText`, split on sentence boundaries, keep sentences of eight words or more, and
+compare every pair by Jaccard similarity over content words of four letters or more, flagging at
+0.60. Run over all **69 pages**. It returns **four pairs on three pages**, and that is the whole
+site:
+- `/guides/in-house-ai-day-or-send-people-to-a-cohort/` [0.75] - fixed above.
+- `/bootcamps/oxford-agentic-bootcamp/` [1.00] - **two FAQ answers publish the same 24-word sentence
+  verbatim**, *"Agentic means several narrow AI steps handed off to each other in a pipeline: a scout
+  that gathers, a drafter that produces, a reviewer that checks."*, under *"I already use ChatGPT
+  every day. What does the day add?"* and under *"What does 'agentic' actually mean here?"* - and
+  both answers open on the same *"Most people use AI one question at a time - one prompt, one tab"*
+  before it, so roughly forty words are shared. A second pair on the same page [0.80] repeats the
+  *"part of the day goes on where these workflows break"* clause. **Not touched**, because
+  `src/content/programmes/oxford-agentic-bootcamp.md` is one of the eight files in Drummond's open
+  **PR #7 (DRU-13)**, which was rebased onto `main` this morning and is currently clean: any edit here
+  moves `updatedDate`, which that PR also moves, and hands him a conflict. Filed as backlog **169**.
+- `/bootcamps/agentic-coding-bootcamp/` [0.73] - *"You also leave with the prompts and commands used
+  on the day, and a way to keep costs under control once you are building on your own"* against *"You
+  also take away ..."*, the same sentence with one verb swapped. **Not touched and not filed**: PR #7
+  deletes the take-home-kit claim from that file outright, so this one resolves when he merges.
+
+**Also measured, all clean, recorded so no cycle re-derives them.** All 69 pages at 375, 768 and
+1280px through headless Chromium: **zero horizontal overflow** (also zero at 320px), zero images
+without `alt`, zero form controls without a label, zero links or buttons without an accessible name.
+The target-size hits a naive pass reports are the ones the 2 November census already corrected -
+the `#` heading handles, which carry `pointer-events: none`, and inline prose links - so nothing
+new there and the assertion stands.
+
+**Checks.** `npm ci` then `npm run build` clean: 67 pages built, **3407 internal links resolve across
+69 pages**, **schema valid on 69 pages** (21 Event nodes, 22 FAQPage nodes, 1612 resolving graph
+references, 59 breadcrumb trails, all titles and descriptions unique), and all five date checks green.
+`npm run check` (astro check) and `npm run check:flags` both pass. The changed page was compared
+before and after at 375, 768 and 1280px: the closing paragraph loses one line of height at 375px and
+nothing else moves. The outbound checker reports 0 of 12 third-party links reachable, which is this
+sandbox's egress policy rather than the web - warn-only, nothing acted on.
+**Production could not be read directly**: `oxfordagentic.com` is refused at CONNECT by the proxy
+(HTTP 403), so deploy state was taken from the Actions API instead.
+
+**The dated job is still tomorrow's, not this cycle's.** `check-dates.mjs` forecasts 10 windows on
+10 pages going false at **17:00 on 3 December** when Cohort 4 passes, and the gate hard-fails every
+push from that minute until the sweep lands. That is backlog 125 and 152, and it belongs to the first
+cycle after 17:00 tomorrow. Nothing was pre-written for it: Cohort 4 has not run yet.
 
 ### 2 Dec 2026 (08:00 UTC cycle) - NO SITE CHANGE. Four probes, zero citations, and the honest finding is about this loop rather than the site: the axes were chosen by the method backlog 136 says does not work, and all four turned out to be re-asks. So the one thing that shipped is the fix 136 asked for, moved to where a cycle will actually read it. One measured defect on the pages that sell the Agentic day goes to Drummond as backlog 168. 2 files moved, 0 of 210 built files, 0 public URLs
 
