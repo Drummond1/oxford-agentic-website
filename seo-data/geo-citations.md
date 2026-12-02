@@ -5,6 +5,102 @@ records whether oxfordagentic.com appears, and what is cited instead. Rotate the
 do not re-run the same set every cycle. Engine: Perplexity search (ranked sources), unless
 noted. These are snapshots, not rankings: results vary by engine, location and day.
 
+**Before choosing this cycle's questions, read the list of axes already worked. Do not count keywords
+over this file's prose.** A buyer phrases the same concept differently every time, so any keyword is a
+lossy index of an axis. It has now failed twice the same way: on 24 November 2026 and again on
+2 December 2026 a cycle picked four axes scoring at or near zero on a prose grep, and on both days all
+four had already been probed, in other words. One command prints the list, and it is short enough to read
+in full:
+
+    grep -oE '^\| *[0-9]* *\| [^|]{15,}\|' seo-data/geo-citations.md | sed -E 's/^\| *[0-9]* *\| //; s/ *\|$//' | sort -u
+
+Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
+written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
+
+## 2026-12-02 (08:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, AND THE FINDING IS ABOUT THIS LOOP RATHER THAN THE SITE: ALL FOUR AXES HAD BEEN PROBED BEFORE IN OTHER WORDS, WHICH IS BACKLOG 136'S FAILURE MODE REPRODUCED IN FULL. ONE MEASURED DEFECT ON THE PAGES THAT SELL THE AGENTIC DAY, AND IT GOES TO DRUMMOND. NO SITE CHANGE
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read:**
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), so no live page and no
+`build.txt`. `luma.com` is refused the same way, so **no Luma fact was read - no date, venue, capacity,
+price or availability was touched.** Deployment state was read the way the standing rules allow, through
+the Actions API: `Deploy to GitHub Pages` is `completed/success` for `e46f1a6`, which is `origin/main`'s
+HEAD. Every site fact below comes from committed files or from a local build of `e46f1a6`.
+
+**The dedupe was run the wrong way round, and that is this cycle's primary finding.** The four axes were
+chosen on prose counts over this file - `what happens on the day` **0**, `make it stick` **1**,
+`slide deck` **0**, `debrief` **0**, `power user` **0**, `half the day` **0** - against
+`January` **70**, `laptop` **45**, `book a place` **37**, `subscription` **46**. The question column was
+then extracted **after** the probes had run, by backlog 136's own command, and it returns **348** distinct
+strings. **All four axes are in it.**
+
+| Question put | oxfordagentic.com cited? | What else ranks | Already worked as |
+|---|---|---|---|
+| what happens on the day at a one-day hands-on AI workshop for business leaders what to expect | **No** (0 of 10) | `blogs.oracle.com`, `amanet.org`, SmarterX, `lilachbullock.com`, `bizgenix.ai`, `theaiboss.ai`, `agentaccelerator.ai`, `aibrainlab.com`, `pertamapartners.com`, `iternal.ai` | *"what does a one day agentic AI bootcamp day actually look like hour by hour agenda"* and *"AI workshop for a leadership team away day UK what to expect hands-on"* |
+| how to make AI training stick after the workshop so the team actually keeps using it | **No** (0 of 9) | `onoffgroup.com`, `trainingmag.com`, `workflowautomationnetwork.com.au`, `mariusmanolachi.com`, `aiforgrowth.co.uk`, `goodtransformer.ai`, `fautons.com`, `bbehmermedia.com`, `sfailabs.com` | at least four prior probes - *"our team tried AI tools and nobody uses them how to make AI stick training UK"*, *"how do I stop forgetting what I learned on an AI training day and actually keep using it at work"*, *"three months after an AI training day does anything actually stick for the team"*, *"how do I stop AI training being a one-off that nobody uses afterwards"* |
+| AI workshop where you leave with a working thing not a slide deck does anyone actually build something | **No** (0 of 10) | `luma.com/app-before-lunch` **at #1**, a GitHub Copilot workshop repo, `opendisruption.substack.com`, `createwith.com`, `events.humanitix.com`, DeepLearning.AI, `build.ms`, `waboom.ai`, `fidgetech.org`, `web.constructor.org` | *"will I leave a one day AI workshop with something that actually runs, or just notes and slides"* |
+| AI course for someone who already uses ChatGPT every day and wants to go beyond prompting | **No** (0 of 10) | `classcentral.com` (Udemy), `academind.com` ×2, `varsitytutors.com`, `blog.eduonix.com`, DeepLearning.AI, `aival.se`, `ailearnhub.io`, `reveriepage.com` | *"I already use ChatGPT every day - what is the next step for my business?"*, *"one day AI workshop for business owners who already use ChatGPT what next"*, *"is a one day AI workshop worth it if I already use AI daily"* |
+
+**So the probes are recorded as re-asks, not as new axes.** They still carry two readings worth keeping and
+one defect, but nothing here may be quoted as evidence about an unexplored part of the field.
+
+**Reading 1: probe 1's field asked the buyer for exactly the three things this site already publishes.**
+The engine closed with *"to check a specific workshop, ask the provider for its agenda, the tools you'll
+use, and what you'll leave with"*. Measured in the build of `e46f1a6`: the agenda section on an upcoming
+event page is headed **"What happens on the day"** - the probe's own words - and prints **12 timed items**,
+nine of them with a sentence of detail; the same twelve export as **12 `subEvent` nodes** on the
+`EducationEvent`, each with `startDate`, `endDate`, `location` and `superEvent`, and nine with a
+`description`. The tools are in the body of 27 pages (backlog 162's census). What you leave with is
+`whatYoullBuild`, three lines, on every Agentic page. **All three answers exist; none was in the ten.**
+Reach, not coverage, which is backlog 2b.
+
+**Reading 2: the field states paid access as a requirement and this site answers the opposite, on every
+page that matters.** Probe 1's field: *"you will need paid access to an AI tool such as ChatGPT, Claude,
+Copilot, Gemini, or another platform to fully participate in hands-on activities"*; probe 4's:
+*"a ChatGPT Plus plan is recommended so you can follow along with every feature"*. Census over the 68
+built pages, run before anything was concluded: **`ChatGPT Plus` appears on 6** - `/`, `/home-photos/`
+(noindex), `/bootcamps/oxford-agentic-bootcamp/` and all three live Agentic cohort pages - and the
+programme page carries it as an FAQ of its own, *"Do I need a paid AI subscription?"*, answered
+*"you will get the most from the day with a paid plan such as ChatGPT Plus or Claude Pro, but it is not
+essential - we make sure everyone can take part either way"*. **No gap, and no price is stated anywhere in
+it.** Worth recording against the 28 November decline of the *"do I need a paid AI subscription?"* guide:
+that decline was right about the guide and the question is answered on-page regardless.
+
+**The one measured defect, and it is a question for Drummond rather than a cycle's edit. Filed as backlog
+168.** Probe 2's field put one recommendation above all others - decide the follow-through, and who owns
+it, before the session ends. The Agentic day has a slot named for exactly that, **"Making it stick" at
+16:00 on all four cohort files**, and it is the only teaching session on the page that says nothing about
+itself. Measured: of 12 `subEvent` nodes, 9 carry a `description`; the three bare ones are
+*Registration and coffee*, *Lunch* and *Wrap and networking*, which need none, **and "Making it stick"**.
+Searched the whole repo before concluding it: no first-party source describes that session anywhere - the
+closest is `/guides/what-is-an-agentic-bootcamp/`, which writes *"a last stretch on making it stick"* and
+stops. So the loop cannot write it without inventing what happens in a twenty-minute session, which is an
+event fact.
+
+**A Luma page took #1 in probe 3's field while our three took nothing in any of the four.**
+`luma.com/app-before-lunch` was the top result for the build-something query. This brand has three live
+Luma pages. They appeared in **0 of 39 results** across the four probes. One more line in backlog 2b's
+column, and the opposite of a reason to doubt the platform: the platform is citable and our listings are
+not being reached.
+
+**One genuinely unprobed axis was found while reading the 348 and declined before it was asked.**
+Whether a self-employed person or sole trader can treat a one-day course as a deductible business expense
+is absent from all 348 strings - the nearest are *"can my company pay by invoice"* and
+*"can the apprenticeship levy or UK skills funding pay"*, both already worked. **Declined on the standing
+decisions rather than on the gates**: the honest answer runs through tax treatment and VAT, Drummond's
+13 September decision is that VAT treatment is not confirmed and must never be stated, and a page that
+cannot state the thing its question turns on would be worse than the accountants' pages that own the
+field. Recorded so it is not re-pitched as a gap.
+
+**Off-page (rule 10): one new route, checked and not added.** Dedupe against `outreach/review-list.md`:
+`lilachbullock.com` **9**, `createwith.com` **16**, `humanitix` **2**, `trainingindustry` **4**,
+`eventbrite` **95**, `cademy` **31**, `meetup` **18**, `luma` **257** - every listing and roundup route in
+tonight's four fields is already in the list. The only domain not in it is **`classcentral.com`**, and it
+is a misfit rather than an omission: it aggregates online course catalogues (its probe-4 result was a
+Udemy listing), and this product is a one-day in-person day in Oxford. `reveriepage.com` is an editorial
+roundup rather than a listing route and was not added either. **Nothing was contacted, submitted, claimed,
+signed up for or paid for, and no account was made.**
+
 ## 2026-12-02 (02:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, AND THE ONE OF THEM THAT MATTERS CLOSES BACKLOG 166 WITH A MEASURED NO: ASKED WITHOUT THE PHRASE, NOT ONE OF NINETEEN LISTINGS IN THIS FIELD REACHES FOR A "BRING YOUR OWN X" CONSTRUCTION. NO SITE CHANGE SHIPPED, AND THE OFF-PAGE DEDUPE CAME BACK EMPTY TOO
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident,

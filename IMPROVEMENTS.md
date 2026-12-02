@@ -3468,6 +3468,16 @@ Status: `todo` · `blocked` (why) · `doing`
     **A caveat on the number.** 255 is what that regex returns; the 21 Nov cycle reported 485 distinct strings
     by a different extraction, so the two are not measuring quite the same thing and neither count should be
     quoted as the number of probes ever run. Read the list, do not trust either total.
+    - **SECOND INSTANCE, 2 December 2026 (08:00 UTC cycle), and it is the argument for moving this item out
+      of the ledger rather than extending it.** A cycle chose its four axes on prose counts again -
+      `what happens on the day` **0**, `make it stick` **1**, `slide deck` **0**, `power user` **0** - and
+      every one of the four was in the question column, which now returns **348** strings. Two of them had
+      been asked four times over in other words. The probes still produced a field reading and one defect,
+      but none of the four could be recorded as a new axis. **Acted on this time instead of re-filed**: the
+      command and its one-sentence reason now sit in the header of `seo-data/geo-citations.md`, the file
+      every cycle has to open to log its probes, rather than at line 3449 of a 7,000-line ledger. The
+      friction was the whole defect - the method was written down and nowhere a cycle looks. What is left of
+      this item is the caveat on the totals below, so treat it as closed in substance.
 
 137. `todo` (**five censuses run clean, two of them new shapes, recorded so no cycle re-derives them as
     gaps**; measured 24 Nov 2026 in the 20:00 cycle on the built site) - **the crawl-budget shapes that are
@@ -4269,7 +4279,138 @@ Status: `todo` · `blocked` (why) · `doing`
       `hello@oxfordagentic.com`, which are both already published and could be named in the same place. One
       line either way, and it is the same shape as backlog 25, 27 and 145.
 
+168. `todo` **(needs Drummond, one line about what happens in one session of his own day, and it is the
+    fourth consecutive item of this shape after 145, 146 and 147; found 2 Dec 2026 in the 08:00 UTC cycle,
+    by a probe on how training sticks after the day)** - **the Agentic day has a session named for the
+    single thing the field says matters most after a workshop, and the page says nothing about it.**
+    `Making it stick`, 16:00 to 16:20, is in the `agenda` of all four Agentic cohort files (Cohorts 2, 3, 4
+    and 5) with a `title` and no `detail`. Measured in the built output rather than inferred: the
+    `EducationEvent` node carries **12 `subEvent` nodes**, **9 of them with a `description`**, and of the
+    three bare ones two are *Registration and coffee* and *Wrap and networking* - and *Lunch* is the third -
+    so **"Making it stick" is the only teaching session on the page that exports as a bare name**. On the
+    page itself it is the one row under the "What happens on the day" heading with a time, a title and no
+    sentence.
+    - **Why it is worth a line from him.** The probe's field - nine provider and consultancy posts, none of
+      them ours - agreed on one recommendation above all others: decide the follow-through and who owns it
+      *before the session ends*, while the motivation is still there. This day has a slot for precisely
+      that, at the hour the field says to do it, and a buyer reading the agenda cannot tell what it is. It
+      is also the answer to a question the log has now asked in at least four phrasings
+      (*"is there any follow up support after a one day AI bootcamp or are you on your own"*,
+      *"what happens after a one day AI bootcamp do you get support keeping the workflow running"*,
+      *"three months after an AI training day does anything actually stick for the team"*,
+      *"what to do in the first week after building an AI workflow so it does not get abandoned"*).
+    - **Why the loop will not write it.** The whole repo was searched before this was filed and **no
+      first-party source describes that session**: not the event files, not the two programme pages, not
+      `src/lib/home.ts`, not llms.txt. The closest published sentence is in
+      `/guides/what-is-an-agentic-bootcamp/`, which walks the timetable hour by hour and at this point
+      writes only *"a last stretch on making it stick"*. The adjacent facts that **are** published -
+      the showcase at 15:30 where *"everyone runs what they built, and says what they will use it for next
+      week"*, the written recipe for rebuilding and extending it on Monday, and the reunions, build sessions
+      and meetups in "What happens after the day?" - are a plausible description of the session and that is
+      exactly the problem: attributing any of them to this twenty minutes is a claim about what happens in
+      the room, which is an event fact and a hard guardrail.
+    - **What would close it: one sentence on what the 16:00 session does.** It then goes in the `detail`
+      field of Cohorts 4 and 5 (the two still on sale), flows into the `subEvent` `description` with no
+      other change, and the passed cohorts can take it or not. If the honest answer is that it varies by
+      cohort, say so and the item closes with the slot left bare on purpose - which is worth recording,
+      because otherwise some future cycle will file this again.
+
 ## Shipped
+
+### 2 Dec 2026 (08:00 UTC cycle) - NO SITE CHANGE. Four probes, zero citations, and the honest finding is about this loop rather than the site: the axes were chosen by the method backlog 136 says does not work, and all four turned out to be re-asks. So the one thing that shipped is the fix 136 asked for, moved to where a cycle will actually read it. One measured defect on the pages that sell the Agentic day goes to Drummond as backlog 168. 2 files moved, 0 of 210 built files, 0 public URLs
+
+**What shipped: nothing public.** Two files - `seo-data/geo-citations.md` and this ledger. No page,
+component, config, schema or script moved, so `dist/` is byte-identical and
+`scripts/indexnow-ping.mjs` maps both paths to **no URLs** (`^IMPROVEMENTS\.md$` and `^seo-data/`), which is
+the correct submission for a commit that changes no page. `outreach/review-list.md` was deliberately left
+untouched, for the reason under "Off-page" below.
+
+**Why a cycle with a clean build, a green site and four fresh fields shipped no page change.** Everything
+loop-actionable on the backlog is done, declined with the measurement written down, or waiting on Drummond.
+**The dated job this week is still not this cycle's**: `check-dates.mjs` forecasts 10 windows on 10 pages
+going false at **17:00 on 3 December** when Cohort 4 passes, and the gate hard-fails every push from that
+minute until it lands. That is backlog 125 and 152, it belongs to the **20:00 UTC cycle tomorrow** (the
+first after 17:00), and it is prepared down to the word - 152 records that on four of the six guide closers
+the edit is `runs` to `ran` and nothing else. Nothing was pre-written for it, because Cohort 4 has not run
+yet and past-tense copy about it would be false today.
+
+**The primary finding is this loop's own, and it is the second instance of it.** The four axes were chosen
+by counting phrases over `geo-citations.md`: `what happens on the day` **0**, `make it stick` **1**,
+`slide deck` **0**, `debrief` **0**, `power user` **0**. Backlog 136, filed on 24 November after exactly
+this, says the question column must choose the axis and the prose grep must not. Run afterwards, the column
+returns **348** distinct strings and **all four axes are in it** - two of them four times over in other
+words (*"our team tried AI tools and nobody uses them how to make AI stick training UK"*,
+*"will I leave a one day AI workshop with something that actually runs, or just notes and slides"*,
+*"I already use ChatGPT every day - what is the next step for my business?"*,
+*"what does a one day agentic AI bootcamp day actually look like hour by hour agenda"*). **So the probes are
+logged as re-asks and nothing from them is claimed as evidence about an unexplored field.**
+**And the fix was taken rather than re-filed.** The defect was never the method, which 136 states correctly
+in one command; it was that the method lived at line 3449 of a 7,000-line ledger while the cycle's job is to
+open `seo-data/geo-citations.md` and append to it. That command and its one-sentence reason are now the
+second paragraph of that file's header. 136 is closed in substance; its caveat on the totals stays.
+
+**Two readings from the fields that are worth keeping even as re-asks.**
+- **The field asked the buyer for the three things this site already publishes.** Probe 1's engine closed
+  *"ask the provider for its agenda, the tools you'll use, and what you'll leave with"*. The agenda section
+  on an upcoming event page is headed **"What happens on the day"** - the probe's own words - and prints
+  **12 timed items**, which export as **12 `subEvent` nodes** with `startDate`, `endDate`, `location` and
+  `superEvent`. The tools are in the body of 27 pages; `whatYoullBuild` is on every Agentic page. None of
+  the ten results was ours. Reach, not coverage: backlog 2b.
+- **The field tells this buyer a paid subscription is required; we answer the opposite, and the census is
+  clean.** `ChatGPT Plus` is on **6 of 68 built pages** - `/`, `/home-photos/` (noindex),
+  `/bootcamps/oxford-agentic-bootcamp/` and all three live Agentic cohort pages - and the programme page
+  carries it as its own FAQ, *"Do I need a paid AI subscription?"*, answered *"not essential - we make sure
+  everyone can take part either way"*, with no price in it. Recorded against the 28 November decline of the
+  guide on the same question: that decline was right about the guide, and the question is answered on-page
+  anyway.
+
+**One measured defect, filed as backlog 168 rather than fixed, and the reason is the usual one.**
+`Making it stick`, 16:00 to 16:20, sits in the `agenda` of all four Agentic cohort files with a title and no
+`detail`, so it is **the only teaching session that exports as a bare name**: 12 `subEvent` nodes, 9 with a
+`description`, and the three without are Registration, Lunch and Wrap. Probe 2's field put "decide the
+follow-through before the session ends" above every other recommendation, and this day has a slot for it at
+that hour saying nothing about itself. The whole repo was searched before filing: **no first-party source
+describes that session** - the closest is `/guides/what-is-an-agentic-bootcamp/`'s *"a last stretch on making
+it stick"*. The adjacent published facts (the 15:30 showcase, the written recipe, the reunions) would make a
+plausible sentence, which is exactly why the loop must not write one - attributing them to those twenty
+minutes is a claim about what happens in the room. One line from Drummond closes it on the two cohorts still
+on sale.
+
+**One genuinely unprobed axis, found by reading the 348 and declined before it was asked.** Whether a sole
+trader can treat a one-day course as a deductible business expense appears nowhere in the column. Declined on
+the standing decisions, not the gates: the honest answer runs through tax and VAT treatment, VAT is recorded
+as not confirmed and never to be stated, and a page that cannot state what its own question turns on would be
+worse than the accountancy pages that own the field. Same decisive objection as the 28 November and
+27 November declines.
+
+**Off-page (rule 10): one new domain, checked and judged a misfit rather than added.** Every listing and
+roundup route across the four fields is already in `outreach/review-list.md` - `createwith.com` 16,
+`lilachbullock.com` 9, `humanitix` 2, `trainingindustry` 4, `eventbrite` 95, `cademy` 31, `meetup` 18,
+`luma` 257. The only domain absent is **`classcentral.com`**, which aggregates online course catalogues (its
+result here was a Udemy listing) and so does not fit a one-day in-person day in Oxford; `reveriepage.com` is
+an editorial roundup, not a listing route. **Nothing was added, contacted, submitted, claimed, signed up for
+or paid for, and no account was made.** One data point for 2b in the other direction: `luma.com` took **#1**
+in probe 3's field, while this brand's three live Luma pages took **0 of 39 results** across the four probes.
+The platform is citable; our listings are not being reached. `Organization.sameAs` is still empty.
+
+**Checks.** `npm ci` then `npm run build` clean on `e46f1a6`: 67 pages built, **3407 internal links resolve
+across 69 pages**, **schema valid on 69 pages** (21 Event nodes, 22 FAQPage nodes, 1612 resolving graph
+references, 59 breadcrumb trails, all titles and descriptions unique), and all five date checks green
+(58 indexable pages carry no passed cohort date written as upcoming; 126 long-month dates all carry a year or
+have one within 400 characters; 5 passed event pages and 2 programme pages with no day on sale carry 0
+booking promises). The outbound checker reports **0 of 12 third-party links reachable**, which is this
+sandbox's egress policy rather than the web - warn-only by design, and nothing was acted on from it.
+**No page changed, so there was no affected page to inspect at 375px and 1280px, and no live-page
+confirmation is claimed**: `oxfordagentic.com` is refused at CONNECT by the proxy (HTTP 403), so production
+was read through the Actions API instead - `Deploy to GitHub Pages` is `completed/success` for `e46f1a6`,
+which is `origin/main`'s HEAD, and no deploy was in flight.
+
+**Search Console: unavailable from this checkout, tried once, and the automated route is still
+unconfigured.** `node scripts/fetch-search-console.mjs` exits 0 with "no service account key configured".
+The `Search Console export` workflow ran at 00:11 UTC today and is green but wrote no files, which is its
+documented behaviour without `GSC_SERVICE_ACCOUNT_KEY`; `seo-data/search-console-latest.{json,md}` have
+never been committed. The newest reading in the repo is still the 24 August baseline. **Backlog 2 remains
+the loop's biggest self-inflicted blocker and it is one secret.**
 
 ### 2 Dec 2026 (02:00 UTC cycle) - NO SITE CHANGE. Four probes, zero citations, and the one of them that mattered closed an open backlog item with a measured no rather than a copy change. Two declined on the topic gates, one became a question for Drummond, and the off-page dedupe came back empty. 2 files moved, 0 of 210 built files, 0 public URLs
 
