@@ -11,7 +11,7 @@ capsule: >-
   thinking, and anything a person has to stand behind.
 author: drummond-gilbert
 publishDate: "2026-08-04T09:00:00+01:00"
-updatedDate: "2026-11-04T20:00:00+00:00"
+updatedDate: "2026-12-02T20:15:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 # The two question headings below are the two objections a buyer raises before
@@ -68,6 +68,16 @@ Three kinds are worth protecting.
 **The ones where a person has to stand behind the output.** Not because a workflow could not produce it, but because when someone asks "why does it say this", the answer has to be a person who decided, not a process that ran.
 
 None of this is squeamishness about the technology. It is the same judgement that decides what you delegate to people, applied consistently - and the reason the reclaimed hours are worth having is that they go back into exactly this kind of work.
+
+## What if the task should not exist at all?
+
+There is a third option, and most advice on choosing what to automate skips it. A task can be automated, it can stay with a person, or it can stop. Only the first two get discussed, which quietly rules out the cheapest answer on the table.
+
+The test takes one conversation. Find out who reads the output, and ask them what they do with it. If the honest answer is that it gets filed unread, or that the single number they want from it already sits on a dashboard they have open anyway, you have found time back without building anything at all.
+
+Doing the build first makes that harder to see, not easier. While the work costs you an afternoon, the question of whether it is worth doing keeps raising itself. Once a pipeline produces it on a schedule for almost nothing, nobody has a reason to ask again, and a task can outlive its purpose quietly.
+
+So run the test before the build rather than after it. If the work survives, you have a better first task than you started with, because you now know who the output is for - which is also what you need in order to write the review step in test 3. If it does not survive, bring the next candidate on your list.
 
 ## Can I bring confidential work to a build day?
 

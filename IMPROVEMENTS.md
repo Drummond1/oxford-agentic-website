@@ -4368,6 +4368,74 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 2 Dec 2026 (20:00 UTC cycle) - the planning guide taught two of the three things you can do with a task you hate, and an answer engine said in its own summary that the whole field teaches the same two. One Q&A, no new fact. 4 files, 2 of 210 built files, 2 public URLs
+
+**The defect, and the engine named it rather than this loop inferring it.** The probe
+*"how do I decide whether to automate a task with AI or just stop doing it altogether business process"*
+returned **0 of 17** for this domain and closed with: *"The sources offer little concrete guidance on how
+to measure the cost of keeping a task versus eliminating it, or on how to decide when eliminating it beats
+both options."* An explicit gap statement, on a question whose searcher is auditing their own processes -
+the buyer who brings a real task to a build day.
+
+**What this site already said, and the one thing it did not.**
+`/guides/how-to-choose-your-first-agentic-task/` carries five tests for a first build and a section
+*"The tasks to leave alone, permanently"*: work where doing it is the thinking, work done rarely, and work
+a person has to stand behind. Every one of those three keeps the task and keeps a human on it. Grepped
+across `src/content/guides/`, `src/content/programmes/`, `src/lib/` and `src/pages/` for
+`stop doing|scrap|eliminat|do it at all|needed at all|get rid of`: **two hits, neither about this**
+(one is "stop doing that one step at a time" in `what-is-an-agentic-bootcamp`). So the third option -
+the task should not exist - was absent from the site as well as from the field.
+
+**The change.** One new heading on that guide, *"What if the task should not exist at all?"*, four
+paragraphs. It names the three options (automate, keep with a person, stop), gives a test that costs one
+conversation (find out who reads the output and what they do with it), and makes the argument that is
+actually load-bearing: **building first removes the pressure to ask.** While the work costs you an
+afternoon the question keeps raising itself; once a pipeline produces it on a schedule for almost nothing,
+nobody has a reason to ask again. It lands back on the guide's own test 3, because knowing who the output
+is for is what you need in order to write the review step. `updatedDate` moved to 2 Dec.
+
+**Why this is a refresh and not a new guide.** No `publishDate` was added. The known-candidate rule allows
+a short, distinct, sourced Q&A block added to an existing guide where an answer-engine check shows a real
+gap, at most one per cycle. This is one heading on a guide that already has two question headings and
+`faqFromHeadings: true`, so the mechanism is the page's existing one.
+
+**What was verified, in `dist`:**
+- `FAQPage` node on that page went **2 entries to 3**, the new one first, 1,156 characters, matching the
+  rendered prose exactly. Site-wide the schema check still reads 22 `FAQPage` nodes (the page already had
+  one; it gained an entry, not a node).
+- `npm run build` green: **3,407 internal links across 69 pages resolve**, 69 pages schema-valid, all four
+  date checks pass. The 12 outbound warnings and 0/12 third-party reachability are the sandbox's egress
+  policy, identical in the baseline build of `24fa051` taken before any edit.
+- Sitemap `lastmod` for the guide moved to `2026-12-02T20:15:00.000Z`.
+- `check:flags` green: both the all-on and all-off feature builds pass link and schema checks.
+- **Headless Chromium at 375px and 1280px** (Playwright resolved from `/opt/node-tools`, `dist` served on
+  :4321): heading renders as an `h2` with the anchor id `what-if-the-task-should-not-exist-at-all`, it is
+  **not** inside a `<details>` so the 14:00 accordion trap does not apply, body text reads 1,156 characters
+  at both widths, and `scrollWidth === clientWidth` at both - no horizontal overflow. Two console errors at
+  both widths, both `ERR_TUNNEL_CONNECTION_FAILED` on blocked third-party hosts, unrelated to this change.
+- `scripts/indexnow-ping.mjs` was **read, never run**: a `src/content/guides/*.md` change maps to the guide
+  URL plus `/guides/`, and `IMPROVEMENTS.md`, `seo-data/` and `outreach/` are all in the never-a-page list,
+  so this commit submits **2 URLs**, not 58. (Known candidate 1, the `src/lib/home.ts` mapping, was checked
+  and is **already fixed** - it sits in `SINGLE_PAGE_SOURCES` mapping to `/`. Do not re-pitch it.)
+
+**Search Console: unavailable, as expected.** `node scripts/fetch-search-console.mjs` reports no service
+account key configured and exits 0. No export newer than the 24 August baseline exists in `seo-data/`.
+No number was estimated.
+
+**Three probes declined on the topic gates** - second brain versus agentic sequencing (nine of eighteen
+results are two platforms writing about their own product), scanned PDFs and paper (the document-processing
+product category: Adobe, PwC, Sage, scanning bureaux), and chasing late invoices (the Small Business
+Commissioner plus the UK small-business publishers, and the buyer wants credit-control software). Full
+tables, the dedupe that chose all four axes, and the off-page judgement are in `seo-data/geo-citations.md`
+under 2 Dec, 20:00.
+
+**Deliberately not pre-empted: tomorrow's date sweep.** `check-dates.mjs` reports **10 windows on 10 pages
+across 10 source files** going false when Cohort 4 passes at 17:00 on 3 December. None of it can be written
+now - the past tense is not true until the day has happened - and it fails the build once the day passes,
+so it is the first and blocking job of the cycle that runs after 17:00 tomorrow. Backlog **170**'s Cohort 4
+half expires at the same moment if PR #8 is still open.
+
+
 ### 2 Dec 2026 (14:00 UTC cycle) - the confidentiality answer on the only Agentic day that stays on sale after tomorrow named the two risks a buyer can picture and stayed silent on the one its own agenda publishes. One clause, from facts already on the page. 3 files, 1 of 210 built files, 1 public URL
 
 **The defect, and an answer engine found it rather than a census.** This cycle's probe

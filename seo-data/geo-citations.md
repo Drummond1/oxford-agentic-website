@@ -17,6 +17,64 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-02 (20:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS. THREE DECLINE ON THE TOPIC GATES AND THE FOURTH IS THE RARE THING: AN ENGINE NAMING THE GAP IN ITS OWN SUMMARY, ON A QUESTION THIS SITE'S MOST-READ PLANNING GUIDE WAS ONE SECTION SHORT OF ANSWERING. ONE Q&A SHIPPED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read:**
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), so there was no live page and no
+`build.txt`. `luma.com` is refused the same way, so **no Luma fact was read - no date, venue, capacity,
+price or availability was touched.** Deployment state came from the Actions API: `Deploy to GitHub Pages` is
+`completed/success` for `24fa051`, which is `origin/main`'s HEAD, with no run in flight. Every site fact
+below comes from committed files or from a local build.
+
+**The dedupe was run first and the 348 strings were read in full**, per the header above. The concepts
+checked against the question column and found absent: *stopping a task rather than automating it or keeping
+it* (the column holds "which task first" eleven ways and "the tasks to leave alone" once, never "delete the
+task"), *scanned PDFs and paper as the starting material* (the data-readiness probes say spreadsheets and
+email, never paper), *chasing late invoices* (the five `invoice` hits are all pay-by-invoice procurement,
+which is a different question), and *which of our own two days to do first*. Concepts rejected before being
+asked: anything turning on a certificate, CPD hours or step-free access.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| how do I decide whether to automate a task with AI or just stop doing it altogether business process | **No** (0 of 17) | `docs.oracle.com` (twice), `villanova.edu`, `thoughtbot.com`, `forrester.com` (paywalled), `ai.gov.au`, `salesforce.com`, `fortune.com` (twice), `inc.com`, `deeplearning.ai`, `jeffbullas.com`, `techradar.com`, `bitrix24.com`, `lsi.ac.uk`, `dzone.com` | **The one worth acting on, and the engine wrote the verdict itself:** *"The sources offer little concrete guidance on how to measure the cost of keeping a task versus eliminating it, or on how to decide when eliminating it beats both options."* Winnable - the field is a paywalled analyst tool, a university news post, vendor docs and an agency blog, with no institutional owner of the exact question. Converting - the searcher is looking at their own processes deciding what to do with them, which is the buyer who brings a real task to a build day. Only `thoughtbot.com` gestures at scrapping the task, in one sentence. Change shipped, below. |
+| should I build a second brain for my AI tools first or go straight to building AI agent workflows for my business | **No** (0 of 18) | `taskade.com` (five), `mindstudio.ai` (four), `vectorize.io`, `techradar.com`, `techtarget.com`, `dev.to` (two), `medium.com`, `searchengineland.com`, `citrix.com`, two LinkedIn profiles | **Declined: not winnable.** Nine of the eighteen are two platforms writing about their own product, which is the stated fail condition. One reading is worth keeping: the field's own answer - *"start with one concrete workflow, gather only the SOPs and documents that workflow needs, then add agents on top"* - is the sequencing this site already teaches, so there is no positioning gap to close, only reach. Also note the standing decision that Second Brain's constraint is demand, not ranking. |
+| most of our business records are scanned PDFs and paper files can an AI agent work with those small business UK | **No** (0 of 19) | `adobe.com`, `v7labs.com`, `pwc.co.uk`, `sage.com` (three), `fujifilm.com`, `multimodal.dev`, `bmmagazine.co.uk`, `accountingweb.co.uk`, `londonlovesbusiness.com`, `datasave.ltd.uk`, `workiro.com`, `cloudswitched.com`, `andlane`, `dev.to`, a G-Cloud listing, `openaccessgovernment.org` | **Declined on both gates.** This is the document-processing product category, held by Adobe, PwC, Sage and scanning bureaux selling the service. The searcher wants a tool that reads their files, not a day learning to build a workflow. Same shape as the inbox and bookings declines of this morning's 14:00 cycle. |
+| can an AI agent chase our late invoices and do credit control for a small business UK | **No** (0 of 18) | `smallbusinesscommissioner.gov.uk` (twice), `simplybusiness.co.uk` (six), `startups.co.uk` (three), `sage.com`, `accountingweb.co.uk`, `adfin.com`, `lilachbullock.com` (three), a GitHub Pages blog | **Declined on both gates.** A government commissioner's office and the UK small-business publishers hold it, with an AI-invoicing vendor alongside, and the buyer wants credit-control software. Not winnable and the intent is to buy, not to learn to build. |
+
+**The change, and why it is additive rather than a restatement.**
+`/guides/how-to-choose-your-first-agentic-task/` already carries five tests for picking a first build and a
+section called *"The tasks to leave alone, permanently"* - three kinds of work that should stay with a
+person. That section keeps the task; it does not consider dropping it. Nowhere on this site, grepped
+across guides, programmes, `src/lib` and `src/pages`, does any page say the task might not be worth doing
+at all. So the guide taught two of the three options and the engine's own summary says the field teaches
+the same two. The new heading, **"What if the task should not exist at all?"**, names the third, gives a
+test the reader can run in one conversation (who reads the output, and what they do with it), and makes the
+non-obvious point: automating a task first *removes* the pressure to ask, because once a pipeline produces
+it for almost nothing nobody has a reason to question it again. It closes back onto the guide's own test 3,
+since knowing who the output is for is what you need to write the review step.
+
+**No fact is asserted that this site does not already publish.** No statistic, outcome, attendee claim,
+price, date or availability appears in the new section: it is analysis plus a test, in the guide's existing
+register. The page has `faqFromHeadings: true`, so a question-shaped heading goes out as a `FAQPage` entry
+read off the rendered page - **measured in `dist`: the node went from 2 entries to 3, the new one first at
+1,156 characters**, which is the mechanism that has carried every prior Q&A win here.
+
+**Off-page (rule 10): three new UK publishers, two filed as possible contributed-article routes and one
+declined.** Of the sixty-nine results across the four probes, the domains absent from
+`outreach/review-list.md` are `simplybusiness.co.uk` (6 results), `bmmagazine.co.uk`,
+`londonlovesbusiness.com`, `smallbusinesscommissioner.gov.uk` (2), `adfin.com` and a dozen US vendors.
+None is a directory. Judged: the first two reach UK owner-operators with practical guidance and take
+contributed pieces, so they are filed for Drummond; `londonlovesbusiness.com` is London-anchored and thin,
+the commissioner's office is a statutory body rather than a route, and `adfin.com` is a vendor blog.
+**Nothing was contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+`Organization.sameAs` is still empty.
+
+**Not touched, and why.** Cohort 4 runs tomorrow and passes at 17:00, at which point `check-dates.mjs`
+reports **10 windows on 10 pages** going false across 10 source files. None of that may be pre-empted: the
+past tense is not true until the day has happened. It is the first job of the cycle that runs after 17:00
+on 3 December, and it blocks the build, so nothing else publishes until it lands.
+
 ## 2026-12-02 (14:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, AND ONE OF THE FOUR FOUND A REAL GAP ON OUR OWN PAGE RATHER THAN IN THE FIELD: THE CONFIDENTIALITY ANSWER REASSURED ON THE TOOLING AND SAID NOTHING ABOUT THE SHOWCASE THE SAME PAGE PUTS IN ITS AGENDA. SHIPPED ON THE ONE AGENTIC DAY THAT STAYS ON SALE AFTER TOMORROW
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

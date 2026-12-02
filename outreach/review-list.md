@@ -11,6 +11,30 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **Two new UK small-business publishers, filed as possible contributed-article routes, and the first time in
+  fourteen cycles that this list has a name on it that is not already on it.** Found 2 Dec 2026 (20:00 UTC
+  cycle) across four probes about what a business should do with a task it dislikes. **Nothing contacted,
+  submitted, claimed, signed up for or paid for**, and `oxfordagentic.com` and `luma.com` are both refused at
+  CONNECT by this sandbox's egress proxy, so everything below is what the search returned.
+  - **`simplybusiness.co.uk`** - took **six** of the eighteen results on *"can an AI agent chase our late
+    invoices and do credit control for a small business UK"*. It is a UK business insurer's Knowledge hub
+    and it reaches precisely the owner-operators and directors this product sells to, in the UK, with
+    practical how-to content rather than vendor marketing. **Not a directory**: the route, if Drummond wants
+    one, is a contributed piece or an expert quote, and the honest topic for it is the one this loop keeps
+    finding the field does not answer - how to decide what to automate first, which this site publishes.
+  - **`bmmagazine.co.uk`** (Business Matters) - a UK SME magazine, returned on the scanned-documents probe.
+    Same shape: a contributed-article route to a UK small-business readership, not a listing.
+  - **Three checked and declined, so no later cycle spends a probe on them.**
+    `londonlovesbusiness.com` is London-anchored and the pages returned are thin;
+    `smallbusinesscommissioner.gov.uk` is a statutory body, not an outreach route; `adfin.com` is an
+    AI-invoicing vendor's own blog.
+  - **This changes nothing about the item at the top of this list.** `Organization.sameAs` is still empty,
+    the 24 August Search Console baseline still reads 23 indexed and 16 not indexed with crawl budget on a
+    domain with no external links as the diagnosis, and one real third-party link is still the named remedy.
+    Two publisher pitches are a smaller, slower version of it than a LinkedIn Company Page, which is still
+    free and still undone.
+
+
 - **No new contactable host, thirteenth consecutive cycle - and the strongest single argument this list has
   for the item at the top of it, because this time the query the brand lost was the one it is best placed
   in the world to answer.** Found 1 Dec 2026 (20:00 UTC cycle) by the probe *"choosing an external AI
