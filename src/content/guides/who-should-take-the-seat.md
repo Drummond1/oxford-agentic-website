@@ -11,7 +11,7 @@ capsule: >-
   build the next one. If all three point at you, go yourself.
 author: drummond-gilbert
 publishDate: "2026-10-19T14:15:00+01:00"
-updatedDate: "2026-11-29T14:25:00+00:00"
+updatedDate: "2026-12-03T08:25:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 # The three bold paragraph leads under `## Three questions that settle most cases` were
@@ -32,6 +32,17 @@ relatedProgrammes:
 # two-person training." Neither field had an institutional publisher in it. A manager asking
 # this is deciding how many seats to buy, and this guide has answered it since 19 October
 # without anything being able to quote it.
+# Added 3 December 2026: the `h2` "What if I am the person who cannot change the process?".
+# The third question above sends the seat upwards when the attendee would need permission, and
+# that answer is written for whoever is choosing who goes. Read from the other side it is a dead
+# end, and the site had nothing for the person it sends away. Evidence: the probe "is AI training
+# worth it if I have no authority to change how my team works, cannot change the process myself"
+# returned 0 of 10 for this domain and closed with "The search results don't address your exact
+# situation, so this is my reading of them." All ten results are addressed to the leader, the L&D
+# function or the organisation; not one is written for the person without authority. Distinct from
+# the self-funded axis probed on 16 November, whose field was training providers and universities:
+# this one is about whether you can act on the day, not about who pays for it. It is a leaf question
+# heading, so it publishes as a fourth `acceptedAnswer` through the mechanism documented above.
 faqFromHeadings: true
 ---
 
@@ -74,6 +85,16 @@ The other honest reason to go yourself: if you have approved AI spending without
 Go the other way if the answer to "whose morning" is plainly someone else's. The tasks that surfaced in Cohort 1 were lead generation, internal reporting and marketing content - in most organisations, none of those three sit with the chief executive.
 
 If you do delegate the seat, delegate the decision with it. Agree before they go what they are allowed to change when they come back, and who they need to tell rather than ask. A workflow built by someone who then has to campaign for permission to use it is a day half spent.
+
+## What if I am the person who cannot change the process?
+
+*Who can change how it is done on Monday?* is a question written for whoever is choosing who goes, and from that side the honest answer often sends the seat upwards. Read from your side it is not an answer at all, and taken literally it is too pessimistic, because it leans on one word - *process* - as though that covered everything you do.
+
+A process is what other people have agreed to do. A task is what you personally produce: the spreadsheet you rebuild every Monday, the report you assemble by hand from four places, the summary you write before every client call. Almost nobody needs permission for the second, as long as the output still arrives looking the way everyone expects it to. [The day runs against one real task you bring](/bootcamps/oxford-agentic-bootcamp/) rather than against your organisation's way of working, so the question to ask yourself is not whether you have authority. It is whether you own a task.
+
+What is genuinely out of reach is any change other people would have to notice. If the thing you want to fix is what the output contains, who receives it, or what your colleagues do next with it, then you are proposing rather than building, which is the outcome that question warns about. So bring the awkward job that is wholly yours, not the one you would fix if the decision were yours.
+
+The order is worth saying plainly, because it is the reverse of how this is usually attempted. Build the one you own, then [find out whether it actually saved the time](/guides/is-your-ai-workflow-saving-time-or-just-effort/) rather than assuming it did. A workflow that has been running for a month with a number attached to it is a better argument for changing how the team works than any case made in advance, and it is most of [what gets the next day signed off](/guides/getting-an-ai-bootcamp-approved/) too.
 
 ## Two of you, and what to do when there is only one seat
 

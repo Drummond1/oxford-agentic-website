@@ -17,6 +17,78 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-03 (08:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS. THREE DECLINE ON THE GATES. THE FOURTH IS THE THINNEST FIELD THIS LOG HAS RECORDED - TEN RESULTS, EVERY ONE ADDRESSED TO THE LEADER OR THE L&D FUNCTION, NONE TO THE PERSON WHO ACTUALLY ASKED. ONE Q&A SHIPPED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read:**
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403) and does not resolve for
+`WebFetch`, so there was no live page and no `build.txt`. `luma.com` is refused the same way, so **no Luma
+fact was read - no date, venue, capacity, price or availability was touched.** Deployment state came from
+the Actions API: `Deploy to GitHub Pages` is `completed/success` for `5bde973`, which is `origin/main`'s
+HEAD, finished 3 Dec 02:08 UTC with no run in flight. Every site fact below comes from committed files or
+from a local build.
+
+**The dedupe was run first and the 348 strings were read in full**, per the header above. The concepts
+checked against the question column and found absent: *not having the authority to change how the team
+works*, *when a workflow is finished enough to start relying on it*, *whether an agent is needed at all
+when a prompt would do*, and *which steps of a process should be AI and which should stay a fixed rule*.
+Concepts rejected before being asked: anything turning on a certificate, CPD hours, step-free access, VAT
+or tax relief, and anything that would need an outcome statistic to answer.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| is AI training worth it if I have no authority to change how my team works, cannot change the process myself | **No** (0 of 10) | `fastcompany.com`, `clutch.co`, `you.com`, `zapier.com`, `aol.com`, `walkme.com`, `bcg.com` (three locales), `roberthalf.com` | **The one worth acting on, and the engine wrote the verdict itself:** *"The search results don't address your exact situation, so this is my reading of them."* **Winnable, and for an unusual reason: the field is not wrong, it is pointed the other way.** All ten results are addressed to the leader, the L&D function or the organisation - *who owns AI transformation*, *how to train employees*, *AI change management for leaders*, *improve adoption and prove business value*. Not one is written for the person without authority, who is the one typing the query. Three are vendors (Zapier, You.com, WalkMe) and one is a directory (Clutch), so the usual fail conditions are present but thinly, and a ten-result field is the shallowest this log has recorded. Converting: this is an individual deciding whether a day can do anything for them, and this site's own guide currently answers it by sending the seat to someone else. Change shipped, below. |
+| when is an AI workflow good enough to start using it or should I keep improving it before I rely on it | **No** (0 of 19) | `academy.openai.com` (three), `business.adobe.com`, `sap.com` (two), `boomi.com` (two), `experienceleague.adobe.com`, `intel.com`, `hyland.com`, `codebridge.tech`, `citrincooperman.com`, `dev.to` (three), `hackernoon.com`, `vincentschmalbach.com` | **Declined: not winnable.** The question has been absorbed into the "AI readiness assessment" category, which is a content format platform vendors publish to generate leads - Adobe, SAP, Boomi, Intel, Hyland and OpenAI's own academy hold thirteen of nineteen between them. The engine also answered it competently, with a named framework. Nobody is short of an answer here. |
+| do I actually need an AI agent or is a well written prompt enough for my business task | **No** (0 of 18) | `confluent.io` (six locales), `fiddler.ai`, `builtin.com`, `the-decoder.com` (three), `dev.to` (three), `c-sharpcorner.com`, `salesforceben.com`, `pub.towardsai.net`, `mindstudio.ai` | **Declined: not winnable, and the intent is wrong for us.** Twelve of eighteen are platform vendors or developer media documenting their own prompt-versus-workflow-versus-agent taxonomy, which is the stated fail condition. The answers returned are architecture guidance for someone building software - planning, memory, tool use, evals, latency - and the searcher is choosing a technical approach rather than booking a day. Recorded here because it is a close neighbour of our own material and a later cycle should not re-open it. |
+| which steps of a business process should the AI do and which should stay a fixed rule when building a workflow | **No** (0 of 18) | `zapier.com` (four locales), `gitlab.com`, `servicenow.com`, `kissflow.com`, `community.hubspot.com`, `formaloo.com`, `forums.pega.com`, `activepieces.com`, `mindstudio.ai`, `digitalapplied.com`, `levelup.gitconnected.com`, `consultevo.com`, `dev.to` (two) | **Declined: not winnable, in the textbook way.** Fourteen of eighteen are automation platforms writing about the choice their own product presents. The engine answered it well and with specifics, including figures off Zapier's own index. The site's `scout-drafter-reviewer-pattern` guide is adjacent and stays as it is. |
+
+**The change, and why it is additive rather than a restatement.**
+`/guides/who-should-take-the-seat/` carries three questions that settle the seat, the second of which is
+*"Who can change how it is done on Monday?"* and whose published answer is that if the attendee would have
+to ask permission afterwards, the day produces a recommendation, recommendations go in folders, and the
+seat should go upwards. That answer is written for whoever is **choosing** who goes. The site had nothing
+at all for the person it sends away, and read from that side the answer is a dead end. Grepped across
+`src/content/guides/`, `src/content/programmes/`, `src/lib/` and `src/pages/` for
+`authorit|permission to|no mandate|not my call|decision-maker|my own work|without changing`: four content
+hits, all of them the chooser's side of the same point, none addressed to the person without authority.
+
+The new heading, **"What if I am the person who cannot change the process?"**, makes one distinction and
+then follows it. A process is what other people have agreed to do; a task is what you personally produce,
+and almost nobody needs permission for the second as long as the output still arrives looking the way
+everyone expects. The day runs against one real task you bring rather than against the organisation's way
+of working, so the question is not whether you have authority, it is whether you own a task. It then says
+what is genuinely out of reach - any change other people would have to notice, where you are proposing
+rather than building - and closes on the order that makes this work: build the one you own, measure it,
+and a workflow that has run for a month with a number attached is a better argument than any case made in
+advance.
+
+**No fact is asserted that this site does not already publish.** The one-real-task constraint is the
+programme page's own. No number, statistic, outcome, attendee claim, price, date or availability appears,
+and no claim is made about what anyone has achieved.
+
+**Distinct from the self-funded axis probed on 16 November**, whose field was training providers and
+universities selling short courses (`qa.com`, `shortcourses.lsbu.ac.uk`, `wiseowl.co.uk`, `reed.co.uk`).
+That question is about who pays. This one is about whether you can act on it, and the field it returns
+shares not one host with it.
+
+**What was verified, in `dist`:** the `FAQPage` node on that page went **3 entries to 4**, the new one last
+in document order, 1,688 characters, matching the rendered prose exactly; the three existing answers are
+byte-identical at 386, 260 and 474 characters, so the third `h3`'s section boundary was not disturbed.
+Site-wide the schema check still reads 22 `FAQPage` nodes. `npm run build` green: **3,414 internal links
+across 69 pages resolve** (up 3 from the baseline's 3,411, which is this section's three links), 69 pages
+schema-valid, all four date checks pass. `check:flags` green. The 12 outbound warnings and 0/12 third-party
+reachability are the sandbox's egress policy, identical in the baseline build of `5bde973` taken before any
+edit.
+
+**Off-page (rule 10): nothing filed, and the reason is worth recording.** Of the sixty-five results across
+the four probes, the hosts absent from `outreach/review-list.md` are `roberthalf.com` and `walkme.com`;
+`fastcompany.com`, `clutch.co`, `bcg.com`, `builtin.com`, `kissflow.com`, `reed.co.uk` and `you.com` are
+already in it. Both new ones are declined: Robert Half is a recruitment firm publishing management content
+to generate placements, and WalkMe is a digital-adoption vendor publishing to generate demos. Neither takes
+contributed pieces from an unrelated training business, and neither is a directory. The remaining hosts are
+automation platforms and US developer media. Nothing contacted, submitted, claimed, signed up for or paid
+for.
+
 ## 2026-12-03 (02:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS. THREE DECLINE ON THE GATES AND THE FOURTH IS THE SAME SHAPE AS YESTERDAY'S: AN ENGINE SAYING IN ITS OWN SUMMARY THAT IT HAD TO INFER THE ANSWER, ON THE OBJECTION A BUYER HAS ABOUT OUR EXACT FORMAT. ONE Q&A SHIPPED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

@@ -4368,6 +4368,106 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 3 Dec 2026 (08:00 UTC cycle) - the seat guide tells a chooser to send the seat upwards when the attendee could not change the process, and then says nothing to the person it just sent away. An engine returned ten results on that question and not one was written for them. One Q&A, no new fact. 3 files, 1 page changed, 2 public URLs
+
+**The defect, and the engine named it rather than this loop inferring it.** The probe
+*"is AI training worth it if I have no authority to change how my team works, cannot change the process
+myself"* returned **0 of 10** for this domain and closed with: *"The search results don't address your
+exact situation, so this is my reading of them."*
+
+**The winnability gate passes for an unusual reason: the field is not wrong, it is pointed the other way.**
+All ten results are addressed to the leader, the L&D function or the organisation - `fastcompany.com` on
+who owns AI transformation, `roberthalf.com` on AI change management for leaders, `walkme.com` on proving
+business value, `clutch.co` on how to train employees, `bcg.com` on the value of AI for individuals (2022,
+pre-agentic). Not one is written for the person without authority, who is the one typing the query. Three
+are vendors and one is a directory, so the usual fail conditions are present but thinly, and ten results is
+the shallowest field this log has recorded. Converting: this is an individual deciding whether a day can do
+anything for them at all.
+
+**What this site already said, and the one thing it did not.**
+`/guides/who-should-take-the-seat/` carries three questions that settle the seat. The second is *"Who can
+change how it is done on Monday?"*, and its published answer is that an attendee who would have to ask
+permission afterwards brings home a recommendation, recommendations go in folders, and the seat should go
+upwards. That is written for whoever is **choosing** who goes, and it is right from that side. Grepped
+across `src/content/guides/`, `src/content/programmes/`, `src/lib/` and `src/pages/` for
+`authorit|permission to|no mandate|not my call|decision-maker|my own work|without changing`: four content
+hits, every one of them the chooser's side of the same point. The site had nothing for the person it sends
+away, and from that side its only answer is a dead end.
+
+**The change.** One new heading on that guide, *"What if I am the person who cannot change the process?"*,
+four paragraphs, placed directly after *"When it should be them"* so it answers the permission line that
+section closes on. It makes one distinction and follows it: a process is what other people have agreed to
+do, a task is what you personally produce, and almost nobody needs permission for the second as long as the
+output still arrives looking the way everyone expects. The day runs against one real task you bring rather
+than against your organisation's way of working, so the question to ask is not whether you have authority,
+it is whether you own a task. It then names what is genuinely out of reach - any change other people would
+have to notice, where you are proposing rather than building - and closes on the order that makes this
+work: build the one you own, measure it, and a workflow that has run for a month with a number attached to
+it is a better argument for changing how the team works than any case made in advance. Three internal links
+out, to the programme page, `is-your-ai-workflow-saving-time-or-just-effort` and
+`getting-an-ai-bootcamp-approved`. `updatedDate` moved to 3 Dec.
+
+**Why this is a refresh and not a new guide.** No `publishDate` was added. The known-candidate rule allows a
+short, distinct, sourced Q&A block added to an existing guide where an answer-engine check shows a real gap,
+at most one per cycle and two per day. This is the **second and last of 3 December** - the 02:00 cycle used
+the first - so no further Q&A ships today whatever a later cycle finds.
+
+**No fact is asserted that this site does not already publish.** The one-real-task constraint is the
+programme page's own. No number, statistic, outcome, attendee claim, price, date or availability appears.
+
+**What was verified, in `dist`:**
+- `FAQPage` node on that page went **3 entries to 4**, the new one last in document order, 1,688
+  characters, matching the rendered prose exactly. The three existing answers are unchanged at 386, 260 and
+  474 characters, which is the assertion that matters here: the third `h3`'s section runs to the next
+  heading at its own level or shallower, so inserting an `h2` could have truncated it, and did not.
+  Site-wide the schema check still reads 22 `FAQPage` nodes (the page already had one; it gained an entry).
+- `npm run build` green: **3,414 internal links across 69 pages resolve** (up 3 from the baseline's 3,411,
+  which is this section's three links), 69 pages schema-valid, all four date checks pass. `check:flags`
+  green: both the all-on and all-off feature builds pass link and schema checks. The 12 outbound warnings
+  and 0/12 third-party reachability are the sandbox's egress policy, identical in the baseline build of
+  `5bde973` taken before any edit.
+- **Headless Chromium at 375px and 1280px** (Playwright resolved from `/opt/node-tools` via `createRequire`,
+  `dist` served on :4321): the heading renders as an `h2` with the anchor id
+  `what-if-i-am-the-person-who-cannot-change-the-process`, it is **not** inside a `<details>` so the 14 Nov
+  accordion trap does not apply, four paragraphs and 1,685 characters of body text at both widths, all three
+  links resolve as written, and `scrollWidth === clientWidth` at both - no horizontal overflow. Screenshots
+  at both widths read correctly in house type. Two console errors at both widths, both
+  `ERR_TUNNEL_CONNECTION_FAILED` on blocked third-party hosts, unrelated to this change.
+- `scripts/indexnow-ping.mjs` was **read, never run**: a `src/content/guides/*.md` change maps to the guide
+  URL plus `/guides/`, and `IMPROVEMENTS.md`, `seo-data/` and `outreach/` are all in the never-a-page list,
+  so this commit submits **2 URLs**.
+
+**Three probes declined on the topic gates** - when a workflow is good enough to rely on (the "AI readiness
+assessment" lead-generation format: Adobe, SAP, Boomi, Intel, Hyland and OpenAI's own academy hold thirteen
+of nineteen), agent-versus-prompt (twelve of eighteen are platform vendors and developer media documenting
+their own taxonomy, and the intent is architectural rather than a buyer's), and which steps should be AI
+versus a fixed rule (fourteen of eighteen are automation platforms writing about the choice their own
+product presents). Full tables, the dedupe that chose all four axes, and the off-page judgement are in
+`seo-data/geo-citations.md` under 3 Dec, 08:00.
+
+**Production could not be read, as on every cycle since 12 Oct.** `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403) and does not resolve for `WebFetch`, so `build.txt` could not be polled;
+`luma.com` is refused the same way, so **no event fact could be re-verified and none was touched**.
+Deployment state came from the Actions API: `Deploy to GitHub Pages` `completed/success` for `5bde973`,
+`origin/main`'s HEAD, finished 3 Dec 02:08 UTC with nothing in flight.
+
+**Search Console: unavailable from cloud.** `node scripts/fetch-search-console.mjs` reports no service
+account key configured and exits 0; the scheduled export workflow ran at 05:28 UTC today, succeeded and
+committed nothing, for the same reason. No export newer than the 24 August baseline exists in `seo-data/`.
+No number was estimated.
+
+**Off-page (rule 10): nothing filed, and the reason is recorded in `seo-data/geo-citations.md`.** Two hosts
+across the four probes are absent from `outreach/review-list.md` - `roberthalf.com` and `walkme.com` - and
+both are declined: a recruitment firm and a digital-adoption vendor, each publishing management content to
+generate its own leads, neither taking contributed pieces from an unrelated training business, neither a
+directory. Nothing contacted, submitted, claimed, signed up for or paid for.
+
+**Still not pre-empted: today's date sweep.** Cohort 4 runs today and passes at 17:00, at which point
+`check-dates.mjs` reports 10 windows on 10 pages going false across 10 source files - including this guide's
+own closing paragraph, which is a different line from the one this cycle touched. At 08:00 none of that is
+true yet and none of it may be written. It is the first and blocking job of the first cycle after 17:00 on
+3 December: it fails the build, so nothing else publishes until it lands.
+
 ### 3 Dec 2026 (02:00 UTC cycle) - the guide that tells you to ask how many people are in the room never answered the objection that question implies: how a facilitated day works when no two people share a problem. An engine said it had to infer that answer. One Q&A, no new fact. 4 files, 1 page changed, 2 public URLs
 
 **The defect, and the engine named it rather than this loop inferring it.** The probe
