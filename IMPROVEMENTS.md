@@ -4368,6 +4368,102 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 3 Dec 2026 (09:00 UTC cycle) - every heading on every guide announced its own text twice to a screen reader, because the section handle is a child of the heading and carries the heading's words as its label. 220 of the site's 732 headings, on all 32 guides. One `aria-label`, 1 file, and the rendered page byte-identical at all three widths
+
+**The defect, measured off the built site through Chromium's own accessibility tree.** The guide
+template appends a `#` handle inside each `h2[id]` and `h3[id]` and labels it
+`Link to section: {the heading's text}`, which is the right label for that link in a list of links,
+where `#` alone says nothing. But an accessible child contributes its name to its parent's, so each
+heading's accessible name became its own text, then `Link to section:`, then its own text again:
+
+```
+h2  "When it should be you Link to section: When it should be you"
+h3  "Whose morning does the task eat? Link to section: Whose morning does the task eat?"
+```
+
+`Accessibility.getFullAXTree` over all 58 sitemap pages: **220 of 732 headings doubled, on 32 pages**,
+4 at the shortest and **18 on `/guides/getting-an-ai-workflow-past-it-and-legal/`**, 15 on the
+glossary, 11 each on the booking checklist, the format comparison and the seat guide. Only guide pages
+are affected; no other template appends a handle.
+
+**Why it is worth a cycle.** Skimming by heading is how a screen reader reads a 3,000-word guide, and
+the 32 guides are the largest page class on the site. The one navigation mode these pages are built
+for is the one the handle doubled. Nothing is wrong on screen, which is why no visual sweep has ever
+caught it: the `#` is `opacity: 0` until hover or `:focus-visible`, so the duplication exists only in
+the accessibility tree.
+
+**The change.** The heading's own text is now read once, before the handle is appended, and set on the
+heading as an explicit `aria-label`, so the heading is named by its own words and the handle keeps the
+descriptive label it needs. Six lines in the existing script in `src/pages/guides/[...slug].astro`,
+plus the comment recording the measurement.
+
+Two cheaper fixes were rejected rather than overlooked. Shortening the handle's label to
+`Link to this section` stops the doubling and leaves a screen reader with eighteen identically named
+links on one page. Hiding the handle with `aria-hidden` and `tabindex="-1"` stops it too and takes a
+copy-the-section-link affordance away from keyboard users while leaving it for mouse users, which is
+WCAG 2.1.1 in exchange for 1.3.1.
+
+**What was verified, in `dist`:**
+- Headings doubled: **220 before, 0 after**, same 732 headings and the same **220 handle links**, each
+  still named `Link to section: ...`. Re-measured the same way over all 58 pages.
+- **The rendered page does not move.** Full-page screenshots of `/guides/who-should-take-the-seat/` and
+  `/guides/agentic-ai-glossary/` at 375, 768 and 1280px are **byte-identical** before and after, and
+  `scrollHeight`, `main.innerText` length and horizontal overflow all match exactly.
+- **The handle still works.** Headless Chromium on the changed page: `opacity` 0 at rest, 1 on heading
+  hover, 1 on `:focus-visible` with the gold ring; the handle is still in the tab order; a click still
+  copies `.../guides/who-should-take-the-seat/#when-it-should-be-you` to the clipboard, sets
+  `data-copied` and leaves the hash on the URL.
+- `npm run build` green: **3,414 internal links across 69 pages resolve**, 69 pages schema-valid (21
+  Event nodes, 22 `FAQPage` nodes, 1,612 resolving graph references, 59 breadcrumb trails, all titles
+  and descriptions unique), all five date checks pass. `check:flags` green on both the all-on and
+  all-off builds. The 12 outbound warnings and 0/12 third-party reachability are the sandbox's egress
+  policy, identical before the edit.
+- The full visual and a11y sweep returns the **same three counts before and after** - 114 target-size,
+  96 repeated-link-text and 58 accessible-name hits, every one of them a known false positive (the
+  `pointer-events: none` handles, inline prose links, and links measured through `innerText` while
+  off-screen). Zero horizontal overflow at 320, 375, 768 and 1280px, zero missing `alt`, zero
+  unlabelled controls, zero bad `aria-*` references, zero skipped heading levels, zero duplicate ids,
+  zero dead in-page anchors, one `h1` per page, `lang` on every page.
+- **`npm run check` does not pass on this repo and has not for some time, and that is recorded here
+  rather than smoothed over.** `@astrojs/check` is not a dependency, so the script prompts for an
+  install and does nothing in a non-interactive cycle. Installed with `--no-save` and run after
+  `astro sync`, `astro check` reports **87 errors, 0 warnings, 3 hints across 39 files**, every one
+  `ts(7006)` implicit-any in `.astro` frontmatter, 21 of them in the file this cycle edited and none of
+  them from this edit: stashing the change and re-running gives **87 / 0 / 3** exactly. So the check is
+  unchanged by this commit, the tree is clean of the install, and earlier entries claiming it passes
+  should be read as claiming the error count did not move.
+- `scripts/indexnow-ping.mjs` was read, not run: `src/pages/guides/[...slug].astro` carries `[...slug]`,
+  so the page regex cannot match it and it falls to the whole-site bucket, which submits **58 URLs** for
+  a commit that changes 32 pages. Documented behaviour for every multi-page dynamic route and left alone.
+
+**No content entry was touched, so no `updatedDate` moved.** The change is a template script, not copy:
+32 guides' prose is identical, and stamping 32 content files would move 32 sitemap `lastmod` values for
+copy nobody edited.
+
+**Board state before anything was touched.** The fresh-checkout trap caught the usual way: HEAD arrived
+detached at `9fb624a`, the true tip, while local `main` sat **12 commits behind**, so `git checkout main`
+moved the tree backwards and was fast-forwarded onto `origin/main` before a single measurement. `Deploy
+to GitHub Pages` and `CI` both `completed/success` for `9fb624a` at 08:08 UTC, nothing queued or in
+progress, tree clean. **Seven open pull requests, none blocking and none touched** - #1 and #3 the
+known-stale leftovers, #4, #5, #6 Drummond's new pages, #7 (DRU-13) and #8 (DRU-22). The file this cycle
+changed is in none of them.
+
+**Production could not be read, as on every cycle since 12 Oct.** `oxfordagentic.com`, `www` and
+`drummond1.github.io` are all refused at CONNECT by the egress proxy (HTTP 403), so the before-and-after
+comparison is local preview against a build of `9fb624a` rather than against the live page, and no event
+fact could be re-verified from Luma. Nothing time-sensitive was touched.
+
+**Search Console: unavailable from cloud**, unchanged. The scheduled export ran at 05:28 UTC today,
+succeeded and committed nothing, because the service-account secret in task 4 still does not exist. No
+export newer than the 24 August baseline is in `seo-data/`. No number was estimated.
+
+**Two things this cycle deliberately did not do.**
+- **Today's date sweep is not this cycle's.** `check-dates.mjs` still forecasts 10 windows on 10 pages
+  going false at **17:00 today** when Cohort 4 passes, across 10 source files, and at 09:00 none of it is
+  true yet. It belongs to the first cycle after 17:00 and it hard-fails every push until it lands:
+  backlog 125 and 152.
+- **No Q&A block was added.** The cap is two per day and the 02:00 and 08:00 cycles used both.
+
 ### 3 Dec 2026 (08:00 UTC cycle) - the seat guide tells a chooser to send the seat upwards when the attendee could not change the process, and then says nothing to the person it just sent away. An engine returned ten results on that question and not one was written for them. One Q&A, no new fact. 3 files, 1 page changed, 2 public URLs
 
 **The defect, and the engine named it rather than this loop inferring it.** The probe
