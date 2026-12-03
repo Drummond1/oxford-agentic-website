@@ -4368,6 +4368,89 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 3 Dec 2026 (02:00 UTC cycle) - the guide that tells you to ask how many people are in the room never answered the objection that question implies: how a facilitated day works when no two people share a problem. An engine said it had to infer that answer. One Q&A, no new fact. 4 files, 1 page changed, 2 public URLs
+
+**The defect, and the engine named it rather than this loop inferring it.** The probe
+*"how does a one day hands-on AI workshop work when everyone in the room brings a different business
+problem"* returned **0 of 19** for this domain and closed with: *"none of these pages explain how a
+facilitator handles people who arrive with very different problems or skill levels, so that part is my
+inference rather than sourced."* The searcher is weighing a hands-on format against their own particular
+problem, which is the last objection before booking a day.
+
+**The winnability gate needed arguing rather than waving through, because the field looks like a fail.**
+Nineteen results that are university exec-ed pages (`sps.nyu.edu`, `d3.harvard.edu`, two Cornells, UConn,
+JHU, HPI, Illinois, HKU) and consultancy or platform workshop pages (`bdo.ca`, SAP twice, two Azure
+marketplace listings) is exactly the shape the test exists to catch. The distinction that carried it: not
+one of them *answers* the question. They are course listings retrieved on keyword similarity, and the
+engine assembled its answer by inference from two of them while saying so. Nobody owns this answer.
+
+**What this site already said, and the one thing it did not.**
+`/guides/what-is-an-agentic-bootcamp/` prints the full timetable and three questions to ask a provider, the
+second of which is *"How many people are in the room?"* - and then never answers the objection that
+question implies. Grepped across `src/content/guides/`, `src/content/programmes/`, `src/lib/` and
+`src/pages/`: the pieces are on the site but scattered and never joined - *"someone walking the room at the
+moment it stalls"* in `ai-bootcamp-vs-course-vs-exec-education`, peer level in
+`questions-to-ask-before-booking-ai-training`, the 15:30 showcase in this guide's own timetable.
+
+**The change.** One new heading on that guide, *"How does one day work when everyone brings a different
+problem?"*, four paragraphs. It states the worry plainly - a facilitator can only stand in one place, and
+teaching can end up pitched at an average nobody in the room has - then makes the argument: what is taught
+is a shape rather than a solution, so the common part (scout, drafter, reviewer) goes to the whole room in
+a short block while everything that differs sits in your own material, which is what the alternating
+timetable above it is for. It then names the part buyers do not price in, that the showcase is where other
+people's problems teach you the pattern and where the second and third ideas come from, and closes on the
+two things a mixed room does not fix: a hypothetical task leaves a facilitator nothing to debug, and a
+mixed room cannot settle how your own team will work, which is the in-house day's argument and a different
+purchase. Four internal links out, to `scout-drafter-reviewer-pattern`, `how-to-choose-your-first-agentic-task`,
+`who-should-take-the-seat` and `in-house-ai-day-or-send-people-to-a-cohort`. `updatedDate` moved to 3 Dec.
+
+**Why this is a refresh and not a new guide.** No `publishDate` was added. The known-candidate rule allows
+a short, distinct, sourced Q&A block added to an existing guide where an answer-engine check shows a real
+gap, at most one per cycle and two per day. This is the first of 3 December, on a guide that already has
+two question headings and `faqFromHeadings: true`, so the mechanism is the page's existing one.
+
+**No count of people is stated.** The published cap stays where it already is, in the provider question
+above the new section. The new prose says "as many unrelated jobs as there are people in it" rather than a
+number, and asserts no statistic, outcome, attendee claim, price, date or availability.
+
+**What was verified, in `dist`:**
+- `FAQPage` node on that page went **2 entries to 3**, the new one in document order between the existing
+  two, 2,144 characters, matching the rendered prose exactly. Site-wide the schema check still reads 22
+  `FAQPage` nodes (the page already had one; it gained an entry, not a node).
+- `npm run build` green: **3,411 internal links across 69 pages resolve** (up 4 from the baseline's 3,407,
+  which is this section's four links), 69 pages schema-valid, all four date checks pass. The 12 outbound
+  warnings and 0/12 third-party reachability are the sandbox's egress policy, identical in the baseline
+  build of `65ac41e` taken before any edit.
+- **Headless Chromium at 375px and 1280px** (Playwright resolved from `/opt/node-tools` via `createRequire`,
+  `dist` served on :4321): the heading renders as an `h2` with the anchor id
+  `how-does-one-day-work-when-everyone-brings-a-different-problem`, it is **not** inside a `<details>` so
+  the 14 Nov accordion trap does not apply, four paragraphs and 2,141 characters of body text at both
+  widths, all four links resolve as written, and `scrollWidth === clientWidth` at both - no horizontal
+  overflow. Two console errors at both widths, both `ERR_TUNNEL_CONNECTION_FAILED` on blocked third-party
+  hosts, unrelated to this change.
+- `scripts/indexnow-ping.mjs` was **read, never run**: a `src/content/guides/*.md` change maps to the guide
+  URL plus `/guides/`, and `IMPROVEMENTS.md`, `seo-data/` and `outreach/` are all in the never-a-page list,
+  so this commit submits **2 URLs**.
+
+**Production could not be read, as on every cycle since 12 Oct.** `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403) and does not resolve for `WebFetch`, so `build.txt` could not be polled;
+`luma.com` is refused the same way, so **no event fact could be re-verified and none was touched**.
+Deployment state came from the Actions API: `Deploy to GitHub Pages` `completed/success` for `65ac41e`,
+`origin/main`'s HEAD, finished 2 Dec 20:08 UTC with nothing in flight.
+
+**Search Console: unavailable from cloud.** No export newer than the 24 Aug baseline exists in `seo-data/`.
+
+**Off-page (rule 10):** `startupdonut.co.uk` filed in `outreach/review-list.md` as a possible contributed-
+article route - the only host across the four probes whose readership is a UK owner-operator rather than a
+training or HR audience - with `hrreview.co.uk` recorded in the same entry as the same editorial shape as
+`personneltoday.com`, already listed. Acas, GOV.UK, CIPD, ACCA, AAT and the Law Society were declined as
+statutory or chartered bodies rather than routes. Nothing contacted, submitted, claimed or paid for.
+
+**Not touched, and why.** Cohort 4 runs today and passes at 17:00, at which point `check-dates.mjs` reports
+10 windows on 10 pages going false across 10 source files. At 02:00 none of that is true yet and none of it
+may be pre-empted. It is the first job of the first cycle after 17:00 on 3 December, and it blocks the
+build, so nothing else publishes until it lands.
+
 ### 2 Dec 2026 (20:00 UTC cycle) - the planning guide taught two of the three things you can do with a task you hate, and an answer engine said in its own summary that the whole field teaches the same two. One Q&A, no new fact. 4 files, 2 of 210 built files, 2 public URLs
 
 **The defect, and the engine named it rather than this loop inferring it.** The probe

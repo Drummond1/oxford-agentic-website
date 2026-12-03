@@ -10,10 +10,10 @@ capsule: >-
   running. Most need no coding.
 author: drummond-gilbert
 publishDate: "2026-07-22T09:00:00+01:00"
-updatedDate: "2026-11-12T08:30:00+00:00"
+updatedDate: "2026-12-03T02:30:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
-# The last two headings are a question-and-answer pair each, so they go out as an
+# The last three headings are a question-and-answer pair each, so they go out as an
 # FAQPage node too, read off the rendered page rather than copied into frontmatter.
 # The four headings above them are not questions and are skipped, which is the
 # contract: only the question-shaped parts of the page become Q&A pairs.
@@ -60,6 +60,16 @@ Three questions worth asking before you book:
 ## What does the day look like, hour by hour?
 
 Many providers describe the day without breaking it into sessions, so a full timetable is worth asking for before you book, whoever you book with. The Oxford Agentic Bootcamp publishes its own in full on [each cohort's event page](/events/). The shape is this: registration and coffee from 09:00, then twenty minutes on why prompting and orchestrating are different skills, then forty minutes taking an agent pipeline apart live in front of the room. The first build on your own task runs from 10:15 to 11:30, facilitated, and everyone gets to a rough working pass however untidy. A guest session follows, then a second build that pushes the pipeline past single-shot by adding a step that checks its own work, then lunch at 13:00. The afternoon opens with a second guest session, gives the real build an hour and a quarter from 14:15, and closes with a showcase at 15:30 where everyone runs what they made and says what they will use it for, a last stretch on making it stick, then wrap and networking to a 17:00 finish.
+
+## How does one day work when everyone brings a different problem?
+
+It is a fair thing to ask before committing a day to it. The room arrives with as many unrelated jobs as there are people in it, and the list is usually familiar: a weekly report assembled by hand, a tender sift, a case summary, a month-end reconciliation. Nobody's task is anybody else's, and a facilitator can only stand in one place at a time. The reasonable worry is that the teaching ends up pitched at an average nobody in the room actually has.
+
+What makes it work is that the thing being taught is a shape rather than a solution. Whatever the material, the pipeline is the same three moves: something gathers the source material, something drafts against it, something reviews the draft before you see it - [scout, drafter, reviewer](/guides/scout-drafter-reviewer-pattern/). That part is common to a tender sift and a month-end reconciliation, so it can be taught to the whole room in a short block. Everything that differs sits in your own material, which is where the build time goes. A timetable like the one above is doing exactly that: separating the common part from the particular part rather than averaging them, which is why it alternates short teaching with facilitated build blocks instead of running one long lecture.
+
+The mixed room is also the part most people do not price in before booking. At the showcase everyone runs what they made and says what they will use it for, so you watch other people's pipelines solve problems you do not have. Seeing your own task solved teaches you your task. Watching the rest of the room is what teaches you the pattern, and it is usually where the second and third ideas come from - the ones you go on to build on your own.
+
+Two things a mixed room does not fix. A facilitator can only help with work that exists, so a hypothetical brought in place of a real task leaves nothing to debug, which is why [choosing the task](/guides/how-to-choose-your-first-agentic-task/) and [who takes the seat](/guides/who-should-take-the-seat/) do more for the day than anything that happens during it. And a room of different problems cannot settle how your own team will work, because that takes several people on one shared task rather than one person on theirs - [the argument for an in-house day](/guides/in-house-ai-day-or-send-people-to-a-cohort/), which is a different purchase.
 
 ## How much of the day is building, and how much is listening?
 

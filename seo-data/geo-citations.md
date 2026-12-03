@@ -17,6 +17,78 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-03 (02:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS. THREE DECLINE ON THE GATES AND THE FOURTH IS THE SAME SHAPE AS YESTERDAY'S: AN ENGINE SAYING IN ITS OWN SUMMARY THAT IT HAD TO INFER THE ANSWER, ON THE OBJECTION A BUYER HAS ABOUT OUR EXACT FORMAT. ONE Q&A SHIPPED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read:**
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403) and does not resolve for
+`WebFetch`, so there was no live page and no `build.txt`. `luma.com` is refused the same way, so **no Luma
+fact was read - no date, venue, capacity, price or availability was touched.** Deployment state came from
+the Actions API: `Deploy to GitHub Pages` is `completed/success` for `65ac41e`, which is `origin/main`'s
+HEAD, finished 2 Dec 20:08 UTC with no run in flight. Every site fact below comes from committed files or
+from a local build.
+
+**The dedupe was run first and the 348 strings were read in full**, per the header above. The concepts
+checked against the question column and found absent: *a room where every attendee's problem is different*
+(the column holds "who should take the seat" and "who else is in the room" - peer level and seat choice -
+but never the facilitation question those imply), *staff fearing for their jobs* (the column holds
+scepticism and non-adoption twice over, never fear), *putting a workflow on a schedule so it runs without
+you*, and *telling clients that AI was used on their work*. Concepts rejected before being asked: anything
+turning on a certificate, CPD hours, step-free access or VAT.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| how does a one day hands-on AI workshop work when everyone in the room brings a different business problem | **No** (0 of 19) | `sps.nyu.edu`, `d3.harvard.edu`, `digitalfrontiers.business.uconn.edu` (three), `ecornell.cornell.edu`, `online.cornell.edu`, `bdo.ca` (two), `hpi.de`, `dpi.uillinois.edu` (two), `engineering.jhu.edu`, `seminar.hkuspace.hku.hk`, `azuremarketplace.microsoft.com` (two), `apphaus.sap.com`, `learning.sap.com` (two) | **The one worth acting on, and the engine wrote the verdict itself:** *"none of these pages explain how a facilitator handles people who arrive with very different problems or skill levels, so that part is my inference rather than sourced."* **The gate needs arguing, because at first glance this field fails it.** Nineteen results that are university exec-ed pages and consultancy or platform workshop pages is exactly the shape the winnability test exists to catch. The distinction is that not one of them *answers the question* - they are course listings retrieved on keyword similarity, and the engine had to build its answer by inference from two of them. Nobody owns this answer. Converting: the searcher is weighing a hands-on format against their own particular problem, which is the last objection before booking. Change shipped, below. |
+| my team are worried AI agents will take their jobs how do I introduce AI automation without scaring staff UK | **No** (0 of 16) | `acas.org.uk` (three), `gov.uk`, `cipd.org` (four), `hrreview.co.uk` (four), `personneltoday.com` (two), `startupdonut.co.uk`, `techradar.com`, `itpro.com` | **Declined on both gates.** A statutory body (Acas), a government department and the chartered HR institute hold this between them, with the HR trade press repeating them - the institutional wall in its purest form, and the engine answered almost entirely in their words. The searcher also wants consultation and change-management guidance, not a day building a workflow. Worth recording that the fear axis is distinct from the scepticism axis already probed on 21 Nov: those asked how to move colleagues who think it is hype, this asks about people who think it will cost them their job. Both decline, for different reasons. |
+| how do I make an AI workflow run automatically every week instead of starting it myself small business | **No** (0 of 19) | `zapier.com` (twelve, across locales), `knowledge.hubspot.com`, `taskade.com` and `help.taskade.com` (three), `university.mindstudio.ai`, `teampal.freshdesk.com` | **Declined: not winnable, in the textbook way.** Sixteen of nineteen are platform vendors documenting their own scheduling menu, which is the stated fail condition. The intent is also wrong for us: the searcher has a workflow already and wants to know which setting to change, not how to build one. |
+| do I need to tell my clients that AI was used in the work we did for them professional services UK disclosure | **No** (0 of 15) | `accaglobal.com` (eight locale variants of one article), `aat.org.uk`, `lawsociety.org.uk`, `legalfutures.co.uk`, `dwfgroup.com`, `icaew.com` | **Declined on winnability, and on a second ground that matters more.** The professional bodies own this and should: the answer turns on PCRT guidance, Law Society guidance and a reader's own engagement letters. It is a regulatory question, and this site does not give regulatory answers - the standing rule against stating anything unconfirmed applies with force here. Adjacent to `/guides/getting-an-ai-workflow-past-it-and-legal/`, which stays as it is. |
+
+**The change, and why it is additive rather than a restatement.**
+`/guides/what-is-an-agentic-bootcamp.md` already carries the full timetable and the three questions to ask
+a provider, one of which is *"How many people are in the room?"*. What it never says is how a facilitated
+day survives a room where no two attendees share a problem - the objection that question implies and does
+not answer. Grepped across `src/content/guides/`, `src/content/programmes/`, `src/lib/` and `src/pages/`:
+the site has *"someone walking the room at the moment it stalls"* in one guide, peer level in another, and
+the showcase in the timetable, but nothing that puts them together as an answer.
+
+The new heading, **"How does one day work when everyone brings a different problem?"**, states the worry
+plainly (a facilitator can only stand in one place; teaching pitched at an average nobody has), then makes
+the argument: what is taught is a shape rather than a solution, so the common part - scout, drafter,
+reviewer - goes to the whole room in a short block while the particular part sits in your own material,
+which is what the alternating timetable is for. It then names the part buyers do not price in, that the
+showcase is where other people's problems teach you the pattern, and closes on the two things a mixed room
+does not fix: a hypothetical task leaves a facilitator nothing to debug, and a mixed room cannot settle how
+your own team will work, which is the in-house day's argument and a different purchase.
+
+**No fact is asserted that this site does not already publish.** No number, statistic, outcome, attendee
+claim, price, date or availability appears: the showcase, the facilitated build blocks and the alternating
+shape are all read off the timetable this guide already prints, and the rest is analysis. No count of
+people is given - the published cap stays where it is, in the provider question above it.
+
+**What was verified, in `dist`:** the `FAQPage` node on that page went **2 entries to 3**, the new one in
+document order between the two existing ones, 2,144 characters, matching the rendered prose exactly.
+Site-wide the schema check still reads 22 `FAQPage` nodes. `npm run build` green: **3,411 internal links
+across 69 pages resolve** (up 4, the section's four guide links), 69 pages schema-valid, all four date
+checks pass. The 12 outbound warnings and 0/12 third-party reachability are the sandbox's egress policy,
+identical in the baseline build of `65ac41e` taken before any edit.
+
+**Off-page (rule 10): one new host filed, one recorded as a duplicate shape, six declined.** Of the sixty-
+nine results across the four probes, the hosts absent from `outreach/review-list.md` are
+`startupdonut.co.uk`, `hrreview.co.uk`, `acas.org.uk`, `accaglobal.com`, `aat.org.uk`, `lawsociety.org.uk`,
+`legalfutures.co.uk`, `dwfgroup.com` and a dozen US universities and vendors. None is a directory. Judged:
+`startupdonut.co.uk` is filed, because it reaches UK owner-operators with practical guidance and is the
+only host in this set whose readership is our buyer; `hrreview.co.uk` is recorded as the same editorial
+shape as `personneltoday.com`, already on the list, so a later cycle does not spend a find on it. Acas,
+GOV.UK, CIPD, ACCA, AAT and the Law Society are statutory or chartered bodies rather than routes, and
+`dwfgroup.com` and `legalfutures.co.uk` are a law firm's own blog and the legal trade press.
+**Nothing was contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+`Organization.sameAs` is still empty.
+
+**Not touched, and why.** Cohort 4 runs today and passes at 17:00, at which point `check-dates.mjs` reports
+**10 windows on 10 pages** going false across 10 source files. At 02:00 none of it is true yet and none of
+it may be pre-empted. It remains the first job of the first cycle that runs after 17:00 on 3 December, and
+it blocks the build, so nothing else publishes until it lands.
+
 ## 2026-12-02 (20:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS. THREE DECLINE ON THE TOPIC GATES AND THE FOURTH IS THE RARE THING: AN ENGINE NAMING THE GAP IN ITS OWN SUMMARY, ON A QUESTION THIS SITE'S MOST-READ PLANNING GUIDE WAS ONE SECTION SHORT OF ANSWERING. ONE Q&A SHIPPED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

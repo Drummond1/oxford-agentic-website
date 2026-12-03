@@ -3306,3 +3306,25 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
   - **Nothing was contacted, submitted, claimed or paid for, and no account was made.** The Eventbrite
     listing and the LinkedIn Company Page both still need Drummond's go-ahead; copy for both is already
     drafted in `outreach/submission-drafts.md`, so the only missing input is his yes.
+
+- **startupdonut.co.uk - UK small-business guidance publisher, the first host in a month's probing whose
+  readership is plainly our buyer rather than a training or HR audience** - found 3 Dec 2026 (02:00 UTC
+  cycle) by answer-engine probe.
+  - Where it came from: it was retrieved on the probe *"my team are worried AI agents will take their jobs
+    how do I introduce AI automation without scaring staff UK"*, a question this loop then **declined** on
+    both gates. The host is worth more than the question was: among Acas, GOV.UK, CIPD and the HR trade
+    press, it was the one page written for someone who owns a small business rather than for the people
+    function of a large one.
+  - What it would be: the same editorial-mention shape as `trainingzone.co.uk`, `personneltoday.com` and
+    `diginomica.com` above - a contributed practical piece or a mention, not a submission form and not a
+    directory listing.
+  - **Not checked at all.** The host does not resolve from this sandbox: whether it takes contributed
+    pieces, who commissions them, whether a link would be followed and what if anything it costs are all
+    unknown.
+  - Needs: someone with an unblocked browser to open it and decide whether it is worth ten minutes.
+    Nothing contacted, nothing submitted, no account made.
+  - **Recorded in the same breath, deliberately not a new entry: `hrreview.co.uk`.** It came back four
+    times on the same probe and is the same editorial shape as `personneltoday.com`, which is already on
+    this list from 24 Nov. It is written down here so a later cycle does not spend a find on it, and it
+    ranks below every entry above for the reason `personneltoday.com` does: its reader is an HR director
+    buying a policy, not an operator bringing a task.
