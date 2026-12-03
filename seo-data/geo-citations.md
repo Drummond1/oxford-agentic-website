@@ -17,6 +17,55 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-03 (14:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, FOUR DECLINES ON THE TOPIC GATES. THE CYCLE'S CHANGE CAME FROM A LINK CENSUS INSTEAD, AND ONE NEW HOST GOES ON THE OFF-PAGE LIST
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read:**
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403) and does not resolve for
+`WebFetch`, so there was no live page and no `build.txt`. `luma.com` is refused the same way, so **no Luma
+fact was read and no date, venue, capacity, price or availability was touched.** Deployment state came from
+the Actions API: `Deploy to GitHub Pages` and `CI` are both `completed/success` for `b2bd1e8`, which is
+`origin/main`'s HEAD, finished 3 Dec 09:19 UTC with no run in flight. Every site fact below comes from
+committed files or from a local build.
+
+**The dedupe was run first and the 348 strings were read in full**, per the header above. Four concepts
+checked against the question column and found absent: *telling a team their work is being automated*,
+*whether age or career stage makes the day pointless*, *whether automating against paid business software
+breaches its terms*, and *records that are on paper or scanned rather than in a spreadsheet*. **Two
+candidates were dropped before being asked, and both would have been repeats this log already settles.**
+Remote or livestream attendance was dropped on 22 November as covered three times over as in-person against
+online, and client disclosure of AI use was declined on 1 November as institutional regulatory ground this
+site has no standing on. Concepts rejected on the standing decisions: anything turning on a certificate, VAT
+or tax relief, step-free access, or an outcome statistic.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| how do I tell my team I am automating part of their job without them thinking I am replacing them | **No** (0 of 20) | `shrm.org`, `devx.com` (four), `fastcompany.com`, `zapier.com` (three), `aol.com`, `bullhorn.com`, `enterprisersproject.com` (three), `make.com`, `cmswire.com`, `cisco-eagle.com`, `hrmonline.com.au`, `keyt.com` | **Declined: not winnable, and the intent is not a booking.** SHRM is the institutional HR body writing on its own subject, and five of the rest are automation vendors writing about resistance to automation (Zapier three times, Make, Bullhorn, Cisco-Eagle). Most of the field is RPA-era change-management advice that long predates agentic work. The searcher is a manager looking for words to use in a conversation this week, not someone choosing a training day, and the engine answered it competently with a six-step sequence. Recorded because it sits next to this site's own adoption material and a later cycle should not re-open it. |
+| am I too old to learn to build AI workflows in my fifties senior manager is a hands-on AI course still worth it | **No** (0 of 17) | `carey.jhu.edu`, `maven.com` (five), `online.cornell.edu` (three), `completeaitraining.com` (two), `bpp.com`, `udemy.com`, `hofstra.edu`, `nypublichealth.cornell.edu`, `extendedlearning.ubc.ca`, `growth.sauder.ubc.ca`, `creativelive.com` | **Declined, and the engine declined it first:** *"The search didn't turn up anything on whether age affects learning outcomes."* The field is not an answer to the question at all, it is every competitor's course page sorted by the words in the query, with Johns Hopkins, two Cornell schools, UBC, Hofstra and BPP as the institutional half and Maven's cohorts as the commercial half. There is no winnable piece here because there is no question being answered, only courses being sold, and our own answer would be another course page. **One thing worth carrying out of it**: a `maven.com` cohort called *AI Over 50* exists and sells peer company over 50 as its differentiator. Competitive note, not a content candidate. |
+| am I allowed to automate the business software we pay for does building an AI agent break the terms of service | **No** (0 of 12) | `workato.com` (seven locales), `salesforce.com` and `developer.salesforce.com`, `mindstudio.ai`, `anon.com`, `spendflo.com` | **Declined: not winnable, in the textbook way, and unwritable on top of it.** Ten of twelve results are platform vendors publishing their own API terms and their own agent protocols. The honest answer is "read your vendor's contract, and ask a lawyer about yours", which is the same shape as the 1 November confidential-client-work decline: contractual ground where this site has no standing and could only restate someone else's terms. |
+| can an AI workflow help if our records are on paper and scanned PDFs rather than spreadsheets small business | **No** (0 of 15) | `fujifilm.com` (five locales), `pfu-us.ricoh.com`, `pandadoc.com`, `adobe.com`, `parseur.com`, `clickup.com`, `multimodal.dev`, `resources.ironmountain.com`, `digitalcoding.com`, `dev.to`, `hpcwire.com` | **Declined: not winnable, and the searcher wants a product rather than a day.** Eleven of fifteen are document-capture vendors - two scanner manufacturers, Adobe, Iron Mountain and four extraction tools - writing about the category their own product is in. Someone typing this is shopping for OCR, and the honest answer to them is the name of a tool, not a training day in Oxford. |
+
+**Reading: four declines on four clauses of the same rule, and the useful part is which clause each failed.**
+Probe 1 fails on an institutional publisher plus vendor self-interest. Probe 2 fails because there is no
+independent answer in the field at all, only competitors' course pages, so there is nothing to beat.
+Probe 3 and probe 4 are the clean vendor-owned-category case, and probe 3 fails the standing test as well.
+**Nothing was published off the back of these four**, and today's Q&A cap was already spent by the 02:00 and
+08:00 cycles in any case, so a fifth probe would have had nowhere to go.
+
+**The cycle's change came from a census, not from a probe.** A conversion-route census over the 32 built
+guide pages found that **31 of 32 link a programme page from inside their own prose, and one did not**:
+`/guides/what-is-an-agentic-bootcamp/`, which is the site's definitional head-term guide, sits in the
+`start-here` category and names *"The Oxford Agentic Bootcamp"* once in plain text. One link added, measured
+and verified in the ledger.
+
+**Off-page (rule 10): one new host filed, the first since 2 December.** `completeaitraining.com` returned
+twice on probe 2, once on a page titled *"10 AI courses for senior managers that you should know about in
+2026"*. That is a course roundup rather than a vendor blog, which makes it the one host in these four fields
+that could carry a mention of an independent UK provider. Filed in `outreach/review-list.md` for Drummond's
+decision. **Nothing contacted, submitted, claimed, signed up for or paid for.** Every other host across the
+four probes is a competitor, an institution, a platform vendor publishing its own terms, a document-capture
+manufacturer or an HR body, and none is a directory.
+
 ## 2026-12-03 (08:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS. THREE DECLINE ON THE GATES. THE FOURTH IS THE THINNEST FIELD THIS LOG HAS RECORDED - TEN RESULTS, EVERY ONE ADDRESSED TO THE LEADER OR THE L&D FUNCTION, NONE TO THE PERSON WHO ACTUALLY ASKED. ONE Q&A SHIPPED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

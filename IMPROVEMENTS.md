@@ -4365,8 +4365,137 @@ Status: `todo` · `blocked` (why) · `doing`
     - Cohort 4 passes at 17:00 on 3 December, so if PR #8 is still open then, that half of this item
       expires with it and only the programme page remains.
 
+171. `todo` (loop-actionable **on its evidence but it is a refactor, not an edit**; measured 3 Dec 2026 in
+    the 14:00 UTC cycle, by a coverage census of `llms-full.txt` against the sitemap) - **`/about/` is the
+    single indexable content page whose own prose appears nowhere in the file built for answer engines.**
+    Seven sitemap URLs are absent from `llms-full.txt`. Six of those are absent only as URLs: `/team/`,
+    `/testimonials/`, `/guides/`, `/events/` and `/bootcamps/` all have their content represented by
+    dedicated sections - `## People`, `## Outcomes and testimonials`, and a section per guide, event and
+    programme - and `/privacy/` is correctly out. `/about/` is the exception, and what is missing is not a
+    list but an argument: the "Why this exists" section's three gaps and the way they compound, the
+    independence statement in the brand's own words, and the setting. The file's opening blurb carries the
+    brand description and the FAQ carries the affiliation answer, so the facts are not missing; the
+    positioning is.
+    - **Why it was not taken.** That prose is JSX inside `src/pages/about.astro`, so putting it in
+      `llms-full.txt` means either duplicating it, which this repo rejects on drift grounds every time, or
+      extracting it to a shared module the page and `src/lib/llms.ts` both read. The second is right and is a
+      refactor of a design page rather than a cycle's change.
+    - **One thing already in place that makes it cheaper than it looks:** `src/lib/about.ts` exists, is
+      already mapped in `scripts/indexnow-ping.mjs`'s `SINGLE_PAGE_SOURCES` to `/about/` alone, and is
+      already the agreed home for About-page constants. The prose belongs there.
+
 
 ## Shipped
+
+### 3 Dec 2026 (14:00 UTC cycle) - 31 of 32 guides link a programme page from inside their own prose. The one that did not is the definitional head-term guide, which names the bootcamp in plain text and sends the reader to a list of cohorts instead. One link, 1 content file, 1 page changed, 2 public URLs
+
+**The defect, measured over the built site rather than inferred.** A conversion-route census over all 32
+guide pages in `dist` read each guide's `<article>` body - the prose, not the template's CTA band - and
+counted links to `/bootcamps/*` and `/events/*`. Thirty-one carry at least one programme link in prose.
+**`/guides/what-is-an-agentic-bootcamp/` carried none.** Its only outbound commercial link was
+`/events/`, the index, inside the sentence *"The Oxford Agentic Bootcamp publishes its own in full on
+each cohort's event page"*, where the brand's own name sat in plain text.
+
+**Why this page and not another.** It is the site's definitional head-term guide, `category: start-here`,
+1,501 words, 6 inbound internal pages, and the only page on the site whose whole job is to answer *what is
+an agentic AI bootcamp*. A reader who has just been told what one is, and is reading a paragraph that
+names ours, is as close to the decision as a guide reader gets. Sending them to a list of dates rather
+than to the page that explains and sells the day is the weaker of the two moves, and the template's CTA
+band is boilerplate every guide carries.
+
+**The change.** One markdown link. `The Oxford Agentic Bootcamp publishes its own in full on ...` becomes
+`The [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) publishes its own in full on ...`,
+leaving the existing `/events/` link where it is, because the timetable genuinely lives on each cohort's
+event page and that target is durable across a cohort rollover. The anchor text follows the site's own
+convention, measured rather than chosen: of the 25 programme links in guide prose, **21 read
+`[Oxford Agentic Bootcamp]` with "The" outside the link**, 3 vary, 1 is a sentence. `updatedDate` moved to
+3 Dec 14:30.
+
+**No fact was added, no sentence reworded, no date touched.** The paragraph's own content - the 09:00 to
+17:00 shape, the build blocks, the showcase - is unchanged to the character.
+
+**What was verified, in `dist`:**
+- **The census re-run after the build returns 0 guides with no in-prose programme link**, from 1 before.
+- `npm run build` green: **3,415 internal links across 69 pages resolve**, up exactly 1 from the baseline
+  build of `b2bd1e8` taken before the edit (3,414), which is this change and nothing else. 69 pages
+  schema-valid, 21 Event nodes, 22 `FAQPage` nodes, 1,612 resolving graph references, 59 breadcrumb trails,
+  all titles and descriptions unique, all five date checks pass. `check:flags` green on both the all-on and
+  all-off builds. The 12 outbound warnings and 0/12 third-party reachability are the sandbox's egress
+  policy, identical before the edit.
+- **The `FAQPage` node on that page is unchanged at 3 questions.** The edit is inside a question-shaped
+  `h2` whose section becomes an FAQ answer, so the answer's text could have moved; it did not, because a
+  markdown link renders as prose and the extractor reads rendered text.
+- **Headless Chromium at 375px and 1280px** (Playwright resolved from `/opt/node-tools` via `createRequire`,
+  `dist` served on :4321): the link is inside `<article>`, anchor text `Oxford Agentic Bootcamp`, href
+  `/bootcamps/oxford-agentic-bootcamp/`, and its paragraph now carries exactly two links with two different
+  targets. `main.innerText` is 8,274 characters at both widths, `scrollWidth === clientWidth` at both, so
+  no horizontal overflow. Screenshots at both widths read correctly in house type: at 1280px the two gold
+  links sit on adjacent lines and are visibly distinct, at 375px the new link takes a line of its own. Two
+  console errors at both widths, both `ERR_TUNNEL_CONNECTION_FAILED` on blocked third-party hosts,
+  unrelated to this change.
+- `scripts/indexnow-ping.mjs` was **read, never run**: a `src/content/guides/*.md` change maps to the guide
+  URL plus `/guides/`, and `IMPROVEMENTS.md`, `outreach/` and `seo-data/` are all in the never-a-page list,
+  so this commit submits **2 URLs**.
+
+**Three censuses run, one new finding between them, and the other two were already on this list.**
+- **Breadcrumbs.** Ten built pages publish no `BreadcrumbList` and **all ten are correct**: `/404.html`, the
+  homepage, the four unlisted pages (`/ceo-roundtable/`, `/find-your-bootcamp/` and the two
+  `/first-workflow-picker/` pages), `/office-hours/`, the two home variants, and `/team/josh-lawman/`, which
+  is a redirect stub - `noindex`, canonical to `/team/`, out of the sitemap, from the 17 Aug entry in
+  `site.config.ts`'s `redirects`. It looked like the one real finding and is not.
+- **Sitemap `lastmod`.** 58 entries, **33 distinct values**, every one an honest per-page date rather than
+  the build time, which is the shape Google will actually use. **One entry carries no `lastmod` at all:
+  `/privacy/` - and that is already filed as backlog 139, with a better reason than this census had.** It is
+  bare because the page prints `const updated = '29 September 2026'` while its copy last changed on
+  9 November, so a truthful `lastmod` would contradict the notice's own visible date. That is a question for
+  Drummond about a legal page, not an SEO chore, and it was nearly refiled here as a new low-value item. It
+  is not refiled.
+- **`llms-full.txt` coverage.** Seven sitemap URLs are absent from it and six are absent only as URLs -
+  `/team/`, `/testimonials/`, `/guides/`, `/events/` and `/bootcamps/` all have their content represented
+  by dedicated sections (`## People`, `## Outcomes and testimonials`, and a section per guide, event and
+  programme), and `/privacy/` is correctly out. **`/about/` is the single indexable content page whose own
+  prose appears nowhere in the file built for answer engines**, and its "Why this exists" argument is not
+  restated anywhere else. Filed as backlog 171 rather than taken, because the prose is JSX in
+  `src/pages/about.astro` and putting it in `llms-full.txt` without drift means extracting it to a shared
+  module first, which is a refactor rather than this cycle's change.
+
+**One finding measured, written up as new, and then withdrawn - recorded because the withdrawal is the
+useful part.** An inbound-link census over the built site found the **eight `/team/` bio pages on exactly
+one inbound source page each**, `/team/` itself, with no page outside `/team/` linking any bio in HTML
+although the programme pages, the event pages and the homepage all name the facilitators in prose. It was
+drafted as a new backlog item. **It has been measured repeatedly before - the 10 Nov 02:00 entry already
+says it must not be re-measured a fifth time - and it is settled twice over**, in backlog 24
+(`needs Drummond`, 16 October) and backlog 106, which weighs all three placements, records that Drummond's 4 August instruction declined the event-page one, and ends with the
+sentence this cycle should have read first: *"no cycle should re-measure this a fourth time before he
+answers it."* Nothing new was filed. **The method lesson is the same one the GEO dedupe keeps teaching in
+the other half of this loop**: a census is cheap and a cross-reference is cheaper, and the order has to be
+cross-reference first. Two of the three censuses this cycle ran came back as existing items; only the
+`llms-full.txt` one was new.
+
+**Board state before anything was touched.** The fresh-checkout trap did not catch this cycle: HEAD arrived
+at `b2bd1e8`, matching the Actions API `head_sha` and `origin/main` after a fetch, tree clean. `Deploy to
+GitHub Pages` and `CI` both `completed/success` for `b2bd1e8`, finished 3 Dec 09:19 UTC, nothing queued or
+in progress. **Seven open pull requests, none blocking and none touched**; the file this cycle changed is in
+none of them.
+
+**Production could not be read, as on every cycle since 12 Oct.** `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403) and does not resolve for `WebFetch`, so `build.txt` could not be polled and
+deployment state came from the Actions API instead. `luma.com` is refused the same way, so no event fact
+could be re-verified and none was touched.
+
+**Search Console: unavailable from cloud**, unchanged, and this cycle read the export job's own log rather
+than assuming. The scheduled export ran at 05:28 UTC today and finished green having committed nothing:
+*"search-console: no service account key configured, so nothing was exported"*, then *"No export was written
+- the GSC_SERVICE_ACCOUNT_KEY secret is not set up yet"*. No export newer than the 24 August baseline is in
+`seo-data/`. No number was estimated.
+
+**Three things this cycle deliberately did not do.**
+- **The date sweep is still not this cycle's.** It arms at 17:00 UTC and this cycle ran at 14:00. The
+  build's own forecast still prints 10 windows on 10 pages across 10 source files, and none of it is true
+  yet. It belongs to the 20:00 cycle and it hard-fails every push until it lands: backlog 125 and 152.
+- **No Q&A block was added.** The cap is two per day and the 02:00 and 08:00 cycles used both. Four GEO
+  probes were still run and all four declined on the topic gates, so there was nothing wanting a block.
+- **No new guide.** 0 for the week of 1-7 Dec.
 
 ### 3 Dec 2026 (09:00 UTC cycle) - every heading on every guide announced its own text twice to a screen reader, because the section handle is a child of the heading and carries the heading's words as its label. 220 of the site's 732 headings, on all 32 guides. One `aria-label`, 1 file, and the rendered page byte-identical at all three widths
 

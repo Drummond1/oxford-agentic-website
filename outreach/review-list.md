@@ -11,6 +11,33 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new host, a course roundup rather than a vendor blog, and it is the only one of thirty-odd hosts
+  across four probes that could carry a mention of an independent provider.** Found 3 Dec 2026 (14:00 UTC
+  cycle) on the probe *"am I too old to learn to build AI workflows in my fifties senior manager is a
+  hands-on AI course still worth it"*. **Nothing contacted, submitted, claimed, signed up for or paid for**,
+  and `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's egress proxy, so
+  everything below is what the search returned.
+  - **`completeaitraining.com`** - returned twice, once on a page titled *"10 AI courses for senior managers
+    that you should know about in 2026"* and once on a senior-manager learning path. A roundup of other
+    people's courses, which is the shape that can take a new entry, unlike a vendor writing about its own
+    product. The honest pitch is what makes this different from the ten it already lists: one day, in
+    person, in Oxford, one real task each, nothing to install afterwards. **Check first whether entries are
+    paid placements**, because a paid listing is a different decision from an editorial mention and this
+    loop cannot tell them apart from here.
+  - **The rest of that field is every competitor's course page and nothing else**, which is the finding
+    worth keeping: Johns Hopkins, two Cornell schools, UBC twice, Hofstra, BPP, Udemy, CreativeLive and
+    five Maven cohorts. Not outreach routes. One competitive note in passing: a Maven cohort called
+    *AI Over 50* sells peers over 50 as its differentiator.
+  - **Three other fields produced no contactable host at all**, and they are recorded so no later cycle
+    spends a probe looking: the team-communication probe is SHRM plus automation vendors, the
+    terms-of-service probe is Workato, Salesforce and two agent vendors publishing their own terms, and
+    the paper-records probe is scanner manufacturers and document-capture tools. None is a directory.
+  - **This changes nothing about the item at the top of this list.** `Organization.sameAs` is still empty,
+    the 24 August Search Console baseline still reads 23 indexed and 16 not indexed with crawl budget on a
+    domain with no external links as the diagnosis, and one real third-party link is still the named remedy.
+    A LinkedIn Company Page is still free and still undone.
+
+
 - **Two new UK small-business publishers, filed as possible contributed-article routes, and the first time in
   fourteen cycles that this list has a name on it that is not already on it.** Found 2 Dec 2026 (20:00 UTC
   cycle) across four probes about what a business should do with a task it dislikes. **Nothing contacted,
