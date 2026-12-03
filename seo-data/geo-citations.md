@@ -17,6 +17,44 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-03 (20:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, FOUR DECLINES. TWO OF THE FOUR FIELDS ARGUE AGAINST THE ONE-DAY FORMAT IN THE ENGINE'S OWN SUMMARY, AND THE SITE'S ANSWER TO BOTH IS ALREADY PUBLISHED AND WAS NOT REACHED. NO OFF-PAGE HOST WORTH FILING
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read:**
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403) and does not resolve for
+`WebFetch`. `luma.com` is refused the same way, so **no Luma fact was read and no date, venue, capacity,
+price or availability was touched** - every event fact this cycle moved came from the repo's own
+`endDate`, which is what the date gate reads.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. Four concepts
+checked against the question column and found absent: *spending a training budget before it expires*,
+*the procurement paperwork a company needs before booking an external supplier*, *whether the day is any
+use to someone whose job is judgement rather than repeatable admin*, and *whether one intensive day suits
+someone who needs time to absorb*. Concepts rejected before being asked, on the standing decisions:
+anything turning on a certificate, VAT or tax relief (which rules out the obvious "can I expense this"
+neighbour of probe 1), step-free access, or an outcome statistic.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| use remaining training budget before year end hands-on AI course for staff UK book now December | **No** (0 of 17) | `imperial.ac.uk` (six, staff-only), `wiseowl.co.uk` (three), `qa.com` (two), `generalassemb.ly`, `citylit.ac.uk`, `roehampton.ac.uk`, `cardiff.ac.uk`, `lboro.ac.uk`, `cam.ac.uk` | **Declined: not winnable, and unwritable on the same ground as the November running-cost probe.** Fourteen of seventeen are universities and large training providers listing their own courses; the engine matched the catalogue, not the question. The honest answer to "will this clear my budget line" turns on a price and an invoice date, and **this site publishes no price, by decision** - the same objection that killed backlog 9's last candidate on 28 November. **The reach reading is the useful part**: asked for a dated UK one-day AI course in December, the engine returned Wise Owl's 18 December day and QA's catalogue and **no page of this site**, on the very day our own December cohort ran. |
+| what due diligence does procurement need before booking an external AI training supplier insurance policies UK | **No** (0 of 17) | `gov.uk` and `assets.publishing.service.gov.uk` (four), `procurementpathway.civilservice.gov.uk` (two), `contractsfinder.service.gov.uk` (four), `applytosupply.digitalmarketplace.service.gov.uk` (three), `trowers.com`, `burges-salmon.com`, `gowlingwlg.com`, `twobirds.com` | **Declined: the textbook institutional decline, twice over.** Every result is the UK government writing its own procurement rules or a law firm writing about them. It also answered a different question - PPN 017 is about transparency when *a supplier uses AI*, not about buying AI *training* - and that mismatch is the tell that there is no field here to win. Same standing as the 1 November confidential-client-work decline: contractual and regulatory ground this site has no standing on. |
+| my job is judgement and relationships not repetitive admin is a hands-on AI workflow workshop any use to me | **No** (0 of 17) | `cornell.edu` across five subdomains, `oreilly.com`, `amanet.org`, `generalassemb.ly`, `sps.nyu.edu`, `curtin.edu.au`, `behrend.psu.edu`, `mentorcruise.com`, `airmeet.com` | **Declined as a guide, and filed as a Q&A candidate instead.** The field is Cornell and competitors' course pages, so a new guide would be a fifth near-duplicate of material this site already has. **What makes it worth recording is the engine's own answer**: it told the asker to "look for anything on human review steps" and to check the syllabus for an exercise matching their real week - which is `where-the-human-goes-in-an-agentic-workflow` and the bring-one-real-task format, almost word for word - and it reached O'Reilly and Cornell for it. **A reach failure on content that exists, not a content gap.** |
+| is a one day intensive AI workshop right for me if I need time to absorb new things slow learner | **No** (0 of 18) | `ccny.cuny.edu`, `whitman.syracuse.edu`, `cam.ac.uk`, `professional.umb.edu`, `leicestercollege.ac.uk`, `oreilly.com`, `maven.com`, `rp.edu.sg`, `cs.cmu.edu`, `ocw.mit.edu`, `peer.asee.org` and `coed.asee.org`, `azuremarketplace.microsoft.com`, `stem.org.uk`, `meetup.com` | **Declined as a guide this cycle, and it is the one of the four that could become one.** The engine said plainly *"The search didn't turn up anything aimed specifically at slow learners"*, so nothing in the field answers it - and then **argued against the format on the asker's behalf**: *"a longer format, or a single day followed by practice over several weeks, will probably serve you better than a one-day crash course."* That is a live objection to the thing this site sells, answered against us by default. Not taken tonight because **today's Q&A cap was already spent by the 02:00 and 08:00 cycles**, and because the pace objection is a paragraph, not a guide - the format-adequacy axis has been probed five times (log entries 175, 183, 202, 203, 204) and settled as covered. **Carried to a later cycle as a Q&A block, not a guide.** |
+
+**Reading: two of the four are the same shape, and it is a shape this log has not named before.** Probes 1
+and 2 are ordinary declines - a catalogue field and an institutional field. Probes 3 and 4 are not:
+in both, the engine produced a competent answer that **points at exactly what this site publishes** - keep a
+human checkpoint, bring your own real week's work, expect the day to need practice after it - and sourced
+it from Cornell, O'Reilly and a university short-course page. The gap in both is reach, not copy. That is
+the same conclusion backlog 2b has been drawing since 26 October from a different direction, and it is
+worth saying that two independent instruments now point at it.
+
+**Off-page (rule 10): nothing filed, and the reason is recorded rather than a blank.** Across four fields
+and 69 results there is **no directory, roundup or listing host**: every result is a university, a
+government department, a law firm, a competitor's own course page, or a platform (MentorCruise, Airmeet,
+Azure Marketplace, Meetup) that lists its own customers rather than independent UK providers.
+**Nothing contacted, submitted, claimed, signed up for or paid for.**
+
 ## 2026-12-03 (14:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, FOUR DECLINES ON THE TOPIC GATES. THE CYCLE'S CHANGE CAME FROM A LINK CENSUS INSTEAD, AND ONE NEW HOST GOES ON THE OFF-PAGE LIST
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

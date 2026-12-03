@@ -3109,7 +3109,17 @@ Status: `todo` · `blocked` (why) · `doing`
     chosen a cohort and is comparing cohorts, rather than one where they are choosing between formats we do not
     both sell. Do not re-pitch on winnability alone.
 
-125. `todo` (loop-actionable and **dated: it arms at 17:00 UTC on 3 December 2026 - see the correction
+125. `done` 3 Dec 2026 (20:00 UTC cycle) - **swept by the cycle it was assigned to, and both of its own
+    corrections held.** The gate armed at 17:00 on 3 December, not the 4th, exactly as this item established by
+    running the checker rather than trusting itself; the build was red when the 20:00 cycle opened its baseline.
+    The inventory it predicted was right to the file: **eight hand-authored sentences in eight files** (the
+    Cohort 4 event capsule and seven guide closers), plus the derived cards on `/events/` and
+    `/bootcamps/oxford-agentic-bootcamp/` which self-healed on the first build after the day, plus three
+    booking promises the separate passed-page check names. All eight are now past tense or re-pointed; detail in
+    that cycle's Shipped entry. **Six of the seven closers now carry the durable events-page clause rather than
+    a date**, which is why the 29 January sweep is 4 windows and not 10. The one re-point to Cohort 5 is
+    `getting-an-ai-bootcamp-approved`, and it falls due again on 29 January: that is backlog 126.
+    Original item kept below. - `todo` (loop-actionable and **dated: it arms at 17:00 UTC on 3 December 2026 - see the correction
     below, the item said "4 December" for five days - and again at 17:00 on 28 January 2027**;
     measured 22 Nov 2026 in the 08:00 cycle, by running the checker forward rather than guessing) - **the
     sibling of backlog 103, and it is larger than that item predicted.** Backlog 103 says the 4 December job
@@ -3171,6 +3181,17 @@ Status: `todo` · `blocked` (why) · `doing`
     consistently - still eight edits per rollover, but mechanical ones a script could make.
     **Weigh (b) against (a) only with a number in hand**: how many rollovers a year, and how long the sweep
     actually takes a cycle. The 4 December cycle is the first chance to time it. Do not build (b) before that.
+    **The number is in, measured on the 3 December 2026 (20:00 UTC) sweep, and it argues for (a).** The edits
+    themselves were **one scripted pass of 21 exact replacements across 8 files**, applied and asserted in a
+    single command; five of the seven closers were a one-word change, and the cycle's cost sat almost entirely
+    in reading the precedent and verifying the result, neither of which option (b) would remove. **Only one of
+    the eight was a judgement call** - `getting-an-ai-bootcamp-approved`, whose closer exists to hand a reader a
+    date and hours for an approval email, so a past-tense sentence cannot do its job and it had to be re-pointed
+    by hand at Cohort 5. **A renderer-substituted placeholder would not have made that decision**, and it is the
+    only part of the sweep that was not mechanical. **The next sweep is also smaller than this one**: 4 windows
+    on 4 pages for 29 January, against 10 for 3 December, because the 29 November half-sweep moved six of seven
+    closers onto the durable events-page clause. The maintenance cost is falling on its own under (a). **Do not
+    build (b).** Re-weigh only if a rollover ever again touches more than two hand-authored sentences.
 
 127. `done` 23 Nov 2026 (14:00 cycle) - **closed by running its own closing instruction a third time and
     getting nothing back.** It asked a seventh census to *"grep for nodes with no `@id` that sit beside a
@@ -3832,7 +3853,12 @@ Status: `todo` · `blocked` (why) · `doing`
       every answer-engine agent, and `llms.txt` carries Cohort 4 and Cohort 5 under "Next events" with the
       three passed cohorts in the past tense.
 
-152. `todo` (loop-actionable, **and it is a diary entry more than a defect**; raised 28 Nov 2026 in the
+152. `done` 3 Dec 2026 (20:00 UTC cycle) - **closed by the sweep it forecast, and the forecast was accurate
+    in every particular**, including the two source files it named that are sound and were left alone (the
+    programme page's venue-first sentence and the comment in `src/pages/index.astro`), the four closers whose
+    3 December edit really was one word, and the "Pricing and the booking form are on this page" sentence that
+    no date scan can see. The gate went from **8 stale forward-tense dates and 3 booking promises to 0 and 0**.
+    Original item kept below. - `todo` (loop-actionable, **and it is a diary entry more than a defect**; raised 28 Nov 2026 in the
     08:00 UTC cycle by the forecast that cycle shipped) - **ten windows on ten pages, in ten source files,
     go false at 17:00 on 3 December 2026, and the guard will hard-fail every push until they are rewritten.**
     The forecast now prints the list in every build log, so no cycle has to re-derive it. Two of the ten
@@ -4386,6 +4412,141 @@ Status: `todo` · `blocked` (why) · `doing`
 
 
 ## Shipped
+
+### 3 Dec 2026 (20:00 UTC cycle) - the build went red at 17:00 when Cohort 4 ended, and nothing could ship from anywhere until this landed. The dated sweep backlog 125 and 152 have been forecasting since 22 November: eight hand-authored sentences in eight files, plus three booking promises on a page with no booking form. 15 of 210 built files, none added, none removed
+
+**This is the scheduled job, run by the cycle it was assigned to, and the handover held.** Backlog 152 named
+the inventory in the build log every day for a week; backlog 125 corrected itself twice to establish that the
+gate arms at **17:00 on 3 December, not on the 4th**, because `check-dates.mjs` compares each event's
+`endDate` against now. It did. `npm run build` was already failing when this cycle took its baseline at
+20:00, three hours into a window in which **no cycle, no content loop and no push by Drummond could have
+shipped anything at all**. The 14:00 cycle shipped before it opened and said so.
+
+**What the gate named, traced to source before anything was touched.** Eight blocking findings and three
+non-blocking ones, in eight files:
+- `src/content/events/oxford-agentic-bootcamp-cohort-4.md` - the capsule (*"runs on Thursday 3 December
+  2026"*), which is also the Event node's `description` on `/events/` and a paragraph in `llms-full.txt`.
+- Six guide closers in the `Cohort 4 runs on [3 December 2026 at Worcester College]` shape:
+  `claude-cowork-claude-code-or-codex`, `getting-an-ai-workflow-past-it-and-legal`,
+  `what-you-can-build-in-one-day-with-ai`, `where-the-human-goes-in-an-agentic-workflow`,
+  `who-should-take-the-seat`, and `getting-an-ai-bootcamp-approved` in its own `Cohort 4 is on` shape.
+- `when-ai-executive-cohorts-run`, the history guide, whose on-sale clause named 3 December.
+- Three booking promises on the Cohort 4 page that no date scan can see, flagged by the separate
+  passed-page check: *"Pricing and the booking form are on this page"*, *"Pricing is on the booking page"*
+  and *"The exact number of places left is on the booking page"*.
+
+**The two source files the forecast names and this cycle deliberately did not touch**, exactly as backlog 152
+says: the Agentic programme page writes *"Cohorts 2, 3 and 4 are all at Worcester College ... 16 September,
+19 November and 3 December 2026"*, which is a venue fact that survives its dates, and `src/pages/index.astro`
+names 3 December inside a comment. The forecast lists files that **type** the string, not files that are wrong.
+
+**What was written. Past tense everywhere except one closer, and that exception is the reader's.**
+- **The event page follows the 19 November precedent to the letter**, which is the house's own handling of a
+  cohort passing. `status` to `past`; the capsule into the past tense claiming **no outcome** - nothing about
+  who came to Cohort 4 or what they left with is recorded anywhere in this repo, and the room could not be
+  checked from here, so the capsule describes the format the page already published and the comment above it
+  says where the numbers go when Drummond has them; and the `summary` out of the sales imperative, because on
+  a past event the meta description is composed as `Took place on <date> at <venue>. <summary>` and a
+  forward-tense summary publishes a pitch for a day that has gone straight into the search snippet. The three
+  booking promises take **Cohort 3's shipped wordings verbatim** (28 November, commit `66e4018`), so no new
+  term is offered on any of them.
+- **Five guide closers are a one-word edit**, `runs` to `ran`, because the 29 November cycle half-swept four
+  of them into the durable shape in advance - *"and [the events page](/events/) carries the dates currently on
+  sale"* - and `claude-cowork` carries that clause two paragraphs below for the Coding line already.
+- **`when-ai-executive-cohorts-run` re-points**: 3 December joins the ran list as *"and a fourth time on
+  3 December"*, and the on-sale sentence becomes *"The next day on sale is the first of the 2027 dates,
+  28 January"*. **"The next day on sale", not "the only day on sale"**, although the only day on sale is what
+  it is - every other event file's `endDate` is past, checked. The exclusive form is true tonight and goes
+  silently false the moment a Cohort 6 opens, and nothing in the build would catch that; the chosen form stays
+  true either way. Jesus College keeps its *"room booking there still being finalised"* qualifier, which
+  travels with every prose mention of Cohort 5's venue while `confirmed: false`.
+- **`getting-an-ai-bootcamp-approved` is the one re-point to Cohort 5**, and it is the only closer whose job a
+  past-tense sentence cannot do. Its last line exists to hand a reader the concrete thing to put in an
+  approval email - the date, the hours, where the figure is - so *"Cohort 4 is on Thursday 3 December 2026 ...
+  09:00 to 17:00"* becomes *"Cohort 5 is on [Thursday 28 January 2027 at Jesus College], 09:00 to 17:00, where
+  the room booking is being finalised, and its booking page carries the figure to attach."* The qualifier is
+  the programme page's own wording. This sentence will fall due again on 29 January and is already in the
+  forecast below, which is backlog 126's maintenance cost behaving exactly as that item predicted.
+
+**Measured, in `dist`, against a sha256 snapshot of all 210 files taken before the edit.**
+- **15 files differ, none added and none removed**: the Cohort 4 page, the seven guide pages, `/events/`,
+  `/bootcamps/oxford-agentic-bootcamp/`, `/guides/`, `llms.txt`, `llms-full.txt` and both sitemaps.
+- `npm run build` green. **3,344 internal links across 69 pages resolve**; 69 pages schema-valid (21 Event
+  nodes, 22 `FAQPage` nodes, 1,591 resolving graph references, 59 breadcrumb trails, all titles and
+  descriptions unique). **All five date checks pass**: 8 stale forward-tense dates before, **0 after**; and
+  **6 passed event pages carry 0 booking promises**, from 3 on one page before.
+- **The link count is 71 lower than the 3,415 the 14:00 cycle recorded, and that is the transition, not this
+  commit.** The pre-edit build of this cycle already read 3,344: Cohort 4 left the header CTA, the footer's
+  Upcoming list and every next-cohort card at 17:00, before anything was touched. The same thing happened on
+  19 November at 67 links.
+- The 11 outbound warnings and 0/11 third-party reachability are the sandbox's egress policy, identical
+  before the edit.
+- **The forecast now looks one cohort ahead, as designed**: 4 windows on 4 pages, 5 source files typing
+  28 January. That is the 29 January sweep, and it is smaller than tonight's because six of the seven closers
+  now carry the durable events-page clause instead of a date.
+
+**Browser: headless Chromium over five pages at 375px and 1280px, 84 assertions, 0 failed.** The Cohort 4
+page, the two reworded guides, `/events/` as a control and `who-should-take-the-seat` as a one-word control.
+Zero horizontal overflow and exactly one `h1` at both widths on all five; no page errors; the only console
+errors are two `ERR_TUNNEL_CONNECTION_FAILED` per page on blocked third-party hosts, which is the egress
+policy. On the Cohort 4 page: the hero reads **"This event has run"** and *"took place on Thursday, 3 December
+2026 at Worcester College, Oxford. The next cohort runs the same format - details below"*, the successor band
+renders **Cohort 5 - 28 January 2027**, **zero iframes** so the Luma booking embed is gone, **no `£` anywhere**,
+and all three replaced FAQ answers read correctly. Two measurement notes worth keeping: the FAQ `<details>`
+carry `name="faq"`, so they are an **exclusive accordion** and opening them together closes all but the last -
+read each answer with only that one open; and the successor band's label is **uppercased by CSS**, so a
+case-sensitive assertion on "28 January 2027" fails against `innerText` on a correct page. Both cost a
+re-run here. Screenshots at both widths read correctly in house type.
+
+**The meta description was re-measured and the summary shortened once because of it.** The first draft summary
+was 110 characters, which pushed the composed description past 160 and dropped the venue to the third rung:
+*"Took place on 3 December 2026. The fourth ..."*. Cohort 3's note says the venue is worth keeping on that
+line. Trimmed to 91 characters, the second rung fits at 151 and the snippet now reads **"Took place on
+3 December 2026 at Worcester College, Oxford. The fourth Oxford Agentic Bootcamp. A facilitated build day on
+each person's own real task."**
+
+**IndexNow.** Not run, per the standing rule; the deploy workflow does it after `build.txt` serves this SHA.
+`scripts/indexnow-ping.mjs` was **read, never run**: a `src/content/events/*.md` change maps to **every
+sitemap URL** (58), which is deliberate and documented in that script, and tonight it is also honest - the
+header band on every page changed when Cohort 4 passed. `IMPROVEMENTS.md` and `seo-data/` are in its
+never-a-page list. **Submission is not indexing and is never claimed as such.**
+
+**Board state before anything was touched.** HEAD arrived at `dab4e6b`, matching the Actions API `head_sha`
+and `origin/main` after a fetch, tree clean - the fresh-checkout trap did not catch this cycle. `Deploy to
+GitHub Pages` and `CI` both `completed/success` for `dab4e6b`, finished 3 Dec 14:16 and 14:18 UTC, nothing
+queued or in progress.
+
+**Production could not be read, as on every cycle since 12 Oct.** `oxfordagentic.com` is refused at CONNECT by
+the egress proxy (HTTP 403) and does not resolve for `WebFetch`, so `build.txt` could not be polled and
+deployment state came from the Actions API instead.
+
+**Search Console: unavailable from cloud**, and the export job's own log was read rather than assumed. The
+scheduled `Search Console export` ran at **05:28 UTC today on `5bde973` and finished green having committed
+nothing** - the `GSC_SERVICE_ACCOUNT_KEY` secret is still unset, which the job treats as a configuration state
+rather than a failure. `seo-data/` holds no `search-console-latest.md` and no export newer than the
+24 August baseline. **No number was estimated.**
+
+**GEO: four probes, zero citations, four declines, and two of them share a shape this log had not named.**
+Detail in `seo-data/geo-citations.md`. The dedupe ran first and all 348 strings were read. Probes 1 and 2
+decline ordinarily, on a catalogue field (universities and large providers listing their own courses) and an
+institutional one (gov.uk and law firms). **Probes 3 and 4 are the interesting pair**: in both, the engine
+produced a competent answer that points at what this site already publishes - keep a human checkpoint, bring
+your own real week's work, expect a day to need practice after it - and sourced it from Cornell, O'Reilly and
+university short-course pages. A reach failure on content that exists, which is backlog 2b's conclusion
+reached from a second instrument. **Probe 4 is carried as a Q&A candidate**, not a guide: the engine said
+nothing in the field addresses the pace objection and then argued against the one-day format on the asker's
+behalf, which is a live objection answered against us by default. Not taken tonight because **today's Q&A cap
+was spent by the 02:00 and 08:00 cycles**. **Off-page: nothing filed, and the reason is recorded** - across
+69 results there is no directory, roundup or listing host, only universities, government, law firms,
+competitors' own course pages and platforms listing their own customers. Nothing contacted or submitted.
+
+**No new guide. 0 published in the week of 1-7 Dec; 32 guides total.**
+
+**One thing for Drummond, and it is the one the capsule leaves a hole for.** Cohort 4's page now says the day
+ran and says nothing about it, because nothing about who came or what they built is recorded in this repo.
+Cohort 1's page carries `outcomes` and a sentence; Cohort 2's says it sold out. **Cohorts 3 and 4 both sit
+empty.** An attendee count, or one sentence about what was built, is the single highest-value thing that could
+go on either page, and only he has it.
 
 ### 3 Dec 2026 (14:00 UTC cycle) - 31 of 32 guides link a programme page from inside their own prose. The one that did not is the definitional head-term guide, which names the bootcamp in plain text and sends the reader to a list of cohorts instead. One link, 1 content file, 1 page changed, 2 public URLs
 

@@ -6,10 +6,10 @@ title: The Oxford Agentic Bootcamp - Cohort 4
 slug: oxford-agentic-bootcamp-cohort-4
 programme: oxford-agentic-bootcamp
 cohort: Cohort 4
-status: upcoming
+status: past
 startDate: "2026-12-03T09:00:00+00:00"
 endDate: "2026-12-03T17:00:00+00:00"
-updatedDate: "2026-11-15T15:10:00+00:00"
+updatedDate: "2026-12-03T20:30:00+00:00"
 venue:
   name: Worcester College
   street: Walton Street
@@ -22,12 +22,26 @@ lumaUrl: https://luma.com/oxfordagentic4
 # the line directly above this one, so the summary opens on the promise instead.
 # (12 Oct 2026: it used to open "Thursday 19 November at Worcester College,
 # Oxford", which was the line above repeated word for word.)
-summary: Bring one real task from your own work and leave with an agentic workflow running against it.
+# Rewritten past-tense on the evening of 3 December 2026, for the same reason
+# Cohorts 1, 2 and 3 are past-tense: on a past event the meta description is
+# "Took place on <date> at <venue>. <summary>", so a forward-tense summary
+# publishes a sales line for a day that has gone, straight into the search
+# snippet. Says only what the format was; no count and no sold-out claim,
+# because nothing about who came is recorded in this repo yet.
+summary: The fourth Oxford Agentic Bootcamp. A facilitated build day on each person’s own real task.
 promise: Bring one real task from your own work. Leave with a working agentic AI workflow running against it.
+# Past tense from the evening of 3 December 2026, the day it ran, which is what
+# check:dates had started failing on at 17:00. Describes the format of the day,
+# which this page already published, and claims no outcome: nothing about who came
+# or what they left with is recorded anywhere in this repo yet. When Drummond has
+# the numbers, this is where they go, in the shape Cohort 1 uses (`outcomes`, and a
+# sentence here).
 capsule: >-
-  Cohort 4 of the Oxford Agentic Bootcamp runs on Thursday 3 December 2026 at Worcester College, Oxford. You bring one real task from your own work and leave having built a
-  working agentic AI workflow against it, so the routine runs itself and the hours go back
-  into the work only you can do. A small cohort, facilitated rather than lectured.
+  Cohort 4 of the Oxford Agentic Bootcamp ran on Thursday 3 December 2026 at Worcester
+  College, Oxford. The day asked each person to bring one real task from their own work
+  and to build a working agentic AI workflow against it, so the routine would run itself
+  and the hours go back into the work only they can do. A small cohort, facilitated
+  rather than lectured.
 # Deliberately unset. The published cap has to match whatever Luma will actually
 # sell, and re-syncing a number across two event files, two programme pages, the
 # About page and four guides every time the ticket limit moves is how the site
@@ -149,21 +163,20 @@ faqs:
       If you need to put it in an email, this is the version that survives being
       forwarded: a day out to build one working agentic workflow on a task we already
       do by hand every week, and come back able to build the next one without help.
-      Pricing is on the booking page, so the numbers are easy to attach.
+      Pricing sits on each event’s booking page, so the numbers are easy to attach.
   # The procurement question, and the only published answer to it was on the
   # homepage FAQ. Nobody books a bootcamp from the homepage: an organisation that
   # cannot put a card through reaches this page, sees a card form and stops. The
   # wording is `src/lib/home.ts`'s own, so no new term is offered here.
   - q: Can my organisation pay by invoice?
     a: >-
-      Yes. Pricing and the booking form are on this page. If your organisation would
-      rather pay by invoice than book on the form, email hello@oxfordagentic.com and we
-      will arrange it.
+      Yes. If your organisation would rather pay by invoice than book on a card form,
+      email hello@oxfordagentic.com and we will arrange it.
   - q: How big is the cohort?
     a: >-
       Small, and capped. Cohort 1 ran with sixteen. The day is facilitated rather than
-      lectured, which stops working in a large room. The exact number of places left is
-      on the booking page.
+      lectured, which stops working in a large room. The places left in the next one
+      are shown on its booking page.
   # Published on the homepage FAQ and nowhere else, while this is the page that
   # takes the booking. Same wording, with this page's own `whatYoullBuild` recipe
   # line and `assurances` recording line in front of it.
