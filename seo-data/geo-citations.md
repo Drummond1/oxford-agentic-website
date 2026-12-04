@@ -17,6 +17,41 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-04 (20:00 UTC cycle) - FOUR NEW AXES, ZERO CITATIONS, FOUR DECLINES; AND THE ONE PROBE THAT MATTERED PUT THE RULE-4 PAGE'S OWN SEARCH CONSOLE QUERY TO THE ENGINE AND FOUND THE PHRASE IT RANKS FOR BELONGS TO NOBODY IN THE FIELD
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the
+N sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at
+CONNECT by the egress proxy and no longer resolves for the fetch tool either, so **no live page, no
+`build.txt` and no Luma fact was read, and no event fact was touched** - no date, venue, capacity, price or
+availability. Deployment state came from the Actions API.
+
+**The dedupe was run first and all 348 strings were read**, per the header above. Four concepts checked
+against the question column and found absent: *why a workflow is split into steps at all* (`split`,
+`one prompt`, `single prompt`, `three step`, `scout`, `drafter` all 0), *building the thing in n8n without
+code* (`n8n` 0, `make.com` 0), *how many hours a week it takes to get good* (`how many hours` 0), and the
+Search Console query itself. Near-misses rejected before being asked, so no cycle refiles them: the
+human-oversight axis is already on the list as *"who stays in control when an AI agent runs a business
+workflow, human oversight, approval step"*, the handover, upkeep, maintenance, process-documentation,
+post-day-stickiness, free-YouTube and online-versus-in-person axes are all already probed, and the
+definitional cluster has ten entries.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| why does the scout playbook include a human review step (**the exact Search Console query this cycle's page ranks for**) | **No** (0 of 18) | `docs.airops.com` (three), `docs.agno.com` (three), `domo.com` (three), `help.floqast.com` (two), `threatconnect.com`, `n8n.io`, `lantern.splunk.com`, `console.com`, `the-hard-parts.iliemad.workers.dev`, `help.tryprofound.com` | **Declined as a writing target, and recorded as a measurement instead - it is the more useful half.** The engine's own first line: *"The search didn't find any document about a 'scout playbook.' None of the results mention that term."* **So the phrase Google sends us 93 impressions on is nobody's phrase in this field**, and the referent of those impressions cannot be established from here. The field itself is product documentation for human-in-the-loop steps - three vendors' docs own half of it - and it answers the generic question well. What none of the eighteen does is separate the two things the question conflates: the *reviewer*, a machine step checking a draft against a written standard, and the *human*, who comes after it at the judgement. That distinction is already published across `scout-drafter-reviewer-pattern` and `where-the-human-goes-in-an-agentic-workflow`, so it needed a link, not a guide. |
+| why split an AI workflow into separate steps instead of one long prompt | **No** (0 of 18) | `udacity.com` (two), `dev.to` (four), `blog.udemy.com`, `ituonline.com`, `upgrad.com`, `glean.com`, `clickup.com`, `analyticsvidhya.com`, `pub.towardsai.net`, `kestra.io`, `frontierai.substack.com`, `skool.com`, `community.openai.com`, `news.ycombinator.com` | **Declined: winnable on paper, and the searcher is a developer.** The field files this under "prompt chaining" and answers it in Python - reasoning pipelines, LLM system design, one source citing a Findings of ACL 2024 summarisation comparison. The reasons given are ours almost word for word (errors surface at the step, you can debug one step, a simple job does not need splitting) but the reader is building an application, not booking a day in Oxford. The second gate is what fails. |
+| can I build an AI agent workflow in n8n without writing code small business UK hands-on help | **No** (0 of 19) | `fiverr.com` (two), `anicca.co.uk` (three), `udemy.com`, `upwork.com`, `contra.com`, `dev.to` (two), `fasthosts.co.uk`, `hostinger.com`, `nocode.mba`, `landbot.io`, `enterprisedna.co`, `expertsure.com`, `clickpost.ai`, `lilachbullock.com`, `bacancytechnology.com` | **Declined on both gates, and on the standing no-prices decision.** Nineteen of nineteen are freelancers selling the build, agencies selling the service, or tutorials selling a course, and the engine answered in kind: hire someone on Fiverr, or self-host and run it for under £30 a month. The honest answer to a cost question runs through prices, which this site does not publish - the same objection that killed the paid-subscription guide on 28 November. |
+| how many hours a week do I need to put in to get good at building AI agents as a business owner | **No** (0 of 19) | `codecademy.com` (five), `udemy.com` (four), `coursera.org` (three), `datacamp.com` (two), `pub.towardsai.net`, `maven.com`, `asianefficiency.com`, `tonyx1998.github.io`, `simonthesalesbooster.github.io`, `explorersofai.substack.com` | **Declined: a course-catalogue field answering a career question.** Every number returned is a provider's own estimate of its own syllabus - 5 to 10 hours a week for 3 to 6 months, 30 hours to beginner level, 137 to advanced - and the reader being served is someone retraining, not an owner deciding whether to spend a day. This site publishes no outcome statistic and would have no honest number to add. |
+
+**Reading: four owned fields, and one finding that changed what shipped rather than what was written.** The
+first probe was run as measurement, not as a topic search, and it earned its place: it is the reason this
+cycle rewrote a meta description and left a `seoTitle` alone. A page cannot be titled at a query whose
+subject cannot be identified, and "scout playbook" matches no document the engine can see. The remaining
+three are the familiar shapes - developer documentation, the freelance marketplace, the course catalogue -
+and in two of them the engine volunteered the reviewer rung again (read the drafts, keep a person on the
+decisions), which is now the fourth consecutive cycle to land there. Nothing further is owed to that
+finding.
+
 ## 2026-12-04 (14:00 UTC cycle) - FOUR NEW AXES, ZERO CITATIONS, FOUR DECLINES, AND TWO OF THE FOUR ARE BARRED RATHER THAN MERELY UNWINNABLE. NO SITE CHANGE SHIPPED: THE ONE CANDIDATE DEFECT THIS CYCLE FOUND WAS DISPROVED AGAINST TWO SOURCE COMMENTS THAT HAD ALREADY DECIDED IT
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

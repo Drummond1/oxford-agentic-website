@@ -4439,6 +4439,112 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 4 Dec 2026 (20:00 UTC cycle) - the second rule-4 change of the day, on the candidate the 16:30 session named and left. The page with the most zero-click impressions on the site answers one question in its body and advertised a contents list in its snippet. `description` and one internal link; the `seoTitle` was deliberately not touched, and a GEO probe is why. 6 of 210 built files changed, none added, none removed
+
+**Rule 3 returned data, and the route is worth stating exactly.** Search Console itself is still
+unavailable from a cloud cycle - `GSC_SERVICE_ACCOUNT_KEY` is unset, so `search-console-export.yml` keeps
+running green and writing nothing, and STATE.md task 4 is still the blocker. What this cycle had instead is
+a **reading in the repo newer than the last recorded one**: `seo-data/2026-12-04-search-console.md`, read
+off Drummond's logged-in Search Console by the browser-attached session at 16:30 today and committed in
+`47cc5d9`. The standing instruction treats a reading in `seo-data/` newer than the last recorded one as
+fresh data, so rule 4 applied rather than rule 5. **No number was estimated and none was re-read live.**
+
+**The evidence.** From that file, 28 days (5 Nov - 2 Dec): the site took 49 clicks on 876 impressions, 5.6%
+CTR, average position 9. `/guides/scout-drafter-reviewer-pattern/` took **1 click on 41 impressions, 2.4%,
+at position 7.1**, and over three months its leading query - *"why does the scout playbook include a human
+review step?"* - took **93 impressions and zero clicks at position 6.8**. That is the largest zero-click
+query on the site, the file names the page as the next rule-4 candidate, and it is on page one, so position
+does not explain it. Two pages with worse-looking CTR were considered and rejected for the reasons the file
+gives: `/events/` is at position 13.2, where 2% is ordinary and where a title change on 13 September already
+cost it CTR, and `/bootcamps/` and `/bootcamps/oxford-agentic-bootcamp/` have **no query-level data at all**,
+so anything done to them would be the hunch the /events/ rule exists to prevent.
+
+**The probe that changed the shape of the change.** Before touching anything, the page's own Search Console
+query was put to the engine as this cycle's first GEO probe. Its first line back: *"The search didn't find
+any document about a 'scout playbook.' None of the results mention that term."* **The phrase Google sends
+this page 93 impressions on is nobody's phrase in that field**, and from a sandbox that cannot reach
+production or Search Console, the referent of those impressions cannot be established - a reader who found
+our guide and asked a follow-up, or someone looking for an unrelated product called Scout, both fit.
+**So the `seoTitle` was left exactly as it is.** The finance-page change four hours earlier was safe to make
+because 100% of that page's named demand was one identifiable buying question; this page's dominant query is
+not identifiable, it takes clicks from other queries, and narrowing its title onto one sub-question would
+bet the clicks it has on a query whose subject is unknown. **The description has no such downside**: it
+does not affect ranking, and the query it is aimed at is already at zero.
+
+**The change, two edits to `src/content/guides/scout-drafter-reviewer-pattern.md`:**
+
+- `description`: from *"The three-step agentic workflow pattern behind most useful business automation -
+  what each step does, why the split matters, and where the human sits."* to **"One step gathers, one
+  drafts, one checks it against a written standard. That review is the step people skip, and the human
+  belongs after it, at the judgement."** (158 characters, under the 160 limit.) The old one listed the
+  page's contents; the new one gives the answer, and uses the searcher's word, *review*.
+- **One internal link**, in the paragraph that places the human: *"There is a longer version of that
+  argument in [where the human actually goes in an agentic workflow](/guides/where-the-human-goes-in-an-agentic-workflow/),
+  including the places where a human in the loop is labour rather than oversight."*
+
+**No new fact in either.** Every clause of the description is already in the page - the three steps are its
+capsule, *"This is the step people skip"* is the reviewer section's own sentence, and *"places the human
+deliberately: after the reviewer, at the point of judgement"* is the paragraph the link now sits in.
+*"labour rather than oversight"* is the target guide's own capsule.
+
+**Why the link is part of the same change rather than a second one.** `where-the-human-goes-in-an-agentic-workflow`
+had **two inbound links from other guides** before this, and the page ranking for the site's biggest
+question about where human review belongs was not one of them. The snippet earns the click; the link gives
+the reader who arrives on that question the full answer. Same page, same axis, two fields.
+
+**What the probe field says about not writing a guide instead.** Eighteen sources, zero of them us, and
+three vendors' product docs own half the field. They answer the generic question well. The one thing none of
+them does is separate the *reviewer* - a machine step checking against a written standard - from the
+*human*, who comes after it. This site has published both halves of that distinction since September, so it
+needed a link, not a guide. Three further axes were probed and all three declined; see
+`seo-data/geo-citations.md`.
+
+**Checks.** `npm run build` green, exit 0. Internal links **3,346 across 69 pages all resolve**, up by
+exactly the one added; outbound 67 self-links resolve; schema 69 pages valid, 22 `FAQPage` nodes, 1,591
+resolving graph references, **all titles and descriptions unique**; all five date assertions pass. The
+non-blocking 28 January 2027 forecast is unchanged at 4 windows on 4 pages and is not this cycle's. The 11
+outbound warnings and 0/11 third-party reachability are the sandbox's egress policy, as on every cycle since
+12 October.
+
+**The measurement.** Against a sha256 snapshot of `dist` taken before the edits: **6 of 210 files differ,
+none added, none removed** - the guide, `/guides/`, `llms.txt`, `llms-full.txt` and the two sitemaps. The
+sitemap entry moved only because `updatedDate` was bumped to today, which the ledger's own rule requires for
+a page whose body copy was touched, and which is why the guides-index card now reads "December 2026".
+`llms.txt` carries the new description, so answer engines read the verdict as well as Google.
+
+**Inspected at 375 and 1280.** Headless Chromium against a local server of the built tree, because
+production is unreachable. The new sentence wraps cleanly inside its paragraph at both widths, the link is
+one element and hit-testable (310x52 at 375, 688x52 at 1280), and horizontal overflow is **0 at both**. The
+guides-index card was measured in the live DOM rather than trusted to a full-page capture, per the 09:00
+false positive: `is-revealed`, opacity 1, 294px at 375 and 323px at 1280, the whole description shown with
+no clamp and no truncation. The only two failed requests on the page are `googletagmanager.com` and
+`gtag/js`, which this sandbox's egress refuses on every page.
+
+**Board state before anything was touched.** HEAD arrived at `47cc5d9`, which a fetch confirmed is
+`origin/main`'s tip, so the fresh-checkout trap cost nothing. Tree clean. `Deploy to GitHub Pages` #540 and
+`CI` #507 both `completed/success` for `47cc5d9`, finished 18:53 and 18:55 UTC, **0 runs queued and 0 in
+progress**. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy
+and no longer resolves for the fetch tool either - so `build.txt` was not polled and deployment state came
+from the Actions API, as on every cycle since 12 October. **No event fact was read or touched**: no date,
+venue, capacity, price or availability, because Luma is refused the same way. **Seven open pull requests,
+none touched.** None of them contains this guide; #1 and #3 are the known-stale leftovers that carry
+`IMPROVEMENTS.md` and the GEO log.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October. Nothing
+was published, and the four probes declined four axes.
+
+**Expected benefit, with the honest ceiling.** A page on the first page of results for a question it
+answers, converting none of it. Anything above zero is a gain, and at position 7 a snippet that gives the
+answer should reach low single figures. The ceiling is lower than the finance page's, for the reason the
+probe found: if a share of those 93 impressions is somebody looking for an unrelated Scout, no snippet wins
+them. Worth re-reading in 28 days alongside the finance change - and Google rewrites descriptions as well as
+titles, so what is served may not be what is written.
+
+**Next rule-4 work, recorded not actioned.** The 4 December file's remaining candidates are the two
+`/bootcamps/` pages, and neither can be worked until Search Console gives query-level data for them. The
+reading itself expires: the next cycle with browser access should pull a fresh 28 days and read the finance
+and scout pages' CTR before anything else is changed on either.
+
 ### 4 Dec 2026 (16:30 UTC, browser-attached session, not a cloud cycle) - rule 4 fired for the first time since 9 September. The page with the most impressions and no clicks at all answers a worth-it question in its body and asked a different one in its snippet. `seoTitle` and `description`, no body copy. 3 of 210 built files changed, none added, none removed
 
 **Why this session could do what the cloud cycles cannot.** `GSC_SERVICE_ACCOUNT_KEY` is

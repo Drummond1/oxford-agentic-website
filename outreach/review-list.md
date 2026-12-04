@@ -11,6 +11,26 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host from this cycle's four probes - the fourteenth consecutive cycle with none - and two
+  candidates considered and declined, written down so no later cycle spends a find on them.** 4 Dec 2026
+  (20:00 UTC cycle). **Nothing contacted, submitted, claimed, signed up for or paid for**, and
+  `oxfordagentic.com` is refused at CONNECT by this sandbox's egress proxy, so everything here is what the
+  search returned.
+  - **`fasthosts.co.uk`** - considered. A UK hosting company whose blog runs business-advice pieces for
+    small businesses, so the readership is closer to our buyer than the HR trade press is. Declined as a
+    host: it is a vendor's own content marketing with no contributed-piece route visible from a search
+    result, and a link from a hosting blog carries little that `trainingzone.co.uk` or `diginomica.com`
+    above would not carry better.
+  - **`anicca.co.uk`** - considered and declined outright. It returned three times on the n8n probe with a
+    guide to building AI agents without code, which makes it a UK agency teaching the thing we teach. That
+    is a competitor, not a listing route.
+  - The three other probe fields - human-in-the-loop product documentation, prompt-chaining developer
+    blogs and the online course catalogue - produced nothing contactable at all, which is recorded so no
+    later cycle spends a probe looking there.
+  - **The two items that would actually move this** are unchanged and still need only Drummond's yes: the
+    Eventbrite listing and the LinkedIn Company Page, with copy already drafted in
+    `outreach/submission-drafts.md`.
+
 - **One new host from four probes, and the three other fields produced no contactable route at all.**
   Found 4 Dec 2026 (14:00 UTC cycle) on the probe *"does professional indemnity insurance cover work an AI
   agent did for a client UK consultant accountant"*. **Nothing contacted, submitted, claimed, signed up for

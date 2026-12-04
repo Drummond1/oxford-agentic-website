@@ -3,7 +3,7 @@ title: "Scout, drafter, reviewer: the workflow pattern that does real work"
 slug: scout-drafter-reviewer-pattern
 category: start-here
 seoTitle: "The scout-drafter-reviewer pattern"
-description: The three-step agentic workflow pattern behind most useful business automation - what each step does, why the split matters, and where the human sits.
+description: One step gathers, one drafts, one checks it against a written standard. That review is the step people skip, and the human belongs after it, at the judgement.
 capsule: >-
   Scout, drafter, reviewer is the workflow shape behind most useful agentic AI: one
   step gathers the raw material, one produces a first version, and one checks it
@@ -12,7 +12,7 @@ capsule: >-
   any repeated knowledge task.
 author: drummond-gilbert
 publishDate: "2026-08-05T09:00:00+01:00"
-updatedDate: "2026-11-18T09:30:00+00:00"
+updatedDate: "2026-12-04T21:00:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 faqFromHeadings: true
@@ -46,7 +46,7 @@ Three reasons, all practical:
 - **Each step can be improved alone.** A better scout raises the quality of everything downstream without touching the drafter. Improvements compound.
 - **Trust is earned per step.** You will trust the scout's gathering long before you trust anything's judgement. The pattern lets you hand over the parts you are ready to hand over and keep the rest.
 
-The pattern also places the human deliberately: after the reviewer, at the point of judgement - approving, correcting, deciding - rather than in the middle, retyping context between tools.
+The pattern also places the human deliberately: after the reviewer, at the point of judgement - approving, correcting, deciding - rather than in the middle, retyping context between tools. There is a longer version of that argument in [where the human actually goes in an agentic workflow](/guides/where-the-human-goes-in-an-agentic-workflow/), including the places where a human in the loop is labour rather than oversight.
 
 ## Where it fits, and where it does not
 
