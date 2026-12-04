@@ -12,6 +12,7 @@ import {
   venueLine,
 } from './site';
 import { getCollection } from 'astro:content';
+import { aboutCopyLastmod, aboutIndependence, aboutSetting, aboutStory } from './about';
 import { homeFaqs } from './home';
 
 /**
@@ -305,6 +306,39 @@ export async function renderLlmsFullTxt(): Promise<string> {
     out.push(`### ${faq.q}`, '', faq.a, '');
   }
   out.push('---', '');
+
+  /*
+   * The About page's argument, second, because it is the one thing the FAQ above
+   * states as facts rather than as a position: why this exists, and on whose
+   * authority it does not rest.
+   *
+   * It was absent from this file until 4 December 2026. A coverage census on
+   * 3 December (backlog 171) found `/about/` the single indexable content page
+   * whose own prose appeared nowhere here, and the missing part was not a list
+   * but an argument - the three gaps and the way they compound, the independence
+   * statement in the brand's own words, and the setting. The header above
+   * already declares the affiliation in one line; what it cannot carry is the
+   * reasoning, which is the half of the page an engine summarising this site has
+   * to be able to read. The prose lives in `src/lib/about.ts` so the page and
+   * this file share one copy, for the same reason `homeFaqs` lives in `home.ts`.
+   *
+   * The page's navigational paragraph is deliberately not here: it is a sentence
+   * of links, and every page it points at has a section of its own below.
+   */
+  out.push(
+    '## About',
+    '',
+    `URL: ${absoluteUrl(paths.about())}`,
+    `Last updated: ${formatDate(new Date(aboutCopyLastmod), { weekday: undefined })}`,
+    '',
+    ...aboutStory.flatMap((paragraph) => [paragraph, '']),
+    aboutIndependence,
+    '',
+    aboutSetting,
+    '',
+    '---',
+    '',
+  );
 
   const onSale = new Set(upcoming.map((event) => event.data.programme.id));
 

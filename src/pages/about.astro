@@ -6,6 +6,7 @@ import Hero from '../components/Hero.astro';
 import EmailAddress from '../components/EmailAddress.astro';
 import config from '../../site.config';
 import { createRhythm, getPhotos, paths } from '../lib/site';
+import { aboutIndependence, aboutSetting, aboutStory } from '../lib/about';
 import { personSchema } from '../lib/schema';
 import { ogPathFor } from '../lib/og';
 
@@ -85,41 +86,12 @@ const bands = {
       </div>
 
       <div class="prose story" data-reveal>
-        <p>
-          Oxford has no shortage of people who understand AI. Executive courses, diplomas, reading groups, conference
-          panels - the city is thick with them, and they are good. What was missing was the next step: a day where you
-          actually build the thing.
-        </p>
-        <p>
-          That gap is oddly consistent. Senior people arrive having read widely, having sat through the strategy
-          modules, having formed genuine views about where this goes. And they have still never chained three AI steps
-          together on a task they actually own. Not because it is hard. Because nobody ever sat them down for a day and
-          got them through the first one.
-        </p>
-        <p>
-          So the format is deliberately narrow. One day. One real task each. A small room, capped
-          so that it stays facilitated rather than lectured. Everyone leaves with something running, and with the
-          pattern underneath it - which is the part that transfers to the next task, and the one after that.
-        </p>
-        <p>
-          There is a second gap sitting behind the first. A workflow is only as good as what it knows about you, and
-          most AI tools know nothing - so every run starts by explaining the business again. That is a different
-          problem, and it has its own day behind it: building the structured store of your own context those tools can
-          draw on.
-        </p>
-        {/* The third line - the Agentic Coding Bootcamp, on sale since 25 Sept - was
-            missing from the origin story, which still described exactly two gaps and
-            two days. Backlog 14 names this page as one of the surfaces that silently
-            keeps describing the old product when a line launches, and it was the one
-            still unswept for this line. Every clause is drawn from the coding
-            programme file's own capsule, description and FAQs. Added 17 Oct 2026. */}
-        <p>
-          There is a third gap, further along again. Plenty of people understand the concepts and have still never
-          built and shipped something of their own: the brief the agent reads first, the repository, the deploy, the
-          check that what it wrote is right. That has its own day too, with the coding agents doing the typing. The
-          three compound, and none of them assumes another - and none expects you to arrive able to code. The coding
-          day is the exception in subject rather than in prerequisite.
-        </p>
+        {/* The paragraphs themselves live in `src/lib/about.ts`, with the note on
+            each beside it, because `llms-full.txt` needs the same words and a second
+            copy would drift. Backlog 171. A paragraph needing a link stays below. */}
+        {aboutStory.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
         {/* The guides hub had 122 inbound internal links and not one of them was a
             sentence: 90 footer and breadcrumb links anchored "Guides", 32 "All guides"
             buttons at the foot of each guide, and no prose anywhere on the site. That is
@@ -143,16 +115,7 @@ const bands = {
             )
           }
         </p>
-        {/* The independence line was on the homepage FAQ, the privacy page and llms.txt,
-            but not here - the one page whose job is saying what this organisation is.
-            A third-party event directory had taken the trouble to state it about us
-            before we stated it ourselves. Wording matches the homepage FAQ verbatim so
-            the two cannot drift. Added 11 Oct 2026. */}
-        <p>
-          {config.brand.name} is independent - no affiliation with the University of Oxford, its colleges, or any
-          other institution. The city’s rooms are hired because they are good rooms, and that is the whole
-          relationship. The name promises the city and the standard of the day rather than a university credential.
-        </p>
+        <p>{aboutIndependence}</p>
       </div>
     </div>
   </section>
@@ -198,10 +161,7 @@ const bands = {
           <div class="section-head" data-reveal>
             <hr class="dash" />
             <h2 id="venue">The setting</h2>
-            <p>
-              The events run in Oxford colleges. The setting is part of the point - it is a working day, but a
-              working day somewhere worth travelling to.
-            </p>
+            <p>{aboutSetting}</p>
           </div>
 
           <div class="grid grid--2">

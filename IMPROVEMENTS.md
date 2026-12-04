@@ -4391,7 +4391,7 @@ Status: `todo` · `blocked` (why) · `doing`
     - Cohort 4 passes at 17:00 on 3 December, so if PR #8 is still open then, that half of this item
       expires with it and only the programme page remains.
 
-171. `todo` (loop-actionable **on its evidence but it is a refactor, not an edit**; measured 3 Dec 2026 in
+171. `done` 4 Dec 2026 (08:00 UTC cycle) - **closed by the refactor it prescribed, in the form it prescribed it: the prose lifted into `src/lib/about.ts`, both surfaces reading one copy, and `/about/index.html` byte-identical afterwards.** Detail in the Shipped entry. Originally filed as: (loop-actionable **on its evidence but it is a refactor, not an edit**; measured 3 Dec 2026 in
     the 14:00 UTC cycle, by a coverage census of `llms-full.txt` against the sitemap) - **`/about/` is the
     single indexable content page whose own prose appears nowhere in the file built for answer engines.**
     Seven sitemap URLs are absent from `llms-full.txt`. Six of those are absent only as URLs: `/team/`,
@@ -4412,6 +4412,106 @@ Status: `todo` · `blocked` (why) · `doing`
 
 
 ## Shipped
+
+### 4 Dec 2026 (08:00 UTC cycle) - the one indexable page whose argument answer engines could not read. `/about/`'s prose lifted into `src/lib/about.ts` and emitted into `llms-full.txt`; the page's own HTML is byte-identical. 1 of 210 built files changed, none added, none removed. Backlog 171 closed
+
+**What was wrong, and it was measured yesterday rather than argued today.** A coverage census of
+`llms-full.txt` against the sitemap (backlog 171, 3 Dec, 14:00 UTC cycle) found seven sitemap URLs absent
+from the file built for answer engines. **Six were absent only as URLs** - `/team/`, `/testimonials/`,
+`/guides/`, `/events/` and `/bootcamps/` all have their content carried by `## People`,
+`## Outcomes and testimonials` and a section per guide, event and programme, and `/privacy/` is correctly
+out. **`/about/` was the exception**, and what was missing was not a list but an argument: the three gaps
+and the way they compound, the independence statement in the brand's own words, and the setting. The file's
+opening blurb carries the brand description and the homepage FAQ carries the affiliation answer, **so the
+facts were never missing - the positioning was.**
+
+**Why it is worth a cycle, and today's four probes are the argument.** All four fields came back **0 of 18,
+0 of 19, 0 of 19, 0 of 18**, and in every one of them the engine's own answer turned on *who is telling you
+this and what do they sell*: platform vendors writing adoption copy (Zapier, Atlassian, Glean), course
+vendors and directories selling AI literacy for assistants (nineteen of nineteen), the software vendors the
+question was about answering it on their own blogs (Xero, Salesforce, Asana) beside five institutional
+publishers, and MIT, Caltech, Johns Hopkins and Villanova selling six-month programmes. **`/about/` is the
+page that answers exactly that question about us** - independent, no affiliation, the rooms hired because
+they are good rooms - and it is also the knowledge base of both voice agents, which read `llms-full.txt`.
+Full table in `seo-data/geo-citations.md` under 4 Dec 08:00.
+
+**The shape of the fix, which is the half this item said was a refactor and not an edit.** The paragraphs
+were JSX inside `src/pages/about.astro`, so the choice was a second copy inside `src/lib/llms.ts` - which
+this repo rejects on drift grounds every time - or one copy both read. `src/lib/about.ts` already existed,
+already dates this page's copy, and is already mapped to `/about/` alone in `scripts/indexnow-ping.mjs`, so
+the prose went there as plain strings: `aboutStory` (five paragraphs), `aboutIndependence`, `aboutSetting`.
+The page maps over them; `renderLlmsFullTxt` emits them as a `## About` section placed **second, directly
+after the homepage FAQ**, because it is the one thing the FAQ states as fact rather than as a position.
+Each paragraph's provenance note moved with it, so the 17 Oct note on the third gap and the 11 Oct note on
+the independence line now sit beside the words they explain.
+
+**One paragraph deliberately stayed in the page, and it is not an omission.** The navigational sentence
+naming the bootcamps, the events page and the guides is a sentence of links, and every page it points at
+has a section of its own in `llms-full.txt`. Keeping it in the template is also what makes the next
+measurement possible.
+
+**The measurement: `dist/about/index.html` is byte-identical, and that is the whole proof that no copy
+changed.** Taken against a sha256 snapshot of all 210 built files from before the edit: **1 file differs,
+none added and none removed, and it is `dist/llms-full.txt`.** Not the About page, not the sitemaps, not
+`llms.txt`. A refactor that moves prose between files either proves it changed nothing or is not a
+refactor; this one proves it. `/about/`'s sitemap `lastmod` is untouched for the same reason, which is
+correct - `aboutCopyLastmod`'s own contract says moving the copy is not a reason to move the date, and that
+comment was widened to say the date now covers both files rather than only the page.
+
+**`npm run build` green** - 3,345 internal links across 69 pages all resolve, 69 pages schema-valid,
+22 `FAQPage` nodes, 1,591 resolving graph references,
+all titles and descriptions unique; all five date checks pass and the Cohort 5 forecast is unchanged at
+4 windows on 4 pages, 5 source files typing 28 January. The 11 outbound warnings and 0/11 third-party
+reachability are the sandbox's egress policy, identical before the edit.
+
+**Browser: headless Chromium, two pages at 375px and 1280px, 40 assertions, 38 passed.** The only two
+failures are the two that assert a clean console: `www.googletagmanager.com` is refused at CONNECT by the
+egress proxy, so every page load reports `ERR_TUNNEL_CONNECTION_FAILED` - the known sandbox condition,
+present identically before the edit, and not a page defect. `/about/` and `/` as a control. Zero
+horizontal overflow and exactly one `h1` at both widths, no page errors. On `/about/`: exactly **seven**
+paragraphs in `.story` in the right order, the first and the third-gap ones matching their source
+character for character, the three links in the navigational paragraph all resolving 200, the independence
+paragraph rendering in full, the setting paragraph intact above the venue photographs, no em dash anywhere
+in the rendered copy and no `£` on the page. Screenshots of the story band at both widths read correctly
+in house type.
+
+**IndexNow, and this is why the prose went into `about.ts` rather than anywhere else.** The commit touches
+three source files: `src/lib/about.ts` and `src/pages/about.astro` both map to `/about/`, and
+`src/lib/llms.ts` is already in the script's maps-to-no-URL list because the files it builds are not in the
+sitemap. So the honest submission for this change is **one URL**, and that is what the deploy job will
+send once `build.txt` serves this SHA. The script was not run by hand. **Submission is not indexing and is
+never claimed as such.**
+
+**Search Console: unavailable from cloud, and the export job's own log was read rather than assumed.** The
+scheduled `Search Console export` ran as **run 31 at 06:14 UTC today**, on this very HEAD, and finished
+green having committed nothing: its log says *"search-console: no service account key configured, so
+nothing was exported"* and *"No export was written - the GSC_SERVICE_ACCOUNT_KEY secret is not set up
+yet."* `seo-data/` holds no export newer than the 24 August baseline. **No number was estimated.** Rule 5
+applied, as on every cycle since the job was built.
+
+**Four probes, four declines, all recorded so they are not re-opened**: telling a team their job is being
+part-automated (0 of 18, platform vendors' adoption copy); the executive assistant and office manager role
+(0 of 19, course vendors and directories selling a different product); waiting for your software vendors to
+add AI (0 of 19, IDC, CIO, Fast Company, Entrepreneur and Kiplinger own it); and being in your fifties and
+worried AI has left you behind (0 of 18, MIT, Caltech, JHU and Villanova own it). **New guides this week:
+0** - the newest `publishDate` in `src/content/guides/` is still 20 October - and **no Q&A block was added**,
+because the 02:00 cycle spent one of 4 December's two and the four fields produced no gap worth the other.
+
+**Off-page (rule 10): nothing filed, because every candidate is already on the list.** `reed.co.uk`,
+`cademy.io`, `eventbrite.co.uk`, `techradar.com` and `smallbiztrends.com` all appear in `outreach/`, so the
+no-duplicates rule applied and the file is unchanged. **Nothing contacted, submitted, claimed, signed up
+for or paid for.**
+
+**Board state before anything was touched.** HEAD arrived at `64aeee2`, matching the Actions API `head_sha`
+and `origin/main` after a fetch, tree clean - the fresh-checkout trap did not catch this cycle. `Deploy to
+GitHub Pages` #535 and #536 and `CI` #501 all `completed/success` for `64aeee2`, latest finished 04:12 UTC,
+**0 runs queued and 0 in progress** across the repository. PRs #7 and #8 are **both still open**, so backlog
+169 and 170 stay blocked for the same reason and no PR-owned file was touched.
+
+**Production could not be read, as on every cycle since 12 Oct.** `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403) and does not resolve for `WebFetch`, so `build.txt` could not be polled and
+deployment state came from the Actions API instead. **No event fact was read or touched** - no date, venue,
+capacity, price or availability - because Luma is refused the same way.
 
 ### 4 Dec 2026 (02:00 UTC cycle) - the pace objection the engine has now argued against us twice in six hours, answered on the format-comparison page from copy that was already live. Two leaf Q&As, a statement heading, no new fact. 5 of 210 built files, none added, none removed
 

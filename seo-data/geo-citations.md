@@ -17,6 +17,49 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-04 (08:00 UTC cycle) - FOUR NEW AXES, ZERO CITATIONS, FOUR DECLINES. TWO FIELDS ARE VENDOR-OWNED, ONE IS INSTITUTIONAL EXEC-ED, AND THE CHANGE SHIPPED THIS CYCLE IS NOT A GUIDE AT ALL: THE ONE PAGE THAT ARGUES AGAINST BOTH OF THOSE FIELDS WAS UNREADABLE TO ANSWER ENGINES
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read:**
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), so **no live page, no `build.txt`
+and no Luma fact was read, and no event fact was touched** - no date, venue, capacity, price or
+availability. Deployment state came from the Actions API: `Deploy to GitHub Pages` #535 and #536 and `CI`
+#501 all `completed/success` for `64aeee2`, which is `origin/main`'s HEAD, latest finished 04:12 UTC,
+nothing queued or in flight.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. Four concepts
+checked against the question column and found absent: *telling a team their job is being part-automated*,
+*the executive assistant and office manager role*, *waiting for your existing software vendors to add AI
+instead of building*, and *being in your fifties and worried AI has left you behind*. Concepts rejected
+before being asked, on the standing decisions: anything turning on a certificate or CPD, VAT, step-free
+access, an outcome statistic, or the consultancy and agency cluster.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| how do I tell my team I am automating part of their job with AI without them panicking | **No** (0 of 18) | `zapier.com` (three), `atlassian.com` (three), `glean.com`, `fin.ai`, `bvp.com`, `employmenthero.com`, `spiralscout.com`, `aol.com` and `keyt.com` (one syndicated wire piece) | **Declined: the field is platform vendors writing adoption copy for their own products, and the searcher wants a script for a conversation, not a day in Oxford.** It is a real pre-purchase worry - someone about to build a workflow over a colleague's task - but the honest answer is change-management advice, and the part that is ours is already published across `how-to-run-an-ai-pilot-that-survives` and `getting-an-ai-workflow-past-it-and-legal`. Worth recording for one thing the field agreed on and we have never said: the first thing to automate should be the part of the job people resent, not the part they are good at. **Not written this cycle** - the Q&A budget for 4 December was spent at 02:00. Filed as a candidate, not a gap. |
+| hands-on AI training for an executive assistant or office manager UK one day in person build a workflow | **No** (0 of 19) | `reed.co.uk` (two), `eventbrite.co.uk`, `pitman-training`, `cegos.com`, `nobleprog.co.uk` (five), `brainstation.io`, `stl-training.co.uk`, `qa.com`, `cademy.io`, `theeacampus.com`, `edstellar.com`, `oppworks` | **Declined: nineteen of nineteen are course vendors or course directories, which is the clean vendor-owned-category case.** What the field sells is AI literacy for assistants - Copilot and ChatGPT for diary, inbox and minutes - which is a different product from a day building one workflow on one task. The engine's own summary is the tell: it could not confirm that *any* of them includes an end-to-end build, and told the asker to ring the providers and check. A role page for EAs would be a location-page-shaped move into a category we do not sell into. |
+| should we wait for our existing software vendors to add AI features or learn to build AI workflows ourselves small business | **No** (0 of 19) | `idc.com`, `cio.com`, `fastcompany.com`, `entrepreneur.com`, `kiplinger.com`, `techradar.com` (two), `biztechmagazine.com`, `smallbiztrends.com` (two), `vistage.com`, plus `xero.com`, `salesforce.com`, `asana.com` and `vendasta.com` (two) | **Declined on the institutional test, and it is the clearest instance of it in weeks.** IDC, CIO, Fast Company, Entrepreneur and Kiplinger own this question, and the rest of the field is the software vendors the question is *about* answering it on their own blogs. The engine said so itself - *"most of the sources are written by vendors who benefit from the buy side"* - and still landed on a sensible answer: turn on what you already pay for, and build only where your own data or process gives you an edge. That is close to what this site teaches, but it is not winnable from a standing start against five publishers. |
+| I am in my fifties and worried AI is leaving me behind is a hands-on AI course worth it for a senior manager | **No** (0 of 18) | `xpro.mit.edu` and `cap.csail.mit.edu` (six between them), `ctme.caltech.edu` (three), `carey.jhu.edu`, `villanova.edu`, `salford.ac.uk`, `online.iitkgp.ac.in`, `growth.sauder.ubc.ca`, `snhu.edu`, `emeritus.org`, `clickup.com` | **Declined: institutional exec-ed owns this field outright, and a guide would be arguing with MIT on MIT's own query.** Recorded because the engine's closing advice is, almost word for word, the thing this site sells: *"the best test is a short, hands-on course first"*, *"check that the course has real labs or projects"*, and *"a short course may give you most of the benefit at a fraction of the cost"* of a six-to-seven-month programme. The format-comparison guide already makes the course-then-build argument; what this probe shows is a field where the engine reaches our conclusion from eighteen sources, none of them us. |
+
+**Reading: three of the four fields are owned, and the fourth is owned twice over.** Nothing here is
+writable as a guide. What the four have in common is more useful than any one of them: in every field the
+engine's own answer leaned on *who is telling you this and what do they sell* - vendors selling adoption,
+vendors selling literacy courses, vendors selling the AI features themselves, and universities selling
+long programmes. **The page on this site that answers exactly that question is `/about/`** - why this
+exists, the three gaps, and the independence statement - **and it was the single indexable content page
+whose prose appeared nowhere in `llms-full.txt`**, the file built for answer engines and read by both
+voice agents. That was measured yesterday (backlog 171) and fixed this cycle. **No new guide, no new
+fact, no page copy changed**: the About argument is now readable by the engines that keep citing the
+people who sell things.
+
+**Off-page (rule 10): nothing added, and every candidate was already filed.** The course-directory hosts
+in probe 2 that could in principle carry an independent provider - `reed.co.uk`, `cademy.io`,
+`eventbrite.co.uk` - are all already on `outreach/review-list.md` or `outreach/off-page-listings.md`, as
+are `techradar.com` and `smallbiztrends.com` from probe 3, so the file's no-duplicates rule applied and
+nothing was written. Everything else across the four fields is a vendor writing about its own product, a
+competitor's course page, a university selling its own programme, or a syndicated wire item. **Nothing
+contacted, submitted, claimed, signed up for or paid for.**
+
 ## 2026-12-04 (02:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THREE DECLINES AND ONE TAKEN. THE TAKEN ONE IS A DELIBERATE RE-PROBE OF LAST NIGHT'S CARRY-FORWARD, IN DIFFERENT WORDS, AND THE ENGINE NAMED THE CRITERION THIS SITE ALREADY MEETS AND HAD NEVER CONNECTED TO THE OBJECTION. NO NEW OFF-PAGE HOST: ALL THREE CANDIDATE HOSTS ARE ALREADY ON THE REVIEW LIST
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
