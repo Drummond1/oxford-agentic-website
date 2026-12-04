@@ -11,7 +11,7 @@ capsule: >-
   or something built and running against your own work.
 author: drummond-gilbert
 publishDate: "2026-07-25T09:00:00+01:00"
-updatedDate: "2026-11-27T09:00:00+00:00"
+updatedDate: "2026-12-04T02:00:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 # The question tail of this guide is a genuine FAQ section inside an essay, which is
@@ -54,6 +54,32 @@ relatedProgrammes:
 # which is the same move as "When is a paid day not worth it?" below and the reason this
 # is not a second vendor arguing its own corner. Nothing is claimed about our own days:
 # every sentence about Oxford Agentic here already appears above or on the programme page.
+# A pace section was added on 4 December 2026, same shape again: a statement heading
+# with two leaf `h3` questions, inserted BEFORE the free-material tail so that every
+# existing extracted answer keeps its exact boundaries - the last leaf still runs to the
+# end of the article and still carries the closer.
+# The evidence is two probes on the same objection, six hours apart and in different
+# words, both returning nothing of ours. On 3 December - "is a one day intensive AI
+# workshop right for me if I need time to absorb new things slow learner" - the engine
+# said plainly "The search didn't turn up anything aimed specifically at slow learners"
+# and then argued against the format on the asker's behalf: "a longer format, or a single
+# day followed by practice over several weeks, will probably serve you better than a
+# one-day crash course." On 4 December, asked as "is an intensive one day AI workshop a
+# bad idea if I learn slowly and need time to practise between sessions", it reached nine
+# results, none ours, and closed with the criterion this section is written to answer:
+# "check whether the day covers one method or several, since fewer topics usually means
+# more time to absorb each one." That is a fact this site has published since July and
+# never once connected to this objection.
+# What the section deliberately does NOT answer is the other half of that takeaway -
+# split sessions, take-home practice, follow-up support. Backlog 147 is explicit that any
+# sentence of that shape is a term of sale, and that stating its absence invents one just
+# as much as promising it does. Every clause below is traceable to copy already live: one
+# pattern applied to one real task and the reliability block (programme page, "Do I need
+# to be technical?"), facilitated not lectured and the small cohort (programme page, "How
+# many people are in the room?"), the workflow rather than a recording (programme page,
+# "What happens after the day?"), several tracks at once (the conference section above),
+# and the course-then-build order (the "Choosing between them" bullet). No fact, figure,
+# price, date, venue or person is added.
 faqFromHeadings: true
 ---
 
@@ -100,6 +126,18 @@ Not really, because the two answer different questions. A conference is the righ
 ### When is a conference the better use of the money?
 
 When the decision in front of you is which direction to take rather than which task to automate, and when you need other people's evidence to settle it. A conference is also the cheaper way to cover ground with a team, since two or three people can split the tracks between them and compare notes afterwards. The thing to be clear about is what comes home: notes, slides and contacts. If you want something running in your own work by the end of the week, that is a different purchase.
+
+## What a day asks you to absorb
+
+The formats above differ in how much new material they put in front of you, which is a separate question from which one leaves you with a result. It is worth answering on its own, because an intensive day sounds like the format that asks the most.
+
+### How much new material does one day cover?
+
+One pattern, and the reliability questions that come with it. The day teaches [scout, drafter, reviewer](/guides/scout-drafter-reviewer-pattern/), applies it to the task you brought, and spends part of itself on where these workflows break, how you would notice and what you constrain so that a bad run cannot do damage. That is the extent of the new material. A course covers a subject and a conference runs several tracks at once, and both put far more in front of you than one idea used once. The day is also facilitated rather than lectured, so there is no front-of-room pace to keep up with: the pace is set by your own task, and the small cohort exists so that nobody is left stuck on tooling.
+
+### Is a day the wrong format if you need time to absorb new things?
+
+It depends which thing you need time for. If it is the idea, a day is the wrong first instrument and the online course above is the right one - read it twice, take the weeks you need, then come and build. That is the most common order among the people in our rooms. If what you need time for is the doing - the stuck moments, the false starts, the point where you would otherwise give up and go back to the inbox - that is what a facilitated day is for, and it is the part self-paced study leaves you alone with. You also leave with the workflow running rather than with notes to revise, so using it afterwards does not depend on how much of the day you can recall.
 
 ## The fourth option: doing it yourself, for nothing
 

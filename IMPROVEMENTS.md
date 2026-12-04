@@ -4413,6 +4413,105 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 4 Dec 2026 (02:00 UTC cycle) - the pace objection the engine has now argued against us twice in six hours, answered on the format-comparison page from copy that was already live. Two leaf Q&As, a statement heading, no new fact. 5 of 210 built files, none added, none removed
+
+**The carry-forward was honoured and re-gated rather than assumed.** Last night's 20:00 entry declined the
+pace objection as a guide, named it a Q&A candidate and carried it forward because that day's Q&A cap was
+spent. The topic gate says probe before writing, so it was **asked again in different words** -
+*"is an intensive one day AI workshop a bad idea if I learn slowly and need time to practise between
+sessions"* - and the field behaved the same way: **0 of 9**, two arxiv preprints that do not answer it, one
+university news item, five providers, and the engine arguing the format down on the asker's behalf
+(*"a single intensive day is usually a weaker fit than a split format"*). Two probes, six hours apart, in
+different words, both finding nothing. Full table in `seo-data/geo-citations.md` under 4 Dec.
+
+**What made it writable is one clause of the engine's own answer**: *"check whether the day covers one
+method or several, since fewer topics usually means more time to absorb each one."* That is a criterion this
+site has met in published copy since July - *"it covers one pattern, properly, applied to one real task from
+your own work"* - and had **never connected to this objection on any page**. The gap was a connection, not a
+fact.
+
+**Where it went, and why there.** `/guides/ai-bootcamp-vs-course-vs-exec-education/` is the page that
+compares formats, and this is a format-fit objection. It already praises the online course arm for pace
+(*"knowledge, at your pace"*) and argues the bootcamp's trade as scope, and nowhere answers the reader for
+whom pace is the deciding question. One new `##` **statement** heading, `What a day asks you to absorb`,
+with two leaf `h3` questions under it - the third instance of the shape this page already uses twice, so
+the extractor's leaf rule emits exactly the two children and never the parent.
+
+**Every clause traced to live copy before it was written, which is the whole discipline here.** One pattern
+plus the reliability block (programme page, *"Do I need to be technical?"*); facilitated rather than
+lectured and the small cohort (programme page, *"How many people are in the room?"*); the workflow rather
+than a recording (programme page, *"What happens after the day?"*); several tracks at once (this page's own
+conference section); and course-then-build as the common order (this page's *"Choosing between them"*
+bullet). **No fact, figure, price, date, venue or person is added**, and the second answer keeps the house's
+"when not to buy" move - if what you need time for is the idea, a day is the wrong first instrument and the
+online course is the right one.
+
+**The half deliberately left unanswered, and it is the sharper half of the engine's takeaway.** The same
+answer told the reader to ask the provider about *split sessions, take-home practice, or follow-up support*.
+**Backlog 147 is explicit that writing "there is none" invents a term of sale exactly as much as promising
+one does**, so the block is silent on it. That item still waits on one line from Drummond and this cycle did
+not pre-empt it.
+
+**Placement was a measurement, not a preference.** Inserted **before** the free-material tail, because the
+extractor bounds an answer at the next heading of its own level or shallower: put after it, the new `h2`
+would have truncated *"When is a paid day not worth it?"*, which has carried the article's closing two
+paragraphs since 19 October. Asserted on the built node rather than reasoned about - `FAQPage` items
+**5 to 7**, the two new ones in position 3 and 4, the conference answer still ending *"...that is a
+different purchase."* with none of the new prose in it, and item 7 still carrying *"...a working agentic
+workflow by the time you leave."*
+
+**Measured in `dist` against a sha256 snapshot of all 210 files taken before the edit.** **5 files differ,
+none added and none removed**: the guide page, `/guides/`, `llms-full.txt` and both sitemaps. `npm run
+build` green - 69 pages schema-valid, 22 `FAQPage` nodes, 1,591 resolving graph references, all titles and
+descriptions unique; all five date checks pass and the Cohort 5 forecast is unchanged at 4 windows on
+4 pages, 5 source files typing 28 January. The 11 outbound warnings and 0/11 third-party reachability are
+the sandbox's egress policy, identical before the edit.
+
+**Browser: headless Chromium, two pages at 375px and 1280px, 42 assertions, 0 failed.** The guide and
+`/guides/` as a control. Zero horizontal overflow and exactly one `h1` at both widths, no page errors, no
+console errors beyond the blocked-host tunnel failures. On the guide: the new heading renders as an `h2`
+with exactly two `h3` children and the fourth-option section follows intact, both answers render in full,
+the pattern link resolves, no em dash anywhere in the rendered copy and no `£` on the page. Screenshots at
+both widths read correctly in house type. **One thing checked and found pre-existing rather than caused
+here**: the fixed `.to-top` control overlaps body text at 375px on every guide page at the same scroll
+offset, which is the defect class already measured in this ledger - not refiled.
+
+**Three other probes, three declines, all recorded so they are not re-opened**: a manager whose IT team says
+it will build the workflows (0 of 9, nine course vendors and listicles, and our answer is already two
+guides); a trades or on-site business (0 of 10, every result a vendor, and the field is largely the agency
+cluster the 13 September standing decision bars); and building a staff-questions assistant from company
+documents in a day (0 of 9, every result a provider selling that exact day).
+
+**Off-page (rule 10): nothing filed, because all three candidate hosts are already on the list.**
+`trainingindustry.com`, `research.com` and `teamland.com` all appear in `outreach/`, so the no-duplicates
+rule applied and the file is unchanged. **Nothing contacted, submitted, claimed, signed up for or paid
+for.**
+
+**Board state before anything was touched.** HEAD arrived at `bb6978b`, matching the Actions API `head_sha`
+and `origin/main` after a fetch, tree clean - the fresh-checkout trap did not catch this cycle. `Deploy to
+GitHub Pages` and `CI` both `completed/success` for `bb6978b`, finished 3 Dec 20:13 UTC, nothing queued or
+in progress. PRs #7 and #8 are **both still open**, so backlog 169 and 170 stay blocked for the same reason
+and no PR-owned file was touched; the Cohort 4 half of 170 expired when that cohort passed.
+
+**Production could not be read, as on every cycle since 12 Oct.** `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403) and does not resolve for `WebFetch`, so `build.txt` could not be polled and
+deployment state came from the Actions API instead.
+
+**Search Console: unavailable from cloud**, and the export job's own log was read rather than assumed. The
+scheduled `Search Console export` last ran as **run 30 at 05:28 UTC on 3 December** and finished green
+having committed nothing - its log says in terms *"No export was written - the GSC_SERVICE_ACCOUNT_KEY
+secret is not set up yet."* `seo-data/` holds no export newer than the 24 August baseline. **No number was
+estimated.**
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October. A Q&A
+block added to an existing guide is a refresh, not a guide, and today's Q&A budget is now spent by one of
+the two allowed.
+
+**IndexNow.** Not run, per the standing rule; the deploy workflow does it after `build.txt` serves this SHA.
+A `src/content/guides/*.md` change maps to that guide's URL and the hub, and `IMPROVEMENTS.md` and
+`seo-data/` are in the script's never-a-page list. **Submission is not indexing and is never claimed as
+such.**
+
 ### 3 Dec 2026 (20:00 UTC cycle) - the build went red at 17:00 when Cohort 4 ended, and nothing could ship from anywhere until this landed. The dated sweep backlog 125 and 152 have been forecasting since 22 November: eight hand-authored sentences in eight files, plus three booking promises on a page with no booking form. 15 of 210 built files, none added, none removed
 
 **This is the scheduled job, run by the cycle it was assigned to, and the handover held.** Backlog 152 named

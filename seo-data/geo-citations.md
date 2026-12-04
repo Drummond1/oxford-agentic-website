@@ -17,6 +17,54 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-04 (02:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, THREE DECLINES AND ONE TAKEN. THE TAKEN ONE IS A DELIBERATE RE-PROBE OF LAST NIGHT'S CARRY-FORWARD, IN DIFFERENT WORDS, AND THE ENGINE NAMED THE CRITERION THIS SITE ALREADY MEETS AND HAD NEVER CONNECTED TO THE OBJECTION. NO NEW OFF-PAGE HOST: ALL THREE CANDIDATE HOSTS ARE ALREADY ON THE REVIEW LIST
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. **Production could not be read:**
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403) and does not resolve for
+`WebFetch`, as is `luma.com`, so **no live page, no `build.txt` and no Luma fact was read, and no event
+fact was touched** - no date, venue, capacity, price or availability. Deployment state came from the
+Actions API: `Deploy to GitHub Pages` and `CI` both `completed/success` for `bb6978b`, which is
+`origin/main`'s HEAD, finished 3 Dec 20:13 UTC, nothing queued or in flight.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. Three concepts
+checked against the question column and found absent: *a manager whose IT or data team says it will build
+the workflows*, *a business whose work happens on site rather than at a desk*, and *building an assistant
+that answers staff questions from the company's own documents*. The fourth is **a deliberate re-probe, not
+a new axis**: last night's entry carried the pace objection forward as a Q&A candidate, and the topic gate
+says probe before writing, so it was asked again in different words. Concepts rejected before being asked,
+on the standing decisions: anything turning on a certificate or CPD, VAT or tax relief, step-free access,
+or an outcome statistic.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| our IT team says they will build our AI workflows why would a manager go on a hands-on AI course | **No** (0 of 9) | `research.com` (three), `imarticus.org` (two), `trainingindustry.com`, `teamland.com`, `mammothclub.com`, `feast-magazine.co.uk` | **Declined as a guide: winnable on the institutional test, and still not worth writing.** No institutional publisher anywhere in the field - it is nine course vendors and course-listicle aggregators, and the engine flagged its own field twice (*"most come from training vendors with a stake in the answer"*, *"most of these pages are sales material for courses, and the career and future-proofing claims are not well supported"*). But what the field sells is **AI literacy for managers**, a different product, and the engine's own close steers there: *"A course doesn't have to be technical to do this"*, *"check whether the course covers leadership and oversight, or only tool use"*. Our answer to this buyer - the manager builds the thing themselves, on their own task - is already published across `who-should-take-the-seat` and `getting-an-ai-workflow-past-it-and-legal`, so a guide would be a near-duplicate of two that exist. **Recorded so it is not re-opened as a gap.** |
+| is agentic AI any use to a trades or on-site business where the work happens away from a desk UK hands-on training | **No** (0 of 10) | `theagentbureau.co.uk`, `agenticengineer.co.uk`, `auctaai.co.uk`, `digitaleight.co.uk`, `trade-boss.ai`, `happywebs.co.uk`, `constructionx.ai`, `gettraddie.com`, `agentic.ai`, `toptenaiagents.co.uk` | **Declined three times over.** Ten of ten results sell the thing they are writing about, which is the clean vendor-owned-category case. The searcher wants a tool - the honest answer is the name of a product with VAT and CIS in it, not a day in Oxford. And the field is substantially the **agentic AI agency and consultant cluster that Drummond's 13 September standing decision bars this site from targeting**, so even the winnable-looking slices of it are out of bounds by decision rather than by merit. One thing worth recording: the engine surfaced an unsourced vendor figure (*"30-40% higher conversion rates"*) and said plainly it could not verify it. That is the register of this field. |
+| can I build an AI assistant that answers staff questions from our own company documents in a one day workshop | **No** (0 of 9) | `trainiac.ai`, `ontargit.com` (*"Agent in a Day"*), `ascentailabs.ai`, `infairlight.com`, `smartcat.io` (*"bring one document, leave with an AI prototype"*), `dlh.lu`, `digitalworkshopcenter.com`, `future-processing.com`, `stgeorgeutah.com` | **Declined: vendor-owned, and the honest answer is a scoping answer this site already gives in two places.** Every result is a provider selling a one-day build of exactly this. The engine's own answer is the useful part and it is **not** a sales answer: *"a one-day workshop is a reasonable way to build a proof of concept on a small, non-sensitive document set"*, and before staff rely on it you still need permissions, evaluation against known questions, and a way to keep the document set current. That scoping discipline is what `is-it-safe-to-put-company-documents-in-a-second-brain` and `getting-an-ai-workflow-past-it-and-legal` teach, reached here from nine vendor pages instead. **A reach failure on content that exists, like probes 3 and 4 last night.** |
+| is an intensive one day AI workshop a bad idea if I learn slowly and need time to practise between sessions | **No** (0 of 9) | `arxiv.org` (two preprints), `maven.com`, `lettersandsciencemag.ucdavis.edu`, `fayedigital.com`, `paloren.ai`, `sprad.io`, `arthalearning.com` | **TAKEN. This cycle's change.** The 3 December probe of the same objection had the engine admit *"The search didn't turn up anything aimed specifically at slow learners"* and then argue against the format on the asker's behalf. Asked six hours later in different words it does the same thing - *"for someone who learns slowly and needs practice time, a single intensive day is usually a weaker fit than a split format"* - while flagging its own field (*"mostly vendor marketing, so treat them as indicative rather than rigorous"*). **What makes it writable is its closing criterion**: *"check whether the day covers one method or several, since fewer topics usually means more time to absorb each one."* This site has published since July that the day covers one pattern applied to one real task, and has never once connected that fact to this objection. Two leaf Q&As added to `/guides/ai-bootcamp-vs-course-vs-exec-education/`, the format-comparison page where a format-fit objection belongs. |
+
+**What was deliberately not answered, and it is half of the engine's own takeaway.** The same answer told
+the reader to *"ask the provider whether they offer split sessions, take-home practice, or follow-up
+support"*. Backlog 147 is explicit that a sentence of that shape is a term of sale, and that **writing
+"there is none" invents one exactly as much as promising one does**. So the new block answers the part this
+site can answer from published copy - how much new material a day puts in front of you, and who the format
+is genuinely wrong for - and is silent on the rest. That silence is the same restraint the existing
+"What happens after the day?" answer was written with.
+
+**Reading: three of the four fields are vendor-owned, and the fourth is the only one with no field at all.**
+Probes 1, 2 and 3 are the textbook commercial decline in three different costumes - a course catalogue, an
+agency cluster, and a one-day-build product. Probe 4 is the opposite shape: two academic preprints that do
+not answer the question, one university news item, and five providers, with the engine twice admitting
+nothing addresses the asker. **That absence is the whole reason it was the one taken.**
+
+**Off-page (rule 10): nothing added, and the reason is that the candidates are already filed.** Three hosts
+in these four fields could in principle carry a mention of an independent provider - `trainingindustry.com`,
+`research.com` and `teamland.com` - and **all three are already on `outreach/review-list.md` or
+`outreach/off-page-listings.md`**, so the file's own no-duplicates rule applies and nothing was written.
+Everything else across the four fields is a vendor writing about its own product, a competitor's course
+page, an affiliate listicle, a preprint or a local news item. **Nothing contacted, submitted, claimed,
+signed up for or paid for.**
+
 ## 2026-12-03 (20:00 UTC cycle) - FOUR PROBES, ZERO CITATIONS, FOUR DECLINES. TWO OF THE FOUR FIELDS ARGUE AGAINST THE ONE-DAY FORMAT IN THE ENGINE'S OWN SUMMARY, AND THE SITE'S ANSWER TO BOTH IS ALREADY PUBLISHED AND WAS NOT REACHED. NO OFF-PAGE HOST WORTH FILING
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
