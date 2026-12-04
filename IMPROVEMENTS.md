@@ -4439,6 +4439,91 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 4 Dec 2026 (16:30 UTC, browser-attached session, not a cloud cycle) - rule 4 fired for the first time since 9 September. The page with the most impressions and no clicks at all answers a worth-it question in its body and asked a different one in its snippet. `seoTitle` and `description`, no body copy. 3 of 210 built files changed, none added, none removed
+
+**Why this session could do what the cloud cycles cannot.** `GSC_SERVICE_ACCOUNT_KEY` is
+still unset, so `search-console-export.yml` has run about thirty times green and written
+nothing, and every cloud cycle since 9 September has correctly fallen through rule 3 to
+rule 5. This session had a browser attached to Drummond's logged-in Search Console, so it
+could do rule 3 properly. Full read in
+[seo-data/2026-12-04-search-console.md](seo-data/2026-12-04-search-console.md).
+**STATE.md task 4 is still the blocker and is still the highest-value item on that list** -
+nothing here repeats itself without it.
+
+**The evidence.** 28 days, 5 Nov - 2 Dec 2026: 49 clicks, 876 impressions, 5.6% CTR,
+average position 9. `/guides/agentic-ai-for-finance-teams/` took **55 impressions and zero
+clicks at average position 8.5** - the only page on the site with that many impressions and
+no clicks at all, and it is on the first page of results, so position does not explain it.
+
+Filtered to that page, Search Console returns three queries and says "1-3 of 3":
+
+| query | impressions | position |
+|---|---|---|
+| is agentic ai worth it for finance teams | 28 | 9.2 |
+| is agentic ai worth it for finance teams free | 4 | 10.0 |
+| is agentic ai worth it for finance teams recommendations | 2 | 8.0 |
+
+All three are the same question, and it is a buying question - a finance lead deciding
+whether to spend. 34 of the 55 impressions are named, 21 anonymised. **100% of the named
+demand is "is it worth it".**
+
+**What was actually wrong.** The page answers that question. Its capsule says finance teams
+get the most from the repeated, evidence-heavy work around the numbers rather than the
+numbers themselves, and "The machine removes the assembly, not the accountability". Its H1
+says "where it actually helps". None of that reached the snippet. The `seoTitle` was the
+bare topic label "Agentic AI for finance teams", and the `description` described the page's
+structure - "The finance work that suits an agentic workflow, the work that does not, and
+where human judgement has to stay" - rather than giving the verdict. A searcher at position
+8 or 9 asking a yes/no question saw a filing label and a table of contents.
+
+**The change.** Two frontmatter fields in
+`src/content/guides/agentic-ai-for-finance-teams.md`:
+
+- `seoTitle`: "Agentic AI for finance teams" to "Is agentic AI worth it for finance teams?"
+  (58 characters with the site suffix, under the checker's 60). Every topic word is kept;
+  "worth it" is added.
+- `description`: to "Worth it on the repeated work around the numbers - commentary,
+  reconciliation triage, board packs. Not on the numbers themselves: the judgement stays
+  with you." (159 characters, under the 160 target.)
+
+No new fact. Each clause is already in the body: the four suitable tasks are the page's own
+bullets, "not on the numbers themselves" is its "The work that does not" section, and "the
+judgement stays with you" is its "The judgement, the sign-off and the controls stay with the
+team". The H1 and all body copy are untouched - the new description appears five times in
+`<head>` and zero times in `<body>`.
+
+**Why this is not the /events/ mistake again.** The standing rule is not to rewrite a title
+on a hunch, after /events/ went from 2% to 1.3% on a 13 September title change. Three things
+separate this: /events/ is a hub and this is a leaf guide; that change was a hunch and this
+is 100% of the page's named queries; and /events/ had CTR to lose where this page is at
+**zero**, so the downside is bounded by arithmetic rather than by judgement. /events/ itself
+was re-examined this cycle and deliberately left alone - 99 impressions at 2% looks like the
+better candidate until you notice its average position is 13.2, page two, where 2% is
+ordinary.
+
+**Checks.** `npm run build` green, exit 0: links 3,345 internal across 69 pages all resolve;
+outbound 67 self-links resolve, 10/11 third-party reachable; schema 69 pages valid, all
+titles and descriptions unique; dates all five assertions pass. The pre-existing non-blocking
+28 January 2027 forecast is unchanged and is not this cycle's. Built-tree diff against a
+baseline build of `origin/main` at 2594daf: 3 of 210 files changed - the guide, `/guides/`,
+and `llms.txt` - none added, none removed. `llms.txt` now carries the verdict too, so the
+answer engines get it as well as Google.
+
+Inspected at 375 and 1024. The guides-index card grows from five lines to six, which puts it
+at 364px against 340px for most cards - but a 364px card already existed in that same grid
+before this change, two of fourteen now rather than one, with no clamp, no truncation and no
+horizontal overflow at either width.
+
+**Expected benefit.** The page is on page one for a commercial question and converts none of
+it. Anything above 0% is a gain; at position 8.5 a snippet that answers the question asked
+should reach low single figures. Worth re-reading in 28 days - and the honest caveat is that
+Google rewrites titles, so the title may not be what gets shown.
+
+**Next rule-4 candidate, recorded not actioned.** `/guides/scout-drafter-reviewer-pattern/` -
+"why does the scout playbook include a human review step?", 93 impressions and 0 clicks at
+position 6.8 over three months, 29 impressions in the last 28 days. Lower commercial intent
+than the finance question and the page already takes a click, so it waits.
+
 ### 4 Dec 2026 (14:00 UTC cycle) - NO SITE CHANGE SHIPPED. Four new GEO axes, zero citations, four declines, two of them barred rather than unwinnable; and this cycle's one candidate defect was disproved against two source comments that had already decided it. Ledger, GEO log and one off-page host only; all 210 built files byte-identical
 
 **Why nothing shipped, stated plainly.** Four probes produced no writable gap, the backlog's two
