@@ -4410,8 +4410,128 @@ Status: `todo` · `blocked` (why) · `doing`
       already mapped in `scripts/indexnow-ping.mjs`'s `SINGLE_PAGE_SOURCES` to `/about/` alone, and is
       already the agreed home for About-page constants. The prose belongs there.
 
+172. `closed with a no` 4 Dec 2026 (14:00 UTC cycle) - **a candidate defect hunted, measured and
+    disproved against this repo's own documented decision; recorded in full so no cycle re-derives it.**
+    The homepage FAQ answer "Where in Oxford are the events held?" (`src/lib/home.ts`) says *"The Agentic
+    Bootcamp's Cohorts 2, 3 and 4 and the Coding Bootcamp's first cohort **are** at Worcester College on
+    Walton Street"*, and the Agentic programme page says *"Cohorts 2, 3 and 4 **are** all at Worcester
+    College on Walton Street - 16 September, 19 November and 3 December 2026"*. All four days have run, and
+    both sentences sit beside past-tense clauses about Cohort 1 and the Second Brain cohort, so the present
+    tense reads as a day still to come. That is the class the standing decisions tell this loop to sweep
+    after a date passes, and `check-dates.mjs` is green over all 58 indexable pages regardless.
+    - **The construction is deliberate and the reasoning is written down twice.** `scripts/check-dates.mjs`
+      lines 206-216: *"`at` is deliberately NOT accepted next to `is`/`are`, and that is measured rather
+      than argued"*, because accepting it *"fails this build today, on a true sentence"* - that very
+      programme-page sentence, *"which the 15 November cycle wrote in that shape precisely so it would stay
+      true as each date passes. A venue fact survives its dates; a scheduling claim does not, and `at` is
+      how the first one is written."* `src/lib/home.ts` carries the matching note on its own answer: *"The
+      venue is stated as a fact about each cohort rather than with a forward verb, so the sentence survives
+      the morning after each day runs."*
+    - **So the gate's silence is the gate working, not a blind spot.** Widening `FORWARD` to accept
+      `is/are ... at` would block deploys on correct copy, which was measured at six horizons before it was
+      rejected, and this gate is a hard fail. **Do not re-open it**, and do not file the two sentences as
+      stale copy.
+    - **If it is ever revisited it is a copy question, not a checker question**, and the only honest version
+      is a consistency sweep of the venue clause's tenses. That costs a conflict today: both files are owned
+      by **PR #7**, and the edit would have to move `homepageCopyLastmod` and the programme page's
+      `updatedDate`, the exact two lines PR #7 moves. Same block as items 169 and 170, on the same test.
+
 
 ## Shipped
+
+### 4 Dec 2026 (14:00 UTC cycle) - NO SITE CHANGE SHIPPED. Four new GEO axes, zero citations, four declines, two of them barred rather than unwinnable; and this cycle's one candidate defect was disproved against two source comments that had already decided it. Ledger, GEO log and one off-page host only; all 210 built files byte-identical
+
+**Why nothing shipped, stated plainly.** Four probes produced no writable gap, the backlog's two
+loop-actionable items are still blocked by open pull requests, and the one candidate defect this cycle
+found by measurement turned out to be a construction this repo chose deliberately and documented twice.
+Backlog 159 (the `/404/` canonical) was the only unblocked change left, and its own entry says it is
+tidiness on a `noindex` page and not worth a commit of its own. Shipping it anyway to have shipped
+something is the one thing the cycle rules forbid. The GEO log and this entry are committed because the
+standing instruction to append every run's probe results is unconditional, and because the log's own header
+records that two cycles have already wasted their probes re-asking axes an unwritten run had covered.
+
+**The candidate defect, and why it is not one. Recorded in full so no cycle re-derives it** - new backlog
+item 172. The homepage FAQ answer *"Where in Oxford are the events held?"* says *"The Agentic Bootcamp's
+Cohorts 2, 3 and 4 and the Coding Bootcamp's first cohort **are** at Worcester College on Walton Street"*,
+and the Agentic programme page says *"Cohorts 2, 3 and 4 **are** all at Worcester College on Walton Street
+- 16 September, 19 November and 3 December 2026"*. All four of those days have now run, and both sentences
+sit beside past-tense clauses about Cohort 1 and the Second Brain cohort, so the present tense reads as a
+day still to come - which is exactly the class the standing decisions tell this loop to sweep after a date
+passes. **It is deliberate.** `scripts/check-dates.mjs` lines 206-216 record that `at` is specifically not
+accepted next to `is`/`are` because accepting it *"fails this build today, on a true sentence"* - that very
+programme-page sentence, *"which the 15 November cycle wrote in that shape precisely so it would stay true
+as each date passes. A venue fact survives its dates; a scheduling claim does not, and `at` is how the
+first one is written."* `src/lib/home.ts` carries the matching note on its own answer. So the hard gate's
+silence here is the gate working as designed, not a blind spot, and the five date checks are green for the
+right reason.
+
+**Search Console: unavailable from cloud, and the export job's own log was read rather than assumed.** The
+scheduled `Search Console export` ran as **run 31 at 06:14 UTC today** on `64aeee2` and finished green
+having committed nothing: *"No export was written - the GSC_SERVICE_ACCOUNT_KEY secret is not set up yet."*
+`seo-data/` holds no export newer than the 24 August baseline. **No number was estimated.** Rule 5 applied.
+
+**Four censuses run clean, recorded so no cycle re-runs them this week.**
+- **Guide links to event pages, now that Cohort 4 has run.** 32 guide pages link Cohort 5, the only day on
+  sale; 6 link Cohort 4; 3 each to Coding Cohort 1, Second Brain Cohort 1 and Cohort 1; 1 each to Cohorts 2
+  and 3. All six Cohort 4 sentences were read and every one is past tense - *"Cohort 4 ran on 3 December
+  2026 at Worcester College, and the events page carries the dates currently on sale"* - so the 3 December
+  sweep held. **The conversion path is not degraded**, which was the thing worth checking: every guide also
+  carries a derived link to the day actually on sale, so the historical links cost a reader nothing.
+- **`llms.txt` and `llms-full.txt` healed correctly.** Cohort 4 now reads *"Took place on Thursday,
+  3 December 2026"*, Cohort 5 is the only entry under *"Next events"*, and `llms-full.txt` carries About,
+  the three programmes, seven events, People, Outcomes and a section per guide across 245KB.
+- **Present-tense cohort-venue claims outside the two documented ones: one, and it is correct.**
+  `getting-an-ai-bootcamp-approved` says Cohort 5 *"is on Thursday 28 January 2027"*, which is upcoming.
+  The Second Brain and Coding programme pages both use the past tense for their own passed cohorts.
+- **Open pull requests against the files this cycle considered.** Read file by file from the API rather
+  than assumed, which is what settled the candidate above.
+
+**`npm run build` green** - 3,345 internal links across 69 pages all resolve, 69 pages schema-valid,
+22 `FAQPage` nodes, 1,591 resolving graph references, all titles and descriptions unique; all five date
+checks pass and the Cohort 5 forecast is unchanged at 4 windows on 4 pages, 5 source files typing
+28 January. The 11 outbound warnings and 0/11 third-party reachability are the sandbox's egress policy.
+
+**The measurement: all 210 built files are byte-identical.** Against a sha256 snapshot of `dist` taken
+before the edits: **0 files differ, none added, none removed.** The three files changed are
+`IMPROVEMENTS.md`, `seo-data/geo-citations.md` and `outreach/review-list.md`, none of which is built.
+`node scripts/indexnow-ping.mjs --dry-run` on them answers *"no page URLs affected by this push; nothing
+to submit"*, so the deploy job will submit nothing, which is correct. **Submission is not indexing and is
+never claimed as such.** Headless Chromium was confirmed working before the decision not to ship, so
+rule 8's inspection condition is satisfied rather than waived; with no page changed there was nothing to
+inspect.
+
+**Board state before anything was touched.** HEAD arrived at `17e9c6b`, the true tip, while the
+remote-tracking ref sat stale at `bde0e8a` until a fetch moved it; `git merge --ff-only origin/main` then
+reported already up to date, so the fresh-checkout trap did not cost anything this cycle. Tree clean.
+`Deploy to GitHub Pages` #538 and `CI` #505 both `completed/success` for `17e9c6b` at 09:16 and 09:18 UTC,
+**0 runs queued and 0 in progress**, so nothing was deploying when this cycle started.
+
+**Seven open pull requests, none touched, and 169 and 170 stay blocked.** PR #7 (DRU-13) owns
+`src/lib/home.ts`, `src/content/programmes/oxford-agentic-bootcamp.md` and six more files; PR #8 (DRU-22)
+owns the Cohort 4 file. **170's Cohort 4 half has now expired exactly as its own entry forecast**: Cohort 4
+passed at 17:00 on 3 December with PR #8 still open, so only the Agentic programme page is still owed the
+confidentiality clause, and that half remains blocked by PR #7.
+
+**Two corrections to today's earlier entries' pull-request claims, recorded because the practice depends on
+reading those lists correctly.** The 09:00 entry states *"Seven open pull requests, none blocking and none
+touched"* and *"`HomeSections.astro` is in none of them"*. It is in **PR #4** (DRU-12), whose only file it
+is. The 08:00 cycle edited `src/lib/llms.ts`, which is in **PR #6**. Neither edit collided in practice,
+because neither pull request touches the lines those cycles changed, and nothing needs undoing. The
+criterion that actually matters is the one items 169 and 170 already use: not *is this file in a pull
+request* but *does my edit have to move a line that pull request also moves*. On that test both earlier
+cycles were fine and this cycle's candidate was not - fixing the venue clause would have had to move
+`homepageCopyLastmod` and the programme page's `updatedDate`, which are precisely the two lines PR #7
+moves.
+
+**Production could not be read, as on every cycle since 12 Oct.** `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403), so `build.txt` could not be polled and deployment state came from the
+Actions API instead. **No event fact was read or touched** - no date, venue, capacity, price or
+availability - because Luma is refused the same way.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October, across
+32 guides. **No Q&A block was added**: 4 December's budget of two had one spent at 02:00, and all four of
+this cycle's fields produced no gap worth the other - two of them are fields this site may not write in at
+all.
 
 ### 4 Dec 2026 (09:00 UTC cycle) - the homepage's last band said "the cohorts above" over one card. The sentence is now derived from the same count the cards are, in the singular branch the events index already uses. 2 of 210 built files changed, none added, none removed
 

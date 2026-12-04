@@ -11,6 +11,29 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new host from four probes, and the three other fields produced no contactable route at all.**
+  Found 4 Dec 2026 (14:00 UTC cycle) on the probe *"does professional indemnity insurance cover work an AI
+  agent did for a client UK consultant accountant"*. **Nothing contacted, submitted, claimed, signed up for
+  or paid for**, and `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's
+  egress proxy, so everything below is what the search returned.
+  - **`financialaccountant.co.uk`** - a UK accountancy trade publication, returned first on its own
+    features piece *"The impacts of AI on professional indemnity insurance"*. A publication with a features
+    section is a shape that can take a contributed piece or a mention, unlike the brokers beside it in that
+    field, who were all marketing their own cover. The relevant overlap is already on the site:
+    `agentic-ai-for-finance-teams` and the guides on checking an agent's output. **The pitch is the
+    practitioner angle, not the insurance one** - this loop is barred from writing about cover, and that
+    bar applies to a pitch as much as to a page, so any approach stays on what the day teaches and leaves
+    insurance to the brokers and the reader's own policy.
+  - **`courses.impodays.com`** - considered and declined in the same breath, so no cycle refiles it. It is
+    a course directory, which is the right shape, but it sells certificates, which this site says nothing
+    about either way, and its own listing shows 1 of 5 from 99 ratings.
+  - **Three fields produced nothing contactable**, recorded so no later cycle spends a probe looking: the
+    inbox-drafting field is nine email-assistant vendors and one workflow sold as a download, the
+    client-disclosure field is law-firm and vendor commentary, and the credit-control field is software and
+    managed services. None is a directory and none is a publisher that covers providers.
+  - **This changes nothing about the item at the top of this list.** `Organization.sameAs` is still empty
+    and a LinkedIn Company Page is still free and still undone.
+
 - **One new host, a course roundup rather than a vendor blog, and it is the only one of thirty-odd hosts
   across four probes that could carry a mention of an independent provider.** Found 3 Dec 2026 (14:00 UTC
   cycle) on the probe *"am I too old to learn to build AI workflows in my fifties senior manager is a

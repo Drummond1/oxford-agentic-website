@@ -17,6 +17,61 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-04 (14:00 UTC cycle) - FOUR NEW AXES, ZERO CITATIONS, FOUR DECLINES, AND TWO OF THE FOUR ARE BARRED RATHER THAN MERELY UNWINNABLE. NO SITE CHANGE SHIPPED: THE ONE CANDIDATE DEFECT THIS CYCLE FOUND WAS DISPROVED AGAINST TWO SOURCE COMMENTS THAT HAD ALREADY DECIDED IT
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. This instrument returns a list of
+sources rather than Perplexity-style ranked citations, so each count below is "absent from the N sources
+returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at CONNECT by
+the egress proxy (HTTP 403), so **no live page, no `build.txt` and no Luma fact was read, and no event fact
+was touched** - no date, venue, capacity, price or availability. Deployment state came from the Actions
+API: `Deploy to GitHub Pages` #538 and `CI` #505 both `completed/success` for `17e9c6b`, which is
+`origin/main`'s HEAD, finished 09:16 and 09:18 UTC, nothing queued and nothing in flight.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. Four concepts
+checked against the question column and found absent: *an agent that triages the inbox and drafts the
+replies*, *whether you must tell a client that AI did part of the work*, *whether professional indemnity
+cover answers for an agent's output*, and *an agent that chases unpaid invoices*. **One near-miss is worth
+recording as a worked example of the trap the header describes:** `invoice` returns five hits in the
+question column and not one of them is this axis - all five are *paying for the training by invoice*, a
+procurement question wearing the same keyword. Concepts rejected before being asked, on the standing
+decisions: anything turning on a certificate or CPD, VAT, step-free access, an outcome statistic, or the
+consultancy and agency cluster.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| can AI go through my inbox every morning and draft the replies for a small business owner | **No** (0 of 9) | `getinboxzero.com` (two), `fyxer.com`, `jace.ai`, `inreply.ai`, `kobybuilds.com`, `aiemaily.com`, `inboxpilot.co`, `genxops.gumroad.com` | **Declined: nine of nine are email-assistant products, or a workflow sold as a download, which is the clean vendor-owned category.** The searcher wants something to install this morning, not a day in Oxford, and the engine answered in kind - pick a Gmail or Outlook tool with a free trial. Recorded for the one thing the whole field skipped: not one of the nine asks whether this task is the right one to automate first, and the engine's own caveats (drafts go wrong on prices and policies, so read them before they send) are the reviewer rung. Both arguments are already published, across `how-to-choose-your-first-agentic-task` and `where-the-human-goes-in-an-agentic-workflow`. |
+| do I have to tell my clients when AI did part of the work disclosure | **No** (0 of 10) | `verito.com`, `fourscorelaw.com`, `whitebeardstrategies.com` (two), `thesolocreators.com`, `theaicareerlab.com`, `legalaicompliance.help`, `agencypro.app`, `crossing.one`, `freelancedesk.online` | **Declined on two grounds, and the second is the stronger one: this is not a field this site may write in.** The answer turns on ABA Formal Opinion 512, IRS Circular 230, a Utah statute and the reader's own engagement letter, which is legal and professional-ethics advice varying by profession and jurisdiction. The field is law-firm and vendor commentary, US-centred, and every source hedges to "consult a lawyer or your licensing body". It is a real pre-build worry and the honest answer is not ours to give. |
+| does professional indemnity insurance cover work an AI agent did for a client UK consultant accountant | **No** (0 of 9) | `financialaccountant.co.uk`, `axa.co.uk`, `reedsmith.com`, `apexinsurancebrokers.co.uk` (two), `hoursback.co.uk`, `thefirm.media`, `insureyouragent.com`, `sidekickaccounting.co.uk` | **Declined, and barred outright.** The answer depends on a policy wording, on whether renewals have added AI exclusion endorsements, and on a professional body's minimum terms, none of which this site can read on a reader's behalf. The standing decisions forbid stating VAT treatment for exactly this reason and insurance cover is the heavier version of it. The field is broker marketing plus one law firm's analysis. **Never to be written, at any position.** One point the brokers agreed on is adjacent to what the day teaches and our pages already say it better: write down which tools staff may use on client work, and how the output is checked. |
+| can an AI agent chase my customers unpaid invoices credit control small business hands-on training UK | **No** (0 of 9) | `stuartcole.co.uk`, `voxsystems.ai`, `theagentbureau.co.uk`, `nerdster.ai`, `eba-group.co.uk`, `thredfi.com`, `factoryjet.com`, `creativemarketingltd.co.uk`, `courses.impodays.com` | **Declined: credit-control software, managed services and one online certificate course, with UK consumer-debt collection sitting under FCA rules on top.** Nine of nine sell the outcome rather than teach the build, and the single training result is a certificate course, which is a subject this site says nothing about either way. Recorded for the engine's closing line, which is the observation below. |
+
+**Reading: four owned fields, and a distinction this log has not drawn before.** Two of these are not
+merely unwinnable, they are **barred**. The disclosure question resolves into jurisdiction-specific legal
+and professional-ethics advice; the insurance question turns on a policy wording this site cannot read.
+**So "winnable" was the wrong first question for half of this cycle's probes, and the topic gate reads
+better with a prior one: is this field ours to write in at all, before is it winnable.** The other two are
+the clean vendor-owned case - nine of nine email assistants, nine of nine credit-control tools.
+
+**What all four volunteered, and this is the second cycle today to land here.** In every field the engine's
+own caveat was the reviewer rung: read the drafts before they send, keep a person on the sensitive
+decisions, never let the agent decide who gets legal action. That is what this site teaches, and the engine
+reached it from thirty-seven sources, none of them us. The 08:00 entry made the same observation about
+*who is telling you this and what do they sell*, and shipped the fix that followed from it. Nothing further
+is owed to that finding today.
+
+**One line no probe has produced before, recorded as an observation rather than a plan.** Asked for
+hands-on, in-person training on a named weekly task, the engine said in terms that it found none:
+*"I found no hands-on, in-person AI credit-control training."* That is a gap in the field rather than a gap
+on this site, and the move it appears to invite - a page per weekly task - is the location-page shape this
+loop has refused repeatedly. Worth Drummond's eye as a positioning note, not a page.
+
+**Off-page (rule 10): one new host filed, the only one of thirty-seven that could carry a mention.**
+`financialaccountant.co.uk` is on `outreach/review-list.md` as of this cycle. `courses.impodays.com` was
+considered and declined in the same breath: it sells certificates, which this site will not discuss, and
+its own listing shows 1 of 5 from 99 ratings. Everything else across the four fields is a vendor writing
+about its own product, a broker's marketing page or a law firm's commentary. **Nothing contacted,
+submitted, claimed, signed up for or paid for.**
+
 ## 2026-12-04 (08:00 UTC cycle) - FOUR NEW AXES, ZERO CITATIONS, FOUR DECLINES. TWO FIELDS ARE VENDOR-OWNED, ONE IS INSTITUTIONAL EXEC-ED, AND THE CHANGE SHIPPED THIS CYCLE IS NOT A GUIDE AT ALL: THE ONE PAGE THAT ARGUES AGAINST BOTH OF THOSE FIELDS WAS UNREADABLE TO ANSWER ENGINES
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
