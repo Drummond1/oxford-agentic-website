@@ -315,11 +315,19 @@ const bands = {
           </h2>
           {/* Branches on the same condition as the "Next in Oxford" head above, which
               has always done this. The single hardcoded sentence told a visitor sitting
-              below three dated, venued, bookable cards that no cohort was set yet. */}
+              below three dated, venued, bookable cards that no cohort was set yet.
+
+              The plural was written on 13 October, when three cohorts were on sale, and
+              it outlived them: once Cohort 4 passed on 3 December exactly one card sits
+              above this band, and the sentence still said "cohorts" and "them". The
+              count is derived, so the sentence is now derived with it - the same
+              singular branch the events index already uses for its meta description. */}
           <p class="capture__copy">
-            {nextThree.length > 0
-              ? 'The cohorts above are open for booking. Leave your email and you will hear about the ones after them as soon as the dates are set.'
-              : 'You will get the date, venue and booking link as soon as the next cohort is set.'}
+            {nextThree.length === 0
+              ? 'You will get the date, venue and booking link as soon as the next cohort is set.'
+              : nextThree.length === 1
+                ? 'The cohort above is open for booking. Leave your email and you will hear about the ones after it as soon as the dates are set.'
+                : 'The cohorts above are open for booking. Leave your email and you will hear about the ones after them as soon as the dates are set.'}
           </p>
         </div>
         <NewsletterForm label="Hear about new dates first" />

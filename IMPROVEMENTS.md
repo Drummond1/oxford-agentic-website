@@ -4413,6 +4413,81 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 4 Dec 2026 (09:00 UTC cycle) - the homepage's last band said "the cohorts above" over one card. The sentence is now derived from the same count the cards are, in the singular branch the events index already uses. 2 of 210 built files changed, none added, none removed
+
+**What was wrong, and it dates itself.** The gold "Not ready to book?" band is the last thing on the
+homepage. Its paragraph read *"The cohorts above are open for booking. Leave your email and you will hear
+about the ones after them as soon as the dates are set."* That sentence was written on 13 October, when
+three cohorts were on sale and the plural was true. **Cohort 4 ran yesterday**, 3 December, so `getHomeUpcoming()`
+now returns exactly one event and the band sits under a single card - Cohort 5, Thursday 28 January 2027,
+Jesus College - while still saying "cohorts", "above are" and "them". The 13 October cycle fixed this band's
+*other* failure, a hardcoded empty-diary sentence under three bookable cards, and recorded that it branched
+"on the same condition as the Next in Oxford head above". The condition was `length > 0`, which cannot tell
+one from three.
+
+**The fix is the pattern already in the repo, not a new one.** `src/pages/events/index.astro` branches its
+meta description on `nextDates.length === 1` for exactly this reason. The capture paragraph now has the same
+three states: none (the original sentence, verbatim and untouched), one (*"The cohort above is open for
+booking. Leave your email and you will hear about the ones after it as soon as the dates are set."*), and
+more than one (the October sentence, verbatim and untouched). Nothing was added to the page and nothing was
+removed from it: the heading, the form, its label, the mailto fallback and the single call to action are
+all as they were, and no date, venue, capacity, price or availability is stated anywhere in the band.
+
+**The measurement.** Against a sha256 snapshot of all 210 built files taken before the edit: **2 files
+differ, none added and none removed** - `dist/index.html` and `dist/home-photos/index.html`, the noindex
+photo variant that renders the same component. Diffed line by line, the homepage's built HTML differs on
+**exactly one line**, the paragraph itself. No other page, sitemap, feed or `llms` file moved. No content
+entry was touched, so no `updatedDate` and no sitemap `lastmod` moved - this is a template string, not copy
+in a collection.
+
+**`npm run build` green** - 3,345 internal links across 69 pages all resolve, 69 pages schema-valid,
+22 `FAQPage` nodes, 1,591 resolving graph references, all titles and descriptions unique; all five date
+checks pass and the Cohort 5 forecast is unchanged at 4 windows on 4 pages, 5 source files typing
+28 January. `npm run check:flags` passes on the all-on and all-off builds. `npm run check` (astro check,
+installed `--no-save` so the diff stays clean) reports **87 errors, 0 warnings, 3 hints both with and
+without the change** - the same pre-existing implicit-`any` set, none of it in this file and none of it new.
+The 11 outbound warnings and 0/11 third-party reachability are the sandbox's egress policy, identical
+before the edit.
+
+**Browser: headless Chromium, all 58 sitemap pages at 375, 768 and 1280px - 174 page-widths, zero
+findings.** No horizontal overflow, exactly one `h1` per page, no missing alt text, no form control without
+a label, no link or button without an accessible name. Run identically before and after the edit, with the
+same result. On the homepage, **36 keyboard tab stops, all with a visible focus ring**; a tab walk of
+`/events/`, both programme and event pages, a guide, `/team/` and `/privacy/` found one focusable with no
+ring and it is the Luma `iframe`, third-party and out of scope. The band captured at all three widths and
+read: three lines at 1280 and four at 375, the same shape as the sentence it replaces, which is four
+characters longer.
+
+**Two false positives from the sweep, recorded so no cycle re-derives them as defects.** (1) A full-page
+screenshot of `/events/` shows the six "Already run" cards as empty space; they are not. Measured in the
+live DOM after scrolling, every one is `is-revealed`, `opacity: 1` and 343-367px tall, and an element
+screenshot of the section shows all six correctly. Chromium's full-page capture is what misses them.
+(2) The guide heading anchors measure 17x34 at 375px, under the 24x24 target-size minimum, but they carry
+`pointer-events: none` until a real hover and are unreachable by thumb by design - already decided, already
+commented in `global.css`.
+
+**Observed and left, because it is a code comment and not this cycle's change:** the block comment at the
+top of `src/components/NewsletterForm.astro` justifies its default label with *"the footer lists three of
+them directly above"*. The footer lists one. The reasoning still holds; only the count has aged.
+
+**Board state before anything was touched.** The fresh-checkout trap caught the usual way: HEAD arrived
+detached at `1a5b62d`, the true tip, while local `main` sat **17 commits behind**, so `git checkout main`
+moved the tree backwards and was fast-forwarded onto `origin/main` before a single measurement. `Deploy to
+GitHub Pages` run 47295012006 and `CI` run 47295012231 both `completed/success` for `1a5b62d` at 08:08 UTC,
+**0 runs queued and 0 in progress**, tree clean. **Seven open pull requests, none blocking and none
+touched** - #1 and #3 the known-stale leftovers, #4, #5 and #6 Drummond's new pages, #7 (DRU-13) and #8
+(DRU-22). `HomeSections.astro` is in none of them.
+
+**Production could not be read, as on every cycle since 12 Oct.** `oxfordagentic.com` and
+`drummond1.github.io` are both refused at CONNECT by the egress proxy (HTTP 403), so the before-and-after
+comparison is a local preview of this change against a local build of `1a5b62d`, the exact HEAD the Actions
+API reports deployed. **No event fact was read or changed** - no date, venue, capacity, price or
+availability - because Luma is refused the same way.
+
+**Search Console: unavailable from cloud**, unchanged. The scheduled export ran green at 06:14 UTC today on
+`64aeee2` and committed nothing, because `GSC_SERVICE_ACCOUNT_KEY` is still not set (task 4 in `STATE.md`).
+`seo-data/` holds no export newer than the 24 August baseline. **No number was estimated.**
+
 ### 4 Dec 2026 (08:00 UTC cycle) - the one indexable page whose argument answer engines could not read. `/about/`'s prose lifted into `src/lib/about.ts` and emitted into `llms-full.txt`; the page's own HTML is byte-identical. 1 of 210 built files changed, none added, none removed. Backlog 171 closed
 
 **What was wrong, and it was measured yesterday rather than argued today.** A coverage census of
