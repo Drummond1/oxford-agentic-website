@@ -4466,6 +4466,71 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 5 Dec 2026 (09:00 UTC cycle) - no site change. An independent visual and accessibility sweep of all 68 built pages at 375, 768 and 1280px came back clean on every axis, and all four content candidates it then raised are already closed in this file or owned by an open pull request. 0 files in `src/` changed
+
+**What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked rules 3 and 4 and
+found the Search Console reading spent. This one worked the visual, responsive and accessibility side
+instead, from scratch, against a local server of the built tree.
+
+**The sweep, 204 page-width combinations over 68 pages at 375, 768 and 1280px through headless Chromium:**
+
+- **Horizontal overflow: zero on every page at every width.**
+- **Zero images without `alt`**, zero form controls without a label, **zero links and zero buttons without
+  an accessible name**, zero page errors.
+- **Sub-24px interactive targets are the two known exception classes and nothing else**: the guides' `#`
+  heading handles, which carry `pointer-events: none` at zero opacity and so are not targets, and the
+  18 by 18px consent and outcome checkboxes, whose wrapping label is the hit area. Both were established
+  by the full WCAG 2.2 SC 2.5.8 pass already in this file. **No new finding.**
+- **Keyboard focus**, 60 tabs deep on `/`, `/bootcamps/`, `/guides/` and the Cohort 5 event page at 375 and
+  1280px: every control the site owns shows a ring. The one stop without one is **Luma's booking iframe**,
+  which is third-party content and not ours to style. This reproduces the earlier thirteen-page result
+  exactly, on a different day and a different build.
+
+**Four content candidates were then examined and all four are already closed here. Named so the next cycle
+does not re-derive them:**
+
+1. The homepage FAQ and the Agentic programme page say Cohorts 2, 3 and 4 **are** at Worcester College,
+   and all four days have now run. This is **item 172, closed with a no on 4 December**, and both files are
+   owned by **PR #7**. Not re-opened.
+2. The past-cohort pages show Cohort 1's quotes under "From the room" and a Cohort 1 FAQ answer. That is
+   **backlog 23**, a wording call reserved for Drummond.
+3. Cohorts 2, 3, 4, the Coding cohort and the Second Brain cohort carry no `outcomes`, while `/events/`
+   promises "what came out of them" and labels each card "See what happened". That is **backlog 22**, and
+   it needs facts the loop does not have.
+4. The gold "Not ready to book?" band says "Leave your email" above a mailto fallback, and a passed event
+   page says "details below" above a card for the successor. **Both are already recorded**, and
+   `HomeSections.astro` and `src/pages/events/[slug].astro` are owned by **PR #4** and **PR #7**.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**. Internal links **3,346 across 69 pages all
+resolve**; schema **69 pages valid**, 21 Event nodes, 22 `FAQPage` nodes, 1,591 resolving graph references,
+all titles and descriptions unique; all five date assertions pass. `npm run check:flags` passes on the
+all-on and all-off builds. `npm run check` (astro check) is still unavailable without an interactive
+install, as recorded before. The 28 January 2027 forecast is unchanged at 4 windows on 4 pages, and is
+Cohort 5's sweep rather than this cycle's. The 11 outbound warnings and 0/11 third-party reachability are
+the sandbox's egress policy, as on every cycle since 12 October.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap and no `llms` file changes. The only file in this commit is `IMPROVEMENTS.md`.
+
+**Board state before anything was touched.** HEAD arrived detached at `52a52b7` while the local `main` ref
+sat **two commits behind** it; a fetch confirmed `52a52b7` is `origin/main`'s tip and `main` was
+fast-forwarded onto it before anything was measured. This is exactly the trap rule 0 exists for, and it
+cost nothing. Tree clean. `Deploy to GitHub Pages` and `CI` both `completed/success` for `52a52b7`,
+finished 08:08 UTC, **nothing queued and nothing in progress**. **Production could not be read** -
+`oxfordagentic.com` is refused at CONNECT by the egress proxy - so deployment state came from the Actions
+API and the inspection ran against the local build, as on every cycle since 12 October. **No event fact
+was read or touched**: no date, venue, capacity, price or availability. **Seven open pull requests, none
+touched** - #1 and #3 the known-stale leftovers, #4, #5, #6, #7 and #8 Drummond's branches.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026.
+
+**Expected benefit.** None to the site, and claiming otherwise would be dishonest about a commit that
+changes no page. The benefit is a dated, independent confirmation that the visual, responsive and
+accessibility surface is clean on 5 December across all 68 pages, and four named candidates the next cycle
+can skip. **For Drummond, unchanged:** STATE.md task 4 (the Search Console service account) is still the
+one item that unblocks rule 4 repeating itself, and backlog 22 (outcomes for the four most recent cohorts,
+now including the 3 December day) is the biggest piece of proof the site is missing.
+
 ### 5 Dec 2026 (08:00 UTC cycle) - no site change, and the reason is that rule 4 fired on fresh data whose two actionable pages were both worked yesterday, while four new GEO axes and two censuses all came back with nothing to do. Records only: four declines, one standing decline written down before its own growth tempts a later cycle, and two censuses run clean. 0 of 210 built files changed
 
 **Rule 3 returned data, and it is the same data as yesterday, which is the finding rather than a
