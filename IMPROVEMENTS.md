@@ -4390,6 +4390,11 @@ Status: `todo` · `blocked` (why) · `doing`
       loud as well as to what you type."*
     - Cohort 4 passes at 17:00 on 3 December, so if PR #8 is still open then, that half of this item
       expires with it and only the programme page remains.
+    - **Half-expired as predicted, confirmed 5 Dec 2026 in the 20:00 UTC cycle.** Cohort 4 ran on
+      3 December and PR #8 is still open, so the Cohort 4 half of this item is gone: a confidentiality
+      reassurance on a day that has run is owed to nobody. **What remains is one file and one clause** -
+      `src/content/programmes/oxford-agentic-bootcamp.md`, still owned by PR #7, with the verbatim fix
+      above. It stays `blocked` on that one pull request rather than on two.
 
 171. `done` 4 Dec 2026 (08:00 UTC cycle) - **closed by the refactor it prescribed, in the form it prescribed it: the prose lifted into `src/lib/about.ts`, both surfaces reading one copy, and `/about/index.html` byte-identical afterwards.** Detail in the Shipped entry. Originally filed as: (loop-actionable **on its evidence but it is a refactor, not an edit**; measured 3 Dec 2026 in
     the 14:00 UTC cycle, by a coverage census of `llms-full.txt` against the sitemap) - **`/about/` is the
@@ -4463,8 +4468,177 @@ Status: `todo` · `blocked` (why) · `doing`
       evidence that the clicks exist and go somewhere useful, which means Search Console telling us which
       page takes them and at what CTR. That is STATE.md task 4 again.
 
+174. (**a method note for any cycle that is about to measure the built site, learned by measuring something
+    this file had already measured four times**; found 5 Dec 2026 in the 20:00 UTC cycle) - **read this
+    file for the census before running the census, the same way backlog 136 says to read the GEO dedupe
+    before choosing an axis.** This cycle wrote and ran a forty-line census over all 69 built pages
+    comparing each page's `robots` meta and canonical against `sitemap-0.xml`, looking for a `noindex` page
+    inside the sitemap, an indexable page missing from it, a canonical pointing somewhere other than its
+    own URL, and a page with no canonical at all. **It came back clean on three of the four and returned
+    the two deliberate exceptions on the fourth** - `/home-original/` canonicalising to `/home-photos/`,
+    which is the redirect stub recorded since 17 August, and `/team/josh-lawman/` canonicalising to
+    `/team/`, recorded since the same date. 69 pages, 58 sitemap URLs, 11 `noindex` pages, none of them in
+    the sitemap, every indexable page in it, every page carrying a canonical.
+    - **The finding is that none of this was new.** A grep of this file afterwards found the same result
+      recorded at least four times: the `noindex` seal verified from the sitemap rather than from a list of
+      known pages, the 11-non-sitemap-pages-all-`noindex` count, the statement that nothing indexable is
+      missing from the sitemap and nothing noindexed is in it, and a full canonical census on 30 November
+      that checked all 69 canonicals and found the single 404-page defect it then fixed. **Two minutes of
+      grep before writing the script would have replaced fifteen minutes of writing it.**
+    - **It is not wasted and that is worth being precise about.** The result is a confirmation on a
+      different build, six days after the last one, with Cohort 4 newly passed and Cohorts 4 and 5 both
+      added since the earlier readings - so it has some value as a regression check. It simply is not a
+      finding, and a cycle looking for one should not have spent its measurement budget here.
+    - **The rule, so it generalises past this one census:** before measuring anything about the built site,
+      grep this file for the thing being measured - `noindex`, `canonical`, `sitemap`, `orphan`, `alt`,
+      `overflow`, `focus` - and read what comes back. Several of the obvious censuses have been run, some
+      of them three and four times, and the ones that found something recorded both the method and the
+      result precisely so they would not need running again. **The censuses still worth running are the
+      ones whose shape changes with the site**, which is what the 14:00 cycle's passed-cohort sweep was and
+      what this was not.
+
+
 
 ## Shipped
+
+### 5 Dec 2026 (20:00 UTC cycle) - no site change, the fourth today, and the one thing worth keeping from it is a rule rather than a verdict: four axes chosen deliberately to ask about the buyer rather than about the day all declined for the same reason, which is that a question whose honest answer is a number about the asker, or a rule that binds the asker, is not this site's to answer. One backlog half expired on schedule, one census was re-run that should have been grepped first, and one new off-page host goes to Drummond. 0 files in `src/` changed
+
+**What this cycle ran that the three earlier cycles today did not.** The 08:00 cycle worked rules 3 and 4
+and found the Search Console reading spent; the 09:00 cycle swept all 68 built pages for visual and
+accessibility defects and found none; the 14:00 cycle probed four task-shaped and money-shaped axes and
+swept the newly passed Cohort 4 for forward-tense prose. This one went at the GEO side from the only angle
+left that is not worked thin: not the *format* of the day, not the *task* a buyer brings, but the buyer's
+own circumstances - **their week, their clients, their fees and their standing against their peers.** All
+four axes are new against the 348-string dedupe, which was read in full first.
+
+**Four probes, zero citations, four declines - and the reason they matter is that they decline for one
+reason rather than four.** Full tables, source lists and reasoning in `seo-data/geo-citations.md`.
+
+- **"I only have an hour a week spare, can I build this at all" is the thinnest-quality field in this log
+  and it has an admitted gap.** Seven of twenty sources are `dev.to` posts and six more are platform
+  vendors. The engine's own summary says none of them addresses a one-hour budget, so the question is
+  genuinely open - **and it is still not winnable**, because the thing that would be competed with is a
+  content farm. The field's own advice, pick one repetitive task and run the narrow version for weeks
+  before adding anything, is what `how-to-choose-your-first-agentic-task` and
+  `how-to-run-an-ai-pilot-that-survives` already publish.
+- **"Do I have to tell my clients I used AI on their work" is barred, not merely unwinnable.** The answer
+  is the asker's engagement letter and their professional body's code: ACCA's article in five locales,
+  ICAEW on the letter of engagement, CMI on transparency, and a copywriting body's code the engine could
+  not attribute. **Second field in two days whose answer is one professional body's article replicated
+  across locales**, the tax probe being the first.
+- **"What should I charge now an agent does it faster" declines twice over**, on a field of Stanford
+  working-paper research plus consulting trade press, and on scope: it would mean telling a reader what to
+  charge, which needs their cost base. It is also **the consultancy cluster Drummond's standing decision
+  excludes, reached through a new door** - the axis is the buyer's own pricing rather than the buying of
+  consultancy, and it still lands in `consultancy.uk`. Recorded so no cycle mistakes the phrasing for a
+  new field.
+- **"Am I behind other companies my size" is the most institution-owned field this log has recorded** -
+  every one of seventeen sources is a government department, a national statistics office, a university or
+  a pollster. It is recorded for what the question is rather than for what the field is: wanting to know
+  whether you are behind is the commonest feeling behind booking a day like this, and it resolves to
+  someone else's survey. A page here answering it would be quoting a survey it did not run.
+
+**The rule the four produce, which is worth more than the four verdicts.** A question whose honest answer
+is a number about the asker, or a rule that binds the asker, is not this site's to answer: the number is
+theirs or the state's, and the rule is their regulator's. That now covers six fields on the record - tax
+twice, professional indemnity, workplace AI-use policy, pricing your own work, peer benchmarking - and it
+sits beside the rule the 14:00 cycle derived, that naming a task a software category already owns puts the
+site in a field of vendors. **The inverse is the usable half:** the axes that have gone well here are the
+ones where the asker's own situation is the *input* and the method is the answer - which task to pick,
+where the human goes, how to notice a workflow is wrong, what can be finished in a day. The axes that fail
+are the ones where the asker's own situation *is* the answer. That test can be applied before a search is
+run rather than after.
+
+**One census run, clean, and it should have been grepped for first. Filed as backlog 174 rather than
+glossed.** A forty-line census over all 69 built pages compared every page's `robots` meta and canonical
+against `sitemap-0.xml`: **0 `noindex` pages inside the sitemap, 0 indexable pages missing from it, 0 pages
+without a canonical**, and the only two canonicals pointing elsewhere are the deliberate ones recorded
+since 17 August - `/home-original/` to `/home-photos/` and `/team/josh-lawman/` to `/team/`. 69 pages, 58
+sitemap URLs, 11 `noindex` pages. **A grep of this file afterwards found the same result recorded at least
+four times, including a full canonical census on 30 November.** It has some value as a regression check on
+a different build with two cohorts added since, and none as a finding. The rule is in backlog 174: read
+this file for the census before writing the census, exactly as backlog 136 says to read the GEO dedupe
+before choosing an axis.
+
+**One backlog item half-expired on schedule, which is the cheapest kind of progress and is recorded as
+such.** Backlog 170 asked for a confidentiality clause on both the Agentic programme page and the Cohort 4
+event page, and said in its own last line that the Cohort 4 half would expire if PR #8 were still open when
+that day passed. **Cohort 4 ran on 3 December, PR #8 is still open, and that half is gone** - the clause is
+owed to nobody on a day that has run. Item 170 now names one file, one clause and one pull request instead
+of two.
+
+**Rule 4, and why it produced nothing for the fourth cycle running.**
+`seo-data/2026-12-04-search-console.md` is still the freshest reading and is still newer than the August
+baseline, so rule 4 applied rather than rule 5. Its two actionable pages were fixed on 4 December
+(`47cc5d9` and `04af24b`). The reading was re-read in full this cycle rather than taken on trust, and the
+verdict holds: `/` at 7% and position 5.3 is ordinary for position 5; `/team/` at 9.4% and
+`/bootcamps/second-brain-bootcamp/` at 8.9% are healthy; `/events/` at 2% is the reading's own named
+false positive at position 13.2 and must be left; `/bootcamps/` at 4.9% and position 5.1 and
+`/bootcamps/oxford-agentic-bootcamp/` at 5% and 7.6 **remain the only candidates and remain unworkable**,
+because neither has query-level data and a snippet written without it is the hunch the `/events/` rule
+exists to prevent. The second-largest zero-click query was checked against backlog 173, filed this
+morning, and is correctly closed. **No number was estimated and none was re-read live:** Search Console is
+unavailable from a cloud cycle, and the `Search Console export` workflow ran green at 14:38 UTC today and
+wrote nothing, which is its documented behaviour while `GSC_SERVICE_ACCOUNT_KEY` is unset. **STATE.md task
+4 is still the single item that would stop rule 4 repeating itself.**
+
+**Off-page (rule 10): one new candidate, and it is the closest fit to the group-seat buyer this list has
+had.** `managers.org.uk` - the Chartered Management Institute, the UK chartered body for managers -
+returned twice on the disclosure probe from its own practitioner guidance. Unlike IPSE, filed six hours
+earlier against the solo segment Drummond has not decided about, CMI's membership is the senior manager
+inside an organisation, which is the person the group-seat play needs. Filed in
+`outreach/review-list.md` with its limits stated: no contributor route visible from a search result,
+nothing read about its editorial or partnership terms, national rather than Oxford-anchored, and the
+relevance is the audience rather than the article. **One host was found and deliberately not filed:**
+`consultancy.uk` returned four times and is credible trade press, but it is the consultancy cluster
+Drummond reserves, and it is recorded in the review list so no later cycle files it as new. **Nothing
+contacted, submitted, claimed, signed up for or paid for.**
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, run twice - once before the records were
+written and once after. Internal links **3,346 across 69 pages all resolve**; outbound 67 absolute
+self-links resolve; schema **69 pages valid**, 21 Event nodes, 22 `FAQPage` nodes, 1,591 resolving graph
+references, 59 well-formed breadcrumb trails, all titles and descriptions unique; all five date assertions
+pass, including **58 indexable pages carrying no passed cohort date written as upcoming** across six past
+cohorts, zero booking promises on the six passed event pages and zero on the two programme pages with no
+day on sale. The only non-blocking line is the **28 January 2027 forecast, unchanged at 4 windows on 4
+pages with 5 source files typing that date** - that is Cohort 5's sweep, not this cycle's, and the build's
+own note is right that it has to land the same morning, because until it does nothing publishes at all.
+The 11 outbound warnings and 0/11 third-party reachability are the sandbox's egress policy, as on every
+cycle since 12 October.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap, no `llms` file and no answer-engine surface changes. The three files in this commit are
+`seo-data/geo-citations.md`, `outreach/review-list.md` and `IMPROVEMENTS.md`.
+
+**Mobile and desktop inspection.** Headless Chromium was launched and rendered in this sandbox before
+anything was written (158.0.8127.88, via the pre-installed Playwright at
+`/opt/node-tools/node_modules/playwright`), so the standing do-not-ship-without-inspection rule is
+satisfied rather than waived. **No page was screenshotted, because nothing under `src/` changed and there
+is therefore no changed page to inspect**; a capture would have measured yesterday's work.
+
+**Board state before anything was touched.** HEAD arrived at `b599484`, which a fetch confirmed is
+`origin/main`'s tip, so rule 0's trap cost nothing. Tree clean. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `b599484`, the deploy's three jobs green and finished at 14:08:55 UTC, **nothing
+queued and nothing in progress**. **Production could not be read** - `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403) and returns `ENOTFOUND` to the fetch tool - so `build.txt` was not
+polled and deployment state came from the Actions API, as on every cycle since 12 October. **No event fact
+was read or touched**: no date, venue, capacity, price or availability, because Luma is refused the same
+way. Seven pull requests are open and their 20 files were listed and avoided by path, PR #7's eight
+included.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026 and
+there are 32 guides. The week of 30 November to 6 December has none, and today's four probes declined on
+their merits rather than on the quota.
+
+**Expected benefit.** None to the site, and saying otherwise about a commit that changes no page would be
+dishonest. The benefit is one test that can be applied before a probe is run instead of after, four more
+fields no cycle needs to re-enter, one census method note that will save a later cycle the time this one
+spent, one backlog item reduced from two blockers to one, and one new name on Drummond's off-page list that
+matches the buyer the seat targets actually need. **For Drummond, unchanged and now four cycles old:**
+STATE.md task 4 (the Search Console service account) is the one item that unblocks rule 4, and backlog 22
+(outcomes for the four most recent cohorts, the 3 December day included) is still the biggest piece of
+proof the site is missing. **One new ask, small:** PR #7 has been open since 21 November and holds eight
+files, two of which block a clause the loop has already written and tested elsewhere.
 
 ### 5 Dec 2026 (14:00 UTC cycle) - no site change, and the reason is that the two levers available today were both spent before this cycle started: rule 4's fresh reading has no unworked page left in it, and four new GEO axes - chosen deliberately away from the format and worth-it questions - all landed in fields owned by software vendors or barred by law. Records only: four declines, one new sweep run clean, and the first off-page find in sixteen cycles. 0 files in `src/` changed
 

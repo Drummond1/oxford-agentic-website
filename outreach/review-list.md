@@ -11,6 +11,53 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new candidate, a second find in two cycles after fifteen without one, and it is the closest fit to
+  the group-seat buyer this list has had: `managers.org.uk`.** 5 Dec 2026 (20:00 UTC cycle). **Nothing
+  contacted, submitted, claimed, signed up for or paid for**, and `oxfordagentic.com` is refused at CONNECT
+  by this sandbox's egress proxy, so everything here is what the search returned and nothing was verified
+  on either site.
+  - **`managers.org.uk` - the Chartered Management Institute, the UK chartered body for managers and
+    leaders.** It returned twice on the AI-disclosure probe from its own "Knowledge and Insights"
+    practitioner guidance, which is what makes it worth filing: it is neither a vendor, nor an accountancy
+    or law firm, nor institutional research, and it publishes practitioner advice of the kind this site
+    writes. **The fit is the point.** IPSE, filed six hours earlier, reaches the solo and freelance
+    segment, which is the question Drummond has not answered; CMI's membership is the senior manager and
+    team leader inside an organisation - the person who sends two or three colleagues, which is the
+    group-seat play that is already the priority. The plausible asks are a contributed practitioner piece,
+    a regional branch or network session, or a member offer. **Limits, stated so the entry is not
+    oversold:** no contributor route was visible from a search result and nothing about its editorial or
+    partnership terms was read; its insight pieces look commissioned rather than open; it is national
+    rather than Oxford-anchored; and its own guidance in this field was about transparency with clients,
+    not about training, so the relevance is the audience rather than the article. **One question for
+    Drummond: is a chartered membership body worth an approach at all, given it would be an editorial or
+    events route rather than a link?**
+  - **Declined from the disclosure field, as a class:** `accaglobal.com` and `icaew.com` (accountancy
+    bodies, already considered and declined in November), `accountingweb.co.uk` (trade publication for
+    accountants, and the field itself is barred), `gov.uk` (government guidance, no contributions),
+    `statista.com` (a paywalled data vendor), `whitehat-seo.co.uk` (an agency blog) and `resultsense.com`
+    (one firm's own news page). `procopywriters.co.uk` is **declined on fit rather than on quality**: it is
+    a credible membership body with its own code of conduct, but its membership is freelance commercial
+    writers, which is the solo segment IPSE already puts one question to Drummond about, and the engine
+    could not confirm whose code the guidance quoted.
+  - **The pricing field produced one host worth naming and it is deliberately not filed.**
+    `consultancy.uk` returned four times and is the trade press for UK consulting - not a vendor, and a
+    real third-party mention host. It is **not filed** because it is the consultancy cluster Drummond's
+    standing decision reserves, and a mention there reads as positioning in that market whichever way the
+    piece is written. Recorded here so that no later cycle finds it again and files it as new. Also
+    declined from that field: `digitaleconomy.stanford.edu` (academic research), `teamwork.com` and
+    `futurice.com` (a vendor and a consultancy writing about their own work), `finance.yahoo.com`,
+    `cmswire.com`, `intheblack.cpaaustralia.com.au`, `regions.cim.co.uk`, `measureu.com`, `speckyboy.com`
+    and `insurancejournal.com`.
+  - **The peer-benchmarking field produced nothing contactable at all, and that is worth one line so no
+    cycle spends a probe there:** `gov.uk`, `assets.publishing.service.gov.uk`, `ons.gov.uk`,
+    `bennettschool.cam.ac.uk`, `iser.essex.ac.uk`, `blogs.lse.ac.uk` and `yougov.com` are government,
+    national statistics, universities and a pollster. None publishes outside contributions and none should.
+  - **The one-hour-a-week field is the same shape as the inbox and phone fields recorded at 14:00:**
+    `dev.to` (declined since 22 November), `clickup.com`, `salesforce.com`, `upwork.com`, `godaddy.com`,
+    `lowcode.agency` and `referrizer.com` are vendors or marketplaces writing about their own products, and
+    `entrepreneur.com`, `enterprisedna.co`, `programminginsider.com` and `beginnersinai.org` are roundup
+    and beginner-guide publishers of the class this list has declined since 11 October.
+
 - **One new candidate, the first find in sixteen cycles, and it is a partnership question rather than a
   backlink: `ipse.co.uk`.** 5 Dec 2026 (14:00 UTC cycle). **Nothing contacted, submitted, claimed, signed
   up for or paid for**, and `oxfordagentic.com` is refused at CONNECT by this sandbox's egress proxy, so

@@ -17,6 +17,70 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-05 (20:00 UTC cycle) - FOUR NEW AXES, ALL FOUR ABOUT THE BUYER RATHER THAN ABOUT THE DAY, ZERO CITATIONS, FOUR DECLINES - AND THEY GENERALISE INTO ONE RULE THAT NOW COVERS SIX FIELDS: A QUESTION WHOSE HONEST ANSWER IS A NUMBER ABOUT THE ASKER, OR A RULE THAT BINDS THE ASKER, IS NOT THIS SITE'S TO ANSWER. NO SITE CHANGE SHIPPED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the
+N sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403) and returns `ENOTFOUND` to the fetch tool, so no live page, no
+`build.txt` and no Luma page was read, and **no event fact was touched** - no date, venue, capacity, price
+or availability. Deployment state came from the Actions API: `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `b599484`, which a fetch confirmed is `origin/main`'s tip, with the deploy's three
+jobs green and finished at 14:08:55 UTC, nothing queued and nothing in flight. The `Search Console export`
+workflow also ran green at 14:38 UTC and wrote nothing, which is its documented behaviour while
+`GSC_SERVICE_ACCOUNT_KEY` is unset.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. Four concepts
+checked against the question column and found absent: *the asker's own weekly time budget for building the
+thing*, *whether you have to tell a client you used AI on their work*, *what to charge once an agent does
+the work faster*, and *whether the business is behind its peers*. Keyword counts were used only to confirm
+what reading the list had already decided: `disclos` 0, `tell my client` 0, `client know` 0, `charge` 0,
+`bill` 0, `hour a week` 0, `spare time` 0, `behind` 0, `competitor` 0, `benchmark` 0, `catch up` 0,
+`others my size` 0, `industry average` 0. `price` and `pricing` each returned 1, and reading it confirmed
+it is *"can AI write client proposals and quotes using my own past proposals and pricing"* - a task probe
+about producing a quote, not a question about what to charge.
+
+**Near-misses rejected before being asked, so no cycle refiles them.** The honest one is probe 1: *"how
+much time each week does it take to maintain an AI workflow once you have built it"* is on the list and is
+close. It asks the upkeep cost of a finished workflow; probe 1 asks whether the build is reachable at all
+inside the asker's own one-hour week, which is a different decision taken at a different moment, and it is
+the closest overlap in the set. *"can I do a hands-on AI course without taking a whole day off work"* is
+the time cost of *attending* and is also already probed. For probe 2, *"who owns the AI workflow or
+prototype you build at a training course"* is ownership rather than disclosure. For probe 4, *"should we
+wait until AI models get better before training our team"* is timing, not relative standing.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| I only have an hour a week spare, can I actually build an AI agent workflow for my small business | **No** (0 of 20) | `dev.to` (seven distinct posts), `clickup.com` (three), `salesforce.com` (two), `upwork.com`, `godaddy.com`, `lowcode.agency`, `entrepreneur.com`, `enterprisedna.co`, `referrizer.com`, `programminginsider.com`, `beginnersinai.org` | **Declined on winnability, and it is the thinnest-quality field this log has recorded even though it has an admitted gap.** Seven of twenty are `dev.to` posts and six more are platform vendors writing about their own products, which is both halves of what the topic gate refuses. The gap is real and is worth recording precisely because it does not help us: the engine's own summary says none of its sources addresses a one-hour-a-week budget, so the question is open and the field that would be competed with is a content farm. Two further lines worth keeping. The field's own advice - pick one repetitive task that steals time every week, build the narrow version, run it for a few weeks before adding anything - is what `how-to-choose-your-first-agentic-task` and `how-to-run-an-ai-pilot-that-survives` already publish. And the only figures on offer were a vendor's price band and one blogger's own estimate of monthly API cost, which the engine flagged as anecdotal: **third cycle running in which the only numbers a field produced were a vendor's or an author's own**, and one more reason this site publishes none. |
+| do I have to tell my clients I used AI on their work, disclosure for a UK consultancy or agency | **No** (0 of 19) | `accaglobal.com` (five locales of one article), `consultancy.uk` (four), `managers.org.uk` (two, CMI), `procopywriters.co.uk` (two), `icaew.com`, `accountingweb.co.uk`, `gov.uk`, `statista.com`, `whitehat-seo.co.uk`, `resultsense.com` | **Declined, and barred on the prior gate rather than on winnability.** The answer is the firm's own engagement letter and its professional body's code: ACCA on engagement letters and PCRT, ICAEW on disclosing AI use in the letter of engagement, CMI on transparency, and one copywriting body's code of conduct whose provenance the engine said it could not confirm. **Second field in two days whose answer is one professional body's article replicated across locales** - the tax probe on 5 December at 14:00 was the first - and the same class as the professional-indemnity and AI-use-policy probes. The loop may not write it: whether disclosure is owed turns on the asker's engagement terms, their regulator and their client's own policy, and the field itself found no UK statute. One line worth keeping and nothing more: the field's own test is *would the client's view of the work change if they knew exactly how AI was used*, which is a judgement step placed deliberately, and where judgement sits in a workflow is the thing this site does publish in `where-the-human-goes-in-an-agentic-workflow`. |
+| how should I price my work now that an AI agent does it in a fraction of the time, consultancy and agency pricing | **No** (0 of 18) | `digitaleconomy.stanford.edu` (two, one a working paper PDF), `consultancy.uk` (four) and `consultancy-me.com`, `teamwork.com` (two), `futurice.com` (two), `finance.yahoo.com`, `intheblack.cpaaustralia.com.au`, `regions.cim.co.uk`, `cmswire.com`, `measureu.com`, `speckyboy.com`, `insurancejournal.com` | **Declined twice over: the field is institutional research plus consulting trade press, and the honest answer runs through numbers this site does not hold.** A Stanford Digital Economy Lab working paper sets the frame and the trade press carries the story of what the large firms are doing with their fees. Answering it would mean telling a reader what to charge, which needs their cost base and is outside what this site sells. **Worth recording for a second reason: this is the consultancy cluster Drummond's standing decision excludes, reached through a new door.** The axis is the buyer's own pricing rather than the buying of consultancy, and it still lands in `consultancy.uk`. Recorded so no cycle mistakes the new phrasing for a new field. |
+| how do I know if my business is behind on AI compared with other UK companies my size | **No** (0 of 17) | `gov.uk` and `assets.publishing.service.gov.uk` (five, DSIT adoption surveys), `ons.gov.uk` (two, including the Welsh mirror), `bennettschool.cam.ac.uk` (two), `iser.essex.ac.uk` (two), `yougov.com` (two), `blogs.lse.ac.uk` | **Declined, and it is the most institution-owned field in this log: every single source is a government department, a national statistics office, a university or a pollster.** The answer is a statistic broken down by headcount band and sector, and this site publishes no statistics and holds none. Unwinnable is an understatement - the state owns the numbers, and correctly. **It is recorded because of what the question is, not because of what the field is:** wanting to know whether you are behind is the commonest feeling behind booking a day like this, and it resolves to someone else's survey. The factual framing belongs to government and the emotional framing to business media, which the same day's probe 1 showed in its own top result, an *Entrepreneur* piece headlined on not being behind yet and on competitors getting ahead. A page here that tried to answer it would be quoting a survey it did not run. **Nothing is owed and nothing was written.** |
+
+**Reading: four questions about the asker, and not one of them is ours to answer.** The set was chosen away
+from the format axis and away from the task axis, both worked thin, and asked instead what the buyer asks
+about *themselves* - their own week, their own clients, their own fees, their own standing against their
+peers. All four came back absent and all four declined, and the useful thing is that they decline for one
+reason rather than four. **A question whose honest answer is a number about the asker, or a rule that binds
+the asker, is not this site's to answer**: the number is theirs or the state's, and the rule is their
+regulator's. That now covers six fields on the record - tax (4 and 5 December), professional indemnity,
+workplace AI-use policy, pricing your own work, and peer benchmarking. It sits beside the rule the 14:00
+cycle derived, that naming a task a software category already owns puts the site in a field of vendors.
+**Between them the two rules describe most of what is left to probe, which is worth more to the next cycle
+than any of today's eight individual verdicts.**
+
+**What the set leaves for a future cycle, stated so it is not lost.** The axes that have gone well for this
+site are the ones where the asker's own situation is the *input* and the method is the answer - which task
+to pick, where the human goes, how to notice the workflow is wrong, what you can finish in a day. The axes
+that fail are the ones where the asker's own situation is the *answer*. That is a sharper test than
+winnable-and-converting on its own, and it can be applied before a search is run rather than after.
+
+**Off-page (rule 10): one new candidate host, and it is the strongest fit this list has had.**
+`managers.org.uk` - the Chartered Management Institute - returned twice on the disclosure probe from its own
+practitioner guidance, and its membership is the senior-manager buyer the group-seat play is aimed at.
+Filed with its limits in `outreach/review-list.md`. Everything else was declined on this list's standing
+grounds, and `accaglobal.com`, `gov.uk`, `dev.to` and `salesforce.com` were already on it. **Nothing
+contacted, submitted, claimed, signed up for or paid for.**
+
 ## 2026-12-05 (14:00 UTC cycle) - FOUR NEW AXES, ALL FOUR TASK-SHAPED OR MONEY-SHAPED RATHER THAN FORMAT-SHAPED, ZERO CITATIONS, FOUR DECLINES - AND THE TWO BIGGEST SMALL-BUSINESS AI PRODUCT CATEGORIES THIS SITE DOES NOT TOUCH ARE NOW ON THE RECORD AS DECLINED RATHER THAN UNEXAMINED. NO SITE CHANGE SHIPPED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
