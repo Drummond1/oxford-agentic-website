@@ -11,6 +11,44 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host from this cycle's four probes - the fifteenth consecutive cycle with none - and every
+  plausible candidate across the four fields was already on this list, which is the finding.** 5 Dec 2026
+  (08:00 UTC cycle). **Nothing contacted, submitted, claimed, signed up for or paid for**, and
+  `oxfordagentic.com` is refused at CONNECT by this sandbox's egress proxy, so everything here is what the
+  search returned.
+  - **Already filed, checked before being written up as finds:** `accountingweb.co.uk` (filed, and still
+    the strongest accountancy-side host on this list), `techinformed.com` (filed), ACCA
+    (`accaglobal.com`, considered and declined in November on its own grounds), and
+    `smallbiztrends.com`, `business.com` and `stacker.com` (declined consistently since 11 October).
+  - **`sprintlaw.co.uk`, `harperjames.co.uk`, `cms.law`, `rocketlawyer.com`** - considered together and
+    declined as a class. They own the AI-use-policy field between them, which is the point: a link from a
+    law firm selling AI policy drafting would sit beside the advice this site has decided it may not give.
+    The same reasoning that barred the professional-indemnity field on 4 December applies to its hosts.
+  - **`brighthr.com`, `texaport.co.uk`, `spotdev.co.uk`, `comparethecloud.net`** - considered and declined.
+    An HR-compliance vendor, an IT managed-service provider and two agency blogs, all writing their own
+    content marketing with no contributed-piece route visible from a search result. By this list's own
+    standard - `trainingzone.co.uk` and `personneltoday.com` - they are below the bar.
+  - **`natwestmentor.co.uk`** - considered and worth one line, because it is the only non-vendor,
+    non-law-firm host in that field: NatWest's free business-support content hub, UK-wide, aimed squarely
+    at owner-managers, which is our buyer. Declined for now on the same ground as the bank-research hosts
+    below - it publishes its own editorial and showed no contributor route - **but it is the one here
+    Drummond might have a warm route into, and if he has a NatWest business-banking relationship it is
+    worth a question rather than a submission.**
+  - **`ionos.com`, `textexpander.com`, `portkey.ai`, `airtable.com`, `dev.to`** - declined. Vendors
+    writing about their own products, plus a developer community anyone can self-publish to, which this
+    list has declined since 22 November.
+  - **`jpmorganchase.com`, `goldmansachs.com`, `intuit.com`, `idc.com`, `upwork.com`,
+    `adobe.com`, `salesforce.com`** - declined as a class, and recorded so no cycle treats an institutional
+    name as a find. These are first-party research publications: they report their own survey or payments
+    data and take no contributions. A mention there is not something anyone can ask for.
+    One note for Drummond rather than for outreach: **Goldman Sachs 10,000 Small Businesses UK is delivered
+    at Saïd Business School**, so its participant base overlaps our buyer and its host is the institution
+    the site is careful not to look affiliated with. That is a positioning and partnership question, and
+    explicitly not the loop's to open.
+  - **The two items that would actually move this** are unchanged and still need only Drummond's yes: the
+    Eventbrite listing and the LinkedIn Company Page, with copy already drafted in
+    `outreach/submission-drafts.md`.
+
 - **No new host from this cycle's four probes - the fourteenth consecutive cycle with none - and two
   candidates considered and declined, written down so no later cycle spends a find on them.** 4 Dec 2026
   (20:00 UTC cycle). **Nothing contacted, submitted, claimed, signed up for or paid for**, and

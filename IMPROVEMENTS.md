@@ -4436,8 +4436,139 @@ Status: `todo` · `blocked` (why) · `doing`
       by **PR #7**, and the edit would have to move `homepageCopyLastmod` and the programme page's
       `updatedDate`, the exact two lines PR #7 moves. Same block as items 169 and 170, on the same test.
 
+173. `todo` (**declined, and the reason it is written down is that its impression count keeps growing and a
+    future cycle will be tempted by the growth alone**; measured 5 Dec 2026 in the 08:00 cycle from the
+    4 December Search Console reading) - **`oxford generative and agentic ai programme` is now the
+    second-largest zero-click query on the site at 86 impressions over three months, position 9.9, and it
+    must stay unactioned.** It is **Saïd Business School's own programme name** - the Oxford Generative and
+    Agentic AI Programme, online, launched in 2026 - which `seo-data/2026-08-24-search-console-baseline.md`
+    established in August and STATE.md records. The site ranks around position 10 for it because it is an
+    Oxford-anchored agentic AI page, not because it answers the query.
+    - **The trajectory is the trap.** This query has been read at 1 impression, then 12, 15, 21, 26, 27, 37,
+      39, and now 86. Each reading has correctly concluded "still Saïd's programme name, recorded, not
+      actioned". The count will keep climbing while their programme runs, and a cycle reading only the
+      zero-click table will see the site's biggest untouched CTR gap after the scout query. **It is not a
+      CTR gap. It is navigational demand for somebody else's product**, and zero clicks is the correct
+      outcome: a searcher looking for Saïd's online programme who clicked here would bounce.
+    - **Acting on it is barred twice over, not merely unwise.** Titling or describing any page towards that
+      phrase would court the one confusion this project works hardest to avoid - looking like an official
+      University of Oxford or Saïd product - which is the brand risk the design guidelines and the
+      `is the Oxford Agentic Bootcamp run by the University of Oxford or independent` probe both exist for.
+      It would also be a title written at a query whose searcher this site cannot serve.
+    - **What may legitimately be done, and it already has been.** The honest version of this demand is the
+      comparison question - a reader weighing a hands-on day against an executive programme - and that is
+      `ai-bootcamp-vs-course-vs-exec-education` and `when-ai-executive-cohorts-run`, both published, both
+      written without naming the competitor's product. Nothing further is owed.
+    - **If a later cycle wants to reopen it**, the only thing that would justify doing so is query-level
+      evidence that the clicks exist and go somewhere useful, which means Search Console telling us which
+      page takes them and at what CTR. That is STATE.md task 4 again.
+
 
 ## Shipped
+
+### 5 Dec 2026 (08:00 UTC cycle) - no site change, and the reason is that rule 4 fired on fresh data whose two actionable pages were both worked yesterday, while four new GEO axes and two censuses all came back with nothing to do. Records only: four declines, one standing decline written down before its own growth tempts a later cycle, and two censuses run clean. 0 of 210 built files changed
+
+**Rule 3 returned data, and it is the same data as yesterday, which is the finding rather than a
+disappointment.** Search Console is still unavailable from a cloud cycle - `GSC_SERVICE_ACCOUNT_KEY` is
+unset, so `search-console-export.yml` keeps running green and writing nothing, and **STATE.md task 4 is
+still the blocker and still the highest-value item on that list**. What the repo holds is
+`seo-data/2026-12-04-search-console.md`, read off Drummond's logged-in Search Console yesterday at 16:30
+and newer than the August baseline, so the standing instruction treats it as fresh and **rule 4 applied,
+not rule 5**. **No number was estimated and none was re-read live.**
+
+**Why rule 4 produced no change today.** That reading names the pages worth acting on, and both have been
+acted on:
+
+- `/guides/agentic-ai-for-finance-teams/` - 55 impressions, 0 clicks, position 8.5, 100% of its named
+  demand one worth-it question. Fixed yesterday at 16:30 (`47cc5d9`).
+- `/guides/scout-drafter-reviewer-pattern/` - 41 impressions, 1 click, position 7.1, with a 93-impression
+  zero-click query behind it. Fixed yesterday at 20:00 (`04af24b`).
+
+Everything else in the reading is explicitly blocked or excluded, and each was re-checked against the file
+rather than assumed:
+
+- `/bootcamps/` (position 5.1, 4.9%) and `/bootcamps/oxford-agentic-bootcamp/` (7.6, 5%) have **no
+  query-level data at all**, so a title or description written for either would be the hunch the `/events/`
+  rule exists to prevent. These are the reading's own "next" candidates and they cannot be worked without
+  Search Console.
+- `/events/` is at position 13.2, where 2% is ordinary, and a title change on 13 September already cost it
+  CTR. The file says leave it. Left.
+- `/bootcamps/second-brain-bootcamp/` is at position 10.6 with 8.9% CTR: ranking is its constraint, not
+  CTR, and Drummond's standing decision is not to pile on Second Brain SEO content, because the constraint
+  there is demand.
+- `second brain vs note-taking` (37 impressions) is at position 38, so the same applies.
+- The Oxfordshire providers and consultants cluster (144 impressions, six queries, positions 17 to 37) is
+  the excluded cluster. Recorded, not actioned.
+- `oxford generative and agentic ai programme` (86 impressions, position 9.9) is **Saïd's own programme
+  name**. Now filed as **backlog 173** rather than left to be re-read each cycle, because its count has
+  gone 1, 12, 15, 21, 26, 27, 37, 39, 86 and a future cycle reading only the zero-click table will see the
+  site's biggest untouched gap. It is navigational demand for somebody else's product, zero clicks is the
+  correct outcome, and acting on it would court exactly the official-Oxford confusion this project avoids.
+
+**So the cycle went looking for work rule 5 would have found, and found none.** Four GEO axes, all new
+against the 348-string dedupe, all four absent from their fields, all four declined on their merits, in
+`seo-data/geo-citations.md`. **Two of the four are barred rather than unwinnable** - an AI-use policy for
+staff turns on UK GDPR and employment law, and "am I too late" has no honest answer that is not an adoption
+statistic this site does not publish - which is the second day running that the prior gate the 4 December
+14:00 cycle proposed (*is this field ours to write in at all, before is it winnable*) did the deciding.
+
+**Two censuses run today, both clean, and both recorded in the GEO log so no cycle re-derives them.**
+
+- **Body-text inbound links per guide, counted inside `<main>` only**, so nav, header and footer are
+  excluded and the number is the real prose count rather than the floor an all-links count gives. Thirty-two
+  guides, **minimum five**, of which one is the guides index and four are other guides' prose. No orphan,
+  no near-orphan. **The internal-linking lever yesterday's 20:00 cycle used is not available again**, and a
+  link added today would be decoration.
+- **Forward pointers on passed event pages.** All four most recently passed cohort pages link to
+  `/events/oxford-agentic-bootcamp-cohort-5/`, three or four times each, and Cohort 4's page, two days
+  past, names 28 January in prose. The dead-end shape backlog 138 warned about did not appear.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, run twice - once before the edits and once
+after. Internal links **3,346 across 69 pages all resolve**; outbound 67 absolute self-links resolve;
+schema **69 pages valid**, 21 Event nodes, 22 `FAQPage` nodes, 1,591 resolving graph references, **all
+titles and descriptions unique**; all five date assertions pass, including **58 indexable pages carrying no
+passed cohort date written as upcoming** across six past cohorts, and zero booking promises on the six
+passed event pages and on the two programme pages with no day on sale. The only non-blocking line is the
+**28 January 2027 forecast, unchanged at 4 windows on 4 pages with 5 source files typing that date** - that
+is Cohort 5's sweep and it is not this cycle's. The 11 outbound warnings and 0/11 third-party reachability
+are the sandbox's egress policy, as on every cycle since 12 October.
+
+**The measurement, and it is the whole claim of this entry.** Against a sha256 snapshot of `dist` taken
+before the edits: **0 of 210 files differ, none added, none removed.** Nothing in this commit reaches a
+built page, a sitemap, `llms.txt` or an answer engine. The three files changed are
+`seo-data/geo-citations.md`, `outreach/review-list.md` and `IMPROVEMENTS.md`.
+
+**Mobile and desktop inspection.** Headless Chromium launches in this sandbox and was verified to do so
+before anything was written, so the standing do-not-ship-without-inspection rule is satisfied rather than
+waived. **No page was screenshotted, because the byte-identical `dist` means there is no changed page to
+inspect**; a capture would have measured yesterday's work, not today's.
+
+**Board state before anything was touched.** HEAD arrived at `04af24b`, which a fetch confirmed is
+`origin/main`'s tip, so the fresh-checkout trap cost nothing. Tree clean. `Deploy to GitHub Pages` and `CI`
+both `completed/success` for `04af24b`, finished 20:11 and 20:13 UTC yesterday, **nothing queued and
+nothing in progress**. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the
+egress proxy and does not resolve for the fetch tool either - so `build.txt` was not polled and deployment
+state came from the Actions API, as on every cycle since 12 October. **No event fact was read or touched**:
+no date, venue, capacity, price or availability, because Luma is refused the same way.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026,
+and there are 32 guides. The week of 30 November to 6 December has none, and today's four probes declined
+four axes, two of them barred outright.
+
+**Expected benefit.** None to rankings, and claiming otherwise would be dishonest about a commit that
+changes no page. The benefit is to the next cycle: four axes it will not re-probe, a standing decline that
+will not be re-derived from a growing impression count, two censuses it will not re-run, and a written
+record that rule 4's fresh reading is now spent. **The reading itself expires**: the next session with
+browser access should pull a fresh 28 days and read the finance and scout pages' CTR before anything is
+changed on either, and get query-level data for the two `/bootcamps/` pages, which is the only thing that
+unblocks the next rule-4 change.
+
+**For Drummond, unchanged and still only needing a yes.** STATE.md task 4 (the Search Console service
+account) is the one that stops this repeating. The Eventbrite listing and the LinkedIn Company Page are
+still the two off-page items with copy already drafted. One new positioning note is in the GEO log: asked
+whether it is too late to start, every source agreed that awareness is near-universal and deployment is
+not, so the buyer's fear of being behind is not matched by the field. That may inform sales copy; the
+figures are third-party survey numbers and may not be quoted on the site.
 
 ### 4 Dec 2026 (20:00 UTC cycle) - the second rule-4 change of the day, on the candidate the 16:30 session named and left. The page with the most zero-click impressions on the site answers one question in its body and advertised a contents list in its snippet. `description` and one internal link; the `seoTitle` was deliberately not touched, and a GEO probe is why. 6 of 210 built files changed, none added, none removed
 

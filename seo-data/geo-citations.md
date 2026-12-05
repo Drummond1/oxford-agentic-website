@@ -17,6 +17,75 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-05 (08:00 UTC cycle) - FOUR NEW AXES, ZERO CITATIONS, FOUR DECLINES, AND TWO OF THE FOUR FAIL THE PRIOR GATE THE 4 DECEMBER 14:00 CYCLE ADDED RATHER THAN THE WINNABLE ONE. NO SITE CHANGE SHIPPED: RULE 4 FIRED ON FRESH DATA AND BOTH OF ITS ACTIONABLE PAGES WERE WORKED YESTERDAY, AND TWO CENSUSES RUN TODAY FOUND NOTHING TO FIX
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. This instrument returns a list of
+sources rather than Perplexity-style ranked citations, so each count below is "absent from the N sources
+returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at CONNECT by
+the egress proxy (HTTP 403) and does not resolve for the fetch tool either, so **no live page, no
+`build.txt` and no Luma fact was read, and no event fact was touched** - no date, venue, capacity, price or
+availability. Deployment state came from the Actions API: `Deploy to GitHub Pages` #541 and `CI` #508 both
+`completed/success` for `04af24b`, which a fetch confirmed is `origin/main`'s tip, finished 20:11 and
+20:13 UTC yesterday, nothing queued and nothing in flight.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. Four concepts
+checked against the question column and found absent: *whether any independent study backs the time-saving
+claims*, *writing an AI use policy for staff*, *where the prompts and workflows you build are kept so a
+team can reuse them*, and *whether it is already too late to start*. Keyword counts were used only to
+confirm what reading the list had already decided: `research` 0, `too late` 0, `behind` 0, `library` 0,
+`where do I keep` 0. Near-misses rejected before being asked, so no cycle refiles them: the hype and
+scepticism axis is on the list twice (*"is agentic AI actually worth it for a small business or is it just
+hype"*, *"is agentic AI just a buzzword for automation"*), the wait-and-see axis is the inverse of today's
+fourth probe and already probed, the handover and continuity axes cover where a workflow goes when its
+author leaves, and *"do you keep the prompts and materials from an AI workshop to reuse at work afterwards"*
+is about the day's materials rather than a team's own library.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| is there independent research that AI agents actually save small businesses time or is it just vendor claims | **No** (0 of 17) | `bluehost.com` (three), `salesforce.com` (two), `thesmallbusinessexpo.com` (two), `dev.to` (two), `adobe.com`, `business.com`, `tech.co`, `honeybook.com`, `itbrief.news`, `mi-3.com.au`, `upwork.com`, `smallbiztrends.com`, `websiteplanet.com` | **Declined on both gates, and the engine's own summary is the reason.** Its first line back: *"The search turned up no controlled, independent study measuring time saved by AI agents at small businesses. Most of the evidence is self-reported surveys, many run by companies that sell AI or small-business software."* The field is platform vendors and institutional publishers reporting their own survey data - Adobe on 431 owners, Salesforce, ActiveCampaign at 13 hours a week against Upwork finding the opposite - which is exactly the "institutional publishers or platform vendors writing about their own product" the topic gate names. The second gate fails harder: **the honest answer to this question is a number, and this site publishes no outcome statistic, by decision.** A page here would either borrow a vendor's figure or have nothing to say. Recorded for the one thing the seventeen agree on and cannot fix: the figures are self-reported. That is the argument `is-your-ai-workflow-saving-time-or-just-effort` already makes, with two cited papers rather than a survey, and it needed no change to make it. |
+| how do I write an AI use policy for staff in a small business which tools they may use at work UK | **No** (0 of 18) | `sprintlaw.co.uk` (five), `harperjames.co.uk`, `cms.law`, `rocketlawyer.com`, `brighthr.com`, `accaglobal.com`, `accountingweb.co.uk`, `spotdev.co.uk`, `natwestmentor.co.uk`, `comparethecloud.net`, `texaport.co.uk`, `lilachbullock.com`, `profiletree.com` | **Declined, and barred rather than merely unwinnable, which is the prior gate the 4 December 14:00 cycle added.** The answer turns on UK GDPR, employment law and what a disciplinary process can hold, and the field knows it: five of eighteen are one law firm's articles, with two more law firms, a template seller and an HR-compliance vendor behind them. It is the same class as the AI-disclosure and professional-indemnity probes, which were barred on 4 December. **Never to be written as a policy or a template, at any position.** The adjacent half this site may say is already published: the review step, who signs off, and what you may put into a tool are the subject of `where-the-human-goes-in-an-agentic-workflow` and `is-it-safe-to-put-company-documents-in-a-second-brain`. |
+| where should I keep the AI prompts and workflows I build so my team can find and reuse them | **No** (0 of 19) | `ionos.com` (six, across four locales), `dev.to` (five, three by one author), `textexpander.com` (two), `community.hubspot.com`, `developers.cloudflare.com`, `portkey.ai`, `airtable.com` | **Declined: a tool-selection field, and the searcher is a practitioner picking software.** Eleven of nineteen are one hosting company's digital guide and one developer community, and the recommendations resolve to a product - PromptLayer, PromptHub, Portkey, an Airtable template, a text-expansion app. The engine's own answer ends at "move to a dedicated platform only if you need versioning", which is a buying decision, not a day in Oxford. Recorded for the one line in the field that is ours and is already published: *store prompts where people already work*. That is the Second Brain day's premise and `what-goes-in-a-second-brain` says it better than the nineteen do. |
+| am I too late to start using AI agents in my business has everyone else already done it | **No** (0 of 19) | `bluehost.com` (three), `jpmorganchase.com` (two), `singlegrain.com` (two), `upwork.com`, `goldmansachs.com`, `intuit.com`, `idc.com`, `claude.com`, `capsulecrm.com`, `thryv.com`, `stacker.com`, `techinformed.com`, `business.com`, `neilpatel.com`, `enterprisedna.co` | **Declined: the most institutionally owned field this log has recorded.** JPMorgan Chase Institute's payments tracking, Goldman Sachs 10,000 Small Businesses, Intuit, IDC and Upwork answer it with adoption rates, and the stat-roundup blogs recycle them. Nothing on this site can compete with a bank's own payments data, and the honest answer is again a percentage this site does not hold. **Worth one line for Drummond as a positioning note rather than a page**: every source agreed that awareness is near-universal and deployment is not - one survey had 79% of owners aware of AI agents and 16% having deployed one - so the buyer's fear of being behind is not matched by the field. That is reassurance a sales page may draw on; it is not a guide, and the figure is a third party's survey, so it may not be quoted on the site. |
+
+**Reading: four owned fields, and the prior gate earns its place on its second day.** Two of these four
+are not close calls on winnability, they are fields this site may not write in: an employment-law and
+data-protection policy, and a question whose only honest answer is a statistic this site does not publish.
+The 4 December 14:00 cycle proposed asking *is this field ours to write in at all* before *is it winnable*,
+and on today's evidence that ordering saves the work rather than merely labelling it. The other two are the
+familiar shapes - the vendor survey and the tool catalogue.
+
+**What three of the four volunteered, and it is now the fifth consecutive cycle to land here.** The policy
+field's own checklist item is *staff should check AI-generated work before relying on it*; the prompt-library
+field's is *name an owner*; the research field's caveat is that nobody has measured it independently. All
+three are the reviewer rung and the measurement argument this site has published since September. **Nothing
+further is owed to that finding, and today it was explicitly tested rather than assumed**: the two censuses
+below asked whether those published pages are reachable and linked, and both came back clean.
+
+**Two censuses run today, both clean, recorded so no cycle re-derives them as gaps.**
+- **Body-text inbound links per guide, counted inside `<main>` only** (nav, header and footer excluded, so
+  this is the real prose count, not the floor an all-links count gives). Thirty-two guides, and the
+  **minimum is five**, of which one is the guides index and four are other guides' prose. The five
+  thinnest are `agentic-ai-for-consultants`, `agentic-ai-for-finance-teams`,
+  `agentic-ai-for-public-sector-and-nhs-leaders`, `how-to-run-an-ai-pilot-that-survives` and
+  `why-the-code-an-agent-wrote-is-not-live`, each on four prose links from four different guides. **There
+  is no orphan and no near-orphan**, so the internal-linking lever the 4 December 20:00 cycle used is not
+  available again today, and a link added now would be decoration.
+- **Forward pointers on passed event pages.** All four most recently passed cohort pages
+  (Agentic Cohorts 3 and 4, Coding Cohort 1, Second Brain Cohort 1) carry a link to
+  `/events/oxford-agentic-bootcamp-cohort-5/`, three or four times each, and Cohort 4's page, which became
+  a past page two days ago, names 28 January in prose. The build's own date gate agrees: six passed event
+  pages carry zero booking promises, and two programme pages with no day on sale carry zero. **The dead-end
+  shape backlog 138 warned about did not appear.**
+
+**Off-page (rule 10): no new host from four probes, the fifteenth consecutive cycle with none, and every
+plausible candidate in these fields was already on the list.** `accountingweb.co.uk` is filed, ACCA was
+considered and declined in November on its own grounds, `techinformed.com` is filed, and
+`smallbiztrends.com`, `business.com` and `stacker.com` were declined consistently from 11 October. The
+remainder are law firms selling legal services, a template seller, an HR vendor, one hosting company's
+content marketing, a developer community anyone can self-publish to, and institutional research that takes
+no contributions. **Nothing contacted, submitted, claimed, signed up for or paid for.**
+
 ## 2026-12-04 (20:00 UTC cycle) - FOUR NEW AXES, ZERO CITATIONS, FOUR DECLINES; AND THE ONE PROBE THAT MATTERED PUT THE RULE-4 PAGE'S OWN SEARCH CONSOLE QUERY TO THE ENGINE AND FOUND THE PHRASE IT RANKS FOR BELONGS TO NOBODY IN THE FIELD
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
