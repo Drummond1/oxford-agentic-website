@@ -17,6 +17,70 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-05 (14:00 UTC cycle) - FOUR NEW AXES, ALL FOUR TASK-SHAPED OR MONEY-SHAPED RATHER THAN FORMAT-SHAPED, ZERO CITATIONS, FOUR DECLINES - AND THE TWO BIGGEST SMALL-BUSINESS AI PRODUCT CATEGORIES THIS SITE DOES NOT TOUCH ARE NOW ON THE RECORD AS DECLINED RATHER THAN UNEXAMINED. NO SITE CHANGE SHIPPED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the
+N sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403) and does not resolve for the fetch tool either, so no live page, no
+`build.txt` and no Luma fact was read, and **no event fact was touched** - no date, venue, capacity, price
+or availability. Deployment state came from the Actions API: `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `e6e76b6`, which a fetch confirmed is `origin/main`'s tip, finished 09:14 UTC with
+a second successful deploy run at 11:53, nothing queued and nothing in flight.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. Four concepts
+checked against the question column and found absent: *email and the inbox as the task*, *whether the cost
+of the day is an allowable business expense*, *an agent answering the business phone*, and *getting an agent
+to write in the firm's own house style and templates*. Keyword counts were used only to confirm what
+reading the list had already decided: `inbox` 0, `email triage` 0, `draft replies` 0, `tax` 0,
+`deductible` 0, `expense` 0, `phone` 0, `receptionist` 0, `house style` 0, `tone of voice` 0, `template` 0,
+`brand voice` 0. Near-misses rejected before being asked, so no cycle refiles them: the agent-sending-email
+axis is already on the list as *"is it safe to let an AI agent send emails or take actions on my behalf at
+work"*, which is about permission rather than about the task; the invoice, purchase-order and
+apprenticeship-levy axes are all probed and all ask *how* the day is paid for rather than whether the cost
+is allowable; and *"how to write instructions an AI agent will actually follow for business tasks"* is
+agent craft in general, not a firm's own voice and templates.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| can an AI agent sort my inbox and draft the replies for my small business | **No** (0 of 16) | `shopify.com` (three locales), `zapier.com` (two), `jotform.com` (two), `salesforce.com` (two), `dragapp.com`, `taskade.com`, `blog.superhuman.com`, `pipedrive.com`, `salesmate.io`, `slack.com`, `jeffbullas.com` | **Declined: a tool catalogue, and the first task-shaped field this log has probed where the engine's answer is a price table.** Every source is a platform vendor writing about its own product or a roundup of them, which is exactly what the topic gate names, and the answer resolves to a shortlist - Jotform's Gmail agent, Shortwave, SaneBox, Drag, Fyxer - plus seat prices. It fails the converting gate as hard as the winnable one: this searcher switches a feature on this afternoon, they do not book a day in Oxford in January. Recorded for the one line in the field that is ours and is already published: the field's own warning is that an assistant which has not seen your refund policy will write a confident wrong answer about it, and that most of these tools stop at the draft for a person to check. That is the reviewer rung, and `where-the-human-goes-in-an-agentic-workflow` and `how-to-notice-when-an-ai-workflow-is-wrong` say it already. |
+| is a one day AI training course a tax deductible business expense UK can I claim it | **No** (0 of 16) | `gov.uk` (three, two of them HMRC internal manuals), `accaglobal.com` (six locales of one article), `ipse.co.uk` (two), `hmrc.gov.uk`, `bytestart.co.uk`, `theaccountancy.co.uk`, `money.co.uk`, `lilachbullock.com` | **Declined, and barred rather than merely unwinnable, which is the prior gate the 4 December 14:00 cycle added.** The answer is HMRC's own wholly-and-exclusively test and the capital-against-revenue divide, and the field knows it: HMRC's manuals, one accountancy body's article in six locales, a self-employment association and firms selling accountancy services. Same class as the AI-use-policy and professional-indemnity probes. **Never to be written as tax guidance, at any position**, and the loop may not even summarise it: the answer turns on the individual's trade and on whether the skill is new to it. The site's only published money facts stay what they are - no prices on the site, and organisations can pay by invoice. One line for Drummond as a positioning note rather than a page: GOV.UK's own worked example of allowable training is a website designer taking a short AI course so they can add it to work they already do, which is the shape of this buyer, and the adjacent half the site may say is already published in `getting-an-ai-bootcamp-approved`. |
+| can an AI agent answer my business phone and handle customer calls small business | **No** (0 of 18) | `zoom.com` (five, across locales), `ringcentral.com` (three), `elevenlabs.io` (two), `salesforce.com`, `murf.ai`, `jotform.com`, `aircall.io`, `oncehub.com`, `blog.google`, `dev.to`, `open.edu` | **Declined: the most vendor-owned field this log has recorded, and the clearest case yet of a buyer who wants to buy rather than to build.** Seventeen of eighteen sell or review voice-agent products, and the category sells a thing someone switches on behind their existing number, not a workflow they build on their own task. **Recorded so that no cycle writes a receptionist or voice-agent guide**, which is the one useful output of this probe. Second reason it is worth the line: the field circulates one unsourced number - "the average small business misses 62% of incoming calls during business hours" appears across several vendor pages and the engine itself could not trace it to an independent study. That is two cycles running in which the only number a field offered was a vendor's own survey, and it is one more reason this site publishes none. |
+| how do I get an AI agent to write in our own house style and use our templates instead of generic output | **No** (0 of 15) | `gitbook.com` (five, four of them one docs page), `vercel.com` (three), `readme.com` (two), `pedowitzgroup.com` (two), `glean.com`, `augmentcode.com`, `support.zendesk.com` | **Declined on the field and on the searcher, and it is the closest near-miss of the four.** The field is documentation-platform docs and one agency: the sources answer it as a feature of their own product, and the searcher is a docs or marketing team choosing a platform rather than an owner choosing a training day. What makes it worth recording is how close the field's own answer is to what this site teaches: write the voice rules down, turn adjectives into rules a machine can test, keep a banned-words list, document the template with a real example, then check the output against it. That is the written standard the reviewer rung checks against, which `scout-drafter-reviewer-pattern` and `where-the-human-goes-in-an-agentic-workflow` already publish - and it is how this site's own copy is governed. **Sixth consecutive cycle to land on the reviewer rung from an unrelated field. Nothing further is owed to that finding, and nothing was written for it.** |
+
+**Reading: three product catalogues and one field the site may not write in.** The four were chosen to
+leave the format and worth-it axes alone, which are worked thin, and to ask instead what a buyer asks about
+*the work* and about *the money*. Both halves came back the same way. On the work side, naming a task a
+software category already owns - the inbox, the phone, the house style - puts the site in a field of
+vendors answering with a product, and the searcher is shopping rather than learning; the task-led probes
+that have gone well for this site were ones with no product category attached, such as the weekly
+spreadsheet report. On the money side, every question about what the cost of the day *is* for tax turns on
+law, and that is the fourth field in two days barred on the prior gate rather than on winnability. **The
+useful output of this cycle is four fields no later cycle needs to re-enter, two of them the largest
+small-business AI product categories the site deliberately does not touch.**
+
+**One sweep run today, new in shape, and it came back clean: the newly passed cohort against backlog 148's
+silent failure mode.** Cohort 4 ran on 3 December, two days ago, and backlog 148 records that
+`check-dates.mjs`'s `OURS` gate is a list of nouns, so a forward-tense clause naming one of our days in a
+paraphrase the list does not hold passes the build on the day it becomes false. Measured over all 69 built
+pages rather than reasoned about: every sentence in the stripped text of every page that names *3
+December*, *December 2026*, *Cohort 4* or *the fourth day* **and** also carries a forward-looking verb or
+booking phrase (`book`, `register`, `reserve`, `secure`, `join us`, `will run`, `runs on`, `takes place`,
+`coming up`, `next bootcamp`, `next day`, `next cohort`, `upcoming`, `places left`, `seats left`).
+**Four windows on four pages, and all four are correct English:** the Agentic programme page's "Previous
+cohorts" block, whose own heading carries the tense; the Worcester College venue sentence, which is
+**backlog 172, closed with a no on 4 December** and owned by PR #7; the Cohort 4 event page, where the
+match is the "Next Bootcamp" nav link rather than prose; and the guides index, where it is a publication
+month beside a title containing the word "booking". **No paraphrase slipped the gate on the one day in the
+year it could have.** The build's own assertions agree: 58 indexable pages carry no passed cohort date
+written as upcoming across six past cohorts, and the six passed event pages carry zero booking promises.
+
+**Off-page (rule 10): one new candidate host, the first in sixteen cycles, and it came from the tax probe.**
+`ipse.co.uk` is filed for Drummond with the reasoning in `outreach/review-list.md`. Everything else across
+the four fields was declined on this list's standing grounds, and `accaglobal.com`, `salesforce.com`,
+`dev.to`, `jotform.com` and `glean.com` were already on it. **Nothing contacted, submitted, claimed, signed
+up for or paid for.**
+
 ## 2026-12-05 (08:00 UTC cycle) - FOUR NEW AXES, ZERO CITATIONS, FOUR DECLINES, AND TWO OF THE FOUR FAIL THE PRIOR GATE THE 4 DECEMBER 14:00 CYCLE ADDED RATHER THAN THE WINNABLE ONE. NO SITE CHANGE SHIPPED: RULE 4 FIRED ON FRESH DATA AND BOTH OF ITS ACTIONABLE PAGES WERE WORKED YESTERDAY, AND TWO CENSUSES RUN TODAY FOUND NOTHING TO FIX
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

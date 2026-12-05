@@ -11,6 +11,45 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new candidate, the first find in sixteen cycles, and it is a partnership question rather than a
+  backlink: `ipse.co.uk`.** 5 Dec 2026 (14:00 UTC cycle). **Nothing contacted, submitted, claimed, signed
+  up for or paid for**, and `oxfordagentic.com` is refused at CONNECT by this sandbox's egress proxy, so
+  everything here is what the search returned.
+  - **`ipse.co.uk` - IPSE, the UK membership body for the self-employed and independent professionals.**
+    It returned twice on the tax probe, both times from its own advice and member-benefits sections, which
+    is what makes it worth filing: unlike every other host in that field it is neither a vendor, a law or
+    accountancy firm, nor institutional research. Its membership *is* one of this site's buyers - the solo
+    consultant and one-person business, the axis probed on 11 and 21 November - and a membership body runs
+    member events and member-benefit partnerships, so the plausible ask is a session or a member offer
+    rather than a link. **Limits, stated so the entry is not oversold:** no contributed-piece route was
+    visible from a search result, the body is national rather than Oxford-anchored, and nothing about its
+    current partnership terms was read, because only the search result was available from here. **Treat it
+    as one question for Drummond - does he want the solo and freelance segment at all, given the group-seat
+    play is the priority - and not as a submission.**
+  - **Declined from the same tax field, as a class:** `gov.uk` and `hmrc.gov.uk` (government guidance, no
+    contributions), `accaglobal.com` (already considered and declined in November on its own grounds),
+    `theaccountancy.co.uk` (an accountancy firm selling its own services), `money.co.uk` (a comparison
+    site), `bytestart.co.uk` (an independent small-business advice site, declined on the same ground as
+    `smallbiztrends.com` and `business.com` since 11 October: a roundup publisher with no visible
+    contributor route), and `lilachbullock.com` (one marketer's own blog, which has returned before).
+    **And the field itself is barred**, so a link from any of these would sit beside advice this site has
+    decided it may not give - the same reasoning that put down the law firms on 5 December at 08:00.
+  - **The inbox and voice-agent fields produced nothing contactable at all**, which is recorded so no later
+    cycle spends a probe looking there: `salesforce.com`, `shopify.com`, `zapier.com`, `jotform.com`,
+    `zoom.com`, `ringcentral.com`, `elevenlabs.io`, `pipedrive.com`, `slack.com`, `aircall.io`, `murf.ai`,
+    `oncehub.com`, `blog.google`, `dragapp.com`, `taskade.com`, `blog.superhuman.com` and `salesmate.io`
+    are all vendors writing about their own products, `dev.to` is the developer community this list has
+    declined since 22 November, and `jeffbullas.com` and `salesmate.io` are content marketing.
+  - **The house-style field is the same shape with one exception worth a line:** `gitbook.com`,
+    `readme.com`, `vercel.com`, `glean.com`, `augmentcode.com` and `support.zendesk.com` are product docs
+    and vendor marketing, and `pedowitzgroup.com` is an agency that has returned before. The exception is
+    that this is the second field in which **a documentation platform publishes the argument this site
+    teaches** - write the standard down so a machine can check against it. Not a host, but if Drummond ever
+    wants a technical co-marketing conversation rather than a listing, that is where the overlap sits.
+  - **The two items that would actually move this** are unchanged and still need only Drummond's yes: the
+    Eventbrite listing and the LinkedIn Company Page, with copy already drafted in
+    `outreach/submission-drafts.md`.
+
 - **No new host from this cycle's four probes - the fifteenth consecutive cycle with none - and every
   plausible candidate across the four fields was already on this list, which is the finding.** 5 Dec 2026
   (08:00 UTC cycle). **Nothing contacted, submitted, claimed, signed up for or paid for**, and

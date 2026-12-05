@@ -4466,6 +4466,115 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 5 Dec 2026 (14:00 UTC cycle) - no site change, and the reason is that the two levers available today were both spent before this cycle started: rule 4's fresh reading has no unworked page left in it, and four new GEO axes - chosen deliberately away from the format and worth-it questions - all landed in fields owned by software vendors or barred by law. Records only: four declines, one new sweep run clean, and the first off-page find in sixteen cycles. 0 files in `src/` changed
+
+**What this cycle ran that the two earlier cycles today did not.** The 08:00 cycle worked rules 3 and 4 and
+found the Search Console reading spent; the 09:00 cycle ran a visual and accessibility sweep of all 68
+pages and found it clean. This one went at the GEO side from a different angle on purpose: instead of
+asking another question about the *format* of a training day, which is the axis family this log has worked
+thinnest, it asked what a buyer asks about **the work** (the inbox, the phone, the firm's house style) and
+about **the money** (whether the cost of the day is an allowable business expense). All four axes are new
+against the 348-string dedupe, which was read in full first.
+
+**All four came back absent and all four were declined, and the pattern is worth more than the four
+verdicts.** Full tables, source lists and reasoning in `seo-data/geo-citations.md`.
+
+- **Naming a task that a software category already owns puts this site in a field of vendors.** The inbox
+  probe returned 16 sources, every one a platform vendor or a roundup of them, and the engine's answer was
+  a product shortlist with seat prices. The phone probe returned 18 and is the most vendor-owned field this
+  log has recorded. Both fail the converting gate as hard as the winnable one: that searcher switches a
+  feature on this afternoon. **Recorded so no cycle writes an inbox or a voice-agent guide** - between them
+  these are the two largest small-business AI product categories the site deliberately does not touch, and
+  until today they were unexamined rather than declined.
+- **The task-led probes that have gone well for this site were the ones with no product category attached**
+  - the weekly spreadsheet report, the board pack, chasing a supplier - which is now a usable rule for
+  choosing the next one rather than a hunch.
+- **Tax is the fourth field in two days barred on the prior gate rather than on winnability.** The answer
+  is HMRC's wholly-and-exclusively test and the capital-against-revenue divide; the field is HMRC's own
+  manuals, one accountancy body in six locales, and firms selling accountancy services. Never to be written
+  as tax guidance at any position, and not even summarised, because it turns on the individual's trade.
+  The site's published money facts stay what they are: no prices on the site, and organisations can pay by
+  invoice.
+- **The house-style probe is the sixth consecutive cycle to land on the reviewer rung from an unrelated
+  field.** Its field's own answer - write the voice rules down, turn adjectives into rules a machine can
+  test, keep a banned-words list, check the output against the standard - is what
+  `scout-drafter-reviewer-pattern` and `where-the-human-goes-in-an-agentic-workflow` already publish, and
+  it is how this site's own copy is governed. Nothing further is owed to that finding and nothing was
+  written for it.
+
+**One sweep run today, new in shape, clean, and it is the one that mattered on this date.** Cohort 4 ran on
+3 December, two days ago, and **backlog 148** records that `check-dates.mjs`'s `OURS` gate is a list of
+nouns, so a forward-tense clause naming one of our days in a paraphrase the list does not hold passes the
+build on the day it becomes false. Measured over all 69 built pages rather than reasoned about: every
+sentence naming *3 December*, *December 2026*, *Cohort 4* or *the fourth day* that also carries a
+forward-looking verb or booking phrase. **Four windows on four pages and all four are correct English** -
+the programme page's "Previous cohorts" block, the Worcester College venue sentence (**backlog 172**,
+closed with a no on 4 December, owned by PR #7), a "Next Bootcamp" nav link on the Cohort 4 page, and a
+publication month on the guides index. **No paraphrase slipped the gate on the one day in the year it could
+have**, which is the first time that failure mode has been tested against a cohort that had just passed
+rather than reasoned about in the abstract.
+
+**Rule 4, and why it produced nothing for the third cycle running.** `seo-data/2026-12-04-search-console.md`
+is still the freshest reading and is still newer than the August baseline, so rule 4 applied rather than
+rule 5. Its two actionable pages were fixed on 4 December (`47cc5d9` and `04af24b`); `/bootcamps/` at
+position 5.1 and 4.9% and `/bootcamps/oxford-agentic-bootcamp/` at 7.6 and 5% remain the reading's own
+"next" candidates and **remain unworkable**, because neither has any query-level data and a snippet written
+without it is the hunch the `/events/` rule exists to prevent. **No number was estimated and none was
+re-read live:** Search Console is unavailable from a cloud cycle, `GSC_SERVICE_ACCOUNT_KEY` is unset, and
+**STATE.md task 4 is still the single item that would stop rule 4 repeating itself.**
+
+**Off-page (rule 10): one new candidate, the first find in sixteen cycles, and it is a partnership question
+rather than a backlink.** `ipse.co.uk` - IPSE, the UK membership body for the self-employed and independent
+professionals - returned twice on the tax probe from its own advice and member-benefits sections, and is
+the only host in that field that is neither a vendor, a law or accountancy firm, nor institutional
+research. Its membership is one of this site's buyers. Filed with its limits stated in
+`outreach/review-list.md`: no contributor route was visible, it is national rather than Oxford-anchored,
+and it is **one question for Drummond** - does he want the solo and freelance segment at all, given the
+group-seat play is the priority - **not a submission**. Everything else across the four fields was declined
+on this list's standing grounds. **Nothing contacted, submitted, claimed, signed up for or paid for.**
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, run twice - once before the records were
+written and once after. Internal links **3,346 across 69 pages all resolve**; outbound 67 absolute
+self-links resolve; schema **69 pages valid**, 21 Event nodes, 22 `FAQPage` nodes, 1,591 resolving graph
+references, all titles and descriptions unique; all five date assertions pass, including **58 indexable
+pages carrying no passed cohort date written as upcoming** across six past cohorts and zero booking
+promises on the six passed event pages. The only non-blocking line is the **28 January 2027 forecast,
+unchanged at 4 windows on 4 pages with 5 source files typing that date** - that is Cohort 5's sweep, it is
+not this cycle's, and the build's own note is right that it has to land the same morning because until it
+does nothing publishes at all. The 11 outbound warnings and 0/11 third-party reachability are the sandbox's
+egress policy, as on every cycle since 12 October.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap, no `llms` file and no answer-engine surface changes. The three files in this commit are
+`seo-data/geo-citations.md`, `outreach/review-list.md` and `IMPROVEMENTS.md`.
+
+**Mobile and desktop inspection.** Headless Chromium was launched and rendered a page in this sandbox
+before anything was written (158.0.8127.88, via the pre-installed Playwright at
+`/opt/node-tools/node_modules/playwright`), so the standing do-not-ship-without-inspection rule is
+satisfied rather than waived. **No page was screenshotted, because nothing under `src/` changed and there
+is therefore no changed page to inspect**; a capture would have measured yesterday's work.
+
+**Board state before anything was touched.** HEAD arrived detached at `e6e76b6`, which a fetch confirmed is
+`origin/main`'s tip, so rule 0's trap cost nothing. Tree clean. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `e6e76b6` (deploy finished 09:14 UTC, with a second successful deploy run at
+11:53), **nothing queued and nothing in progress**. **Production could not be read** - `oxfordagentic.com`
+is refused at CONNECT by the egress proxy and does not resolve for the fetch tool either - so `build.txt`
+was not polled and deployment state came from the Actions API, as on every cycle since 12 October.
+**No event fact was read or touched**: no date, venue, capacity, price or availability, because Luma is
+refused the same way.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026 and
+there are 32 guides. The week of 30 November to 6 December has none, and today's four probes declined on
+their merits rather than on the quota.
+
+**Expected benefit.** None to the site, and saying otherwise about a commit that changes no page would be
+dishonest. The benefit is four fields no later cycle needs to re-enter - two of them the biggest product
+categories adjacent to this offer - one rule for choosing the next task-led probe, one dated confirmation
+that the date gate held on the day a cohort passed, and one new name on Drummond's off-page list after
+fifteen cycles without one. **For Drummond, unchanged:** STATE.md task 4 (the Search Console service
+account) is the one item that unblocks rule 4, and backlog 22 (outcomes for the four most recent cohorts,
+the 3 December day included) is still the biggest piece of proof the site is missing.
+
 ### 5 Dec 2026 (09:00 UTC cycle) - no site change. An independent visual and accessibility sweep of all 68 built pages at 375, 768 and 1280px came back clean on every axis, and all four content candidates it then raised are already closed in this file or owned by an open pull request. 0 files in `src/` changed
 
 **What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked rules 3 and 4 and
