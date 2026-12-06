@@ -4588,8 +4588,155 @@ Status: `todo` · `blocked` (why) · `doing`
       a brand dimension to Drummond. **No copy was written and none should be until he answers.**
 
 
+178. `todo` (**four new axes declined on their merits, and two more declined before a probe was fired;
+    recorded so no cycle re-derives any of the six as a gap**; measured 6 Dec 2026 in the 20:00 UTC cycle) -
+    **the four full tables and source lists are in `seo-data/geo-citations.md`; this is the index of what
+    was closed.**
+    - **(a) Remote and hybrid attendance** - *"can I attend a one day hands-on AI bootcamp remotely online
+      livestream UK or is it in person only"*, absent from 20 sources. **Declined because the answer is
+      already published twice, in the two forms that matter.** Every programme page's own description opens
+      *"a one-day, in-person course in Oxford"*, and every `EducationEvent` node carries
+      `eventAttendanceMode: https://schema.org/OfflineEventAttendanceMode`, which `check-schema.mjs`
+      enforces as a **required** field across all 21 Event nodes. A machine reading this site cannot
+      conclude the day is remote. The adjacent "why travel to Oxford at all" axis has been probed four times
+      and is handled by `ai-bootcamp-vs-course-vs-exec-education`. **A Q&A here would restate a sentence
+      already on the page and a fact already in the graph.**
+    - **(b) The billable-hour objection** - *"if I automate my work with AI agents as a consultant who bills
+      by the hour will I lose billable revenue"*, absent from 19. **Declined on both gates.** The field is
+      the consulting trade press and the firms themselves - Axios, consultancy.uk twice, Deloitte, RSM,
+      McKinsey/BCG/Bain coverage. The intent is repricing a practice, not booking a day. **Genuinely new
+      rather than a re-ask:** `/guides/agentic-ai-for-consultants/` exists and the solo-consultant worth-it
+      axis was probed, but neither asks whether automating your own delivery eats your invoice.
+    - **(c) The education sector, which was the last untouched sector in the log** - *"hands-on AI training
+      day for school leaders and teachers UK one day in person build a workflow"*, absent from 18.
+      **Declined under the standing hard rule on sector pages.** ISA four times, BCS with Microsoft and
+      Cognizant running a **free national programme for educators**, the Raspberry Pi Foundation, Parent
+      Zone, TES, Northumbria, two local authorities. A free funded national programme in the field is the
+      same shape as the TechSoup/Google.org finding that killed the charity page on 16 October. Worth
+      recording because the blank was real - thirteen sectors probed, education the one left - so a later
+      cycle reading "no education content" as a gap can read this instead.
+    - **(d) Cancellation by the organiser for low numbers** - absent from 17, in a field of universities'
+      and councils' own terms-and-conditions pages. **Declined twice over**, and the second reason settles
+      it: the honest answer is a term binding this business, which is the class that declined client
+      disclosure, our own pricing, tax treatment and professional indemnity across 5 and 6 December, and the
+      class of backlog 139's legal notice. **Deliberately not filed as a new question for Drummond** - the
+      no-refunds decision of 13 September is published and he may consider the matter closed. A cycle that
+      wants to reopen it should point here rather than add a twenty-first ask.
+    - **(e) and (f), declined before a probe was fired, which is the dedupe working.** An
+      unattended-scheduling axis ("can I set an agent to run itself every week") looked absent on a reading
+      of the question column and carries an explicit standing verdict already - *"recorded so no cycle
+      writes a scheduling or trigger guide"*, on a field of sixteen platform vendors documenting their own
+      scheduling menu. An adversarial-security axis (prompt injection) was probed at **14:00 the same day**
+      and the field is security vendors with OWASP as the authority. **Both were caught by reading the log
+      before searching, which is backlog 136 and 174 paying for themselves inside one cycle.**
+
+179. `todo` (**a records defect in the loop's own evidence trail, found by paying for it and closed in the
+    same commit; the forward half of it is open and will recur**; found 6 Dec 2026 in the 20:00 UTC cycle) -
+    **a Search Console reading written to a dated file of its own is invisible to a cycle that was told the
+    baseline log holds them all, and the loop's standing instruction says exactly that.**
+    - **What happened.** The 4 December reading - the first fresh data since 9 September, and the most
+      valuable single file in `seo-data/` - went into `seo-data/2026-12-04-search-console.md`. No pointer
+      was left in `2026-08-24-search-console-baseline.md`, whose closing lines still read *"the freshest
+      data is still the 30 October 05:10 reading"* and *"fifteen consecutive cycles have now recorded this
+      reading as unavailable"*. `seo-data/README.md`, which opens with "Start here", listed the baseline log
+      and `geo-citations.md` and not the new file. **So the two files a cycle is pointed at both said the
+      freshest reading was 30 October, for two days.**
+    - **It is not hypothetical and the cost is measurable.** This cycle spent its first third establishing
+      that rule 4 was spent - re-reading the 4 December file, then checking each of its candidate pages
+      against the Shipped section to find that two were worked on 4 December and the rest barred. The
+      5 December 08:00 cycle recorded the same conclusion in its own words, and the 14:00 cycle again. **The
+      conclusion is correct and has now been re-derived three times** because the evidence trail does not
+      carry it where a cycle reads.
+    - **Closed by this commit, in `seo-data/` only**: a dated pointer section at the end of the baseline log
+      with the headline totals, which pages rule 4 then worked, the export's unchanged state and the
+      filename; and the new file named in `README.md` with the rule for the next one. No page changed, no
+      built file moved.
+    - **The open half, and why it is `todo` rather than `done`.** The next browser-attached reading will
+      arrive the same way, from a session that is not a cloud cycle and has not read this entry. **The rule
+      to apply is written at the end of the baseline log and in `README.md`, which are the two places such a
+      session is most likely to look** - but nothing enforces it. A check is possible (a dated
+      `seo-data/*-search-console.md` with no matching date named in the baseline log) and is **not worth
+      building yet**: readings arrive a few times a year, the rule is now written in both files, and a
+      twenty-line guard over a two-file folder is the kind of special case backlog 41 and 85 were put down
+      on. Revisit if a second reading lands unpointed.
+
+
 
 ## Shipped
+
+### 6 Dec 2026 (20:00 UTC cycle) - no page changed, and the thing that did change is the loop's own evidence trail: the 4 December Search Console reading has been sitting in a file nothing pointed at, while the two files a cycle is sent to both still said the freshest data was 30 October. Four new GEO axes declined, two more declined before a probe was fired, and the last untouched sector in the log is now filled with a no. 0 of 210 built files changed, 0 public URLs
+
+**Search Console: unavailable from this checkout, as on every cloud cycle, and the reading that exists was
+already spent.** One attempt, as the rules ask. `GSC_SERVICE_ACCOUNT_KEY` is still unset -
+`search-console-export.yml` ran green again at 14:37 UTC today and wrote nothing, and
+`seo-data/search-console-latest.md` is still absent from the tree, which is the documented pre-setup state
+rather than a failure. STATE.md task 4 is unchanged and is still the blocker. **Nothing was estimated and
+nothing inferred.**
+
+**Rule 4 fired on the 4 December reading and had nothing left in it, and establishing that is where this
+cycle's finding came from.** `/guides/agentic-ai-for-finance-teams/` was worked at 16:30 on 4 Dec and
+`/guides/scout-drafter-reviewer-pattern/` at 20:00 the same day; `/events/` carries a standing "leave it" at
+position 13.2; `/bootcamps/` was declined on the precedent that rewriting a hub title made CTR worse; and the
+two largest remaining zero-click queries are barred by backlog 173 or sit outside the ranking constraint by
+standing decision. **That took a third of the cycle, and it should have taken a minute.**
+
+- **The defect, and it is in `seo-data/` rather than on the site.** The 4 December reading went into
+  `seo-data/2026-12-04-search-console.md` and **no pointer was left anywhere a cycle reads**. The baseline
+  log's closing lines still read *"the freshest data is still the 30 October 05:10 reading"* and *"fifteen
+  consecutive cycles have now recorded this reading as unavailable"*. `seo-data/README.md`, which opens with
+  "Start here", listed the baseline log and `geo-citations.md` and not the new file. **The loop's own
+  standing instruction names the baseline log as the file that holds every reading so far.** It did not.
+- **The change.** A dated `## Update - 6 December 2026` section at the end of the baseline log carrying the
+  two headline windows (49 clicks / 876 impressions / 5.6% / position 9 over 28 days; 159 / 2,690 / 5.9% /
+  8.9 over three months), which pages rule 4 then worked and why the rest are barred, the export's unchanged
+  state, and the filename the detail lives in - plus the new file named in `README.md` with the rule for the
+  next one. **The detail was not copied**: the per-page table, the complete per-query table for the rule-4
+  page and the zero-click table stay in the file they were written in. Backlog 179 records the open half,
+  which is that the next browser-attached reading will arrive from a session that has not read this.
+- **Four new axes, four declines; two more declined before a probe was fired.** Full tables and source lists
+  in `seo-data/geo-citations.md`, indexed as backlog 178. The one worth reading is probe 1: the field has no
+  answer to *"can I join remotely"* - the engine's own closing line was *"I couldn't tell which bootcamp you
+  have in mind, so check the listing"* - and **this site already answers it twice**, in prose on every
+  programme page (*"a one-day, in-person course in Oxford"*) and as
+  `eventAttendanceMode: OfflineEventAttendanceMode` on all 21 Event nodes, enforced as a required field by
+  `check-schema.mjs`. **A gap in the field is not a gap on the site, and the second check is the one that
+  stopped a Q&A being written.** The education sector was the last of thirteen untouched and is now a
+  recorded no; the billable-hour objection is genuinely new and still fails both gates; the
+  organiser-cancellation axis is a term binding this business and was deliberately **not** added as a
+  twenty-first question for Drummond.
+- **The dedupe paid for itself inside one cycle.** All 348 strings were read in full before any search, per
+  the log's own header, and it cost two candidate axes before a probe was fired - unattended scheduling
+  (already carrying an explicit *"no cycle writes a scheduling or trigger guide"* verdict) and prompt
+  injection (probed at 14:00 the same day). That is backlog 136 and 174 working as written, in the order
+  they ask for.
+- **Known candidate 1 from the standing brief was checked and is already fixed.** `indexnow-ping.mjs`
+  line 126 maps `src/lib/home.ts` to `/` and nothing else, so a homepage FAQ edit no longer submits all 58
+  sitemap URLs. **Known candidate 2 is clean**: `check:dates` reports 58 indexable pages carrying no passed
+  cohort date written as upcoming across 6 past cohorts, with the only forecast window on 28 January 2027.
+  **Known candidate 3 was available and deliberately not used** - no Q&A was added, because no
+  answer-engine check this cycle showed a gap the site does not already answer.
+- **Backlog 148 was considered as the alternative ship and declined on scope.** The `OURS` gate in
+  `check-dates.mjs` is still a three-noun list, and its own entry lays out three competing shapes for a
+  general fix, none chosen, each needing measurement against the online-programme sentence at every horizon.
+  That guard is load-bearing - a red gate publishes nothing, which is what happened at 17:00 on 3 December -
+  so weakening it to widen it is not a focused cycle's work. **It needs a cycle of its own with horizon
+  testing, and this is the honest statement of that rather than a quiet skip.**
+
+**Checks.** `npm ci` then `npm run build` green: 69 pages, internal links clean, `check:schema` 69 pages
+valid with 21 Event nodes, 22 FAQPage nodes and 1,591 resolving internal graph references, `check:dates`
+green on all five gates. **All 210 built files byte-identical** to the pre-change build, verified by diffing
+`dist` before and after, because the three files this cycle touches are records and not pages. Outbound
+check reports 0 of 11 third-party links reachable and two LinkedIn URLs as errors; that is the sandbox
+proxy, not the links. The built site was served locally and inspected in headless Chromium at 375px and
+1280px to prove the inspection can run, as the standing decision requires. `indexnow-ping --dry-run` over
+the changed paths submits **nothing**: `seo-data/` and `IMPROVEMENTS.md` map to no URLs.
+
+**Production could not be read, as on every cloud cycle.** `oxfordagentic.com` is refused at CONNECT by the
+egress proxy (HTTP 403) and returns `ENOTFOUND` to the fetch tool, so no live page, no `build.txt` and no
+Luma page was read, and **no event fact was touched** - no date, venue, capacity, price or availability.
+Deployment state came from the Actions API: `Deploy to GitHub Pages` and `CI` both `completed/success` for
+`bad4a5f`, which `git fetch` confirms is `origin/main`'s tip, the deploy finishing 14:11:19 UTC, nothing
+queued and nothing in flight at 20:00.
 
 ### 6 Dec 2026 (14:00 UTC cycle) - the header's booking button is tracked on desktop and was not tracked on mobile, so `next_event_cta_click` has been a desktop-only count reading as the whole of header CTA intent. Two data attributes added to the one element that lacked them; 67 of 210 built files changed, no rendered byte moved, and the three screenshots are pixel-identical
 

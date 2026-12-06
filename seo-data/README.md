@@ -50,6 +50,12 @@ stays small.
   reasoning attached to it. Read it before trusting any GEO claim; Perplexity
   rankings and Google rankings diverge sharply and the loop conflated them until
   24 Aug 2026.
+- `2026-12-04-search-console.md` - the 4 December 2026 reading, taken through a logged-in
+  browser and the first fresh data since 9 September. Hand-written like the baseline log
+  rather than generated, and a separate file because it is one sitting rather than a running
+  log. **Every later dated reading goes in its own file the same way and gets a pointer
+  section at the end of the baseline log**, which is where a reader is sent for the complete
+  record. It was missing for two days and cost a cycle; see backlog 179 in `IMPROVEMENTS.md`.
 - `geo-citations.md` — rotating generative-engine probes, newest first.
 
 ## Manual CSV exports

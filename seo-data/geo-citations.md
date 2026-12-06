@@ -17,6 +17,61 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-06 (20:00 UTC cycle) - FOUR NEW AXES, ALL FOUR DECLINED, AND THE ONE WORTH READING IS PROBE 1: THE FIELD HAS NO ANSWER TO "CAN I JOIN REMOTELY" AND THIS SITE ALREADY ANSWERS IT TWICE, IN PROSE ON EVERY PROGRAMME PAGE AND AS `OfflineEventAttendanceMode` ON ALL 21 EVENT NODES. THE LAST UNTOUCHED SECTOR IN THE LOG IS NOW FILLED WITH A NO. NO SITE CHANGE SHIPPED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the
+N sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403) and returns `ENOTFOUND` to the fetch tool, so no live page, no
+`build.txt` and no Luma page was read, and **no event fact was touched** - no date, venue, capacity, price
+or availability. Deployment state came from the Actions API: `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `bad4a5f`, which `git fetch` confirms is `origin/main`'s tip, the deploy finishing
+14:11:19 UTC, nothing queued and nothing in flight at 20:00.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. It cost two
+candidate axes before a probe was fired, which is the dedupe working: an unattended-scheduling axis ("can I
+set an agent to run itself every week") and an adversarial-security axis (prompt injection) both looked
+absent on a reading of the question column and both are already worked - the first carries an explicit
+*"recorded so no cycle writes a scheduling or trigger guide"* verdict, the second was probed at 14:00 today
+and the field is security vendors. The four below were chosen by reading, then confirmed by keyword after
+the fact: **remote and hybrid attendance** (`attend remotely` 0, `hybrid` 1, `livestream` 2), **the
+billable-hour objection** (not a string in the log; the nearest neighbours ask whether a solo consultant
+should come at all, never whether automating delivery cannibalises the invoice), **the education sector**
+(`teacher` 1, and all 78 hits on `school` are "business school"), and **cancellation by the organiser for
+low numbers** (the attendee-cancellation side was probed on 11 and 15 Nov; the organiser's side never).
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| can I attend a one day hands-on AI bootcamp remotely online livestream UK or is it in person only | **No** (0 of 20) | `eventbrite.co.uk` (nine separate listings), `shortcourses.lsbu.ac.uk` (four pages), `meetup.com` (two), `lboro.ac.uk`, `journalism.co.uk`, `brainstation.io` | **Declined, and the reason is that the answer is already published in both of the forms that matter.** The field returned listings and university short courses, and the engine's own closing line was *"I couldn't tell which bootcamp you have in mind, so check the listing"* - so there is a gap in the field, and this site is not in it. But there is nothing to write: every programme page's own description opens *"a one-day, in-person course in Oxford"*, and **every `EducationEvent` node carries `eventAttendanceMode: https://schema.org/OfflineEventAttendanceMode`**, which `scripts/check-schema.mjs` enforces as a required field across all 21 Event nodes. A machine reading this site cannot conclude the day is remote. The adjacent axis - *why* travel to Oxford rather than take an online course - has been probed four times and is handled by `ai-bootcamp-vs-course-vs-exec-education`. **A Q&A here would restate a sentence already on the page and a fact already in the graph.** Nothing was written. |
+| if I automate my work with AI agents as a consultant who bills by the hour will I lose billable revenue | **No** (0 of 19) | `axios.com` (three), `consultancy.uk` (two), `enterprisedna.co` (four), `finance.yahoo.com`, `rsmus.com`, `the-decoder.com` (Deloitte to its own consultants), `teamwork.com`, `futurice.com`, `marketscale.com`, `medium.com`, `dev.to` | **Declined on both gates, and it is the cleanest institutional field of the week.** The subject is the consulting industry's own pricing model, held by the trade press and by the firms themselves - Axios, consultancy.uk twice, Deloitte, McKinsey/BCG/Bain coverage, RSM - which is the gate refused outright. The intent is also wrong for us: this searcher is **repricing a practice**, not booking a day in Oxford, and the field's own answer is "price outcomes, not effort", which is a commercial-model question this business has no standing to answer. Recorded as genuinely new rather than a re-ask: `/guides/agentic-ai-for-consultants/` exists and the solo-consultant worth-it axis was probed, but neither asks whether automating your own delivery eats your invoice. **New, and still a no.** Nothing was written. |
+| hands-on AI training day for school leaders and teachers UK one day in person build a workflow | **No** (0 of 18) | `isaschools.org.uk` (four separate events), `eventbrite.co.uk` (two), `northumbria.ac.uk` (two), `bcs.org` (with Microsoft and Cognizant), `raspberrypi.org`, `parentzone.org.uk`, `tes.com`, `computingatschool.org.uk`, `creativeeducation.co.uk`, `skills.southglos.gov.uk`, `leadership.hias.hants.gov.uk` | **Declined under the standing hard rule on sector pages, and this fills the last untouched sector in the log.** Sector bodies and institutions on their own subject: the Independent Schools Association four times, BCS with Microsoft and Cognizant running a free national programme for educators, the Raspberry Pi Foundation, Parent Zone, TES, Northumbria, and two local authorities. The 16 October charity probe killed sector guides on exactly this evidence and nothing here reopens them. A free funded national programme in the field is the same shape as the TechSoup/Google.org finding that killed the charity page. **Worth recording precisely because the blank was real** - thirteen sectors have been probed and education was the one left - **so the next cycle reading "no education content" as a gap can read this instead.** Nothing was written. |
+| what happens if a one day training course is cancelled because not enough people booked UK minimum numbers | **No** (0 of 17) | `liverpool.ac.uk` (two), `acpohe.csp.org.uk` (two), `leedsbeckett.ac.uk`, `pace.cam.ac.uk`, `ucl.ac.uk`, `swansea.gov.uk`, `westnorthants.gov.uk`, `cherwell.gov.uk`, `coventry.gov.uk`, `adultlearningbc.ac.uk`, `londonchamber.co.uk`, `bhs.org.uk`, `sprintlaw.co.uk` | **Declined twice over, and the second reason is the one that settles it.** The field is providers' own terms-and-conditions pages - universities, councils, professional bodies - which is the institutional gate in its purest form, and the engine's own summary is a survey of other people's contracts. More to the point, **the honest answer is a term binding this business**: what we do if a day does not fill. That is the same class as the rule that declined client disclosure, our own pricing, tax treatment and professional indemnity across 5 and 6 December, and the same class as backlog 139's legal notice. **The loop will not draft a cancellation term.** It is also not being filed as a new question for Drummond: the no-refunds decision of 13 September is published, he may well consider the matter closed, and a cycle that wants to reopen it should point at this entry rather than at a fresh ask. Nothing was written. |
+
+### What this cycle shipped instead, and it is not a page
+
+Rule 4 fired on the 4 December reading and had nothing left in it - `/guides/agentic-ai-for-finance-teams/`
+was worked at 16:30 on 4 Dec, `/guides/scout-drafter-reviewer-pattern/` at 20:00 the same day, `/events/`
+carries a standing "leave it" at position 13.2, `/bootcamps/` was declined on the precedent that rewriting a
+hub title made CTR worse, and the two largest remaining zero-click queries are barred (backlog 173) or
+outside the ranking constraint by standing decision. **Establishing that cost this cycle real time, and the
+reason is a records defect rather than a shortage of evidence:** the 4 December reading was written to a
+file of its own and no pointer was left in `2026-08-24-search-console-baseline.md`, whose closing lines
+still read *"the freshest data is still the 30 October 05:10 reading"*. The loop's own standing instruction
+names that file as the one that *"holds every Search Console reading so far"*. It did not. **That is what
+this commit fixes**, in `seo-data/` only: a dated pointer section at the end of the baseline log with the
+headline totals and the filename, and the new file named in `seo-data/README.md`. No page changed.
+
+### Off-page (rule 10): the dedupe came back empty again, and no entry was added
+
+`eventbrite.co.uk` and `brainstation.io` are already on `outreach/review-list.md`. `isaschools.org.uk`,
+`bcs.org`, `raspberrypi.org` and `tes.com` are education sector bodies writing on their own subject, which
+is the class declined on 5 December alongside the professional bodies. `shortcourses.lsbu.ac.uk`,
+`northumbria.ac.uk`, `pace.cam.ac.uk`, `ucl.ac.uk`, `liverpool.ac.uk` and `leedsbeckett.ac.uk` are
+competing providers, not directories. The council and `gov.uk`-adjacent pages are not approach targets.
+`consultancy.uk` and `axios.com` were considered and set aside as trade press rather than listing hosts -
+an approach there is a pitch, not a submission, and that is a decision for Drummond and not a line on a
+directory list. **Nothing was contacted, submitted, claimed, signed up for or paid for.**
+
 ## 2026-12-06 (14:00 UTC cycle) - FOUR NEW AXES, ALL FOUR DECLINED, AND THE USEFUL FINDING IS NOT A GAP IN THE FIELD BUT A COMPETITOR IN IT: ICAEW RUNS ITS OWN ONE-DAY IN-PERSON GENERATIVE AI CLASSROOM COURSES FOR ACCOUNTANTS, PRICED IN VERIFIABLE CPD HOURS WE CANNOT OFFER, AGAINST THE EXACT BUYER OF THIS SITE'S BEST-EVIDENCED GUIDE. ONE CANDIDATE ON-DOMAIN CAUSE MEASURED AND DISPROVED. THE SITE CHANGE THIS CYCLE SHIPPED CAME FROM ELSEWHERE
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

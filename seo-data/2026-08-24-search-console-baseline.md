@@ -1412,3 +1412,42 @@ nothing.
 on this list.** `STATE.md` task 4 has them: create the service account, add it as a user on the
 `sc-domain:oxfordagentic.com` property, put its key in the `GSC_SERVICE_ACCOUNT_KEY` repository
 secret. Fifteen consecutive cycles have now recorded this reading as unavailable.
+
+## Update - 6 December 2026, 20:00 GMT - THIS LOG STOPPED BEING THE WHOLE RECORD ON 4 DECEMBER, AND THIS SECTION EXISTS TO MAKE IT ONE AGAIN
+
+**Fresh Search Console data arrived on 4 December 2026 and was written to a file of its own:
+`seo-data/2026-12-04-search-console.md`.** Nothing was appended here, so for two days the
+entry above this one has read as current - *"the freshest data is still the 30 October 05:10
+reading"* and *"fifteen consecutive cycles have now recorded this reading as unavailable"* -
+and both sentences are now false. The loop's own standing instruction names **this file** as
+the one that holds every reading so far, so a cycle that followed it landed on a log whose
+last word was "unavailable" while a complete fresh reading sat two files away.
+
+**The headline figures, so this log is complete.** The per-page table, the complete per-query
+table for the rule-4 page and the zero-click table are in that file and are not reproduced
+here.
+
+- **28 days, 5 Nov - 2 Dec 2026: 49 clicks, 876 impressions, 5.6% CTR, average position 9.**
+- **3 months, 3 Sep - 2 Dec 2026: 159 clicks, 2,690 impressions, 5.9% CTR, average position 8.9.**
+- Read through Drummond's logged-in Search Console in a browser-attached session at 16:30,
+  not a cloud cycle and not the export. Property `sc-domain:oxfordagentic.com`, search type Web.
+- **The first fresh reading since 9 September 2026**, and it fired rule 4 twice before the day
+  was out: the 16:30 session worked `/guides/agentic-ai-for-finance-teams/` (55 impressions,
+  0 clicks, position 8.5, and 100% of its named demand one worth-it question) and the 20:00
+  cycle worked `/guides/scout-drafter-reviewer-pattern/` (the site's largest zero-click query
+  at 93 impressions, position 6.8). **Both are spent.** `/events/` carries a standing "leave
+  it" at position 13.2, `/bootcamps/` was declined on the precedent that rewriting a hub title
+  made CTR worse, and the two largest remaining zero-click queries are barred by backlog 173
+  or sit outside the ranking constraint by standing decision.
+
+**The export is still not the source, and task 4 is still the blocker.**
+`GSC_SERVICE_ACCOUNT_KEY` remains unset: `search-console-export.yml` ran green again at
+14:37 UTC today and wrote nothing, and `seo-data/search-console-latest.md` is still absent
+from the tree, which is the documented pre-setup state rather than a failure. A headless
+cloud cycle still cannot take a reading of its own.
+
+**The rule this adds, and it is about where a reading goes rather than what one says.** A
+reading recorded only in a dated file of its own is invisible to a reader who was told this
+file holds them all. So: **a dated file per browser-attached reading is right, and a pointer
+here is not optional.** Append the date, the headline totals, which pages rule 4 then worked,
+and the filename - and leave the detail where it was written. Recorded as backlog 179.
