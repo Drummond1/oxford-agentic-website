@@ -4519,9 +4519,219 @@ Status: `todo` · `blocked` (why) · `doing`
       reported as **8 top-level and 13 nested entity** - so the cheapest version of this check is to read
       what the build already prints before writing a second one.
 
+176. `todo` (**one new sub-axis of the guide link graph measured and deliberately not taken, and two
+    near-misses recorded with the rule that caught both**; measured 6 Dec 2026 in the 08:00 UTC cycle on the
+    built site) - **the inbound-link census splits in two if you strip navigation, and only one half is a
+    number worth having. Neither half is a defect.**
+    - **What is new, and it is a real measurement rather than a re-run.** Counting inbound internal links
+      per guide across all 69 built pages **twice** - once as backlog 130(b) counts them, and once with
+      `<nav>`, `<aside>` and `<footer>` stripped so only links inside prose and the guides index survive -
+      gives **5 to 12** the first way and **1 to 9** the second. Four guides sit at 1 on the stripped count,
+      reachable only from the guides index and from no other guide's body copy:
+      `agentic-ai-for-consultants`, `agentic-ai-for-finance-teams`,
+      `agentic-ai-for-public-sector-and-nhs-leaders` and `agentic-ai-glossary`. Every other guide has 2 to 9,
+      and `scout-drafter-reviewer-pattern` has 9.
+    - **Not taken, and the reason is the shape of the fix rather than the size of the number.** The only way
+      to raise a prose count is to write a sentence in another guide's body that carries the link, which is
+      a copy change to a page that did not ask for one, in service of a link. The 15 Oct fix that put every
+      guide on about four inbound links did it the honest way, by sharing out a navigation block that
+      already existed, and its own entry records the **honest limit** that this does not explain why those
+      guides are absent from their own queries and was not offered as the cause. Nothing since has made that
+      cause any clearer. **A prose link is not a worse idea than the nav link; it is the same idea with
+      copy attached, and the copy would exist only to hold the link.**
+    - **Why it is written down rather than left unsaid.** A later cycle with no Search Console data will
+      measure this and read "1 inbound link" as an orphan finding. It is not one. Backlog 130(b) closed the
+      total axis with the same four slugs at the bottom of it, and the four are at 5, 5, 5 and 6 - the
+      median is 6 - so the site's own navigation is already pointing at them.
+    - **Near-miss 1, and it is backlog 174's rule again: the strip is what made it look like a defect.**
+      The first run of this census stripped `<nav>` and reported those four guides at **one inbound link in
+      the whole site**, which read as a regression against the 15 Oct fix. It is not: the "More guides"
+      block is `<nav class="more">`, so stripping navigation strips the very fix being checked. **Any
+      measurement of this site's link graph has to say which of the two numbers it is reporting**, because
+      the two differ by a factor of five on exactly the pages a cycle is most tempted to act on.
+    - **Near-miss 2, same family, and the answer was in the checker's own comment.** The two programme pages
+      with no day on sale publish *"the places left in the next one are shown on its booking page"*
+      (Second Brain) and *"Pricing sits on each event's booking page"* (Coding), which reads as a page
+      pointing at a booking page that does not exist. **It is deliberate and it is documented.**
+      `scripts/check-dates.mjs` keys its six `BOOKING_PROMISES` patterns on the determiner - *"the booking
+      page"* and *"this page"* presuppose one that exists, while *"its booking page"* and *"each event's
+      booking page"* stay true between cohorts - and the 28 November 20:00 commit rewrote all three
+      programme pages into the second shape for exactly this reason. The check reports **0 findings on 2
+      programme pages** because the copy was built to pass it honestly, not because the phrase list is
+      blind. **Read the comment above a check before treating its green as a gap.**
+
+177. `todo` **(needs Drummond, a positioning call with a brand dimension, and the first probe in this
+    project's log to produce one; found 6 Dec 2026 in the 08:00 UTC cycle)** - **an answer engine asked to
+    choose between this business and a named competitor compared two names. The page this site has for being
+    chosen from compares three categories and names nobody.**
+    - **The evidence, in full in `seo-data/geo-citations.md`.** Asked *"Cambridge Judge agentic AI programme
+      or one day Oxford agentic AI bootcamp which is better for a business leader"*, the engine returned
+      **35 sources with no page of `oxfordagentic.com` among them**, described our day from two passed Luma
+      listings and an aggregator, surfaced neither 28 January 2027 nor Jesus College, and recommended
+      Cambridge Judge - giving as our drawbacks that the day "covers less strategy" and that **"its provider
+      and price are less clear"**.
+    - **The page in question is not a minor one.** `ai-bootcamp-vs-course-vs-exec-education` is one of only
+      **two** pages an answer engine has ever cited this site for anywhere in this log. It compares
+      bootcamp, course and executive education as categories, which is the right frame for a buyer who does
+      not yet know what they want. It is the wrong frame for the buyer in this probe, who has two
+      prospectuses open.
+    - **The decision, and it is one line from Drummond either way.** Should that page name specific
+      alternatives - a named business school's three-day agentic programme, the University of Oxford's own
+      online and in-person AI programmes, a named commercial training provider - and say plainly who each
+      is for and when it is the better buy? **Arguments for:** it is the only page that could win a named
+      comparison, honest comparison is this site's whole method elsewhere, and the engine is already running
+      the comparison without us. **Arguments against:** it puts competitors' names on the site that sells
+      the day, it invites a response, it would need checking as their prices and dates move, and it sits
+      beside the independence disclaimer in a way that needs care.
+    - **Why no cycle should take this on its own.** It is the same class as backlog 162 - naming a third
+      party on a page that sells - and this loop's standing instruction is to leave positioning calls with
+      a brand dimension to Drummond. **No copy was written and none should be until he answers.**
+
 
 
 ## Shipped
+
+### 6 Dec 2026 (08:00 UTC cycle) - no site change, the sixth in a row, and this one produced the first probe in the project's log where an engine argued a case against this business rather than failing to find it: asked to choose between us and a named competitor, it described our day from two passed Luma listings and an aggregator, surfaced neither our date nor our venue, and gave "its provider and price are less clear" as a reason to book Cambridge. Two further axes declined, two link censuses run, two near-misses caught, and one positioning question filed for Drummond. 0 files in `src/` changed
+
+**What this cycle ran that the 02:00 cycle six hours earlier did not.** That cycle worked the workflow's own
+lifecycle and put a dated commercial probe at Cohort 5's venue and month. This one went at the one blind
+spot left in the 348-string dedupe, read in full first: **the list never names anybody else.** Not one of
+the 348 strings names a competing provider or institution. So probe 1 named the competitor the 02:00 cycle
+had watched an engine hand our buyer, and probes 2 and 3 opened two further absent families, the
+adversarial security of an agent and professional indemnity insurance.
+
+**The finding, and it is a change in kind rather than another repetition.** Full tables and source lists in
+`seo-data/geo-citations.md`; the off-page reading is in `outreach/review-list.md`.
+
+- Asked *"Cambridge Judge agentic AI programme or one day Oxford agentic AI bootcamp which is better for a
+  business leader"*, the engine returned **35 sources in two result sets with no page of
+  `oxfordagentic.com` among them** - and described our day at length anyway, from
+  `luma.com/oxfordagentic2` (the passed 16 September day), `luma.com/k7c2rm5s` (Cohort 1, 21 July) and
+  `planomato.com`, a third-party aggregator page about the Second Brain Bootcamp that we did not create.
+  **Fifth consecutive dated or commercial probe since 24 November answered from passed Luma listings**, and
+  the first in which the answer is a recommendation rather than a failure to find anything.
+- **Neither 28 January 2027 nor Jesus College reached the answer.** Cohort 4 ran on 3 December, so there was
+  no second live Agentic date to confuse it with.
+- **The two drawbacks it named are worth quoting.** Our day "covers less strategy", which is true and
+  deliberate, and **"its provider and price are less clear"**, with "the listings are run by smaller groups
+  rather than by the university itself". Price is settled policy and the independence line is the disclaimer
+  working as designed, reported back as a weakness. The remainder is **provider clarity**, which is the
+  `Organization` node's missing third-party `sameAs` - the oldest ask on the off-page list - appearing for
+  the first time as a line in an engine's verdict rather than as a structured-data observation.
+- **What it recommended instead, for the second time in six hours:** Cambridge Judge's "Agentic AI: Design,
+  Build, Govern", reported as three days at £5,200 + VAT with nameable dates and a faculty-reviewed 90-day
+  roadmap. **That price and those dates are the engine's report and were not verified** - `jbs.cam.ac.uk`
+  does not resolve from this sandbox - and nothing here depends on them being exact. The asymmetry does.
+- **Both candidate on-domain causes were measured on this build and both are false, so nothing shipped.**
+  The Cohort 5 page carries the date and venue in its `<title>`, meta description, `capsule` and
+  `EducationEvent` node, is self-canonical and indexable, and is first in the `ItemList` on `/events/`;
+  `dist/llms.txt` opens its **Next events** section with that date, those times and that venue; `robots.txt`
+  allows every named AI crawler explicitly; and the day on sale is linked from **66 of 69 built pages with
+  209 anchors**. **There is no site change here and writing one would be inventing a cause.**
+
+**Two declines, and both land under the rule the last three cycles converged on.**
+
+- **Prompt injection against an agent that reads company email** returned ten sources that are security
+  vendors, security trade press and a news site, with OWASP named as the authority inside the answer. That
+  is the winnable gate refused outright, and converting fails too: the reader is risk-assessing an agent
+  somebody else built. The engine's own practical answer - least privilege, a human approving high-risk
+  actions, treat inbound content as untrusted - is what `where-the-human-goes-in-an-agentic-workflow`,
+  `how-to-notice-when-an-ai-workflow-is-wrong` and `getting-an-ai-workflow-past-it-and-legal` publish.
+  **Eighth consecutive cycle in which an unrelated field's own answer resolves to the reviewer rung this
+  site already describes.** One reason specific to this axis is now on the record: a guide on defending
+  against prompt injection would be a security claim, and this project cannot stand behind one.
+- **Professional indemnity insurance for work an agent did** is barred rather than merely unwinnable, and it
+  closes the professional-risk family. The honest answer is the asker's own policy wording and their broker
+  in writing - the engine said exactly that, and reported no public precedent of such a claim - which is the
+  same rule that declined the client-disclosure and own-pricing axes on 5 December. **Third field in three
+  days whose answer is a contract that binds the asker.** The field is also one broker across six of
+  sixteen sources, so there is no quality gap to fill either.
+
+**Two censuses run and two near-misses caught before they became changes, both filed as backlog 176.**
+
+- **Inbound internal links per guide, counted two ways on all 69 built pages.** As backlog 130(b) counts
+  them: **5 to 12 per guide, median 6**, which replicates that reading exactly on a build two cohorts newer.
+  With navigation stripped so only prose and the guides index survive: **1 to 9**, with four guides at 1.
+  **Not a defect and not taken** - the only way to raise a prose count is to write a sentence in another
+  guide purely to hold a link, and the 15 Oct fix that put every guide on about four inbound links already
+  did the honest version of this by sharing out a block that existed.
+- **The first near-miss is backlog 174's rule again.** Stripping `<nav>` strips `<nav class="more">`, which
+  *is* the "More guides" block the 15 Oct fix built - so the strip removes the very fix being checked and
+  made four guides read as orphans against it. Any measurement of this link graph now has to say which of
+  the two numbers it reports.
+- **The second near-miss had its answer in the checker's own comment.** The two programme pages with no day
+  on sale say "the places left in the next one are shown on its booking page" and "Pricing sits on each
+  event's booking page", which reads as pointing at a booking page that does not exist. It is deliberate:
+  `scripts/check-dates.mjs` keys its six `BOOKING_PROMISES` patterns on the determiner, and the 28 November
+  commit rewrote all three programme pages into the shape that stays true between cohorts. **Read the
+  comment above a check before treating its green as a gap.**
+
+**Rule 4, and why it produced nothing for the sixth cycle running.**
+`seo-data/2026-12-04-search-console.md` is still the freshest reading and is still newer than the August
+baseline, so rule 4 applied rather than rule 5. Its two actionable pages were fixed on 4 December
+(`47cc5d9` and `04af24b`), `/events/` at 2% is the reading's own named false positive at position 13.2,
+`/bootcamps/` and `/bootcamps/oxford-agentic-bootcamp/` remain the only candidates and remain unworkable
+without query-level data, and the second-largest zero-click query is backlog 173 and correctly closed.
+**No number was estimated and none was read live.** Rule 3 was attempted once: `GSC_SERVICE_ACCOUNT_KEY` is
+unset, `gcloud` reports no credentialed accounts, and `seo-data/` holds no export newer than 4 December.
+**STATE.md task 4 remains the single item that would stop rule 4 repeating itself**, and this is the sixth
+consecutive cycle to say so.
+
+**Off-page (rule 10): no new host, and the dedupe was run before the entry was written.** Everything probe 1
+surfaced is already on the list - both Luma pages, `planomato.com`, `nobleprog.co.uk` - and the University of
+Oxford's own `sbs.ox.ac.uk`, `conted.ox.ac.uk` and `lifelong-learning.ox.ac.uk` are not approached for the
+brand reason the design guidelines exist for. The security and insurance probes returned nothing but security
+vendors, brokers and comparison sites. What was filed is the **named-comparison evidence** against the two
+oldest asks, not a new name. Nothing contacted, submitted, claimed, signed up for or paid for.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**. Internal links **3,346 across 69 pages all
+resolve**; outbound 67 absolute self-links resolve; schema **69 pages valid**, 21 Event nodes (8 top-level,
+13 nested entity), 22 `FAQPage` nodes, 1,591 resolving graph references, 59 well-formed breadcrumb trails,
+all titles and descriptions unique; all five date assertions pass, including **58 indexable pages carrying
+no passed cohort date written as upcoming** across six past cohorts, zero booking promises on the six passed
+event pages and zero on the two programme pages with no day on sale. The only non-blocking line is the
+**28 January 2027 forecast, unchanged at 4 windows on 4 pages with 5 source files typing that date** - that
+is Cohort 5's own sweep and it has to land the morning the day passes, because until it does nothing
+publishes at all. The 11 outbound warnings and 0/11 third-party reachability are the sandbox's egress
+policy, as on every cycle since 12 October.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap, no `llms` file and no answer-engine surface changes. The three files in this commit are
+`seo-data/geo-citations.md`, `outreach/review-list.md` and `IMPROVEMENTS.md`.
+
+**Mobile and desktop inspection.** Headless Chromium was launched and rendered in this sandbox before
+anything was written (158.0.8127.88, via the pre-installed Playwright at
+`/opt/node-tools/node_modules/playwright`), so the standing do-not-ship-without-inspection rule is satisfied
+rather than waived. **No page was screenshotted, because nothing under `src/` changed and there is therefore
+no changed page to inspect.**
+
+**Board state before anything was touched.** HEAD arrived at `86d755a`, which a fetch confirmed is
+`origin/main`'s tip, so rule 0's detached-HEAD trap cost nothing. Tree clean. `Deploy to GitHub Pages` and
+`CI` both `completed/success` for `86d755a`, the deploy's three jobs green - **including its own `Confirm
+this commit is live` gate, which is the strongest available evidence that production serves this SHA** -
+finished 02:09:08 UTC on 6 December, nothing queued and nothing in progress. **Production could not be
+read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403) and returns `ENOTFOUND`
+to the fetch tool - so `build.txt` was not polled and deployment state came from the Actions API, as on
+every cycle since 12 October. **No event fact was read or touched**: no date, venue, capacity, price or
+availability, because `luma.com` is refused the same way. Seven open pull requests were listed and none was
+touched.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026 and
+there are 32 guides. The week of 30 November to 6 December has none, and this cycle's three probes declined
+or produced a positioning question rather than a guide.
+
+**Expected benefit.** None to the site, and saying otherwise about a commit that changes no page would be
+dishonest. The benefit is one blind spot in the probe log closed - the list now names a competitor once -
+two axis families recorded as declined rather than unexamined, one link census replicated on a newer build
+with its two numbers distinguished so a later cycle cannot misread either, two near-misses caught before
+they became changes, and **one sentence to put in front of Drummond that none of the earlier readings
+gave him**: an engine asked to choose between this business and a named competitor could not confirm who
+runs our day, and said so in its reasons. For Drummond: backlog 177 is a one-line positioning call; STATE.md
+task 4 (the Search Console service account) is still the one item that unblocks rule 4, now six cycles old;
+backlog 22 (outcomes for the four most recent cohorts) is still the biggest piece of proof the site is
+missing; and the two passed Luma listings, the `allai.events` record and one third-party `sameAs` are still
+the only things on the list standing between an answer engine and the single day the site has left to sell,
+53 days out.
 
 ### 6 Dec 2026 (02:00 UTC cycle) - no site change, the fifth in a row, and the one thing in it worth Drummond's attention is not a decline: a dated commercial probe aimed at Cohort 5's own venue and month got no page of this site in nineteen results, and the engine, having failed to confirm our only bookable day, handed the buyer two competitors it could confirm. Three new GEO axes about the workflow's own lifecycle all declined, one inbound-link census run clean, and one method trap tripped and written down. 0 files in `src/` changed
 

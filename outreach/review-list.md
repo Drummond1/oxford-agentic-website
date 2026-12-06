@@ -11,6 +11,40 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host - but the first direct evidence that the
+  missing third-party identity costs a comparison rather than only a citation. An engine asked to choose
+  between this business and a named competitor gave "its provider and price are less clear" as a reason to
+  book the competitor.** 6 Dec 2026 (08:00 UTC cycle), probe 1. Recorded here rather than only in the GEO
+  log because it is the strongest argument yet for the two oldest items in `outreach/off-page-listings.md`,
+  and because it is an argument of a different kind from the four readings before it.
+  - What was asked: *"Cambridge Judge agentic AI programme or one day Oxford agentic AI bootcamp which is
+    better for a business leader"* - the question a buyer asks with two options already in front of them,
+    and the first of the 348 probes in this project's log to name anybody else.
+  - **No page of `oxfordagentic.com` in 35 sources**, and yet our day was described at length. The
+    description came from `luma.com/oxfordagentic2` (the passed 16 September day), `luma.com/k7c2rm5s`
+    (Cohort 1, 21 July) and `planomato.com`. All three are already on this list or in
+    `off-page-listings.md`. **Neither 28 January 2027 nor Jesus College reached the answer**, and Cohort 4
+    had already run, so there was no second live date to confuse it.
+  - **The sentence to read twice:** our day's drawback was given as *"its provider and price are less
+    clear"*, with *"the listings are run by smaller groups rather than by the university itself"*. Price is
+    settled policy and independence is the disclaimer working as intended. **Provider clarity is the
+    `Organization` node's missing third-party `sameAs`** - the oldest ask in `off-page-listings.md` - and it
+    has now appeared as a line in an engine's verdict rather than as a structured-data observation.
+  - **What it recommended instead, for the second time in six hours:** Cambridge Judge's *"Agentic AI:
+    Design, Build, Govern"*, reported as three days at £5,200 + VAT with nameable dates. **That price and
+    those dates are the engine's report and were not verified** - `jbs.cam.ac.uk` does not resolve from this
+    sandbox - and the point does not depend on them. The asymmetry does: a confirmable date and a published
+    price on one side, an unpindownable provider on the other.
+  - **Also surfaced and deliberately not added as finds:** `nobleprog.co.uk/agentic-ai/training/oxford` and
+    `planomato.com` are both already on this list, and the University of Oxford's own `sbs.ox.ac.uk`,
+    `conted.ox.ac.uk` and `lifelong-learning.ox.ac.uk` are not approached for the brand reason the design
+    guidelines exist for. Written down so a later cycle does not spend a find on any of them.
+  - **Nothing was contacted, submitted, claimed, signed up for or paid for, and no account was made.** The
+    asks are unchanged and all three are Drummond's: the two passed Luma listings, the `allai.events` record
+    still dated 21 Jul 2026, and a LinkedIn Company Page or a real Luma calendar URL to put one third-party
+    `sameAs` on the `Organization` node. Copy for the listings is already drafted in
+    `outreach/submission-drafts.md`.
+
 - **No new host - but the standing Luma and `allai.events` ask has changed from a nuisance into the lever
   standing in front of the only day left to sell, and that is worth re-reading before anything else on this
   list.** 6 Dec 2026 (02:00 UTC cycle), found by one dated commercial probe naming **Cohort 5's own venue

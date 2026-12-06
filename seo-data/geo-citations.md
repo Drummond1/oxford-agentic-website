@@ -17,6 +17,104 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-06 (08:00 UTC cycle) - THREE NEW AXES, AND THE FIRST ONE IS THE FINDING: ASKED TO CHOOSE BETWEEN US AND A NAMED COMPETITOR, THE ENGINE DESCRIBED OUR DAY ENTIRELY FROM PASSED LUMA LISTINGS AND AN AGGREGATOR, SURFACED NEITHER OUR DATE NOR OUR VENUE, AND GAVE "ITS PROVIDER AND PRICE ARE LESS CLEAR" AS A REASON TO BOOK CAMBRIDGE INSTEAD. TWO OTHER AXES DECLINED. NO SITE CHANGE SHIPPED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the
+N sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403) and returns `ENOTFOUND` to the fetch tool, so no live page, no
+`build.txt` and no Luma page was read, and **no event fact was touched** - no date, venue, capacity, price
+or availability. Deployment state came from the Actions API: `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `86d755a`, which a fetch confirmed is `origin/main`'s tip, with the deploy's three
+jobs green - including its own `Confirm this commit is live` gate - and finished at 02:09:08 UTC on
+6 December, nothing queued and nothing in flight.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. The axis family is
+new on purpose. The 02:00 cycle today worked the workflow's own lifecycle; 5 December worked the buyer's
+circumstances, then money and task shapes, then the format of the day. The whole list has one blind spot
+left that is not a variation on something already asked: **it never names anybody else.** Not one of the 348
+strings names a competing provider or institution - the nearest are *"one day AI bootcamp or university
+short course, which is better for business leaders UK"* and *"is it better to learn AI agents from a
+practitioner who builds them or from a university lecturer"*, both generic. So probe 1 names the competitor
+the 02:00 cycle watched an engine hand our buyer six hours earlier. Probes 2 and 3 open two further absent
+families: the **adversarial security** of an agent (`prompt injection` 0, `inject` 0, `attack` 0,
+`exfiltrat` 0, `malicious` 0, `hacked` 0 across the question column) and **professional indemnity
+insurance** (`insurance` 0, `indemnity` 0, `liability` 1, which is the generic *"who is responsible when an
+AI agent makes a mistake"*). Keyword counts confirmed what reading the list had already decided, in that
+order and not the other way round.
+
+**Near-misses rejected before being asked, so no cycle refiles them.** *"is it better to learn AI agents
+from a practitioner who builds them or from a university lecturer, business course UK"* is probe 1 without
+the names, and its verdict is already in this log; the names are the whole point here, because they are what
+puts a price, a date and a brochure on the other side of the comparison. *"is it safe to let an AI agent
+send emails or take actions on my behalf at work"* is the trust-and-permissions axis, where probe 2 asks
+whether a third party can turn the agent against its owner. *"who is responsible when an AI agent makes a
+mistake in a company process"* is accountability inside the business; probe 3 asks who pays, which is a
+contract with an insurer.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| Cambridge Judge agentic AI programme or one day Oxford agentic AI bootcamp which is better for a business leader | **No** (0 of 35, in two result sets) | `jbs.cam.ac.uk` (sixteen pages, including its own booking and brochure pages), `sbs.ox.ac.uk` (three), `lifelong-learning.ox.ac.uk` and `conted.ox.ac.uk` (six between them), `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s`, `planomato.com`, `nobleprog.co.uk/agentic-ai/training/oxford`, `ox.ac.uk`, `oerc.ox.ac.uk` | **Not a decline - this is the cycle's finding.** See below. |
+| can someone trick an AI agent that reads my company email into leaking data prompt injection small business | **No** (0 of 10) | `blog.barracuda.com`, `bitdefender.com`, `darkreading.com`, `blog.knowbe4.com`, `huntress.com`, `eseospace.com`, `foxnews.com` (two), `dev.to` (two), with OWASP named as the authority inside the answer | **Declined on both gates, and the second gate is the one that should stop any later cycle.** The field is security vendors, security trade press and a news site, with OWASP's own cheat sheet as the canonical source: a field this site cannot win and should not try to. Converting fails too - the reader is risk-assessing an agent somebody else built, not booking a day to build one - and the engine's own practical answer is **least privilege, a human approving high-risk actions, and treating inbound content as untrusted**, which is what `where-the-human-goes-in-an-agentic-workflow`, `how-to-notice-when-an-ai-workflow-is-wrong` and `getting-an-ai-workflow-past-it-and-legal` already publish. **Eighth consecutive cycle in which an unrelated field's own answer resolves to the reviewer rung this site already describes.** One further reason, specific to this axis and worth writing down: a guide on defending against prompt injection would be a security claim, and this project cannot stand behind one. Nothing was written. |
+| does my professional indemnity insurance cover work an AI agent did for a client UK consultant | **No** (0 of 16) | `policybee.co.uk` (six pages), `getindemnity.co.uk` (three), `simplybusiness.co.uk` (two), `moneysupermarket.com` (two), `chubb.com`, `wtwco.com`, `indeed.com` | **Barred rather than merely unwinnable, and it closes the professional-risk family.** The honest answer is the asker's own policy wording and their broker in writing - the engine said so itself, and reported that it could find no public precedent of a professional indemnity claim being invoked for AI-assisted work. That is the same rule that declined *"do I have to tell my clients I used AI on their work"* (their engagement letter and their professional body) and *"what should I charge now an agent does it faster"* (their cost base) on 5 December: **a question whose honest answer is a contract that binds the asker is not this site's to answer.** Third such field in three days. The field is also wholly commercial - six of sixteen sources are one broker - so there is no quality gap to fill either. Nothing was written. |
+
+### The first probe is the finding: in a named head-to-head the engine argues against us from records we do not control
+
+Every earlier reading of this pattern was a query we wrote to find ourselves: a date, a venue, a month, a
+product description. This one asks the question a buyer asks when they already have two options on the
+table, and it is the first time an engine has **argued a case against this business**. It is worth keeping
+for four reasons, in descending order of how much they should change what anyone does.
+
+- **The site was absent and the brand was not.** No page of `oxfordagentic.com` appeared in either result
+  set, 35 sources in all, yet our day was described at some length. The description came from
+  `luma.com/oxfordagentic2` (the passed 16 September day), `luma.com/k7c2rm5s` (Cohort 1, 21 July) and
+  `planomato.com`, a third-party aggregator page about the Second Brain Bootcamp that we did not create.
+  **Fifth consecutive dated or commercial probe since 24 November answered from passed Luma listings with no
+  page of this site in the result**, and the first in which the answer is a recommendation rather than a
+  failure to find anything.
+- **Neither the date nor the venue of the only day on sale reached the answer.** Not 28 January 2027, not
+  Jesus College. The engine described the Agentic Bootcamp as "a single day", correctly, and the Second
+  Brain Bootcamp as "an eight-hour second brain bootcamp", and gave no date for either. There was no second
+  live Agentic date to confuse it with: Cohort 4 ran on 3 December.
+- **The two drawbacks it named are worth reading exactly.** It said our day "covers less strategy", which is
+  true and deliberate and needs no answer, and that "**its provider and price are less clear**", adding that
+  "the listings are run by smaller groups rather than by the university itself". The price half is settled
+  policy - prices live on the booking page and nowhere else - and the independence half is the disclaimer
+  working as designed, reported back as a weakness. The part that is neither is **provider clarity**: the
+  `Organization` node still carries no third-party `sameAs`, which is the oldest item on the off-page list,
+  and in this answer that gap is not an abstraction. It is a line in a verdict.
+- **What it recommended instead, and for the second time in six hours.** Cambridge Judge's "Agentic AI:
+  Design, Build, Govern", reported by the engine as three days at £5,200 + VAT with dates it could name,
+  and ending in a faculty-reviewed 90-day roadmap. That price and those dates are **the engine's report and
+  were not verified** - `jbs.cam.ac.uk` cannot be read from this sandbox - and nothing here needs them to be
+  exact. What matters is the asymmetry: a confirmable date and a published price on one side, and on the
+  other a day whose provider the engine could not pin down.
+
+**No on-domain cause and no on-domain fix, measured rather than assumed.** This build was checked for both
+of the causes a cycle would reach for. The Cohort 5 page carries 28 January 2027 and Jesus College in its
+`<title>`, its meta description, its `capsule` and its `EducationEvent` node, is self-canonical and
+indexable, and sits first in the `ItemList` on `/events/`; `dist/llms.txt` opens its **Next events** section
+with that date, those times and that venue; `robots.txt` allows every named AI crawler explicitly. Inbound
+internal links were counted two ways on all 69 built pages: the day on sale is linked from **66 pages with
+209 anchors**, more than any other event page by an order of magnitude, and all 32 guides hold **5 to 12**
+inbound links each, which replicates backlog 130(b) exactly. **There is nothing here to fix on the site,
+and writing something would be inventing a cause.**
+
+**One thing this probe does raise that is Drummond's rather than the loop's,** and it is filed as backlog 177
+rather than acted on: `ai-bootcamp-vs-course-vs-exec-education` is one of only two pages an answer engine
+has ever cited this site for, and it names no institution at all. It compares categories - bootcamp, course,
+executive education - where the buyer in this probe is comparing two names. Whether this site should name a
+competitor on the page that exists to be chosen from is a positioning call with a brand dimension, not a
+cycle's call to make.
+
+**Reading.** Three new axes, two declined on the gates and one that was never a candidate for a guide. The
+rule the last three cycles have been converging on held again on both declines: the answer to probe 2 is a
+product's security settings plus a standards body's guidance, and the answer to probe 3 is an insurance
+contract, and neither is a method whose input is the asker's own situation. The finding is not a decline at
+all. It is that the standing off-page ask has now been shown to cost a comparison rather than only a
+citation: an engine asked to choose between this business and a named competitor could not confirm who runs
+our day, and said so in its reasons.
+
 ## 2026-12-06 (02:00 UTC cycle) - THREE NEW AXES ABOUT THE WORKFLOW'S OWN LIFECYCLE, ALL THREE ABSENT AND ALL THREE DECLINED, PLUS THE FIRST DATED-COMMERCIAL PROBE AIMED AT COHORT 5'S OWN VENUE AND MONTH - AND THAT ONE IS THE FINDING: THE ONLY DAY ON SALE CANNOT BE CONFIRMED BY AN ENGINE FROM THE THIRD-PARTY RECORDS IT REACHES. NO SITE CHANGE SHIPPED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
