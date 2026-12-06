@@ -4591,6 +4591,60 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 6 Dec 2026 (09:00 UTC cycle) - every card on the guides index carried a bare month that is not the month the guide was written. The eyebrow renders `updatedDate`, and for 24 of the 32 guides that is a different month from `publishDate`. One word added, 1 of 210 built files changed, 1 public URL
+
+**The defect.** `/guides/` prints `formatDate(entry.data.updatedDate, ...)` into the card eyebrow with no
+label, so a card reads `DECEMBER 2026` above its title. That is the date the file was last edited, not the
+date the guide was published. Measured across `src/content/guides/`: **24 of 32 guides have a `publishDate`
+in a different month from their `updatedDate`**, and the rendered index shows **13 cards saying December
+2026, 11 November, 5 October, 2 August and 1 July** - while the newest `publishDate` in the collection is
+20 October 2026. No guide was published in December. A reader scanning the index is told thirteen of them
+were, and a screen reader hears an unexplained "December 2026" before the title of every card.
+
+**Why it is the index and nothing else.** The guide page itself already gets this right: its byline reads
+`Updated 3 December 2026`. The index was the one surface that printed the same field without the word. One
+`<span class="eyebrow">` in `src/pages/guides/[...slug].astro`, the file that renders both the index and the
+guides, is the only place a guide date reaches a card anywhere on the site.
+
+**The change.** The eyebrow now reads `Updated December 2026`, borrowing the byline's own word so the index
+and the page it links to agree. No date moved, no content file was touched, and nothing was added or removed
+from the collection. A code comment says which field it is and why it is labelled, naming no date - backlog
+164's rule, and the date forecast held at 4 windows on 4 pages and 5 source files either side of the edit.
+
+**Checks.** `npm run build` green, exit 0: 3,346 internal links across 69 pages resolve, 69 pages of schema
+valid, all five date assertions pass. `npm run check:flags` passes on the all-on and all-off builds.
+`npm run check` (astro check) still wants an interactive `@astrojs/check` install and could not run, as on
+previous cycles. A build of the tree with and without the edit differs in **exactly one of 210 files**,
+`dist/guides/index.html`.
+
+**Measured before and after, at 375, 768 and 1280px** against two local servers, one per build: page height
+identical (11459 / 6782 / 5664px), horizontal overflow 0 at every width, **all 32 card heights identical**,
+and every card title still starts at the same offset inside its card, so no row moved. The label does not
+wrap at any width from **320 to 1440px** - it is one line on all 32 cards everywhere. An independent
+accessibility and layout sweep of all 58 sitemap pages at 375, 768 and 1280px, plus an overflow pass at 320
+and 360px, found nothing new: zero overflow, zero missing `alt`, zero unlabelled controls, zero links or
+buttons without an accessible name, one `h1` per page, no duplicate ids, zero broken fragment anchors across
+the built site, and the only sub-24px targets are the two known exception classes. This reproduces the
+5 December sweep on a different build.
+
+**Board state before anything was touched.** HEAD arrived detached at `dd5e876` with the local `main` ref
+**seven commits behind**; a fetch confirmed `dd5e876` is `origin/main`'s tip and `main` was fast-forwarded
+onto it before anything was measured - rule 0, again. Tree clean. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `dd5e876`, finished 08:10 UTC, nothing queued and nothing in progress. **Production
+could not be read**: `oxfordagentic.com`, `www.oxfordagentic.com` and `drummond1.github.io` are all refused
+at CONNECT by this sandbox's egress proxy, so deployment state came from the Actions API and every
+measurement ran against a local server of the built tree. **Seven open pull requests, none touched** - #1
+and #3 the known-stale leftovers, #4, #5, #6, #7 and #8 Drummond's branches. No event fact was read or
+touched: no date, venue, capacity, price or availability.
+
+**Expected benefit.** The index stops implying thirteen guides were written last month, and the freshness
+signal it does carry now says what it is. It is a small honesty fix on the page that is the entry point to
+two thirds of the site's URLs.
+
+**For Drummond, unchanged:** STATE.md task 4 (the Search Console service account) is still the one item that
+unblocks rule 4, and backlog 22 (outcomes for the four most recent cohorts, 3 December included) is still the
+biggest piece of proof the site is missing. Nothing new needs his decision from this cycle.
+
 ### 6 Dec 2026 (08:00 UTC cycle) - no site change, the sixth in a row, and this one produced the first probe in the project's log where an engine argued a case against this business rather than failing to find it: asked to choose between us and a named competitor, it described our day from two passed Luma listings and an aggregator, surfaced neither our date nor our venue, and gave "its provider and price are less clear" as a reason to book Cambridge. Two further axes declined, two link censuses run, two near-misses caught, and one positioning question filed for Drummond. 0 files in `src/` changed
 
 **What this cycle ran that the 02:00 cycle six hours earlier did not.** That cycle worked the workflow's own

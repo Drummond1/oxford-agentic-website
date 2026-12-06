@@ -377,7 +377,11 @@ const guideFaqNode = guide ? faqSchema(guideFaqs, paths.guide(guide.data.slug)) 
                 <div class="grid grid--3">
                   {group.entries.map((entry, i) => (
                     <a href={paths.guide(entry.data.slug)} class="card guide-card" data-reveal data-reveal-delay={i * 80}>
-                      <span class="eyebrow">{formatDate(entry.data.updatedDate, { weekday: undefined, day: undefined })}</span>
+                      {/* This is `updatedDate`, not the day the guide was written, and for
+                          most of them the two are months apart. An unlabelled month on a card
+                          reads as a publication date, so it says which date it is - the same
+                          word the guide's own byline uses, so the index and the page agree. */}
+                      <span class="eyebrow">Updated {formatDate(entry.data.updatedDate, { weekday: undefined, day: undefined })}</span>
                       <h4>{entry.data.title}</h4>
                       <p>{entry.data.description}</p>
                       <span class="guide-card__cta">
