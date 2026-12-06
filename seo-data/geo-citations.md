@@ -17,6 +17,85 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-06 (02:00 UTC cycle) - THREE NEW AXES ABOUT THE WORKFLOW'S OWN LIFECYCLE, ALL THREE ABSENT AND ALL THREE DECLINED, PLUS THE FIRST DATED-COMMERCIAL PROBE AIMED AT COHORT 5'S OWN VENUE AND MONTH - AND THAT ONE IS THE FINDING: THE ONLY DAY ON SALE CANNOT BE CONFIRMED BY AN ENGINE FROM THE THIRD-PARTY RECORDS IT REACHES. NO SITE CHANGE SHIPPED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the
+N sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403), so no live page, no `build.txt` and no Luma page was read, and **no
+event fact was touched** - no date, venue, capacity, price or availability. Deployment state came from the
+Actions API: `Deploy to GitHub Pages` and `CI` both `completed/success` for `cf8dbeb`, which a fetch
+confirmed is `origin/main`'s tip, finished 20:10 UTC on 5 December, nothing queued and nothing in flight.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. The axis family
+chosen is new on purpose: the three earlier declines of 5 December worked the buyer's own circumstances,
+and the two before that worked the format of the day and the task brought to it. This set asks about **the
+workflow's own lifecycle after it exists** - how many agents it should be, how it starts itself, and when
+it is finished. Concepts checked against the question column and found absent: *splitting one agent into
+several*, *running a built workflow on a schedule without a person starting it*, and *knowing when to stop
+adding steps*. Keyword counts were used only to confirm what reading the list had already decided:
+`schedule` 0, `trigger` 0, `automatically` 0, `every week without` 0, `stop adding` 0, `finished` 0 (as
+distinct from `still work`, which is the model-upgrade axis at seven strings), `how many agents` 0,
+`multi-agent` 0, `single agent` 0, `several agents` 0.
+
+**Near-misses rejected before being asked, so no cycle refiles them.** *"can I get two AI agents to hand
+work to each other"* is on the list and is the closest to probe 1: it asks whether handoff is possible at
+all, where probe 1 asks when a working single agent should be split, which is a design decision taken
+later. *"how much time each week does it take to maintain an AI workflow once you have built it"* is the
+upkeep cost of a finished workflow, not how it fires. *"how to tell if an AI workflow is saving time or
+just moving effort around"* is a value test, not a completeness test, and the site publishes it.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| when should one AI agent become several agents, how many steps should an agentic workflow have for a business task | **No** (0 of 10) | `docs.oracle.com`, `jetbrains.com`, `dev.to`, `splunk.com`, `dataiku.com`, `towardsdatascience.com`, `hostinger.com`, `machinelearningmastery.com`, `telusdigital.com`, `techcommunity.microsoft.com` | **Declined on both gates.** Every source is a platform vendor writing about its own agent product, a developer-media post or a data-science publisher, which is the winnable gate refused outright. It also fails converting harder than most: the engine's own answer talked system-prompt word counts, tool scopes and cascading failures in distributed systems, which is a reader building software, not a director booking a day in Oxford. **One line worth keeping and nothing more:** the field's own advice is to start with one agent and split only when the steps need different tools or permissions, and the handoff shape this site publishes in `scout-drafter-reviewer-pattern` is that same answer told as a method rather than as an architecture. Nothing is owed. |
+| how do I make my AI workflow run automatically on a schedule every week without starting it myself, small business | **No** (0 of 19) | `zapier.com` (**eight distinct pages across four locales**), `mindstudio.ai` (two), `taskade.com`, `godaddy.com`, `vendasta.com`, `skool.com`, `freshdesk.com` (two), `wireflow.ai`, `browse.ai`, `cassidy` via Zapier | **Declined, and it is the cleanest example yet of the rule the 14:00 cycle on 5 December derived.** Naming a task a software category already owns puts this site in a field of vendors: eight of nineteen sources are one automation platform's own integration pages, and the engine closed by asking the reader which platform they use so it could give exact steps. That is a settings question with a product answer, and the searcher switches a toggle this afternoon. **Recorded so no cycle writes a scheduling or trigger guide** - it is the third large product category the site deliberately does not touch, after the inbox and voice-agent categories declined on 5 December. |
+| how do I know when an AI workflow is finished and I should stop adding steps to it | **No** (0 of 17) | `techtarget.com` (two, one trade-press news piece), `telerik.com`, `robcressy.com`, `docs.aws.amazon.com`, `horizon.servicenow.com`, `community.openai.com`, `docs.cloudera.com`, `docs.infor.com`, `sanity.io`, `hyperskill.org`, plus five product help-desk articles (`zendesk`, `phantombuster`, `airtable`, `913ai`, `wireflow`) | **The most interesting decline of the three, and still a decline.** The field is genuinely weak - five of seventeen sources are help-desk articles answering a different question, *how do I tell that this run has finished*, rather than the one asked - so the quality gate is not what stops this. Two things do. The searcher has already built the thing, which puts the question after the purchase rather than before it, and **the field's own answer is what this site already publishes**: write down what done means before adding steps, turn it into conditions a machine can check, and put a reviewer on the end. That is `where-the-human-goes-in-an-agentic-workflow` and `is-your-ai-workflow-saving-time-or-just-effort`, both live. **Seventh consecutive cycle in which an unrelated field's own answer resolves to the reviewer rung this site already describes.** Nothing further is owed and nothing was written. |
+| one day agentic AI bootcamp Oxford Jesus College January 2027 book a place hands-on | **No** (0 of 19) | `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s`, `allai.events`, `eventbrite.co.uk` (a competing London Claude workshop), `sbs.ox.ac.uk`, `lifelong-learning.ox.ac.uk` and `conted.ox.ac.uk` (seven pages between them), `jbs.cam.ac.uk`, `docs.science.ai.cam.ac.uk` | **Not a decline - this is the cycle's finding, and it is the sharpest reading yet of a standing off-page ask.** See below. |
+
+### The fourth probe is the finding: the only day on sale cannot be confirmed from the records an engine reaches
+
+This is the fourth time since 24 November that a dated commercial probe for this brand has been answered
+entirely from passed Luma listings with no page of this site in the result. It is recorded again because
+**one thing about it is new, and it is the thing that matters commercially.**
+
+- **The query named the venue and month of the only day now on sale.** Cohort 4 ran on 3 December, so for
+  the first time since this pattern was first recorded there is no second live date for an engine to
+  confuse, and the probe used Cohort 5's own venue, Jesus College, and its own month. The site publishes
+  that day on nine built pages, with the date and venue in the event page's `<title>`, its meta
+  description, its `capsule`, its `EducationEvent` node and the `ItemList` on `/events/` where it sits
+  first. **None of it was retrieved.**
+- **What the engine told the reader instead.** That it could not find an Oxford one-day agentic AI bootcamp
+  at Jesus College in January 2027 and so could not confirm one was bookable; that the closest match, The
+  Oxford Agentic Bootcamp, is given as **Worcester College** on one listing and **St Anne's College** on
+  another; and that a third listing dates it to **21 Jul 2026**. The 21 July record is the stale
+  `allai.events` entry already on the off-page list since 24 November. The two Luma pages are the same two
+  recorded on 24 and 30 November and 1 December.
+- **Where it then sent a buyer.** An Eventbrite listing for a competing one-day "Agentic AI Bootcamp Day:
+  Build an AI Agent with Claude" in London, and a Cambridge Judge three-day programme at a published price.
+  So the stale third-party records do not merely fail to convert: on this query they hand the buyer two
+  competitors with confirmable dates.
+- **Both candidate on-site causes were measured again on this build and both are false.** `/events/` and
+  the Cohort 5 page are correct, complete, indexable, canonicalised to themselves, first in the sitemap's
+  event order and reachable from every page in the site. 9 of 69 built pages name Jesus College against 17
+  that name Worcester College, which is the correct ratio for one upcoming cohort against three past ones,
+  and the inbound internal link census run this cycle found **zero orphans across all 58 sitemap URLs**.
+  **There is no on-domain fix for this and writing one would be inventing a cause.**
+- **It is Drummond's, it is two minutes, and it is the same two minutes already on the list.** Whether a
+  passed Luma listing can be closed, corrected or given a line pointing at the day on sale is a question
+  only someone logged in to Luma can answer, and the `allai.events` record needs the same. What is new is
+  the urgency: this is now the lever standing between an answer engine and the one day the site has left to
+  sell, 53 days before it runs.
+
+**Reading, and it is the same shape as the last four cycles with one addition.** Three new axes about the
+workflow's own lifecycle all declined, two of them on fields of platform vendors and one on a field so weak
+it would have been winnable had the question been ours to answer. That now closes the lifecycle axis family
+alongside the format, task, money and buyer-circumstance families, and the usable half of the rule holds:
+**the axes that go well here are the ones where the asker's situation is the input and a method is the
+answer; the ones that fail are where the answer is a product setting, a regulator's rule, or a number about
+the asker.** The addition is that the fourth probe moved a standing off-page ask from "an engine answers
+our brand from stale records" to "an engine cannot confirm our only bookable day and names two competitors
+that it can", which is a different sentence to put in front of Drummond.
+
 ## 2026-12-05 (20:00 UTC cycle) - FOUR NEW AXES, ALL FOUR ABOUT THE BUYER RATHER THAN ABOUT THE DAY, ZERO CITATIONS, FOUR DECLINES - AND THEY GENERALISE INTO ONE RULE THAT NOW COVERS SIX FIELDS: A QUESTION WHOSE HONEST ANSWER IS A NUMBER ABOUT THE ASKER, OR A RULE THAT BINDS THE ASKER, IS NOT THIS SITE'S TO ANSWER. NO SITE CHANGE SHIPPED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

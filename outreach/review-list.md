@@ -11,6 +11,38 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host - but the standing Luma and `allai.events` ask has changed from a nuisance into the lever
+  standing in front of the only day left to sell, and that is worth re-reading before anything else on this
+  list.** 6 Dec 2026 (02:00 UTC cycle), found by one dated commercial probe naming **Cohort 5's own venue
+  and month**: *"one day agentic AI bootcamp Oxford Jesus College January 2027 book a place hands-on"*.
+  **Nothing contacted, submitted, claimed, signed up for or paid for**, and `oxfordagentic.com` and
+  `luma.com` are both refused at CONNECT by this sandbox's egress proxy, so everything here is what the
+  search returned and nothing was read on any page.
+  - **What is new, and it is one thing.** The three earlier readings of this pattern (24 and 30 November,
+    1 December) all ran while two Agentic days were on sale, so an engine's failure to confirm a date could
+    be argued down to the wrong month being asked about. Cohort 4 ran on 3 December. **This probe named the
+    venue and the month of the only day now on sale and still got no page of this site in nineteen
+    results**, and the engine closed by telling the reader it could not confirm that a one-day agentic AI
+    bootcamp at Jesus College in January 2027 was bookable.
+  - **The records it answered from are the three already on this list.** `luma.com/oxfordagentic2`
+    (Worcester College) and `luma.com/k7c2rm5s` (St Anne's, almost certainly Cohort 1), which it reported as
+    disagreeing on venue, and the `allai.events` entry still dated **21 Jul 2026**. All three are for days
+    that have run.
+  - **The part that is new and commercial rather than tidy.** Having failed to confirm our day, the answer
+    offered the reader an **Eventbrite listing for a competing London one-day "Agentic AI Bootcamp Day:
+    Build an AI Agent with Claude"** and a **Cambridge Judge three-day programme with a published price**.
+    So the stale records are not only failing to convert: on this query they hand a buyer two competitors
+    whose dates can be confirmed.
+  - **No on-domain cause, measured rather than assumed.** The Cohort 5 page and `/events/` were both
+    re-measured on this build: correct `<title>`, meta description and `capsule` naming 28 January 2027 and
+    Jesus College, self-canonical, indexable, in the sitemap, first in the `/events/` `ItemList`, and an
+    inbound internal link census over all 58 sitemap URLs returned **zero orphans**. Nine built pages name
+    Jesus College. There is nothing here to fix from this repository.
+  - **Needs: the same two minutes in Luma by someone logged in, plus one correction request to
+    `allai.events`.** No account to make, nothing to pay, nothing to submit, no new listing asked for
+    anywhere. The question is only whether the three records that already rank should still read the way
+    they do, **53 days before the day they are standing in front of.**
+
 - **One new candidate, a second find in two cycles after fifteen without one, and it is the closest fit to
   the group-seat buyer this list has had: `managers.org.uk`.** 5 Dec 2026 (20:00 UTC cycle). **Nothing
   contacted, submitted, claimed, signed up for or paid for**, and `oxfordagentic.com` is refused at CONNECT

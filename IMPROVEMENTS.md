@@ -4497,9 +4497,177 @@ Status: `todo` · `blocked` (why) · `doing`
       ones whose shape changes with the site**, which is what the 14:00 cycle's passed-cohort sweep was and
       what this was not.
 
+175. (**a method note of exactly backlog 174's family, and this cycle tripped it on its first measurement
+    after reading 174 the same hour**; found 6 Dec 2026 in the 02:00 UTC cycle) - **printing the top-level
+    `@type` of every node in a hub page's graph will tell you the `ItemList` is missing, and it is not
+    missing. It is `CollectionPage.mainEntity`, nested.** This cycle ran that print on `/events/`, saw
+    `Organization`, `WebSite`, `WebPage`, `CollectionPage` and `BreadcrumbList` and no `ItemList`, and spent
+    several minutes treating the second-highest-impression page on the site as having a structured-data gap
+    worth shipping. It has none: `/events/` publishes an `ItemList` of **seven `EducationEvent` nodes**,
+    Cohort 5 first with its `startDate`, nested one level inside `CollectionPage`.
+    - **The finding is that this file already says so, in those words.** A grep for `ItemList` returns a
+      Shipped entry whose own heading is *"Hub `ItemList`s look absent and are not"*, recording the same
+      false positive on the same four hub pages - `/events/`, `/guides/`, `/bootcamps/` and `/team/`.
+      **Backlog 174's rule was followed one step too late:** the grep was run after the script instead of
+      before it, which is precisely the ordering 174 was written to fix, and it was written six hours
+      earlier.
+    - **The rule, narrower than 174's and worth stating separately because the failure is silent:** any
+      check on a hub page's schema must walk `mainEntity` and `itemListElement.item`, not the top level of
+      `@graph`. A top-level-only print on this site will report a missing `ItemList` on four pages, missing
+      `Event` nodes on `/events/`, and missing `Article` nodes on `/guides/`, and all three readings are
+      wrong. `scripts/check-schema.mjs` already walks the nesting correctly - its 21 Event nodes are
+      reported as **8 top-level and 13 nested entity** - so the cheapest version of this check is to read
+      what the build already prints before writing a second one.
+
 
 
 ## Shipped
+
+### 6 Dec 2026 (02:00 UTC cycle) - no site change, the fifth in a row, and the one thing in it worth Drummond's attention is not a decline: a dated commercial probe aimed at Cohort 5's own venue and month got no page of this site in nineteen results, and the engine, having failed to confirm our only bookable day, handed the buyer two competitors it could confirm. Three new GEO axes about the workflow's own lifecycle all declined, one inbound-link census run clean, and one method trap tripped and written down. 0 files in `src/` changed
+
+**What this cycle ran that the four cycles of 5 December did not.** The 08:00 cycle worked rules 3 and 4
+and found the Search Console reading spent; the 09:00 cycle swept all 68 built pages for visual and
+accessibility defects; the 14:00 cycle probed task-shaped and money-shaped axes and swept the newly passed
+Cohort 4; the 20:00 cycle probed the buyer's own circumstances. This one took the axis family none of them
+touched - **the workflow's own lifecycle after it exists**, how many agents it should be, how it starts
+itself, and when it is finished - and then put one dated commercial question to search that has never been
+asked in this form, naming **Jesus College and January 2027**, which are Cohort 5's own venue and month.
+All four strings are new against the 348-string dedupe, read in full first.
+
+**The finding is the fourth probe, and it is a change in kind rather than a repetition.** Full tables and
+source lists in `seo-data/geo-citations.md`; the ask is in `outreach/review-list.md`.
+
+- This is the fourth time since 24 November that a dated commercial probe for this brand has been answered
+  entirely from passed Luma listings with **no page of this site in the result**. The three earlier
+  readings all ran while two Agentic days were on sale, so the engine's failure to confirm a date could
+  fairly be argued down to the wrong month being asked about. **Cohort 4 ran on 3 December. This probe
+  named the venue and the month of the only day now on sale, and the answer still could not confirm that a
+  one-day agentic AI bootcamp at Jesus College in January 2027 was bookable.**
+- **What it answered from:** `luma.com/oxfordagentic2` (Worcester College) and `luma.com/k7c2rm5s`
+  (St Anne's, almost certainly Cohort 1), reported as disagreeing with each other on venue, plus the
+  `allai.events` record still dated **21 Jul 2026**. All three are for days that have run, and all three
+  have been on the off-page list since 24 November.
+- **What is new and commercial rather than tidy:** having failed to confirm our day, the answer offered the
+  reader an **Eventbrite listing for a competing London one-day "Agentic AI Bootcamp Day: Build an AI Agent
+  with Claude"** and a **Cambridge Judge three-day programme with a published price**. The stale records
+  are not merely failing to convert. On this query they hand a buyer two competitors whose dates can be
+  confirmed.
+- **Both candidate on-domain causes were measured on this build and both are false.** The Cohort 5 page
+  carries 28 January 2027 and Jesus College in its `<title>`, its meta description and its `capsule`, is
+  self-canonical and indexable, sits first in the `/events/` `ItemList` as a complete `EducationEvent` with
+  its `startDate`, and 9 of 69 built pages name the venue. **There is no site change here, and writing one
+  would be inventing a cause.** It is two minutes in Luma by someone logged in, plus one correction request
+  to `allai.events`, 53 days before the day those records are standing in front of.
+
+**Three new axes, three declines, and the axis family they close.** The lifecycle family now joins format,
+task, money and buyer-circumstance as worked and recorded.
+
+- **Single agent against several** returned ten sources, every one a platform vendor writing about its own
+  agent product, developer media or a data-science publisher, and the engine's answer talked system-prompt
+  word counts and cascading failures in distributed systems. That reader is building software, not booking
+  a day. The field's own advice - start with one and split only when steps need different tools or
+  permissions - is `scout-drafter-reviewer-pattern` told as architecture instead of as method.
+- **Running a built workflow on a weekly schedule** is the cleanest example yet of the rule the 14:00 cycle
+  derived on 5 December: **eight of nineteen sources were one automation platform's own integration pages,
+  across four locales**, and the engine closed by asking which platform the reader uses so it could give
+  exact steps. A settings question with a product answer. **Recorded so no cycle writes a scheduling or
+  trigger guide** - the third large product category declined rather than merely unexamined, after the
+  inbox and voice-agent categories on 5 December.
+- **Knowing when a workflow is finished** is the most interesting decline of the three and still a decline.
+  The field is weak - five of seventeen sources are product help-desk articles answering a different
+  question, *how do I tell this run has finished* - so quality is not what stops it. Two things do: the
+  searcher has already built the thing, which puts the question after the purchase, and the field's own
+  answer is what this site publishes in `where-the-human-goes-in-an-agentic-workflow` and
+  `is-your-ai-workflow-saving-time-or-just-effort`. **Seventh consecutive cycle in which an unrelated
+  field's own answer resolves to the reviewer rung this site already describes.**
+
+**One census run, clean, and this one was the right shape to run.** Inbound internal links per sitemap URL
+across all 69 built pages and all 58 sitemap URLs: **zero orphans**. The eight `/team/<person>/` pages sit
+at exactly one inbound link each, which is the deliberate state recorded since October; the lowest
+non-team entries are the passed Cohort 2 and Cohort 3 pages at three. The last reading of this census was
+mid-October on 61 pages, before Cohort 4, Cohort 5 and the Coding Bootcamp cohort existed, so unlike the
+canonical census re-run on 5 December this is a measurement whose shape changed with the site - the test
+backlog 174 sets for whether a census is worth running.
+
+**One method trap tripped, and it is filed as backlog 175 rather than glossed.** A print of the top-level
+`@type` of every node on `/events/` showed no `ItemList`, and this cycle briefly treated the
+second-highest-impression page on the site as having a structured-data gap worth shipping. **It has none.**
+`/events/` publishes an `ItemList` of seven `EducationEvent` nodes nested in `CollectionPage.mainEntity`,
+Cohort 5 first. This file already records that exact false positive, under a heading that says so in those
+words. **Backlog 174's rule was followed one step too late** - the grep came after the script rather than
+before it - six hours after 174 was written. The narrower rule is now separate, because this failure is
+silent: any check on a hub page's schema must walk `mainEntity` and `itemListElement.item`, and
+`scripts/check-schema.mjs` already does, which is why reading what the build prints beats writing a second
+checker.
+
+**Rule 4, and why it produced nothing for the fifth cycle running.**
+`seo-data/2026-12-04-search-console.md` is still the freshest reading and is still newer than the August
+baseline, so rule 4 applied rather than rule 5. Its two actionable pages were fixed on 4 December
+(`47cc5d9` and `04af24b`). The reading was re-read in full rather than taken on trust: `/` at 7% and
+position 5.3 is ordinary for position 5; `/team/` at 9.4% and `/bootcamps/second-brain-bootcamp/` at 8.9%
+are healthy; `/events/` at 2% is the reading's own named false positive at position 13.2 and must be left;
+`/bootcamps/` at 5.1 and 4.9% and `/bootcamps/oxford-agentic-bootcamp/` at 7.6 and 5% **remain the only
+candidates and remain unworkable**, because neither has query-level data and a snippet written without it
+is the hunch the `/events/` rule exists to prevent. The second-largest zero-click query is backlog 173 and
+is correctly closed. **No number was estimated and none was re-read live:** Search Console is unavailable
+from a cloud cycle and `GSC_SERVICE_ACCOUNT_KEY` is still unset, so the `Search Console export` workflow
+goes on running green and writing nothing. **STATE.md task 4 is still the single item that would stop rule
+4 repeating itself**, and this is the fifth consecutive cycle to say so.
+
+**Off-page (rule 10): no new host, and the dedupe was run before the entry was written.** The three
+lifecycle probes returned nothing but platform vendors, developer media and product help desks, and the one
+trade-press name among them, `techtarget.com`, is US enterprise-CIO press rather than a route to this
+site's buyer - the same ground on which `trainingindustry.com` and `chieflearningofficer.com` were declined
+earlier in this log. The fourth probe's hosts are all already on the list: `allai.events`,
+`eventbrite.co.uk`, both Luma pages, and the University of Oxford's own continuing-education domains, which
+this project does not approach for the brand reason the design guidelines exist for. **What was filed is a
+re-reading of the standing Luma and `allai.events` ask with its new urgency, not a new name.** Nothing
+contacted, submitted, claimed, signed up for or paid for.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, run twice - once before the records were
+written and once after. Internal links **3,346 across 69 pages all resolve**; outbound 67 absolute
+self-links resolve; schema **69 pages valid**, 21 Event nodes (8 top-level, 13 nested entity), 22 `FAQPage`
+nodes, 1,591 resolving graph references, 59 well-formed breadcrumb trails, all titles and descriptions
+unique; all five date assertions pass, including **58 indexable pages carrying no passed cohort date
+written as upcoming** across six past cohorts, zero booking promises on the six passed event pages and zero
+on the two programme pages with no day on sale. The only non-blocking line is the **28 January 2027
+forecast, unchanged at 4 windows on 4 pages with 5 source files typing that date** - that is Cohort 5's own
+sweep and it has to land the morning the day passes, because until it does nothing publishes at all. The 11
+outbound warnings and 0/11 third-party reachability are the sandbox's egress policy, as on every cycle
+since 12 October.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap, no `llms` file and no answer-engine surface changes. The three files in this commit are
+`seo-data/geo-citations.md`, `outreach/review-list.md` and `IMPROVEMENTS.md`.
+
+**Mobile and desktop inspection.** Headless Chromium was launched and rendered in this sandbox before
+anything was written (158.0.8127.88, via the pre-installed Playwright at
+`/opt/node-tools/node_modules/playwright`), so the standing do-not-ship-without-inspection rule is
+satisfied rather than waived. **No page was screenshotted, because nothing under `src/` changed and there
+is therefore no changed page to inspect.**
+
+**Board state before anything was touched.** HEAD arrived at `cf8dbeb`, which a fetch confirmed is
+`origin/main`'s tip, so rule 0's detached-HEAD trap cost nothing. Tree clean. `Deploy to GitHub Pages` and
+`CI` both `completed/success` for `cf8dbeb`, finished 20:10 UTC on 5 December, **nothing queued and nothing
+in progress**. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress
+proxy (HTTP 403) - so `build.txt` was not polled and deployment state came from the Actions API, as on
+every cycle since 12 October. **No event fact was read or touched**: no date, venue, capacity, price or
+availability, because Luma is refused the same way.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026 and
+there are 32 guides. The week of 30 November to 6 December has none, and this cycle's three probes declined
+on their merits rather than on the quota.
+
+**Expected benefit.** None to the site, and saying otherwise about a commit that changes no page would be
+dishonest. The benefit is one axis family closed with its reasons, one product category on the record as
+declined rather than unexamined, one orphan census that is a genuine regression check on a build two
+cohorts newer than the last reading, one method rule that will stop a later cycle shipping a
+structured-data fix for a node that already exists, and **one off-page ask rewritten in the terms that
+should get it done**. For Drummond: STATE.md task 4 (the Search Console service account) is still the one
+item that unblocks rule 4, now five cycles old; backlog 22 (outcomes for the four most recent cohorts, the
+3 December day included) is still the biggest piece of proof the site is missing; and the Luma and
+`allai.events` records are now the only thing on this list standing between an answer engine and the single
+day the site has left to sell.
 
 ### 5 Dec 2026 (20:00 UTC cycle) - no site change, the fourth today, and the one thing worth keeping from it is a rule rather than a verdict: four axes chosen deliberately to ask about the buyer rather than about the day all declined for the same reason, which is that a question whose honest answer is a number about the asker, or a rule that binds the asker, is not this site's to answer. One backlog half expired on schedule, one census was re-run that should have been grepped first, and one new off-page host goes to Drummond. 0 files in `src/` changed
 
