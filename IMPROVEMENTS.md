@@ -4591,6 +4591,124 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 6 Dec 2026 (14:00 UTC cycle) - the header's booking button is tracked on desktop and was not tracked on mobile, so `next_event_cta_click` has been a desktop-only count reading as the whole of header CTA intent. Two data attributes added to the one element that lacked them; 67 of 210 built files changed, no rendered byte moved, and the three screenshots are pixel-identical
+
+**The defect, and it is in the loop's own instrument.** `src/components/Header.astro` renders the "Next
+Bootcamp" button twice: once in the bar (`.site-header__cta`) and once inside the mobile drawer
+(`.mobile-nav__cta a`). Same component, same `href`, same intent. The bar button carries
+`data-analytics-event="next_event_cta_click"` and `data-analytics-slug`; **the drawer button carried
+neither, and no comment anywhere said that was deliberate.** Below `62rem` the bar button is
+`display: none`, so **on every phone and most tablets the drawer is the only header route to the day on
+sale** - and clicking it sent nothing. `next_event_cta_click` is one of the five signals step 2 of this
+file's own loop instructions says to gather each cycle, "by event-slug". It has been counting desktop and
+presenting as the lot.
+
+**Measured, before and after, in a real browser rather than inferred from the source.** Two local servers,
+one per build, clicked at three widths with `window.plausible` and `window.gtag` stubbed to record what
+`track()` dispatches:
+
+| width | which header button is on screen | before | after |
+|---|---|---|---|
+| 375 | drawer only (bar button hidden) | **nothing dispatched** | `next_event_cta_click` + `event_slug=oxford-agentic-bootcamp-cohort-5` |
+| 768 | drawer only (bar button hidden) | **nothing dispatched** | `next_event_cta_click` + `event_slug=oxford-agentic-bootcamp-cohort-5` |
+| 1280 | bar button only (drawer hidden) | `next_event_cta_click` + slug | unchanged |
+
+**Census across the whole built site, both ways.** Before: **77** links to an event page or to Luma carried
+an analytics attribute and **67** `btn btn--primary` links to the day on sale did not - a count that is
+exactly the 67 pages carrying a header, which is what identified the drawer button as the whole of the
+miss. After: **144** tagged, and **zero** untagged primary buttons pointing at a cohort page. The three
+untagged `btn btn--primary` links that remain point at `/events/`, the hub, and were deliberately left
+alone: a "see all events" button is a different intent from a booking CTA, and tagging it would change what
+the metric means rather than complete it. **The 69 plain footer links to the same cohort were left alone
+for the same reason** - widening the event to cover every link to the day on sale would make the series
+discontinuous, which is worse than the gap it closes.
+
+**The change.** Two attributes on one element, plus a comment saying the two buttons are one button at two
+widths, naming the `62rem` breakpoint and the date this was wrong until, so nobody removes it or lets the
+pair drift apart again. No style, token, copy, schema or content file was touched: the slug is the one the
+bar button already sends, through the same single delegated listener in `Base.astro`, so there was nothing
+to wire - and only one of the two buttons is ever on screen, so nothing can be counted twice.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: internal links **3,346 across 69 pages all
+resolve**, outbound 67 absolute self-links resolve, schema **69 pages valid** (21 Event nodes, 22 `FAQPage`,
+1,591 resolving graph references, 59 breadcrumb trails, all titles and descriptions unique), and all five
+date assertions pass, including 58 indexable pages carrying no passed cohort date written as upcoming.
+`npm run check:flags` passes on both the all-on and all-off builds. The non-blocking lines are unchanged
+from this morning: the **28 January 2027 forecast at 4 windows on 4 pages with 5 source files typing that
+date** (Cohort 5's own sweep, which has to land the morning the day passes), and the 11 outbound warnings
+with 0/11 third-party reachability, which is the sandbox's egress policy and has been since 12 October.
+
+**The measurement of the change itself.** A build of the tree with and without the edit differs in
+**exactly 67 of 210 files**, none added, none removed, and the textual diff on every one of them is a single
+line: the two attributes inside one `<a>`. **No rendered text moved.** At 375, 768 and 1280px with reduced
+motion and the drawer open at the two narrow widths, the before and after screenshots are **byte-identical,
+0 differing pixels of 1,218,000 at 375**; page height (8218 / 6865 / 6844px), horizontal overflow (0 at all
+three) and the drawer button's own box (332x42 at y=430 on mobile, 706x42 at 768) are unchanged. A first
+pass showed 0.6% of pixels differing and that was the drawer's staggered entrance animation landing at a
+different phase between runs, not the edit - worth recording, because any screenshot comparison of this
+component has to disable motion or it will report a change that is not there.
+
+**GEO (rule 10's neighbour): four new axes, all four declined, in `seo-data/geo-citations.md`.**
+Professional CPD accreditation, the tax treatment of the fee, the buyer's age, and hospitality. The dedupe
+was run first and all 348 strings read in full; the four families were chosen by reading and only then
+confirmed by keyword. **Two findings are worth carrying forward.** (a) **ICAEW is a competitor, not only
+the authority on CPD**: it runs its own one-day, in-person, classroom "Generative AI for accountants"
+courses carrying 6-8 hours of verifiable CPD, aimed at the exact buyer of
+`/guides/agentic-ai-for-finance-teams/`, which is the page with the most named buying demand in the
+4 December Search Console reading. Nothing on the site should change for it and the certificate question is
+Drummond's, but he should know it exists. (b) The hospitality probe asked in a buyer's words for **a UK
+one-day hands-on agent build**, which is the whole of what this business sells, and the engine answered
+that it found none and named BrainStation's London workshop as the closest fit - the **sixth consecutive
+dated or commercial probe since 24 November answered by somebody else's listing**. The candidate on-domain
+cause was measured and is false: **"United Kingdom" is in the rendered text of 67 of 69 pages** and
+`addressCountry: "GB"` is in every `PostalAddress` the site publishes, so the country is anchored and there
+was nothing to fix.
+
+**Off-page (rule 10): no new host and no new entry.** `eventbrite.co.uk` (three of sixteen sources in the
+hospitality field, the same argument the 30 July probe made) and `brainstation.io` are both already on
+`outreach/review-list.md`; `icaew.com` and `accaglobal.com` were declined as a class on 5 December;
+`gov.uk` is not an approach target. **Nothing contacted, submitted, claimed, signed up for or paid for.**
+
+**Rule 3 and rule 4.** Search Console was attempted once and is **unavailable from this cloud checkout**:
+`GSC_SERVICE_ACCOUNT_KEY` is unset, `gcloud` reports no credentialed accounts, and `seo-data/` holds no
+export newer than `2026-12-04-search-console.md`. That reading is still the freshest and still newer than
+the August baseline, so rule 4 applied rather than rule 5 - and it produced nothing for the seventh cycle
+running, because both of its actionable pages were fixed on 4 December (`47cc5d9` and `04af24b`), `/events/`
+at 2% is the reading's own named false positive at position 13.2, and the second-largest zero-click query is
+backlog 173 and correctly closed. **No number was estimated and none was read live. STATE.md task 4 remains
+the single item that would stop rule 4 repeating itself**, and this is the seventh consecutive cycle to say
+so. This cycle's change came from rule 5 instead, and it is a measurement fix rather than a ranking one.
+
+**Board state before anything was touched.** HEAD arrived detached at `eabf573`, which a fetch confirmed is
+`origin/main`'s tip, so rule 0's trap cost nothing. Tree clean. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `eabf573`, the most recent deploy finishing **11:50:40 UTC**, nothing queued and
+nothing in progress. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the
+egress proxy (HTTP 403) - so `build.txt` was not polled and deployment state came from the Actions API, as
+on every cycle since 12 October. **No event fact was read or touched**: no date, venue, capacity, price or
+availability, because `luma.com` is refused the same way.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026 and
+there are 32 guides. The week of 30 November to 6 December has none, and this cycle's four probes all
+declined.
+
+**Expected benefit.** From the next deploy, `next_event_cta_click` counts the header's booking button on
+every viewport instead of only on screens wider than 992px, with the cohort slug attached. That does not
+move a ranking and it does not sell a seat; what it does is make one of the five numbers this loop is
+instructed to steer by mean what it says. Readings taken before today understate header CTA intent by the
+whole of mobile and tablet, and should not be compared with readings taken after it - which is the one
+thing a later cycle needs to know and the reason this entry gives the before figures rather than only the
+after.
+
+**For Drummond.** Three things, none of them new this cycle and all of them still open: **STATE.md task 4**
+(the Search Console service account) is still the one item that unblocks rule 4; **backlog 150** is a month
+old and has got more expensive - the Agentic Coding Bootcamp ran its first cohort on 26 November, the people
+most likely to want the second one are reading that page now, and it offers them a mailto while the Second
+Brain page in the identical state offers a real form, which is one question to settle: does the Coding
+Bootcamp get an interest page of its own, or does the mailto stay; and **backlog 22** (outcomes for the four
+most recent cohorts, 3 December included) is still the biggest piece of proof the site is missing. New this
+cycle, and for information rather than decision: ICAEW sells a one-day in-person generative AI classroom
+course to accountants with verifiable CPD hours attached.
+
 ### 6 Dec 2026 (09:00 UTC cycle) - every card on the guides index carried a bare month that is not the month the guide was written. The eyebrow renders `updatedDate`, and for 24 of the 32 guides that is a different month from `publishDate`. One word added, 1 of 210 built files changed, 1 public URL
 
 **The defect.** `/guides/` prints `formatDate(entry.data.updatedDate, ...)` into the card eyebrow with no

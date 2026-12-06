@@ -17,6 +17,55 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-06 (14:00 UTC cycle) - FOUR NEW AXES, ALL FOUR DECLINED, AND THE USEFUL FINDING IS NOT A GAP IN THE FIELD BUT A COMPETITOR IN IT: ICAEW RUNS ITS OWN ONE-DAY IN-PERSON GENERATIVE AI CLASSROOM COURSES FOR ACCOUNTANTS, PRICED IN VERIFIABLE CPD HOURS WE CANNOT OFFER, AGAINST THE EXACT BUYER OF THIS SITE'S BEST-EVIDENCED GUIDE. ONE CANDIDATE ON-DOMAIN CAUSE MEASURED AND DISPROVED. THE SITE CHANGE THIS CYCLE SHIPPED CAME FROM ELSEWHERE
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the
+N sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403), so no live page, no `build.txt` and no Luma page was read, and **no
+event fact was touched** - no date, venue, capacity, price or availability. Deployment state came from the
+Actions API: `Deploy to GitHub Pages` and `CI` both `completed/success` for `eabf573`, which a fetch
+confirmed is `origin/main`'s tip, the most recent deploy finishing 11:50:40 UTC, nothing queued and nothing
+in flight.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. Four absent
+families were chosen by reading, then confirmed by keyword after the fact and not before: **professional
+accreditation** (`CPD` 0, `accredit` 0, `certificat` 0, `continuing professional` 0), **the tax treatment of
+the fee** (`tax` 0, `deduct` 0, `expense` 0, `write off` 0), **the buyer's age** (`too old` 0, `55` 0,
+`younger` 0; the 141 hits on `age` are all `agentic`), and **hospitality** (`hotel` 0, `restaurant` 0,
+`hospitality` 0, `catering` 0, `chef` 0). The nearest prior neighbours were checked and are different
+questions: the funding-route axis asks who *pays* (apprenticeship levy), not what the payment is *worth* to
+a professional body or to HMRC; and "I am the least technical person on my team, will I keep up" asks about
+skill, not about age.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| can I count a one day AI training course towards my CPD hours UK accountant solicitor accredited | **No** (0 of 16) | `events.icaew.com` (eight pages, its own courses), `charteredaccountants.ie` (six), `accaglobal.com`, `learnsignal.com` | **Declined on winnable, and it carries this cycle's competitive finding.** Ten of sixteen sources are professional bodies on their own CPD rules, which is the institutional-publisher gate refused outright. It is also barred from the other direction: Drummond's 13 September standing decision is that a certificate is **not confirmed** and the site says nothing either way, so a page answering this question could not answer it. **What is worth keeping is what the field turned out to contain.** ICAEW is not only the authority on the rule, it is a competitor under it: it runs its own **one-day, in-person, classroom "Generative AI for accountants"** courses, dated into 2026, carrying **6-8 hours of verifiable CPD**. That is a one-day in-person AI course aimed squarely at the buyer of `/guides/agentic-ai-for-finance-teams/` - the page with the most named buying demand in the 4 December Search Console reading - and it competes on a currency this business has decided not to issue. Nothing on the site should change for it; Drummond should know it exists. |
+| is a one day AI training course a tax deductible business expense UK limited company director | **No** (0 of 14) | `gov.uk` (three, including two HMRC Business Income Manual pages), `accaglobal.com` (two), `ipse.co.uk` (two), `bytestart.co.uk` (two), `tinytax.co.uk`, `contractoruk.com`, `rossmartin.co.uk` | **Barred before it is unwinnable, and it is both.** HMRC's own manuals and gov.uk guidance hold the field, which is the gate at its clearest. The decisive objection is the rule that declined client disclosure, own pricing and professional indemnity across 5 and 6 December: **a question whose honest answer is a document binding the asker - here their own accounts, their duties and HMRC - is not this site's to answer.** The engine closed on exactly that: confirm it with your accountant. Standing decision adds a second lock: VAT treatment is not confirmed and must never be stated, and a page about what the fee is worth after tax cannot stay clear of it. **Fourth such field in three days.** Nothing was written. |
+| am I too old to learn to build AI agents in my fifties business owner hands-on course | **No** (0 of 17) | `udemy.com` (six), `coursera.org` (four), `codecademy.com` (two), `extendedstudies.ucsd.edu`, `online.cornell.edu`, `udacity.com`, `bootcamp.csi.cuny.edu` | **Declined, and the reason is that it is the level-fit axis in a demographic costume.** The engine admitted the gap in terms - *"The search didn't turn up anything about age, so I can't speak to whether older learners do well in these courses"* - and a gap admitted is usually the start of a case. It is not one here. The field is seventeen US course marketplaces and university extension schools, none of them UK and none in person; and the engine's own practical answer is *"check the syllabus and prerequisites"*, which is `coursePrerequisites`, `audience` and the "Do I need to be technical?" answer the programme pages already publish. **The level-fit axis was probed and declined on 19 October on precisely that ground** - the programme pages answer both the floor and the ceiling, so a guide would restate pages that rank. Re-framing it by age would also require a claim about how older learners do on this day, which this project has no evidence for and will not invent. Nothing was written. |
+| AI agent training for a hotel or restaurant business UK hands-on one day build a workflow | **No** (0 of 16) | `eventbrite.co.uk` (three separate listings), `aiawareness.ai` (three), `failteireland.ie` (two), `brainstation.io`, `cim.co.uk`, `udemy.com`, `the-intelligence-academy.com`, `aiireland.ie`, `surrey.ac.uk`, `luma.com/uheirxy8`, `servicedapartmentnews.com` | **Declined as a sector page under the standing hard rule, and the sector is not the interesting part of the result.** The charity probe killed sector guides on 16 October and nothing here reopens them. What this probe did is ask, in a buyer's words, for **a UK one-day hands-on agent build** - which is the whole of what this business sells - and the engine answered *"I found no UK course that is clearly both hospitality-specific and a one-day hands-on agent build"* before naming **BrainStation's full-day London agent workshop** as the closest fit. We were absent from all sixteen. **Sixth consecutive dated or commercial probe since 24 November in which the field is answered by somebody else's listing.** `eventbrite.co.uk` taking three of sixteen slots in a UK one-day AI training field is the same argument the 30 July probe made for the oldest item on the off-page list, now five months old. |
+
+### The candidate on-domain cause, measured and disproved
+
+Probe 4's phrasing was UK-anchored and we were absent, so the obvious hypothesis was that the site never
+says which country it is in. **It is false.** Measured over the rendered text of all 69 built pages:
+**"United Kingdom" appears on 67 of them**, once each, and `addressCountry: "GB"` is in the `PostalAddress`
+of every `Place` and `Organization` node the site publishes. The country is anchored in prose and in
+structured data on every page that carries a footer. ("UK" as a bare abbreviation appears on two pages,
+which is a style choice, not a gap.) **There was no on-domain cause to fix and writing one would have been
+inventing it** - the same conclusion the 02:00 and 08:00 cycles reached from different probes.
+
+### Off-page (rule 10): the dedupe came back empty, and that is the whole of it
+
+Every host these four probes surfaced is already handled. `eventbrite.co.uk` and `brainstation.io` are both
+on `outreach/review-list.md` already (99 and 6 mentions respectively), `icaew.com` and `accaglobal.com` were
+declined **as a class** on 5 December as professional bodies writing on their own subject, `gov.uk` is not
+an approach target, and the rest are competing providers, insurance brokers' neighbours in the commercial
+tier, or US course marketplaces. `luma.com/uheirxy8` is a third party's hospitality operations meet-up, not
+a directory. **No new entry was added, nothing was contacted, submitted, claimed, signed up for or paid
+for.** The ICAEW finding above is competitive intelligence for Drummond, not an outreach target, and it is
+recorded here rather than on the review list for that reason.
+
 ## 2026-12-06 (08:00 UTC cycle) - THREE NEW AXES, AND THE FIRST ONE IS THE FINDING: ASKED TO CHOOSE BETWEEN US AND A NAMED COMPETITOR, THE ENGINE DESCRIBED OUR DAY ENTIRELY FROM PASSED LUMA LISTINGS AND AN AGGREGATOR, SURFACED NEITHER OUR DATE NOR OUR VENUE, AND GAVE "ITS PROVIDER AND PRICE ARE LESS CLEAR" AS A REASON TO BOOK CAMBRIDGE INSTEAD. TWO OTHER AXES DECLINED. NO SITE CHANGE SHIPPED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

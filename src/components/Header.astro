@@ -94,9 +94,25 @@ const isActive = (item: { href: string; section?: string }) => {
         ])
       }
       {
+        /* The same two analytics attributes as the desktop button above, because
+           this is the same button for a narrower window, not a second one. Below
+           62rem `.site-header__cta` is `display: none`, so on every phone and
+           most tablets the drawer is the ONLY header route to the day on sale -
+           and until 6 Dec 2026 it carried no attributes, which made
+           `next_event_cta_click` a desktop-only count while reading as the whole
+           of header CTA intent. One delegated listener in Base.astro picks both
+           up, so there is nothing to wire; only one of the two is ever on screen,
+           so nothing is counted twice. Keep the pair in step. */
+      }
+      {
         nextEvent && (
           <li class="mobile-nav__cta">
-            <a href={paths.event(nextEvent.data.slug)} class="btn btn--primary">
+            <a
+              href={paths.event(nextEvent.data.slug)}
+              class="btn btn--primary"
+              data-analytics-event="next_event_cta_click"
+              data-analytics-slug={nextEvent.data.slug}
+            >
               Next Bootcamp - {formatShortDate(nextEvent.data.startDate)}
             </a>
           </li>
