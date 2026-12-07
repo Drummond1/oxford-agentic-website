@@ -17,6 +17,73 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+## 2026-12-07 (02:00 UTC cycle) - FOUR NEW AXES, ALL FOUR DECLINED, AND THE CYCLE'S FINDING IS NOT IN THE QUESTION COLUMN AT ALL: PROBE 2 SURFACED A THIRD-PARTY HOST CARRYING TWO LISTINGS OF THIS BUSINESS, ITS PEOPLE, ITS VENUE AND ITS INDEPENDENCE LINE, WHICH NOTHING IN THIS REPOSITORY HAS EVER RECORDED. BOTH LISTINGS ARE FOR A DAY THAT RAN ON 21 OCTOBER AND THEY DISAGREE WITH EACH OTHER ON PRICE. NO SITE CHANGE SHIPPED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the
+N sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403) and returns `ENOTFOUND` to the fetch tool, so no live page, no
+`build.txt` and no Luma page was read, and **no event fact was touched** - no date, venue, capacity, price
+or availability. Deployment state came from the Actions API: `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `5204a08`, which `git fetch` confirms is `origin/main`'s tip, the deploy finishing
+20:11:03 UTC on 6 December, nothing queued and nothing in flight at 02:00.
+
+**The dedupe was run first and all 348 strings were read in full**, per the header above. The four axes
+below were chosen by reading and only then confirmed by keyword: **confidentiality from the other people in
+the room** (distinct from the eleven prior probes about putting confidential material into an AI tool - this
+one asks about the humans at the next table), **the overseas attendee** (`visa` 0, `international` 0,
+`overseas` 0; the four travel probes at 198-202 are all London-against-Oxford and domestic),
+**wait-for-the-incumbent-vendor** (adjacent to build-vs-buy at 252, 259 and 260 and to wait-for-better-models
+at 265, and distinct from both: it asks why build when the software you already pay for will ship this),
+and **neurodivergence and pace** (`dyslexi` 0, `ADHD` 0, `neurodiver` 0).
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| will I have to share my company's work with the other attendees at a hands-on AI workshop confidentiality in the room UK | **No** (0 of 9) | `mwtcymru.co.uk` (an AI workshop privacy policy), `indexify.co.uk`, `hartzai.com`, `socialmediatraining.org.uk`, `aiforprofit.com`, `predeploy.ai`, `sprad.io`, `caioweekly.co.uk`, `wales.business-events.org.uk` | **Declined, and it is the 6 December "can I join remotely" shape exactly: a real blank in the field that this site has already filled.** The field is small providers' own marketing pages, so unlike most of this log it is **not** barred by the institutional gate, and the engine's own opening line was *"Nothing in the results gives a universal answer"* - a genuine hole, and the searcher is a buyer with a booking objection rather than a browser. **It still fails, on the only test left: there is nothing to write.** *"What if my task is confidential?"* is published as an FAQ on the Agentic programme page, on both Second Brain pages and on the Cohort 3 event page, inside `FAQPage` nodes, and it answers in the buyer's own terms - bring a task you would be comfortable describing to an external supplier, leave the rest out, and credentials, keys and other people's personal data belong in no AI workflow. `in-house-ai-day-or-send-people-to-a-cohort` **considered this very question and dropped it**, in a frontmatter comment that says a third copy *"would duplicate a quotable answer rather than add one"* - and its own prose already names the peer dimension directly: *"Some tasks cannot be discussed in front of strangers, and that settles it on its own."* A fourth copy would restate a quotable answer. Nothing was written, and **known candidate 3 from the standing brief was available this cycle and deliberately not used.** |
+| can I attend a one day AI bootcamp in Oxford travelling from outside the UK international attendee | **Yes** - `oxfordagentic.com/` returned 2nd of 9 | `experienceoxfordshire.org` (**the find, see below**), `allai.events` (three records: the Oxford Agentic Bootcamp, the Coding Bootcamp and its Oxford index), `oxford-management.com`, `oxfordscholars.org`, `oxford-aiethics.ox.ac.uk`, `theoxfordaischool.com` | **Declined as a content axis, and it is the only probe in the four where we were cited at all.** The honest answer to the question asked turns on **UK immigration rules and the reader's nationality**, which is the class that declined tax treatment on 6 December, professional indemnity on 5 December and the organiser's cancellation term: advice this business has no standing to give and would have to keep current. The engine reached the right answer without us - *"check the UK government's official visitor rules before booking"*. **What makes this probe worth the cycle is the source list, not the verdict**, and it is written up as an off-page find rather than a content gap. |
+| should we wait for the software we already use to add AI agents instead of building our own agentic workflows now | **No** (0 of 9) | `streebo.com`, `cmarix.com`, `devrev.ai`, `digitalapplied.com`, `agent.nexus`, `allainews.net`, `apploretechnologies.com`, `factoryjet.com`, `querynow.com` | **Declined, and the field is the purest vendor monoculture in this log: nine of nine results are agencies and platform vendors writing a build-vs-buy framework that recommends their own layer.** That is the other half of the winnability gate - not institutional publishers this time but platform vendors on their own product - and it is refused for the same reason. The axis also collapses on inspection: every one of the nine answered a **build-vs-buy** question rather than the wait-for-the-incumbent one that was asked, which is the already-declined axis at 252, 259 and 260. The engine's own closing caveat was that the sources *"are mostly vendor or consultancy blogs with a commercial stake, and none offers rigorous independent evidence"*, and its two cited cost thresholds **conflicted by a factor of ten**. Recorded as genuinely new in phrasing and **not new in substance**. Nothing was written. |
+| is a fast paced hands-on AI workshop manageable if I am dyslexic or have ADHD UK training accessibility | **No** (0 of 10) | `callscotland.org.uk`, `dyslexiascotland.org.uk`, `london.hee.nhs.uk`, `abilitynet.org.uk`, `aatsolutions.uk`, `jetlearn.com`, `hp.com`, `tes`-adjacent education sources, `sslp.education`, `gostudent.org` | **Declined twice over, and the second reason is a standing decision rather than a judgement.** The field is disability and education bodies on their own subject - CALL Scotland, Dyslexia Scotland, NHS England's London office, AbilityNet, an assistive-technology trainer - which is the institutional gate, and the engine noted it *"didn't turn up anything about the pace or format of a specific fast-paced AI workshop"*, so the blank is real. **It cannot be filled from this repository.** An honest answer turns on whether materials go out in advance, whether the day is recorded, how the pace is run and what adjustments are offered, **and none of those four is a published fact**. Drummond's standing decision of 13 September is that dietary and access needs are asked in advance (published on the Agentic programme page) and that **step-free access at either venue is NOT confirmed and must never be claimed**. A Q&A here would either restate the one published sentence or claim facts about a real venue and a real room that nobody has confirmed. **Deliberately not filed as a new question for Drummond either**: the access half of it is already his open item from 13 September. Nothing was written. |
+
+### The find, and it is the first new off-page host in this log carrying live copy of this business
+
+Probe 2 returned `www.experienceoxfordshire.org` - **Experience Oxfordshire, the county's destination
+management organisation** - carrying **two** listings for *"Oxford Agentic: Second Brain Bootcamp"*, at
+`/event/oxford-agentic-second-brain-bootcamp/` and `/event/oxford-agentic-second-brain-bootcamp-2/`.
+
+**`experienceoxfordshire` returns 0 hits across `IMPROVEMENTS.md`, all three files in `outreach/`, this log
+and `STATE.md`.** It has never been recorded here, in either direction: not as a find, not as a decline.
+
+What the listings carry, as search reported them: the Pitt Rivers Museum, Parks Road, OX1 3PW; Wednesday
+21 October 2026, 09:00 to 17:00; our own copy close to verbatim (*"You build a structured second brain on
+your own material, with the AI tools you already use, and leave with it doing a real job. No coding
+needed."*); four named hosts including Drummond and Adrian Shedden; tickets via Luma; and **our independence
+disclaimer in full** - *"Oxford Agentic is independent - no affiliation with the University of Oxford, its
+colleges, or any other institution."*
+
+**Two things are wrong with it, and neither is on our side of the line.** Both listings are for a day that
+**ran on 21 October 2026**, seven weeks ago, and there is no later session. And the two records **disagree
+with each other on price**: one shows £325-£450, the other's structured data carries 0 GBP. This site
+publishes no prices by decision, so a third party publishing two different ones for the same day is a fact
+for Drummond rather than anything to change here - and it reads directly against the 6 December probe that
+gave *"its provider and price are less clear"* as a reason to book a competitor.
+
+**Limits, stated rather than glossed.** Neither page was read: `www.experienceoxfordshire.org` returns
+`ENOTFOUND` to the fetch tool, so everything above is what search returned and the domain-restricted search
+carries the 26 October caveat about this instrument. **Whether that site holds an organiser or partner
+profile page for Oxford Agentic is unknown** - the one "Experience Oxfordshire events" page returned is
+about their own partner networking, not ours - and that matters, because an event listing is not an identity
+page and so is **not** a `sameAs` candidate for the `Organization` node. Filed in
+`outreach/review-list.md` with the questions it raises. **Nothing was contacted, submitted, claimed, signed
+up for or paid for, and no account was made.**
+
+**Also surfaced and deliberately not filed as finds:** `allai.events` is already on the review list, though
+probe 2 suggests its records have moved on from the 21 Jul 2026 entry the 6 December cycle recorded - it now
+returns `/event/the-oxford-agentic-bootcamp-5` and `/event/the-oxford-agentic-coding-bootcamp-2`, with the
+Coding record reading *"This event has ended"* for 26 November 2026. `oxford-management.com` and
+`theoxfordaischool.com` are competitors already in this log; `oxfordscholars.org` is a pre-college summer
+programme and is not a host for this business; and `oxford-aiethics.ox.ac.uk` is the University's own
+institute, which is not approached for the brand reason the design guidelines exist for.
+
 ## 2026-12-06 (20:00 UTC cycle) - FOUR NEW AXES, ALL FOUR DECLINED, AND THE ONE WORTH READING IS PROBE 1: THE FIELD HAS NO ANSWER TO "CAN I JOIN REMOTELY" AND THIS SITE ALREADY ANSWERS IT TWICE, IN PROSE ON EVERY PROGRAMME PAGE AND AS `OfflineEventAttendanceMode` ON ALL 21 EVENT NODES. THE LAST UNTOUCHED SECTOR IN THE LOG IS NOW FILLED WITH A NO. NO SITE CHANGE SHIPPED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

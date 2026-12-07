@@ -11,6 +11,61 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new host, and it is the first one this list has found that is already publishing this business
+  rather than waiting to be asked: `experienceoxfordshire.org`, carrying two listings of the Second Brain
+  Bootcamp, our venue, four of our people and our independence line.** 7 Dec 2026 (02:00 UTC cycle), found
+  by probe 2, an overseas-attendee question that was never about overseas attendees. **Nothing contacted,
+  submitted, claimed, signed up for or paid for, and no account was made.** `www.experienceoxfordshire.org`
+  returns `ENOTFOUND` to the fetch tool and `oxfordagentic.com` and `luma.com` are both refused at CONNECT
+  by this sandbox's egress proxy, so **everything below is what the search returned and nothing was read on
+  any page.**
+  - **`experienceoxfordshire.org` - Experience Oxfordshire, the destination management organisation for the
+    county.** It is not a vendor, not a competitor, not an aggregator and not an institution we avoid for
+    brand reasons: it is the body that markets Oxfordshire to visitors, and it runs a public "What's on"
+    calendar with a courses-and-workshops category. **It returns 0 hits across `IMPROVEMENTS.md`, all three
+    files in this folder, `seo-data/geo-citations.md` and `STATE.md`** - never filed as a find and never
+    filed as a decline, in seventeen cycles of looking for exactly this.
+  - **Two records, both ours, both already live:** `/event/oxford-agentic-second-brain-bootcamp/` and
+    `/event/oxford-agentic-second-brain-bootcamp-2/`. Between them they carry the Pitt Rivers Museum, Parks
+    Road, OX1 3PW; Wednesday 21 October 2026, 09:00 to 17:00; our own copy close to verbatim (*"You build a
+    structured second brain on your own material, with the AI tools you already use, and leave with it doing
+    a real job. No coding needed."*); four named hosts including Drummond and Adrian Shedden; tickets via
+    Luma; and **the independence disclaimer in full** - *"Oxford Agentic is independent - no affiliation
+    with the University of Oxford, its colleges, or any other institution."* Somebody put this there
+    carefully, and whoever it was got the one sentence right that this project worries about most.
+  - **The two problems with it are the same two this list has been reporting about Luma and `allai.events`
+    for a fortnight, which is what makes this the third independent instance of one pattern: the only
+    third-party records of this business that rank are for days that have already run.** Both listings are
+    for the day that **ran on 21 October 2026**, and the search found no later session. And the two records
+    **disagree with each other on price** - one shows £325-£450, the other's structured data carries 0 GBP.
+  - **The price disagreement is the part worth reading twice.** This site publishes no prices, by decision,
+    and that is not in question. But the 6 December probe gave our day's drawback as *"its provider and
+    price are less clear"* while recommending a competitor with a published figure - and here is a credible
+    Oxfordshire host publishing **two different prices for the same day of ours**, one of them free. That is
+    a mechanism for the engine's complaint rather than a restatement of it.
+  - **What this is NOT, said plainly so no later cycle over-reads it.** An event listing is not an identity
+    page, so **neither URL is a `sameAs` candidate** for the `Organization` node, and backlog 2b and 5 are
+    not closed by this find. Whether Experience Oxfordshire holds an **organiser or partner profile page**
+    for Oxford Agentic is **unknown**: the only non-event page the search returned was their own partner
+    networking page, not ours. If such a profile exists it would be the first genuine third-party identity
+    URL this project has ever had, which is why it is the first question below rather than an assumption.
+  - **Three questions for Drummond, none of which the loop can answer and none of which costs money:**
+    (1) **Does Experience Oxfordshire hold a profile page for Oxford Agentic**, or is there a partner or
+    membership route that would create one? That is the `sameAs` question, and it is worth two minutes of a
+    logged-in look. (2) **Who created these two listings** - us, the venue, or Experience Oxfordshire from a
+    Luma feed? It decides whether refreshing them is a login or an email. (3) **Should the duplicate be
+    merged and the price corrected or removed?** Two records for one passed day, disagreeing on price, is
+    worse than one.
+  - **Also surfaced and deliberately not filed, so no later cycle spends a find on them:** `allai.events` is
+    already on this list, though its records appear to have moved on from the 21 Jul 2026 entry recorded on
+    6 December - probe 2 returned `/event/the-oxford-agentic-bootcamp-5` and
+    `/event/the-oxford-agentic-coding-bootcamp-2`, the second reading *"This event has ended"* for
+    26 November 2026, **which is worth checking at the same time as the Luma records and may be a smaller ask
+    than the 6 December entry assumed.** `oxford-management.com` and `theoxfordaischool.com` are competitors
+    already in the GEO log; `oxfordscholars.org` is a pre-college summer programme for teenagers and is not
+    a host for this business; `oxford-aiethics.ox.ac.uk` and anything else on `ox.ac.uk` is the University's
+    own, which is not approached for the brand reason the design guidelines exist for.
+
 - **No new host - but the first direct evidence that the
   missing third-party identity costs a comparison rather than only a citation. An engine asked to choose
   between this business and a named competitor gave "its provider and price are less clear" as a reason to

@@ -4661,8 +4661,138 @@ Status: `todo` · `blocked` (why) · `doing`
       on. Revisit if a second reading lands unpointed.
 
 
+180. `todo` (**four new axes declined on their merits, and the cycle's actual finding came out of a probe's
+    source list rather than its answer; recorded so no cycle re-derives any of the four as a gap**;
+    measured 7 Dec 2026 in the 02:00 UTC cycle) - **the four full tables are in
+    `seo-data/geo-citations.md`; this is the index of what was closed, and the find is filed in
+    `outreach/review-list.md`.**
+    - **(a) Confidentiality from the other people in the room** - *"will I have to share my company's work
+      with the other attendees"*, absent from 9. **The most nearly shippable decline in weeks, and the
+      reason it matters is that it failed on the last test rather than the first.** The field is small
+      providers' own marketing pages, so it is **not** barred by the institutional gate, and the engine
+      opened with *"Nothing in the results gives a universal answer"* - a real blank, and a buyer with a
+      booking objection rather than a browser. It still fails, because **the answer is published four
+      times**: *"What if my task is confidential?"* is an FAQ on the Agentic programme page, on both Second
+      Brain pages and on the Cohort 3 event page, inside `FAQPage` nodes. And
+      `in-house-ai-day-or-send-people-to-a-cohort` **already considered and dropped this exact question**,
+      in a frontmatter comment saying a third copy *"would duplicate a quotable answer rather than add
+      one"*, while its prose names the peer dimension outright: *"Some tasks cannot be discussed in front of
+      strangers, and that settles it on its own."* **Known candidate 3 was available this cycle and
+      deliberately not used.** Read that comment before re-pitching this.
+    - **(b) The overseas attendee** - *"can I attend travelling from outside the UK"*, and this is the one
+      probe of the four where **`oxfordagentic.com` was cited, 2nd of 9**. Declined as a content axis
+      because the honest answer turns on UK immigration rules and the reader's nationality: the class that
+      declined tax treatment on 6 December, professional indemnity on 5 December and the organiser's
+      cancellation term. The engine reached the right answer without us. **Its source list is the cycle's
+      output and is written up as an off-page find.**
+    - **(c) Wait for the incumbent vendor** - *"should we wait for the software we already use to add AI
+      agents"*, absent from 9, and **nine of nine results are agencies and platform vendors writing a
+      build-vs-buy framework that recommends their own layer.** That is the vendor half of the winnability
+      gate rather than the institutional half, refused on the same ground. The axis also collapses: all nine
+      answered **build-vs-buy**, which is already declined at 252, 259 and 260, not the wait-for-incumbent
+      question asked. The engine's own caveat was that its sources have a commercial stake and offer no
+      rigorous independent evidence, and its two cost thresholds **conflicted by a factor of ten**. New in
+      phrasing, not in substance.
+    - **(d) Neurodivergence and pace** - *"manageable if I am dyslexic or have ADHD"*, absent from 10, in a
+      field of disability and education bodies (CALL Scotland, Dyslexia Scotland, NHS England London,
+      AbilityNet, an assistive-technology trainer). **Declined twice over, and the second reason is a
+      standing decision rather than a judgement.** The blank is real - the engine found nothing on the pace
+      or format of any such workshop - but **it cannot be filled from this repository**: an honest answer
+      turns on advance materials, recording, pace and adjustments, and **none of those four is a published
+      fact**. The 13 September decisions publish that dietary and access needs are asked in advance and bar
+      claiming step-free access at either venue. **Deliberately not filed as a new question for Drummond**:
+      the access half is already his open item from 13 September.
+
 
 ## Shipped
+
+### 7 Dec 2026 (02:00 UTC cycle) - no page changed, and the cycle's finding is a third-party host that has been publishing this business all along: Experience Oxfordshire carries two listings of the Second Brain Bootcamp, our venue, four of our people and our independence line, and nothing in this repository has ever recorded it. Both listings are for the day that ran on 21 October and they disagree with each other on price. Four new GEO axes declined. 0 of 210 built files changed, 0 public URLs
+
+**Search Console: unavailable from this checkout, as on every cloud cycle, and the reading that exists was
+already spent.** One attempt, as the rules ask. `GSC_SERVICE_ACCOUNT_KEY` is still unset,
+`seo-data/search-console-latest.md` and `.json` are still absent from the tree - the documented pre-setup
+state, not a failure - and the last `Search Console export` run was green at 14:37 UTC on 6 December having
+written nothing. STATE.md task 4 is unchanged and is still the blocker. **The freshest reading is the
+4 December browser-attached one**, and backlog 179's pointer at the end of the baseline log did its job this
+cycle: the reading was found in one step instead of a third of a cycle, which is the first evidence that
+yesterday's records fix works. **Rule 4 fired on it and it is still spent** -
+`/guides/agentic-ai-for-finance-teams/` worked 4 Dec 16:30, `/guides/scout-drafter-reviewer-pattern/` 4 Dec
+20:00, `/events/` under a standing "leave it" at position 13.2, `/bootcamps/` declined on the precedent that
+rewriting a hub title made CTR worse, and the two largest remaining zero-click queries barred by backlog 173
+or outside the ranking constraint by standing decision. **Nothing was estimated and nothing inferred.**
+
+- **The find, and it is the first new off-page host in seventeen cycles that is already publishing us rather
+  than waiting to be asked.** It came out of probe 2's **source list**, not its answer: an overseas-attendee
+  question returned `www.experienceoxfordshire.org` - **Experience Oxfordshire, the destination management
+  organisation for the county** - carrying **two** listings for *"Oxford Agentic: Second Brain Bootcamp"*.
+  `experienceoxfordshire` returns **0 hits across `IMPROVEMENTS.md`, all three files in `outreach/`,
+  `seo-data/geo-citations.md` and `STATE.md`**: never filed as a find, never filed as a decline.
+  - **What the records carry**, as search reported them: the Pitt Rivers Museum, Parks Road, OX1 3PW;
+    Wednesday 21 October 2026, 09:00 to 17:00; our own copy close to verbatim; four named hosts including
+    Drummond and Adrian Shedden; tickets via Luma; and **the independence disclaimer in full** - *"Oxford
+    Agentic is independent - no affiliation with the University of Oxford, its colleges, or any other
+    institution."* Whoever built these got right the one sentence this project worries about most.
+  - **Two things are wrong and neither is on our side of the line.** Both listings are for the day that
+    **ran on 21 October 2026** and no later session was found - which makes this the **third independent
+    instance of one pattern in a fortnight**, after Luma and `allai.events`: the only third-party records of
+    this business that rank are for days that have already run. And the two records **disagree with each
+    other on price**, one showing £325-£450 and the other carrying 0 GBP in its structured data. This site
+    publishes no prices by decision, and that is not in question - but the 6 December probe gave our day's
+    drawback as *"its provider and price are less clear"* while recommending a competitor with a published
+    figure, and **this is a mechanism for that complaint rather than a restatement of it.**
+  - **What it is not, said plainly so no later cycle over-reads it.** An event listing is not an identity
+    page, so **neither URL is a `sameAs` candidate** and backlog 2b and 5 are **not** closed. Whether that
+    site holds an organiser or partner profile page for Oxford Agentic is **unknown** - the only non-event
+    page returned was their own partner networking page - and that is the first of three questions filed for
+    Drummond, because if one exists it would be the first genuine third-party identity URL this project has
+    ever had. The other two: who created the listings, and whether the duplicate should be merged and the
+    price corrected. **Nothing contacted, submitted, claimed, signed up for or paid for, and no account was
+    made.**
+- **Four new axes, four declines**, full tables in `seo-data/geo-citations.md`, indexed as backlog 180. The
+  one worth reading is probe 1, **because it failed on the last test rather than the first**: asked whether
+  you have to share your company's work with the other people in the room, the field is small providers'
+  own marketing pages - **not** barred by the institutional gate - and the engine opened with *"Nothing in
+  the results gives a universal answer"*. A real blank, and a buyer with a booking objection. It still
+  fails, because the answer is published four times inside `FAQPage` nodes, and because
+  `in-house-ai-day-or-send-people-to-a-cohort` **already considered and dropped this exact question** in a
+  frontmatter comment saying a third copy *"would duplicate a quotable answer rather than add one"*.
+  **Known candidate 3 from the standing brief was available this cycle and deliberately not used**, which is
+  the second cycle running that the second check is the one that stopped a Q&A being written. The
+  neurodivergence axis is a genuine blank in the field that **cannot be filled from this repository**: an
+  honest answer turns on advance materials, recording, pace and adjustments, none of them a published fact,
+  and the 13 September decisions bar claiming step-free access at either venue.
+- **The dedupe was run first and all 348 strings were read in full**, per the GEO log's own header, and it
+  shaped every choice: the confidentiality axis was taken only once it was clear the eleven prior probes all
+  asked about putting material into an **AI tool** rather than about the **humans at the next table**, and
+  the wait-for-incumbent axis was taken only once build-vs-buy (252, 259, 260) and wait-for-better-models
+  (265) were read and found to be different questions. One of the four then collapsed back into
+  build-vs-buy anyway when the field answered the wrong question, which is recorded rather than glossed.
+- **Known candidates 1 and 2 from the standing brief re-checked and both clean.** `indexnow-ping.mjs` maps
+  `src/lib/home.ts` to `/` and nothing else. `check:dates` reports **58 indexable pages carrying no passed
+  cohort date written as upcoming across 6 past cohorts**, with the only forecast window on 28 January 2027
+  - Cohort 5's own sweep, which has to land the morning the day passes.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: internal links **3,346 across 69 pages all
+resolve**, outbound 67 absolute self-links resolve, `check:schema` **69 pages valid** (21 Event nodes, 22
+`FAQPage`, 128 offset-bearing publication dates, 1,591 resolving internal graph references, 59 well-formed
+breadcrumb trails, all titles and descriptions unique), and `check:dates` green on all five gates. **All 210
+built files byte-identical** to the pre-change build, verified by diffing `dist` before and after, because
+the three files this cycle touches are records and not pages. The built site was served locally and
+inspected in headless Chromium at 375px and 1280px to prove the inspection can run, as the standing decision
+requires. The non-blocking lines are unchanged: the 28 January 2027 forecast at 4 windows on 4 pages with 5
+source files typing that date, and 11 outbound warnings at 0/11 third-party reachability, which is the
+sandbox's egress policy and has been since 12 October. **IndexNow submits nothing for this commit**, which
+was confirmed by reading `indexnow-ping.mjs` rather than running it: `IMPROVEMENTS.md`, `outreach/` and
+`seo-data/` are all in the allowlist that maps to no URL and does not set `wholeSite`.
+
+**Production could not be read, as on every cloud cycle.** `oxfordagentic.com` is refused at CONNECT by the
+egress proxy (HTTP 403) and returns `ENOTFOUND` to the fetch tool, so no live page, no `build.txt` and no
+Luma page was read, and **no event fact was touched** - no date, venue, capacity, price or availability.
+`www.experienceoxfordshire.org` and `allai.events` return `ENOTFOUND` the same way, so **neither of the two
+listings at the centre of this cycle was read**: everything about them is what search returned, under the
+26 October caveat about this instrument. Deployment state came from the Actions API: `Deploy to GitHub Pages`
+and `CI` both `completed/success` for `5204a08`, which `git fetch` confirms is `origin/main`'s tip, the
+deploy finishing 20:11:03 UTC on 6 December, nothing queued and nothing in flight at 02:00.
 
 ### 6 Dec 2026 (20:00 UTC cycle) - no page changed, and the thing that did change is the loop's own evidence trail: the 4 December Search Console reading has been sitting in a file nothing pointed at, while the two files a cycle is sent to both still said the freshest data was 30 October. Four new GEO axes declined, two more declined before a probe was fired, and the last untouched sector in the log is now filled with a no. 0 of 210 built files changed, 0 public URLs
 
