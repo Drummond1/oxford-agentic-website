@@ -17,6 +17,13 @@ in full:
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+**A decline is not the end of an axis.** From 7 December 2026, an axis declined because
+answering it would need material the site does not hold goes to `seo-data/guide-pipeline.md`
+as a `NEEDS INPUT` row naming that one input. Only an axis a live page already answers is
+closed outright, and it is closed in the pipeline's own table so nobody re-pitches it.
+351 axes have been probed and oxfordagentic.com was cited on one; the declines were being
+written up and discarded, which is why that number has not moved.
+
 ## 2026-12-07 (02:00 UTC cycle) - FOUR NEW AXES, ALL FOUR DECLINED, AND THE CYCLE'S FINDING IS NOT IN THE QUESTION COLUMN AT ALL: PROBE 2 SURFACED A THIRD-PARTY HOST CARRYING TWO LISTINGS OF THIS BUSINESS, ITS PEOPLE, ITS VENUE AND ITS INDEPENDENCE LINE, WHICH NOTHING IN THIS REPOSITORY HAS EVER RECORDED. BOTH LISTINGS ARE FOR A DAY THAT RAN ON 21 OCTOBER AND THEY DISAGREE WITH EACH OTHER ON PRICE. NO SITE CHANGE SHIPPED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so

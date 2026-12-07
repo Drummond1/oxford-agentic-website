@@ -29,6 +29,15 @@ re-deriving from scratch. Same pattern as the delight ledger in the vault.
    - `npm run build` output (link + schema + Lighthouse budgets).
    - Content freshness — any past event missing outcomes; any stale `updatedDate`.
    - Record the numbers under "Signal snapshot".
+   - `seo-data/guide-pipeline.md` — the new-guide queue. Read it every cycle. It is
+     the only place a new guide is taken from, and the place a GEO axis goes when it
+     was declined only because the site lacks the material to answer it.
+2b. **Top up and draw from the guide queue.** Any GEO axis declined this cycle because
+   it would need material the site does not hold goes into `seo-data/guide-pipeline.md`
+   as `NEEDS INPUT`, with the one input it needs. An axis declined because a page
+   already answers it is closed there instead, and never re-pitched. If the queue has a
+   `READY` row and the week's guide budget allows, that row is this cycle's change.
+   **A queue with no `READY` row means no guide ships. It never means write one anyway.**
 3. **Decide** the 1–3 highest-leverage changes this cycle. Until Search Console data
    exists, work the Backlog in priority order. Once it exists, become signal-driven:
    fix the biggest gap between impressions and position/CTR first.
@@ -4705,6 +4714,46 @@ Status: `todo` · `blocked` (why) · `doing`
 
 
 ## Shipped
+
+### 7 Dec 2026 (06:40 UTC, Drummond's session, not a cloud cycle) - NO SITE CHANGE. Drummond asked for a new guide roughly every other day. The blocker was never the cap, it was that 350 declined axes were written up and thrown away; they now go in a queue. New `seo-data/guide-pipeline.md`, three pointers, 19 seeded candidates. All 210 built files byte-identical
+
+**The number that reframed the request.** `geo-citations.md` has probed 351 buyer questions
+and oxfordagentic.com is cited on **one**. Udemy, Eventbrite, NobleProg, City Lit and
+lifelong-learning.ox.ac.uk hold the rest. So more good pages is a reasonable answer, and the
+supply of questions was never short - four new axes a cycle, nearly all uncited.
+
+**Why nothing was being written anyway.** Cycles decline for two reasons, and only one of
+them is a real stop. *"A Q&A here would restate a sentence already on the page"* is correct
+and stays. *"would claim facts nobody has confirmed"* is a shopping list, not a dead end -
+and it was being discarded with the rest of the write-up every cycle. Nothing carried an
+axis forward, so the same ground got re-probed and 350 usable topics evaporated.
+
+**What now exists.** `seo-data/guide-pipeline.md`: a queue with a status per row
+(`NEEDS INPUT` / `READY` / `PUBLISHED`), the nearest existing page named on every row so a
+covered question is closed rather than written, and a closed-rows table so nothing is
+re-pitched. Seeded with **19 candidates** drawn from the recent probes, in three clusters -
+what the thing can do (8, task-shaped, where the site has function guides and almost no task
+guides), the life of a workflow after you build it (6, where the site has nearly nothing and
+the cohort experience is the differentiator), and the stack and the money (5). Five further
+axes are closed on arrival against pages that already answer them.
+
+**Wiring**, because a file nothing points at does not get read - backlog 179 cost a cycle
+exactly that way. `IMPROVEMENTS.md` step 2 lists the queue as signal and a new step 2b makes
+topping it up and drawing from it part of every cycle; `seo-data/README.md` indexes it;
+`geo-citations.md` routes a reason-2 decline into it at the point the decline is written.
+
+**The gate that keeps this safe.** A cycle publishes only from a `READY` row.
+`NEEDS INPUT` is never promoted by inventing the material, and an empty queue means no guide
+ships that day. Cadence cannot override rule 7, and a near-duplicate published to hold a
+rhythm would cost more than the empty day.
+
+**What this needs from Drummond.** Every seeded row names one small input only he has - an
+example with its outcome, a number he will stand behind, a decision rule. Not prose. Until
+the first batch lands, every row is `NEEDS INPUT` and the queue publishes nothing, which is
+the honest state and not a failure. `bootcamp-context-interviewer` exists to collect them in
+batches; six answers is roughly two weeks of guides. **His standing prompt also has to change
+- rule 6's three-a-week cap is below the cadence he asked for** - and that change is his to
+make; it is drafted for him outside the repo.
 
 ### 7 Dec 2026 (02:00 UTC cycle) - no page changed, and the cycle's finding is a third-party host that has been publishing this business all along: Experience Oxfordshire carries two listings of the Second Brain Bootcamp, our venue, four of our people and our independence line, and nothing in this repository has ever recorded it. Both listings are for the day that ran on 21 October and they disagree with each other on price. Four new GEO axes declined. 0 of 210 built files changed, 0 public URLs
 

@@ -1,0 +1,108 @@
+# Guide pipeline - the queue a cycle publishes from
+
+Drummond asked on 7 December 2026 for a new guide roughly every other day, for SEO and
+GEO. This file is how that happens without the site filling up with thin pages.
+
+## Why this file exists
+
+`seo-data/geo-citations.md` has probed **351 buyer questions**. On **350 of them
+oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit,
+lifelong-learning.ox.ac.uk and a long tail of blogs are. So the site is close to invisible
+to answer engines on the questions its buyers actually ask, and more good pages is a
+reasonable answer to that.
+
+The supply of questions was never the problem. Every cycle probes four new axes and nearly
+every one comes back uncited. **The problem is that those axes were written up and then
+discarded.** Nothing carried a declined axis forward, so each cycle started again, and the
+two reasons it gave for declining were almost always the same two:
+
+1. *"A Q&A here would restate a sentence already on the page"* - the axis is covered.
+2. *"would claim facts nobody has confirmed"* - the axis needs material the site does not
+   hold, and rule 7 rightly forbids inventing it.
+
+Reason 1 is a correct decline and should stay. **Reason 2 is not a dead end, it is a
+shopping list**, and this file is where it goes. An axis that only needs one thing from
+Drummond is a guide waiting for an input, not a guide that cannot be written.
+
+## How a cycle uses this file
+
+- **Publishing** - take the topmost candidate with status `READY`. If none is `READY`,
+  publish nothing and say so. Never promote a `NEEDS INPUT` candidate by inventing the
+  missing material, and never publish to keep the cadence.
+- **Topping up** - every cycle that declines a GEO axis for reason 2 adds it here as
+  `NEEDS INPUT`, with the one input it would need. A cycle that declines for reason 1 adds
+  nothing; it notes the covering page in `geo-citations.md` as now.
+- **After publishing** - set the row to `PUBLISHED <date> <slug>` and leave it. This file
+  is also the record of what was tried.
+
+The existing-page column is load-bearing. **Check it before writing**: the nearest page is
+named for every row, and if it already answers the question, the row is wrong and should be
+closed rather than written.
+
+## The input Drummond owes
+
+Most rows need one small thing only he has - something seen in a cohort, on a call, or in
+his own work. Not a paragraph: a fact, a number, or one example with its outcome. The
+`bootcamp-context-interviewer` agent exists to collect these in batches; a batch of six
+answers is roughly two weeks of guides.
+
+---
+
+## Queue
+
+Status: `NEEDS INPUT` · `READY` · `PUBLISHED`.
+Nearest page is the closest thing already live, to be checked before writing.
+
+### Cluster A - what the thing can actually do
+
+The site has guides by function (finance, consultants, public sector) and almost none by
+**task**, which is how buyers search and how engines answer. Highest-volume cluster.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-01 | Can AI turn the way I do a task into a written procedure my team can follow? | none | One SOP a cohort attendee built, and what it replaced | NEEDS INPUT |
+| G-02 | Can AI build my monthly board pack from the spreadsheets we already have? | `agentic-ai-for-finance-teams` (verdict only) | Whether anyone has built this on the day, and how far they got | NEEDS INPUT |
+| G-03 | Can AI write client proposals and quotes from my own past proposals and pricing? | `agentic-ai-for-consultants` (adjacent) | One real example, and the pricing caveat he would insist on | NEEDS INPUT |
+| G-04 | Can AI turn my meeting notes into the follow-up actions my team actually does? | none | His own stack, and the failure mode he has hit | NEEDS INPUT |
+| G-05 | How do I keep my CRM updated automatically after client meetings? | none | Whether this has been built in a cohort, and on which CRM | NEEDS INPUT |
+| G-06 | Can an AI agent read my supplier contracts and flag the renewal dates? | none | His line on where this must stop short of advice | NEEDS INPUT |
+| G-07 | Using AI to write a tender or bid response from past submissions | none | Whether any attendee works this way; else decline the row | NEEDS INPUT |
+| G-08 | Building a workflow that onboards a new starter | none | One example, or his own onboarding workflow | NEEDS INPUT |
+
+### Cluster B - the life of a workflow after you build it
+
+The site covers building and almost nothing about **after**. This is where the cohort
+experience is genuinely differentiating and where no competitor writes from practice.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-09 | How do I hand a workflow I built over to the rest of my team? | none | One handover that worked and one that did not | NEEDS INPUT |
+| G-10 | What do I do when the agent I built stops working? | `why-the-code-an-agent-wrote-is-not-live` (different question) | The three failures he has actually watched happen | NEEDS INPUT |
+| G-11 | Will my workflow break when the model is upgraded? | none | What happened to his own workflows across model releases | NEEDS INPUT |
+| G-12 | What happens to a workflow when the person who built it leaves? | none | His view, and anything seen in an alumni follow-up | NEEDS INPUT |
+| G-13 | Who maintains an agent workflow, and how much work is it? | `how-to-run-an-ai-pilot-that-survives` (overlaps - check first) | An honest hours-per-month figure he will stand behind | NEEDS INPUT |
+| G-14 | Can I get two agents to hand work to each other? | `scout-drafter-reviewer-pattern` (overlaps - check first) | Whether the day goes this far, and the honest ceiling | NEEDS INPUT |
+
+### Cluster C - the stack and the money
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-15 | We have too many AI tools and nothing is joined up. What should we do? | none | The pattern he sees in the room | NEEDS INPUT |
+| G-16 | Should a small business build its own workflow or buy an off-the-shelf tool? | none | His actual decision rule | NEEDS INPUT |
+| G-17 | Do I need a paid Claude or ChatGPT subscription to build a business workflow? | none | What attendees are told to arrive with, and the real cost | NEEDS INPUT |
+| G-18 | My team all use ChatGPT their own way and nothing is standardised | none | What he recommends, and whether a cohort has fixed it | NEEDS INPUT |
+| G-19 | We paid for AI training and nothing changed six months later | `after-the-ai-executive-programme`, `is-your-ai-workflow-saving-time-or-just-effort` (check both) | What he has seen separate the people who kept going | NEEDS INPUT |
+
+---
+
+## Rows closed without writing
+
+Keep declines here so no cycle re-pitches them.
+
+| Axis | Why closed |
+|---|---|
+| How do I pick the first task to automate? | `how-to-choose-your-first-agentic-task` already answers it |
+| Which person should learn first / should I go or send someone? | `who-should-take-the-seat` answers both |
+| Bootcamp vs course vs exec education; one day vs multi-week | `ai-bootcamp-vs-course-vs-exec-education` answers both |
+| What should I not trust an agent to do on its own? | `where-the-human-goes-in-an-agentic-workflow` answers it |
+| What do I bring to a hands-on workshop? | `questions-to-ask-before-booking-ai-training` covers it |

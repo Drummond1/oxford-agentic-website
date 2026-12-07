@@ -57,6 +57,8 @@ stays small.
   section at the end of the baseline log**, which is where a reader is sent for the complete
   record. It was missing for two days and cost a cycle; see backlog 179 in `IMPROVEMENTS.md`.
 - `geo-citations.md` — rotating generative-engine probes, newest first.
+- `guide-pipeline.md` — the new-guide queue, and the record of axes closed without
+  writing. A cycle publishes a new guide only from a `READY` row here.
 
 ## Manual CSV exports
 
