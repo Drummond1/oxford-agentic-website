@@ -5,13 +5,30 @@ GEO. This file is how that happens without the site filling up with thin pages.
 
 ## Why this file exists
 
-`seo-data/geo-citations.md` has probed **355 buyer questions**. On **354 of them
-oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit,
-lifelong-learning.ox.ac.uk and a long tail of blogs are. So the site is close to invisible
-to answer engines on the questions its buyers actually ask, and more good pages is a
-reasonable answer to that. (Said 351 and 350 when this file was created on 7 December; the
-08:00 cycle that day probed four more and was cited on none of them. Update both numbers
-when you add a cycle's probes, or this paragraph starts arguing from a stale count.)
+`seo-data/geo-citations.md` holds **911 probe rows**. On **883 of them oxfordagentic.com is
+not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
+long tail of blogs are. **On 27 it is cited, 25 of those organically, and several at #1.** So
+more good pages is still a reasonable answer to the first number, which is why this file stands.
+
+> **Corrected 7 December 2026 (13:00 cycle). This paragraph said "probed 355 buyer questions, on
+> 354 not cited at all" and both figures were wrong.** They came from the dedupe command in
+> `geo-citations.md`, which matched only one of that file's two table shapes and so indexed 351
+> rows of the 907 that existed before this cycle - and, because the numbered shape contains **no**
+> cited rows at all, it excluded
+> **every single probe the site had ever won**. The command is fixed in that file's header. The
+> honest shape of the record is not "close to invisible": the site is absent from broad, national,
+> generic buyer questions and is frequently **first** on Oxford-anchored, branded and
+> guide-topic ones - `what-second-brain-actually-means`, `what-hands-on-ai-training-actually-means`,
+> `questions-to-ask-before-booking-ai-training`, `what-is-an-agentic-bootcamp` and
+> `after-the-ai-executive-programme` among them.
+>
+> **This does not cancel anything.** Drummond asked on 7 December for a guide roughly every other
+> day and that is his call, not the loop's; what changed is the evidence underneath it, and he
+> should see the corrected number before the cadence is judged. The gate below is unchanged: a
+> cycle publishes only from a `READY` row.
+>
+> Recount with the corrected command when you add a cycle's probes, or this paragraph starts
+> arguing from a stale count again.
 
 The supply of questions was never the problem. Every cycle probes four new axes and nearly
 every one comes back uncited. **The problem is that those axes were written up and then

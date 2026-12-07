@@ -7,12 +7,23 @@ noted. These are snapshots, not rankings: results vary by engine, location and d
 
 **Before choosing this cycle's questions, read the list of axes already worked. Do not count keywords
 over this file's prose.** A buyer phrases the same concept differently every time, so any keyword is a
-lossy index of an axis. It has now failed twice the same way: on 24 November 2026 and again on
-2 December 2026 a cycle picked four axes scoring at or near zero on a prose grep, and on both days all
-four had already been probed, in other words. One command prints the list, and it is short enough to read
-in full:
+lossy index of an axis. It has now failed three times the same way: on 24 November 2026, on
+2 December 2026 and on 7 December 2026 (13:00) a cycle picked four axes it believed were new, and on all
+three days all four had already been probed, in other words.
 
-    grep -oE '^\| *[0-9]* *\| [^|]{15,}\|' seo-data/geo-citations.md | sed -E 's/^\| *[0-9]* *\| //; s/ *\|$//' | sort -u
+**The command below was corrected on 7 December 2026 (13:00 cycle), and the old one is why the 13:00
+cycle re-ran four axes despite following the instruction above to the letter.** This file holds probe
+tables in **two shapes**: a numbered one, `| 1 | question | ...`, and an unnumbered one,
+`| question | **No**/**Yes** | what else ranks | verdict |`. The command printed here until today matched
+only the numbered shape, so it indexed **351 rows out of the 907 that existed before this cycle** and
+silently hid the rest. Read both:
+
+    { grep -oE '^\| *[0-9]+ *\| [^|]{15,}\|' seo-data/geo-citations.md | sed -E 's/^\| *[0-9]+ *\| //; s/ *\|$//'; \
+      grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes)$//'; } \
+      | sed 's/\*\*//g' | sort -u
+
+That prints **892 distinct question strings**. It is long, and reading it in full is still the job: the
+13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
 
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
@@ -21,8 +32,83 @@ written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 answering it would need material the site does not hold goes to `seo-data/guide-pipeline.md`
 as a `NEEDS INPUT` row naming that one input. Only an axis a live page already answers is
 closed outright, and it is closed in the pipeline's own table so nobody re-pitches it.
-351 axes have been probed and oxfordagentic.com was cited on one; the declines were being
-written up and discarded, which is why that number has not moved.
+
+**How often this site is actually cited, measured 7 December 2026 (13:00) and corrected from "cited on
+one".** Across both table shapes, counted after this cycle's four rows were appended: **350 `No` and 0
+`Yes` in the numbered shape, 533 `No` and 27 `Yes` in the unnumbered one.** So the record is **883 probes
+with no citation and 27 with one**, of which
+**25 are organic** (two were domain-restricted or forced). **Every single citation this log has ever
+recorded sits in the shape the old index could not see**, which is not a coincidence worth passing over:
+the instrument used to summarise this file filtered out exactly the rows where the site won, and that is
+how "cited on one" came to be written and believed. The honest shape of the record is that the site is
+absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
+its own guide-topic queries.
+
+## 2026-12-07 (13:00 UTC cycle) - FOUR PROBES RUN AND ALL FOUR TURNED OUT TO BE RE-RUNS, WHICH IS THE FINDING: THE DEDUPE COMMAND THIS FILE MANDATES INDEXES 351 OF 906 PROBE ROWS AND EXCLUDES, WITHOUT EXCEPTION, EVERY ROW WHERE THE SITE WAS CITED. THE COMMAND IS FIXED ABOVE AND THE "CITED ON ONE" CLAIM IS CORRECTED TO 27. ONE SMALL SITE CHANGE SHIPPED, UNRELATED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident,
+so the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from
+the N sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused
+at CONNECT by the egress proxy (HTTP 403), and `luma.com` is refused the same way, so **no live page, no
+`build.txt` and no Luma page was read, and no event fact was touched** - no date, venue, capacity, price
+or availability. Deployment state came from the Actions API: `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `e6f76bb`, which `git fetch` confirms is `origin/main`'s tip, the latest deploy
+finishing 13:15 UTC, nothing queued and nothing in flight at 13:59.
+
+**The dedupe was run first, the 348 strings it returned were read in full, and it was not enough.** Four
+axes were chosen by reading that list: the second-brain-before-agents sequencing question, a trainer's
+willingness to sign an NDA, whether an attendee can rebuild the workflow unaided, and what happens when a
+cohort is full. None appeared in the list. **All four had been probed before**, some of them twice, and
+one of them is a query this site ranks **first** on.
+
+### The instrument fault, measured
+
+This file holds probe tables in two shapes. The numbered shape, `| 1 | question | ...`, and the
+unnumbered shape, `| question | **No** | what else ranks | verdict |`. The command in this file's own
+header matched only the first.
+
+| Shape | Rows | `No` | `Yes` |
+|---|---|---|---|
+| Numbered, `\| 1 \| question \|` - what the old command indexed | 351 | 350 | **0** |
+| Unnumbered, `\| question \| **No** \|` - invisible to the old command | 556 | 529 | **27** |
+
+(Counted before this cycle's four rows were appended. Afterwards: 911 rows, 883 uncited, 27 cited.)
+
+- **351 of 907 rows indexed**, and 892 distinct question strings existed against the 348 the old command
+  printed. So the mandated index covered **39%** of the record.
+- **Every citation this log has ever recorded was in the invisible half.** Not most: all 27. The numbered
+  shape contains zero `Yes` rows. An index that excludes every winning row is not merely incomplete, it
+  is biased in the one direction that matters, and it is how the sentence *"351 axes have been probed and
+  oxfordagentic.com was cited on one"* came to be written in this file and then copied into
+  `guide-pipeline.md` as the premise for a new guide every other day.
+- **The real figure is 27 cited probes, 25 of them organic** (two were domain-restricted or forced).
+  Several are `#1`: `what-second-brain-actually-means`, `what-hands-on-ai-training-actually-means`,
+  `questions-to-ask-before-booking-ai-training`, `what-is-an-agentic-bootcamp`,
+  `after-the-ai-executive-programme`, the Second Brain programme page and the homepage.
+- **Both the header command and the two false claims are corrected in this commit.** The count in
+  `guide-pipeline.md` is corrected too. **Drummond's instruction to publish a guide roughly every other
+  day is untouched**: it is his call, and this cycle has corrected the evidence under it rather than
+  quietly reinterpreting the instruction.
+
+### The four probes, recorded because they are fresh readings even though the axes are not new
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| do I need to set up a second brain knowledge base before I can build AI agents for my business which comes first | **No** (0 of 18) | `mindstudio.ai` (**ten separate blog URLs**), `cxl.com`, `knowledgework.substack.com`, `pub.towardsai.net`, `indiehackers.com`, `dev.to`, `aifire.co` | **A re-run, and the prior readings contradict today's.** The axis is already in this log twice, as *"second brain bootcamp vs agentic AI bootcamp, which first"* and *"should I build a second brain for my AI tools first or go straight to building AI agent workflows for my business"*, and on both the site was cited: once **6 of 10 with the homepage at #1**, once with `what-second-brain-actually-means` at **#1**. Today's phrasing is longer, generic and carries no Oxford or bootcamp anchor, and it returned a field that is **one platform vendor's blog farm** - MindStudio holds ten of eighteen results on its own product's subject - which fails the winnability gate outright. **Nothing to do.** The useful reading is the contrast: the same axis wins when the buyer's words carry a product or place anchor and loses when they do not, which is the pattern the corrected count above describes. |
+| will the trainer sign an NDA if we bring confidential client work to a hands-on AI workshop UK | **No** (0 of 15) | `gov.uk` (two), `lilachbullock.com` (**four URLs, a UK AI trainer**), `orrick.com` (three), `mishcon.com` (two), `sprintlaw.co.uk`, `contractsfinder.service.gov.uk`, `localgovernmentlawyer.co.uk`, `training.cam.ac.uk` | **A narrower re-run of a worked axis - `can I bring confidential client work to a hands-on AI workshop UK` and five more confidentiality phrasings are already here.** The NDA framing is genuinely narrower than any of them and the engine volunteered a real blank: *"I couldn't find any trainer's published NDA policy."* **Declined all the same, and not for want of a gap.** The honest answer turns on what this business will actually commit to contractually, which is not published anywhere in the repository, and rule 7 bars inventing it. It is **not filed as a queue row** either, because the surrounding axis is worked and a row would duplicate the confidentiality material already covered by `is-it-safe-to-put-company-documents-in-a-second-brain` and `getting-an-ai-workflow-past-it-and-legal`. **One competitor detail worth keeping:** `lilachbullock.com` publishes that every session ends with a one-page plain-English agreement setting out what must never go into an AI tool. That is a published assurance artefact we do not match, and it is the kind of thing the governed-adopter buyer looks for. |
+| after a hands-on AI workshop could I rebuild the agent workflow on my own or did it only work because someone helped me in the room | **No** (0 of 10) | `td.org` (ATD), `shrm.org`, `oreilly.com`, `pitt.edu`, `d.lib.msu.edu` (two), `iup.edu`, `bcit.ca`, `ccc.bc.edu`, `slideshare.net` | **A re-run in substance** - the durability and retention axes are worked at length here (*"the AI agent I built stopped working on my own computer after the workshop"*, *"how do I stop forgetting what I learned on an AI training day"*, *"three months after an AI training day does anything actually stick"*). The fresh part is the field: **ten of ten results are academic training-transfer literature and HR bodies**, and the engine said so - *"The search didn't turn up anything specific to AI workshops."* Nothing in the field speaks to AI workshops at all. **Declined** because the honest answer needs cohort follow-up evidence this site does not hold, which is **backlog 157 and queue rows G-13 and G-19 already**, and adding a fourth row for it would inflate the queue rather than inform it. |
+| one day AI bootcamp Oxford is full sold out waiting list how do I hear about the next cohort | **No** - and this is the row to read | `luma.com/k7c2rm5s` and `luma.com/oxfordagentic2` (**our own event, named first and described correctly, with Drummond Gilbert named as host**), `lifelong-learning.ox.ac.uk` (six URLs), `conted.ox.ac.uk` (two), `sbs.ox.ac.uk` (two), `enspire.ox.ac.uk`, `meetup.com/oxford-ai-training`, `tally.so` | **A re-run of two worked axes** (*"UK one day AI workshop sold out is there a waiting list how to hear about the next date"* and *"AI bootcamp I want to attend has no dates listed how do I get notified of the next cohort waiting list UK"*), **and the clearest single demonstration in this log of what backlog 2b is about.** The engine got the entity completely right - *"The Oxford Agentic Bootcamp is the closest match ... hosted by Drummond Gilbert"* - and sourced all of it from **Luma**, not from us. The brand won the answer and the domain was not cited. It then said *"I didn't find an explicit waitlist on those pages"* and pointed the buyer at **Oxford Lifelong Learning's** waiting list and course-news sign-up instead. **A correction to a finding this cycle nearly filed:** the site is **not** missing a waiting-list route. Every page's footer carries *"HEAR ABOUT NEW DATES FIRST - Email hello@oxfordagentic.com and we will add you to the list"*, verified in this cycle's own screenshots. The gap is that the Luma listings do not say so and the engine therefore could not. That is a Luma copy question for Drummond, filed as backlog 183, and **not a site change**. |
+
+### Hosts checked against the repository before anything was written
+
+`lilachbullock.com`, `mindstudio.ai`, `lifelong-learning.ox.ac.uk`, `enspire.ox.ac.uk`,
+`conted.ox.ac.uk` and `meetup.com/oxford-ai-training` are **all already recorded** in
+`outreach/review-list.md`, so **nothing was added to it and nothing was duplicated**. `mishcon.com` and
+`cxl.com` return zero hits anywhere in the repository and are genuinely new, and both are **deliberately
+not added**: a law firm's compliance academy and a marketing blog are neither listing venues nor credible
+link targets for this business. Written down here, as `ciltuk.org.uk` was on 7 December at 08:00, so no
+later cycle spends a find on them. **Nothing was contacted, submitted, claimed, signed up for or paid
+for, and no account was made.**
 
 ## 2026-12-07 (08:00 UTC cycle) - FOUR NEW AXES, ALL FOUR DECLINED, AND THE ONE WORTH READING IS PROBE 2: A GENUINE BLANK IN A FIELD THAT IS NOT THE INSTITUTIONAL WALL, DECLINED ONLY BECAUSE THE HONEST ANSWER TURNS ON WHO IS ACTUALLY IN THE ROOM, WHICH IS NOT PUBLISHED. IT IS THE FIRST ROW THE NEW GUIDE QUEUE HAS TAKEN FROM A PROBE. PROBE 4 IS THE THIRD INDEPENDENT RECORDING OF THE SAME LONDON COMPETITOR'S EVENTBRITE LISTING WINNING OUR OWN PRODUCT DESCRIPTION. NO SITE CHANGE SHIPPED
 

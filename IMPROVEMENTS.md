@@ -4061,7 +4061,7 @@ Status: `todo` · `blocked` (why) · `doing`
       sweep in the same commit. If it has not, nothing changes and this item stays open - the qualifier is
       doing its job.
 
-159. `todo` (loop-actionable but **low value, and deliberately not taken in the cycle that found it**;
+159. `done` 7 Dec 2026 (13:00 UTC cycle) - **closed by the one-line fix it specified, in the form it asked for: `path="/404.html"`, the URL measured to return 200 where `/404/` returns 404.** The open question it left - `/404.html` or drop both tags - was answered on cost: dropping them needs a `BaseHead` special case, the path change needs none. Detail in the Shipped entry. Originally filed as: (loop-actionable but **low value, and deliberately not taken in the cycle that found it**;
     found 30 Nov 2026 in the 08:00 UTC cycle, during a canonical census over the built site) - **the 404
     page's `canonical` and `og:url` both name `https://oxfordagentic.com/404/`, which the build does not
     produce.** `dist/404.html` is the only 404 file - there is no `dist/404/index.html` - so GitHub Pages
@@ -4782,7 +4782,145 @@ Status: `todo` · `blocked` (why) · `doing`
       interface.
 
 
+183. `todo` **(needs Drummond, a Luma copy change the loop cannot make and would not be allowed to;
+    found 7 Dec 2026 in the 13:00 UTC cycle, probe 4)** - **an engine asked where to hear about the next
+    cohort named this bootcamp correctly, sourced the whole answer from Luma, then said it could find no
+    waiting list and sent the buyer to Oxford Lifelong Learning's instead. The site has a waiting list.
+    The Luma listings do not mention it.**
+    - **What the engine actually returned**, recorded in `seo-data/geo-citations.md` under that date:
+      *"The Oxford Agentic Bootcamp is the closest match ... hosted by Drummond Gilbert"*, cited to
+      `luma.com/k7c2rm5s` and `luma.com/oxfordagentic2`, followed by *"I didn't find an explicit waitlist
+      on those pages"* and a pointer to `lifelong-learning.ox.ac.uk`, which publishes both a waiting list
+      and a course-news sign-up. **A direct Oxford competitor took the demand because it writes down an
+      affordance we have and do not write down where the engine was reading.**
+    - **We do have one, and it is on every page.** The footer reads *"HEAR ABOUT NEW DATES FIRST - Email
+      hello@oxfordagentic.com and we will add you to the list"*, confirmed on this cycle's 375px and
+      1280px screenshots of a built page. So this is **not** a missing feature and no site change is
+      proposed. **A cycle that read only the probe would have filed a false defect here**; the screenshot
+      is what stopped it.
+    - **The ask is one line of Luma copy**, on each live listing: that there is a list, and the address to
+      join it. The loop cannot touch Luma, and `luma.com` is refused at CONNECT from the sandbox anyway,
+      so this needs Drummond.
+    - **It is also the cleanest instance in the log of backlog 2b.** The entity won the answer outright
+      and the domain was not cited once, while `Organization.sameAs` is still empty. Where the engine
+      reads us, it reads Luma.
+
 ## Shipped
+
+### 7 Dec 2026 (13:00 UTC cycle) - the 404 page's canonical and `og:url` named a URL the build does not produce, and now name the one it does (backlog 159, measured over HTTP both ways). The larger finding is in the loop's own instrument: the dedupe command `geo-citations.md` mandates indexes 351 of 907 probe rows and excludes, without a single exception, every row where this site was cited. Command fixed, and "cited on one" corrected to 27. 1 of 210 built files changed, 0 public URLs
+
+**Search Console: unavailable from this checkout, one attempt as the rules ask, and the freshest reading
+is still spent.** `GSC_SERVICE_ACCOUNT_KEY` is unset, `seo-data/search-console-latest.md` and `.json` are
+absent from the tree - the documented pre-setup state, not a failure - and the last `Search Console
+export` run was green at 14:37 UTC on 6 December having written nothing. **No CSV or export newer than
+the 4 December reading exists in `seo-data/`**, and rule 4 was run against that reading and found every
+candidate on it already worked: the finance-teams guide on 4 Dec 16:30, `scout-drafter-reviewer-pattern`
+on 4 Dec 20:00, `/events/` under a standing "leave it" at position 13.2, `/bootcamps/` declined on the
+precedent that rewriting a hub title made CTR worse, and the remaining zero-click queries barred by
+backlog 173 or the Oxfordshire standing decision. So this cycle ran under rule 5. **Nothing was estimated
+or inferred, and no number in this entry comes from anywhere but a file in the repo or a tool's output.**
+
+**What shipped, and it is small and measured rather than argued.** `src/pages/404.astro` passed
+`path="/404/"`, so `BaseHead` emitted `<link rel="canonical" href="https://oxfordagentic.com/404/">` and
+the same string as `og:url`. **That URL does not resolve.** The build emits `dist/404.html` and no
+`dist/404/index.html`, and GitHub Pages serves the file at `/404.html` and as the body of any missing
+path. Measured against a local server of the built tree: **`/404.html` returns 200 and `/404/` returns
+404**, before and after. The fix is one line, `path="/404.html"`, and it works because `absoluteUrl`
+already declines to append a trailing slash to a path containing a dot - the helper anticipated this case
+and the page was not using it.
+
+- **Why it was taken now when 30 November declined it.** That cycle's recorded reason was not that the
+  item is worthless but that *"this cycle had a measured GEO defect in front of it"*. This cycle does not:
+  every rule-4 candidate is spent, the guide queue has no `READY` row, and the four GEO axes probed came
+  back re-runs. The comparison that declined it does not hold today.
+- **The open question that entry left is answered rather than ducked.** It asked whether the right fix is
+  `/404.html` or dropping both tags. `/404.html` wins on cost: dropping them needs a special case in
+  `BaseHead` for one inert tag, while the path change needs none and is the URL that actually resolves.
+- **The honest size of the benefit.** The page is `noindex, follow`, so the canonical is inert and no
+  engine is being told to consolidate anything. `og:url` is the part that was doing visible harm: a shared
+  broken link to this site produced a card whose own URL 404s. **Tidiness plus one real share-card
+  correction. It is not a ranking change and saying so would be dishonest.**
+- **Blast radius checked rather than assumed.** `src/pages/404.astro` is imported by nothing, the diff is
+  one line in one file, the page carries **no `WebPage` node** (BaseHead omits it on `noindex` pages, so
+  no JSON-LD moved), and `/404/` is not in the sitemap - `indexnow-ping.mjs --dry-run` on the changed file
+  prints *"no page URLs affected by this push; nothing to submit"*, which is correct for a noindex page.
+
+**The finding, and it is worth more than the change.** This cycle chose four GEO axes by the method
+`geo-citations.md` mandates - run the dedupe command, read all 348 strings it prints in full, pick from
+what is absent - and **all four had already been probed.** One of them, the second-brain-before-agents
+sequencing question, is a query this site has been recorded at **#1** on, twice.
+
+- **The command matched one of the file's two table shapes.** The numbered shape, `| 1 | question |`, and
+  the unnumbered shape, `| question | **No** | ... |`. It indexed **351 rows of 907**, 39% of the record,
+  and printed 348 distinct strings where **892** exist.
+- **The bias is the part to read, not the gap.** The numbered shape contains **350 `No` and zero `Yes`**.
+  The unnumbered shape holds **all 27** of the cited rows. So the index did not merely lose six rows in
+  ten, it lost **every probe the site has ever won**, and that is how the sentence *"351 axes have been
+  probed and oxfordagentic.com was cited on one"* came to be written in that file and then copied into
+  `guide-pipeline.md` as the premise for publishing a guide every other day.
+- **Corrected, in both files, to the measured figures:** 911 probe rows, **883 with no citation, 27 with
+  one, 25 of those organic** (two were domain-restricted or forced). Several are `#1`:
+  `what-second-brain-actually-means`, `what-hands-on-ai-training-actually-means`,
+  `questions-to-ask-before-booking-ai-training`, `what-is-an-agentic-bootcamp`,
+  `after-the-ai-executive-programme`, the Second Brain programme page and the homepage. The honest shape
+  of the record is **not** "close to invisible": absent on broad national generic questions, frequently
+  first on Oxford-anchored, branded and guide-topic ones.
+- **The header command is replaced with one that reads both shapes**, and it was verified against this
+  cycle's own four rows: it prints 896 strings and all four are in it.
+- **Drummond's every-other-day guide instruction is left exactly as he gave it.** The loop corrected the
+  evidence under it and said so; changing the cadence on the strength of its own recount would be the loop
+  reinterpreting an instruction rather than reporting to the person who gave it. **This is the first thing
+  in this entry he should read.**
+
+**A finding this cycle nearly filed and then disproved with its own screenshot.** Probe 4 had the engine
+name *"The Oxford Agentic Bootcamp ... hosted by Drummond Gilbert"* correctly, source all of it from
+**Luma rather than from us**, say *"I didn't find an explicit waitlist on those pages"*, and send the
+buyer to **Oxford Lifelong Learning's** waiting list instead. The draft conclusion was that the site lacks
+a waiting-list route. **It does not:** every footer carries *"HEAR ABOUT NEW DATES FIRST - Email
+hello@oxfordagentic.com and we will add you to the list"*, read off this cycle's own 375px and 1280px
+screenshots. The gap is in the **Luma listings**, which do not say so, and that is Drummond's copy to
+change, not the site's. Filed as **backlog 183**. It is also the cleanest demonstration in the log of what
+backlog 2b is about: the brand won the answer outright and the domain was not cited once.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, run twice, before and after the edit:
+internal links **3,346 across 69 pages all resolve**, `check:schema` **69 pages valid** (21 Event nodes,
+22 `FAQPage`, 128 offset-bearing publication dates, 1,591 resolving internal graph references, 59
+well-formed breadcrumb trails, all titles and descriptions unique), and `check:dates` green on all five
+assertions, with the unchanged 28 January 2027 forecast at 4 windows on 4 pages. 69 built pages before and
+after. The 11 outbound warnings and 0/11 third-party reachability are the sandbox's egress policy.
+**Headless Chromium confirmed working before any decision was taken, so rule 8's inspection condition is
+satisfied rather than waived**: `/404.html` loaded from a local server of the built tree at **375px and
+1280px**, status 200 at both, `deviceScaleFactor: 2` full-page screenshots read, canonical and `og:url`
+both reading `https://oxfordagentic.com/404.html`, `robots` still `noindex, follow`, all 9 in-page routes
+present, **no horizontal overflow and zero page errors at either width**.
+
+**Board state before anything was touched.** HEAD arrived at `e6f76bb`, which `git fetch` confirms is
+`origin/main`'s tip - rule 0's detached-HEAD trap checked and absent this time. Tree clean. `Deploy to
+GitHub Pages` and `CI` both `completed/success` for `e6f76bb`, the most recent deploy finishing **13:15
+UTC**, nothing queued and nothing in flight. **Production could not be read** - `oxfordagentic.com` is
+refused at CONNECT by the egress proxy (403) - so deployment state came from the Actions API and every
+inspection ran against the local build, as on every cycle since 12 October. **`luma.com` is refused the
+same way**, so **no event fact was read or touched**: no date, venue, capacity, price or availability.
+That also leaves **backlog 2b still blocked from here**: a Luma calendar URL cannot be verified to resolve
+or to be ours from this sandbox, so nothing was added to `brand.social` and `Organization.sameAs` is still
+empty. **Known candidates 1 and 2 re-checked and both still clean**: `indexnow-ping.mjs` maps
+`src/lib/home.ts` to `/` and nothing else, and `check:dates` reports 58 indexable pages carrying no passed
+cohort date written as upcoming across 6 past cohorts. **Known candidate 3 was available and deliberately
+not used for the fourth cycle running**, because no probe this cycle showed a gap a published page does
+not already fill.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026.
+`seo-data/guide-pipeline.md` has no `READY` row, so none could ship from the queue either.
+
+**Expected benefit.** On the site, small and stated honestly: one share-card URL that resolves instead of
+404ing, and a canonical that no longer names a page the build does not make. On the loop, larger: the
+instrument that chooses every cycle's GEO work no longer hides 61% of its own record, and the number this
+project has been using to describe its answer-engine visibility is off by a factor of 25 no longer.
+**For Drummond, in order:** the corrected citation count under his every-other-day guide decision;
+backlog 183, the Luma listings not mentioning the waiting list the site already runs; then STATE.md task 4
+(the Search Console service account), still the one item that unblocks rule 4; and backlog 22, outcomes
+for the five cohorts that have run, still the biggest piece of proof the site is missing.
+
 
 ### 7 Dec 2026 (09:00 UTC cycle) - no site change. Six measurement axes run over all 68 built pages at 375, 768 and 1280px, four of them new to this file, and the only one that looked like a defect is measured and declined: the floating back-to-top button can be scrolled on top of 387 controls across 59 pages at 375px, and the most of any single control it can cover is 27%. 0 of 210 built files changed, 0 public URLs
 
