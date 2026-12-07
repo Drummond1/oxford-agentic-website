@@ -4807,6 +4807,143 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 7 Dec 2026 (20:00 UTC cycle) - the first probe-sourced page change in five cycles, and the thing that made it possible is the dedupe command fixed seven hours ago. Four genuinely new axes, three declined on the institutional wall, and one that is a blank in the field on this site's own format: no source anywhere says whether you may bring several tasks to a one-day workshop, and the engine told the buyer to go and ask the provider. Every sentence of the answer was already published here, just never as a question. 1 of 210 built files changed, 2 public URLs
+
+**Search Console: unavailable from this checkout, one attempt as the rules ask, and the freshest reading
+is still spent.** `GSC_SERVICE_ACCOUNT_KEY` is unset, `seo-data/search-console-latest.md` and `.json` are
+absent from the tree - the documented pre-setup state, not a failure - and **this cycle read the export
+job's own log rather than inferring from the missing files**: run `47878795955` at **17:26 UTC today**,
+`completed/success`, printing *"search-console: no service account key configured, so nothing was
+exported"* and *"No export was written - the GSC_SERVICE_ACCOUNT_KEY secret is not set up yet"*. STATE.md
+task 4 is unchanged and is still the only thing that unblocks rule 4. **No CSV or export newer than the
+4 December reading exists in `seo-data/`**, and every rule-4 candidate on that reading remains worked:
+finance-teams 4 Dec 16:30, `scout-drafter-reviewer-pattern` 4 Dec 20:00, `/events/` under a standing
+"leave it" at position 13.2, `/bootcamps/` declined on the precedent that rewriting a hub title made CTR
+worse, and the rest barred by backlog 173 or the Oxfordshire standing decision. So this cycle ran under
+rule 5. **Nothing was estimated or inferred, and no number in this entry comes from anywhere but a file in
+the repo or a tool's own output.**
+
+**The instrument fix from 13:00 today paid for itself on its first use, and that is the result to read
+before the change.** Three consecutive cycles - 24 Nov, 2 Dec, 7 Dec 13:00 - each picked four axes by the
+method this project mandates and found all four already probed, because the dedupe command indexed 351 of
+907 rows. This cycle ran the **corrected** command, read all **896** strings it printed in full, picked
+four, and **all four were genuinely new**. The method works now. The fix was not bookkeeping.
+
+**What shipped: one question heading on `how-to-choose-your-first-agentic-task`, and the case for it is
+the probe.** Asked the way a buyer types it - *"can I bring more than one task to a one-day hands-on AI
+workshop or do I have to pick just one"* - the engine returned **18 sources, none of them this site**, and
+volunteered the blank three times over: *"The search didn't turn up a source that answers this
+directly"*, *"none say whether you can bring several tasks"*, and it closed by telling the buyer to *"ask
+the provider whether personal or work tasks are part of the day, and whether you should prepare a list."*
+
+- **Both topic gates pass, which is why this one was taken when the other three were not.** **Winnable:**
+  the field is `brainstation.io`, `curtin.edu.au`, Stanford, CCNY, `rp.edu.sg`, LSBU, Red Hat, an Azure
+  Marketplace consulting listing and two NeurIPS pages - course listings describing fixed curricula, not
+  institutional publishers writing about their own subject. **Converting:** a buyer asking what to prepare
+  has already decided to come.
+- **Not one new claim, and that is checkable rather than asserted.** "Bring one real task from your own
+  work" is on the programme page and all five event pages; *"One day produces one workflow on one task.
+  What scales is the pattern"* is in `getting-an-ai-bootcamp-approved`; the written recipe is the Cohort 5
+  page's `whatYoullBuild`; *"most people have several that qualify"* and *"the choice of task is the half
+  of it you can get right before you arrive"* are in the edited guide itself. **No price, date, count,
+  capacity, name or agenda timing.**
+- **Why a heading and not frontmatter.** The guide carries `faqFromHeadings`, so `src/lib/faq.ts` reads
+  the answer off the **rendered** page: the node can only ever say what a visitor reads, and the two
+  cannot drift. The page's `FAQPage` node went from **three Q&A pairs to four**, verified by parsing the
+  built JSON-LD rather than assumed, and the site total is unchanged at 22 `FAQPage` nodes.
+- **One sentence was rewritten after the first build, for a reason worth keeping.** The draft said *"The
+  question just above can retire your first choice"*, which reads correctly on the page and is meaningless
+  in an `acceptedAnswer` an engine quotes on its own. It now names the test instead of pointing at it.
+  **Anything written into a `faqFromHeadings` guide has two readers and the second one gets no layout** -
+  check the extracted string, not just the page.
+- **Known candidate 3's budget, spent honestly.** One Q&A, on a probe, not three on theory: the rule
+  allows two a day and this is the first today. The other three probes produced no Q&A because no page
+  needed one.
+
+**The three declines, and one of them is more useful than the decline.** Full tables and source lists in
+`seo-data/geo-citations.md`.
+
+- **Vendor discontinuation and repricing** - 0 of 20, and all twenty are TechTarget, CIO, InformationWeek,
+  Gartner, Cloudflare, the American Bar Association, CDT and CISO publications writing to enterprise
+  procurement. Unwinnable, and **already covered**: the engine's own closing advice, that training should
+  *"teach transferable skills ... rather than one vendor's interface"*, is this site's published position.
+- **Non-executive directors and trustees** - 0 of 18, and this is the one to read. It fails winnability
+  (IoD, ICAEW, the Chartered Governance Institute, NPC, Charity Digital, Deloitte, WilmerHale) but it
+  **fails conversion harder**, and the field says so itself: the IoD's position is that a NED's job *"is
+  not to understand how a large language model works, but to ask good questions and recognise when an
+  answer is inadequate"*. That buyer wants a briefing, and *"this is a build day, not a briefing"* is the
+  programme page's own answer to "Who is it not for?". **Two named competitors own that buyer already** -
+  Cambridge Judge's *AI Governance for Boards and CXOs* and INSEAD's *AI for Boards*. Do not re-pitch the
+  board-overseer buyer without new evidence.
+- **Whether an AI agent needs its own login or licence** - 0 of 18, software-licensing law and SaaS-pricing
+  analysis. Declined twice over: the same enterprise wall, and the honest answer *"depends on your vendor
+  contract"*, which turns on the reader's own agreements and on prices this site does not publish. **Not a
+  queue row**, because nothing Drummond could supply would make it answerable.
+
+**Off-page: one new host added, three new ones deliberately refused.** `iod.com` - the Institute of
+Directors, with an **Oxfordshire branch** under IoD South Central, a public regional events calendar and a
+recurring free "Coffee and Connect" series - returns **zero hits anywhere in this repository** and is in
+`outreach/review-list.md` with the three possible asks, in cost order, and the caveats: the only named
+branch leadership the search surfaced is from **2021** and is very likely stale, so **do not write to a
+name from that entry**; whether the calendar takes third-party events could not be read from here; and an
+IoD association is a positioning call as much as a link. `cgi.org.uk`, `thinknpc.org` and `proskauer.com`
+are new too and are **written down as refused** - a competing board-course seller, a charity-sector think
+tank in a killed sector, and a US law firm - so no later cycle spends a find on them. **Nothing was
+contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+
+**The probe record recounted with the corrected command, in both files that quote it.** 915 rows now
+(351 numbered, 564 unnumbered), **888 with no citation and 27 with one**, 900 distinct question strings.
+Was 911/883/27 and 892 before this cycle's four rows. Recount every cycle that appends, or the figure
+starts arguing from a stale count again.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, run three times - baseline, after the edit and
+after the one-sentence rewrite: internal links **3,346 across 69 pages all resolve**, `check:schema`
+**69 pages valid** (21 Event nodes, **22 FAQPage**, 128 offset-bearing publication dates, 1,591 resolving
+internal graph references, 59 well-formed breadcrumb trails, all titles and descriptions unique), and
+`check:dates` green on all five assertions with the 28 January 2027 forecast unchanged at 4 windows on 4
+pages. 69 built pages before and after. The 11 outbound warnings and 0/11 third-party reachability are the
+sandbox's egress policy. **Headless Chromium confirmed working before any decision was taken, so rule 8's
+inspection condition is satisfied rather than waived**: the guide served from a local build at **375px and
+1280px**, **status 200 at both**, `deviceScaleFactor: 2` screenshots taken and read, the new heading and
+its three paragraphs present and correctly typeset at both widths, canonical reading
+`https://oxfordagentic.com/guides/how-to-choose-your-first-agentic-task/`, **no horizontal overflow**
+(375/375 and 1280/1280) and **zero uncaught page errors**; the two console entries at each width are
+`ERR_TUNNEL_CONNECTION_FAILED` on third-party resources, which is this sandbox's egress policy and not a
+page defect. **IndexNow was not run and must never be run by hand** - reading
+`scripts/indexnow-ping.mjs` rather than executing it, `src/content/guides/x.md` maps to
+`/guides/<slug>/` and `/guides/`, while `IMPROVEMENTS.md`, `outreach/` and `seo-data/` are all excluded
+from the whole-site trigger and map to no URLs. **So this push submits exactly two URLs**, both correct,
+and the deploy job does it after `build.txt` serves this commit. Submission is not indexing and nothing
+here should be read as promising it.
+
+**Board state before anything was touched.** HEAD arrived **detached at `f5e9e87`**, which `git fetch`
+confirms is `origin/main`'s tip - rule 0's trap checked and absent this time. Tree clean. `Deploy to
+GitHub Pages` and `CI` both `completed/success` for `f5e9e87`, the deploy finishing **14:13 UTC**, and the
+Actions API reports **zero runs not in a `completed` state** at 20:00, so nothing is queued and nothing is
+in flight. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy
+(HTTP 403) - so deployment state came from the Actions API and every inspection ran against the local
+build, as on every cycle since 12 October. **`luma.com` is refused the same way**, so **no event fact was
+read or touched**: no date, venue, capacity, price or availability. Backlog 2b stays blocked from here for
+the same reason. **Known candidates 1 and 2 re-checked and both still clean**: `indexnow-ping.mjs` maps
+`src/lib/home.ts` to `/` and nothing else, and `check:dates` reports 58 indexable pages carrying no passed
+cohort date written as upcoming across 6 past cohorts.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026,
+and `seo-data/guide-pipeline.md` has **no `READY` row**, so none could have shipped from the queue either.
+Four rows were **closed** there instead - the one acted on plus the three declines - so no later cycle
+re-pitches any of them as a guide.
+
+**Expected benefit, stated at its honest size.** One question a buyer asks before booking, which nothing
+in the field answers, is now answered on the page that exists for that decision and in a `FAQPage` node an
+engine can quote. It is a refresh of a page that already ranks, not a new page and not a ranking change,
+and the probe is a snapshot rather than a position. **For Drummond, in order:** the IoD Oxfordshire find
+in `outreach/review-list.md`, which is the first membership body aimed at this site's own buyer that this
+list has turned up and needs only his yes about whether an establishment association fits; then STATE.md
+task 4 (the Search Console service account), still the one item that unblocks rule 4; then backlog 183,
+the Luma listings not mentioning the waiting list the site already runs; and backlog 22, outcomes for the
+cohorts that have run, still the biggest piece of proof the site is missing.
+
+
 ### 7 Dec 2026 (13:00 UTC cycle) - the 404 page's canonical and `og:url` named a URL the build does not produce, and now name the one it does (backlog 159, measured over HTTP both ways). The larger finding is in the loop's own instrument: the dedupe command `geo-citations.md` mandates indexes 351 of 907 probe rows and excludes, without a single exception, every row where this site was cited. Command fixed, and "cited on one" corrected to 27. 1 of 210 built files changed, 0 public URLs
 
 **Search Console: unavailable from this checkout, one attempt as the rules ask, and the freshest reading

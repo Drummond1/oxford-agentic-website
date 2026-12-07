@@ -11,7 +11,7 @@ capsule: >-
   thinking, and anything a person has to stand behind.
 author: drummond-gilbert
 publishDate: "2026-08-04T09:00:00+01:00"
-updatedDate: "2026-12-02T20:15:00+00:00"
+updatedDate: "2026-12-07T20:30:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 # The two question headings below are the two objections a buyer raises before
@@ -24,6 +24,22 @@ relatedProgrammes:
 # workshops, and none address whether an attendee may bring live client files",
 # and closed by telling the buyer to ask the organiser. The five numbered tests
 # above are not questions and are correctly left out.
+#
+# "I have several tasks that would pass. Do I have to pick one?" was added
+# 7 Dec 2026 on the same evidence standard, not on theory. Asked the way a
+# buyer types it - "can I bring more than one task to a one-day hands-on AI
+# workshop or do I have to pick just one" - the engine returned 18 sources,
+# none of this site, said "the search didn't turn up a source that answers
+# this directly", noted that "none say whether you can bring several tasks",
+# and closed by telling the buyer to ask the provider whether to prepare a
+# list. The field was universities and open-course providers describing fixed
+# curricula. Every clause of the answer restates copy already published: the
+# one-task condition is the programme page and every event page, "one day
+# produces one workflow on one task; what scales is the pattern" is
+# getting-an-ai-bootcamp-approved, the written recipe is the Cohort 5 page's
+# `whatYoullBuild`, and "most people have several that qualify" and the
+# before-you-arrive line are this guide's own. No new claim, and no price,
+# date, count, capacity or name.
 faqFromHeadings: true
 ---
 
@@ -78,6 +94,14 @@ The test takes one conversation. Find out who reads the output, and ask them wha
 Doing the build first makes that harder to see, not easier. While the work costs you an afternoon, the question of whether it is worth doing keeps raising itself. Once a pipeline produces it on a schedule for almost nothing, nobody has a reason to ask again, and a task can outlive its purpose quietly.
 
 So run the test before the build rather than after it. If the work survives, you have a better first task than you started with, because you now know who the output is for - which is also what you need in order to write the review step in test 3. If it does not survive, bring the next candidate on your list.
+
+## I have several tasks that would pass. Do I have to pick one?
+
+Yes, and it is better to know that before you book than to discover it in the room. The day runs against one real task from your own work and you leave with one workflow running against it. One day produces one workflow on one task; what scales is the pattern behind it, which is why the written recipe you take away matters as much as the pipeline it describes. The second and third tasks on your list are what that recipe is for.
+
+So the five tests above are a way of ranking a shortlist rather than a way of finding your only candidate. Most people have several that qualify, and the order matters less than it feels like it does, because you are learning a shape you can apply again rather than buying a fix for one problem.
+
+Bring the runners-up with you all the same. Asking whether the task should exist at all can retire your first choice on the morning of the day - if nobody reads the output, stopping the task beats automating it - and the next candidate on the list is then what you build. Choosing is the half of this you can get right before you arrive, and a shortlist is the cheapest protection against getting it wrong.
 
 ## Can I bring confidential work to a build day?
 

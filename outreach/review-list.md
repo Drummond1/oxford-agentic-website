@@ -11,6 +11,38 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new host, and it is a membership body for this site's exact buyer rather than a listing site:
+  `iod.com`, the Institute of Directors, which has an Oxfordshire branch with its own events programme.**
+  7 Dec 2026 (20:00 UTC cycle), found by probe 3, a governance question this site correctly declined to
+  write for. **Nothing contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+  `oxfordagentic.com` and `luma.com` are refused at CONNECT by this sandbox's egress proxy, so everything
+  below is what two searches returned and **nothing was read on any IoD page**.
+  - **Why it is worth Drummond's attention.** `iod.com` returns **zero hits** across `IMPROVEMENTS.md`,
+    all three files in this folder, `seo-data/geo-citations.md` and `STATE.md` - never filed as a find and
+    never as a decline. It is not a vendor, not an aggregator, and not a competitor in the hands-on space:
+    its published position is that a director's job *"is not to understand how a large language model
+    works, but to ask good questions"*, which is the briefing end of the market, not the build day. The
+    overlap is the audience - directors and business owners, locally organised - not the product.
+  - **What the searches showed.** An **IoD Oxfordshire** branch page exists at
+    `iod.com/locations/south/oxfordshire/`, now sitting under **IoD South Central**, describing *"events
+    and development opportunities"* for established leaders and aspiring directors, with a public events
+    calendar filtered by region and a recurring free "Oxfordshire Coffee and Connect" series. The branch
+    also publishes regional news items, including one on AI governance in the boardroom.
+  - **The possible asks, in order of how little they cost.** A listing or mention of an Oxford day in the
+    branch's events or news feed; a speaking slot at a branch event, which is Drummond's own subject and
+    his natural room; or a member-rate arrangement. Any of the three would produce the thing the
+    Organization node still lacks - a credible third-party mention - from a `.com` with real authority.
+  - **The honest caveats.** The only named branch leadership the search surfaced is from **2021** (chair
+    Mark Johnson, plus an events and sponsorship ambassador) and is very likely stale, so **do not write to
+    a name from this entry**; check the branch page first. No current Oxfordshire events list could be read
+    from here, so whether the calendar accepts third-party events is **unknown** and is the first thing to
+    check. And an IoD association is a positioning decision as much as a link: it reads as establishment,
+    which cuts both ways for a day that sells itself on building rather than briefing.
+  - **Three further new hosts from the same cycle, deliberately NOT added, written down so no later cycle
+    spends a find on them:** `cgi.org.uk` (the Chartered Governance Institute, which sells competing AI
+    board courses), `thinknpc.org` (a charity-sector think tank, and that sector is killed in
+    `seo-data/guide-pipeline.md`) and `proskauer.com` (a US law firm).
+
 - **No new host, and the entry is a count rather than a find: the same London competitor's Eventbrite
   listing has now won our own product description three times in eleven days, on three questions that
   share almost no words.** 7 Dec 2026 (08:00 UTC cycle), probe 4. **Nothing contacted, submitted, claimed,

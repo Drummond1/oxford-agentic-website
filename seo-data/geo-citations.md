@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **892 distinct question strings**. It is long, and reading it in full is still the job: the
+That prints **900 distinct question strings** (recounted 7 December 2026, 20:00 cycle). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
 
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
@@ -33,16 +33,53 @@ answering it would need material the site does not hold goes to `seo-data/guide-
 as a `NEEDS INPUT` row naming that one input. Only an axis a live page already answers is
 closed outright, and it is closed in the pipeline's own table so nobody re-pitches it.
 
-**How often this site is actually cited, measured 7 December 2026 (13:00) and corrected from "cited on
-one".** Across both table shapes, counted after this cycle's four rows were appended: **350 `No` and 0
-`Yes` in the numbered shape, 533 `No` and 27 `Yes` in the unnumbered one.** So the record is **883 probes
-with no citation and 27 with one**, of which
+**How often this site is actually cited, measured 7 December 2026 (13:00), corrected from "cited on
+one", and recounted at 20:00 the same day.** Across both table shapes, counted after the 20:00 cycle's
+four rows were appended: **350 `No` and 0 `Yes` in the numbered shape, 537 `No` and 27 `Yes` in the
+unnumbered one**, across 915 rows. So the record is **888 probes with no citation and 27 with one**, of which
 **25 are organic** (two were domain-restricted or forced). **Every single citation this log has ever
 recorded sits in the shape the old index could not see**, which is not a coincidence worth passing over:
 the instrument used to summarise this file filtered out exactly the rows where the site won, and that is
 how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-07 (20:00 UTC cycle) - FOUR GENUINELY NEW AXES CHOSEN OFF THE CORRECTED DEDUPE, AND FOR THE FIRST TIME IN FIVE CYCLES ONE OF THEM PRODUCED A SHIPPABLE CHANGE RATHER THAN A DECLINE. PROBE 1 IS A BLANK ON THIS SITE'S OWN FORMAT - THE ENGINE FOUND NOTHING THAT SAYS WHETHER YOU MAY BRING SEVERAL TASKS TO A ONE-DAY WORKSHOP AND TOLD THE BUYER TO GO AND ASK THE PROVIDER - AND EVERY SENTENCE OF THE ANSWER WAS ALREADY PUBLISHED SOMEWHERE ON THIS SITE, JUST NEVER AS A QUESTION. THE OTHER THREE DECLINE ON THE INSTITUTIONAL WALL
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the
+N sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403), and `luma.com` the same way, so **no live page, no `build.txt` and
+no Luma page was read, and no event fact was touched** - no date, venue, capacity, price or availability.
+Deployment state came from the Actions API: `Deploy to GitHub Pages` and `CI` both `completed/success` for
+`f5e9e87`, which `git fetch` confirms is `origin/main`'s tip, the latest deploy finishing 14:13 UTC,
+nothing queued and nothing in flight at 20:00.
+
+**The corrected dedupe was run first and all 896 strings were read in full.** This is the first cycle to
+use the command fixed at 13:00 today, and it did what the broken one could not: all four axes below are
+absent from the list, and none of them turned out to be a re-run. Three cycles in a row before this one
+picked four axes each and found every one already worked. **The instrument fix is load-bearing and it has
+now been proved on a cycle rather than argued.**
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| can I bring more than one task to a one-day hands-on AI workshop or do I have to pick just one | **No** (0 of 18) | `brainstation.io` (three URLs), `curtin.edu.au` (two), `redhat.com`, `uit.stanford.edu`, `ccny.cuny.edu`, `azuremarketplace.microsoft.com` (two), `rp.edu.sg`, `lsbu.ac.uk`, `mentorcruise.com`, `neurips.cc`/`nips.cc` (two), `appliedmldays.org`, `go.hyperskill.org` | **ACTED ON, and it is the first probe in five cycles to produce one.** The engine volunteered the blank in its own words: *"The search didn't turn up a source that answers this directly"*, *"none say whether you can bring several tasks"*, and it closed by telling the buyer to *"ask the provider whether personal or work tasks are part of the day, and whether you should prepare a list."* The field is universities and open-course providers describing fixed curricula - **winnable**, because not one of them is an institutional publisher writing about its own subject, they are course listings that simply do not address the question - and **converting**, because a buyer asking it has already decided to come and is working out what to prepare. **The decisive point is that this site holds every part of the answer and has never written it as a question.** "Bring one real task from your own work" appears on the programme page and on all five event pages; *"One day produces one workflow on one task. What scales is the pattern"* is in `getting-an-ai-bootcamp-approved`; the written recipe is the Cohort 5 page's `whatYoullBuild`; *"most people have several that qualify"* and *"the choice of task is the half of it you can get right before you arrive"* are in `how-to-choose-your-first-agentic-task` itself. **Shipped as one new question heading on that guide**, which carries `faqFromHeadings`, so it enters the page's `FAQPage` node as a fourth Q&A pair without a word of new claim. |
+| what if the AI tool a training course teaches gets discontinued or changes its pricing vendor risk small business | **No** (0 of 20) | `techtarget.com` (three), `cio.com` (three), `informationweek.com` (two), `cloudflare.com`, `builtin.com`, `gartner.com`, `americanbar.org`, `cdt.org`, `bcg`-class analyst and CISO content (`netspi.com`, `eliassen.com`, `nalpeiron.com`, `reworked.co`, `cfodive.com`, `cfotech.com.au`) | **Declined on winnability, and it is the institutional wall in its enterprise-IT form.** Twenty results and every one is a CIO, CISO, analyst-house or law-firm publication writing to an enterprise procurement reader. A one-day day for operators does not outrank Gartner and the American Bar Association on vendor-continuity risk, and a page that tried would be writing to somebody else's buyer. **Worth keeping for one line the engine wrote, because it is this site's own position arriving from the other side:** *"for a training course, the safest setup is to teach transferable skills ... rather than one vendor's interface"*. That is what `ai-bootcamp-vs-course-vs-exec-education` and the durability guides already argue, so the axis is **covered as well as unwinnable**. Not a queue row. |
+| non-executive director or trustee do I need hands-on agentic AI training to oversee it UK one day course | **No** (0 of 18) | `iod.com` (three), `charitydigital.org.uk` (four), `thinknpc.org` (two), `cgi.org.uk` (two), `icaew.com`, `jbs.cam.ac.uk`, `insead.edu`, `deloitte.com` (two), `wilmerhale.com` (two) | **Declined, and the sharper reason is conversion rather than winnability.** The field is the governance establishment on its own subject - the Institute of Directors, ICAEW, the Chartered Governance Institute, NPC, two business schools and a law firm - so it fails the first gate anyway. **But the field also argues against the product for this buyer, and that is the finding worth recording.** The IoD's own roundtable write-up says a non-executive director's job *"is not to understand how a large language model works, but to ask good questions and recognise when an answer is inadequate"*. A board overseer who accepts that does not need a build day; they need a briefing, which is the one thing this business deliberately does not sell (*"this is a build day, not a briefing"*). **The two direct competitors named are Cambridge Judge's "AI Governance for Boards and CXOs" and INSEAD's "AI for Boards"**, both aimed squarely at this buyer, and neither is the same product. Do not re-pitch the NED or trustee buyer as a content target without new evidence. |
+| does an AI agent need its own login or licence at my company and who pays for it | **No** (0 of 18) | `proskauer.com` (two), `techtarget.com` (three), `informationweek.com`, `theregister.com` (two), `natlawreview.com`, `thurrott.com`, `bcg.com`, `cio.com`, `nalpeiron.com`, `sacra.com`, `editorialge.com`, `enterprisedna.co`, `techround.co.uk` | **Declined twice over.** The field is software-licensing law and SaaS-pricing analysis written for enterprise procurement, which is the same wall as the probe above. And the honest answer *"depends on your vendor contract"* - the engine said exactly that - which means it turns on each reader's own agreements and on vendor prices, and **this site publishes no prices by decision**, the same objection that killed the monthly-running-cost axis on 27 November and the paid-subscription guide on 28 November. The adjacent published material is `getting-an-ai-workflow-past-it-and-legal`, which covers access and approval rather than licensing. Not a queue row: nothing Drummond could supply would make this answerable, because the missing facts belong to the reader's suppliers. |
+
+### Hosts checked against the repository before anything was written
+
+`brainstation.io`, `mentorcruise.com`, `lsbu.ac.uk`, `charitydigital.org.uk`, `icaew.com`,
+`techtarget.com` and `cio.com` are **all already recorded** in `outreach/review-list.md` or earlier
+entries in this file, so nothing was duplicated. Four return zero hits anywhere in the repository and are
+genuinely new: **`iod.com`, `cgi.org.uk`, `thinknpc.org` and `proskauer.com`.** **One is added to
+`outreach/review-list.md`** - the Institute of Directors, which has an Oxfordshire branch under IoD South
+Central with a public events calendar and is a membership body for exactly this site's buyer rather than a
+vendor or a competitor. **Three are deliberately not added**, written down here so no later cycle spends a
+find on them: `cgi.org.uk` sells competing AI board courses, `thinknpc.org` is a charity-sector think tank
+and that sector is killed in `guide-pipeline.md`, and `proskauer.com` is a US law firm. **Nothing was
+contacted, submitted, claimed, signed up for or paid for, and no account was made.**
 
 ## 2026-12-07 (13:00 UTC cycle) - FOUR PROBES RUN AND ALL FOUR TURNED OUT TO BE RE-RUNS, WHICH IS THE FINDING: THE DEDUPE COMMAND THIS FILE MANDATES INDEXES 351 OF 906 PROBE ROWS AND EXCLUDES, WITHOUT EXCEPTION, EVERY ROW WHERE THE SITE WAS CITED. THE COMMAND IS FIXED ABOVE AND THE "CITED ON ONE" CLAIM IS CORRECTED TO 27. ONE SMALL SITE CHANGE SHIPPED, UNRELATED
 

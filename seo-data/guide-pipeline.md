@@ -5,8 +5,8 @@ GEO. This file is how that happens without the site filling up with thin pages.
 
 ## Why this file exists
 
-`seo-data/geo-citations.md` holds **911 probe rows**. On **883 of them oxfordagentic.com is
-not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
+`seo-data/geo-citations.md` holds **915 probe rows** (recounted 7 December 2026, 20:00
+cycle). On **888 of them oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
 long tail of blogs are. **On 27 it is cited, 25 of those organically, and several at #1.** So
 more good pages is still a reasonable answer to the first number, which is why this file stands.
 
@@ -138,3 +138,7 @@ Keep declines here so no cycle re-pitches them.
 | Agentic AI for schools / university administration teams | Probed 7 Dec 2026 (08:00). Institutional wall - 12 of 16 results are universities and education-sector bodies on their own subject - and it is a sector page, barred since cycle 25 |
 | Agentic AI for logistics and transport businesses | Probed 7 Dec 2026 (08:00). A sector page, barred since cycle 25; field is trade bodies, universities and competitors' Eventbrite listings |
 | Should I do Anthropic's or OpenAI's own official training instead? | Probed 7 Dec 2026 (08:00). `ai-bootcamp-vs-course-vs-exec-education` already argues the free-alternative question; the only new version names vendors on a selling page, which is backlog 162/177 and Drummond's call |
+| Can I bring more than one task to a one-day workshop, or must I pick one? | Probed 7 Dec 2026 (20:00) and **answered without a new guide**. A genuine blank in the field - the engine found nothing that addresses it and told the buyer to ask the provider - but every part of the answer was already published, so it shipped as one question heading on `how-to-choose-your-first-agentic-task` and into that page's `FAQPage` node. Not a guide |
+| What if the AI tool a course teaches is discontinued or repriced? | Probed 7 Dec 2026 (20:00). Twenty results, all CIO, CISO, analyst-house or law-firm publications writing to enterprise procurement - the institutional wall. The transferable-skills answer is already in `ai-bootcamp-vs-course-vs-exec-education` and the durability guides |
+| Do non-executive directors or trustees need hands-on agentic AI training? | Probed 7 Dec 2026 (20:00). Fails winnability (IoD, ICAEW, CGI, NPC, Charity Digital, two business schools, a law firm) and fails conversion: the IoD's own position is that a NED needs to ask good questions, not to build, which is a briefing and this business sells a build day. Cambridge Judge and INSEAD already own that buyer |
+| Does an AI agent need its own login or licence, and who pays? | Probed 7 Dec 2026 (20:00). Software-licensing law and SaaS-pricing analysis for enterprise procurement, and the honest answer turns on the reader's own vendor contracts and on prices this site does not publish. Nothing Drummond could supply would make it answerable |
