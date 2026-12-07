@@ -5,11 +5,13 @@ GEO. This file is how that happens without the site filling up with thin pages.
 
 ## Why this file exists
 
-`seo-data/geo-citations.md` has probed **351 buyer questions**. On **350 of them
+`seo-data/geo-citations.md` has probed **355 buyer questions**. On **354 of them
 oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit,
 lifelong-learning.ox.ac.uk and a long tail of blogs are. So the site is close to invisible
 to answer engines on the questions its buyers actually ask, and more good pages is a
-reasonable answer to that.
+reasonable answer to that. (Said 351 and 350 when this file was created on 7 December; the
+08:00 cycle that day probed four more and was cited on none of them. Update both numbers
+when you add a cycle's probes, or this paragraph starts arguing from a stale count.)
 
 The supply of questions was never the problem. Every cycle probes four new axes and nearly
 every one comes back uncited. **The problem is that those axes were written up and then
@@ -93,6 +95,16 @@ experience is genuinely differentiating and where no competitor writes from prac
 | G-18 | My team all use ChatGPT their own way and nothing is standardised | none | What he recommends, and whether a cohort has fixed it | NEEDS INPUT |
 | G-19 | We paid for AI training and nothing changed six months later | `after-the-ai-executive-programme`, `is-your-ai-workflow-saving-time-or-just-effort` (check both) | What he has seen separate the people who kept going | NEEDS INPUT |
 
+### Cluster D - whether it is for someone like me
+
+Fit and confidence objections. The site argues the *floor* well (no day assumes you can code) and the
+*ceiling* well (the programme pages answer "is this too basic"). What it cannot yet do is say who has
+actually been in the room, which is what turns a restatement of the floor into a guide.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-20 | Am I too old to learn to build AI agents - is a hands-on day worth it in my fifties? | `who-should-take-the-seat` (delegation, not fit); programme pages carry the floor | The career-stage spread across five cohorts, and one example of the least technically confident attendee and what they finished by 17:00 | NEEDS INPUT |
+
 ---
 
 ## Rows closed without writing
@@ -106,3 +118,6 @@ Keep declines here so no cycle re-pitches them.
 | Bootcamp vs course vs exec education; one day vs multi-week | `ai-bootcamp-vs-course-vs-exec-education` answers both |
 | What should I not trust an agent to do on its own? | `where-the-human-goes-in-an-agentic-workflow` answers it |
 | What do I bring to a hands-on workshop? | `questions-to-ask-before-booking-ai-training` covers it |
+| Agentic AI for schools / university administration teams | Probed 7 Dec 2026 (08:00). Institutional wall - 12 of 16 results are universities and education-sector bodies on their own subject - and it is a sector page, barred since cycle 25 |
+| Agentic AI for logistics and transport businesses | Probed 7 Dec 2026 (08:00). A sector page, barred since cycle 25; field is trade bodies, universities and competitors' Eventbrite listings |
+| Should I do Anthropic's or OpenAI's own official training instead? | Probed 7 Dec 2026 (08:00). `ai-bootcamp-vs-course-vs-exec-education` already argues the free-alternative question; the only new version names vendors on a selling page, which is backlog 162/177 and Drummond's call |

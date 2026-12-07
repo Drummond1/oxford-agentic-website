@@ -4713,7 +4713,139 @@ Status: `todo` · `blocked` (why) · `doing`
       the access half is already his open item from 13 September.
 
 
+181. `todo` (**four new axes declined on their merits, and one of them is the first row the guide queue has
+    ever taken from a probe rather than from a retrospective sweep**; measured 7 Dec 2026 in the 08:00 UTC
+    cycle) - **the four full tables and source lists are in `seo-data/geo-citations.md`; this is the index
+    of what was closed.**
+    - **(a) Education as a sector** - *"hands-on agentic AI training for a school or university
+      administration team UK one day in person workshop"*, absent from 16 sources. **Declined on
+      winnability, and the field is the institutional wall at its thickest anywhere in this log: twelve of
+      sixteen results are universities or education-sector bodies writing about education.** Jisc, BESA and
+      ISA are the sector's own infrastructure; Essex, Northumbria, Liverpool, York St John, UCL, Warwick and
+      Oxford's own OERC are selling their own CPD into it. Same gate that killed the charity axis on
+      16 October. It is also a **sector page in all but name**, barred since cycle 25. Closed in the
+      pipeline's own table.
+    - **(b) Age and career stage** - *"am I too old to learn to build AI agents is a hands-on AI course
+      worth it in my fifties UK"*, absent from 18 sources. **This is the one worth reading, because it is
+      the first axis in a long while that fails on nothing but a missing fact.** It passes winnability -
+      the field is course catalogues and marketplaces (City Lit, Udemy six times, Reed three times,
+      Solihull, General Assembly, CIM, FutureLearn), not institutional publishers on their own subject and
+      not platform vendors on their own product. It passes converting by a wide margin: someone asking
+      whether they are too old is a buyer with a confidence objection. And the blank is real in the
+      engine's own words - *"The search didn't turn up anything about age or older learners"* - across
+      eighteen results. **It still cannot be written here.** The honest answer is that age is not the
+      variable and prior technical skill is, which the site already argues as the floor, and a guide that
+      stopped there would be the floor answer with an age hook on it - the near-duplicate shape rule 6
+      bars. What would make it a guide is **who has actually been in the room**: the career-stage spread
+      across five cohorts, and one example of the least technically confident attendee and what they
+      finished by 17:00. Neither is published. **Filed as `guide-pipeline.md` row G-20 under a new
+      Cluster D (fit and confidence objections), the first row that file has taken from a live probe since
+      it was created the day before.**
+    - **(c) The vendor's own official training** - *"should I do Anthropic or OpenAI official AI training
+      instead of an independent hands-on agentic AI bootcamp UK"*, absent from 20 sources. **Declined
+      twice over and neither reason is new.** It collapses into the free-alternative axis the site already
+      argues in `ai-bootcamp-vs-course-vs-exec-education` - the engine's framing was free vendor courses
+      first, *"then choose a bootcamp only if you specifically need the accountability, feedback, or
+      credential"* - and the only genuinely new version of it names Anthropic's and OpenAI's academies on a
+      page that sells the day, which is **backlog 162 and 177's class exactly** and Drummond's call.
+      **Worth recording separately:** the engine went looking for instructor feedback, supervised projects
+      and employer credentials and *"didn't find evidence"*, and the 13 September decisions bar this site
+      from saying anything about certificates - so the differentiator it hunted for is one we may not claim.
+    - **(d) Logistics and transport as a sector** - absent from 19 sources, **declined as a sector page**,
+      and the finding is in the source list rather than the verdict. See the Shipped entry.
+    - **One new host checked and deliberately not added to the review list**: `ciltuk.org.uk`, the
+      Chartered Institute of Logistics and Transport, 0 hits across this file, all three `outreach/` files,
+      the GEO log and `STATE.md`. It is carrying a *fully funded* four-part AI series for transport and
+      warehousing through BridgeAI, which makes it a sector-specific competitor offering a free
+      alternative - not a listing route, not an editorial host, wrong sector. Written down so no later
+      cycle spends a find on it.
+
+
 ## Shipped
+
+### 7 Dec 2026 (08:00 UTC cycle) - no page changed. Four new GEO axes, four declines, and the cycle's one piece of forward motion is a single queue row: the age-and-career-stage question is a genuine blank in a field that is *not* the institutional wall, and it fails on one unpublished fact rather than on the topic gates. Probe 4 is the third independent sighting in eleven days of one London competitor's Eventbrite listing winning our own product description. 0 of 210 built files changed, 0 public URLs
+
+**Search Console: unavailable from this checkout, as on every cloud cycle, and the reading that exists was
+already spent.** One attempt, as the rules ask. `GSC_SERVICE_ACCOUNT_KEY` is still unset,
+`seo-data/search-console-latest.md` and `.json` are still absent from the tree - the documented pre-setup
+state, not a failure - and the last `Search Console export` run was green at 14:37 UTC on 6 December having
+written nothing. STATE.md task 4 is unchanged and is still the blocker. **The freshest reading is still the
+4 December browser-attached one, and rule 4 fired on it and found it spent**: the finance-teams guide was
+worked on 4 Dec 16:30, `scout-drafter-reviewer-pattern` on 4 Dec 20:00, `/events/` sits under a standing
+"leave it" at position 13.2, `/bootcamps/` was declined on the precedent that rewriting a hub title made CTR
+worse, and the remaining zero-click queries are barred by backlog 173 or by the Oxfordshire-cluster standing
+decision. No CSV or export newer than 4 December exists in `seo-data/`. **Nothing was estimated, nothing
+inferred and no number in this entry comes from anywhere but a file in the repo or a tool's own output.**
+
+- **Why no guide shipped, and it is the queue working rather than the queue failing.** `guide-pipeline.md`
+  was created yesterday with 19 rows and **every one of them is `NEEDS INPUT`**. Its own gate says a cycle
+  publishes only from a `READY` row and that an empty queue means no guide ships that day. There is no
+  `READY` row, so none shipped. This is the first cycle to run against that gate and it held.
+- **The one axis that nearly made it, and what it needs.** *"Am I too old to learn to build AI agents - is
+  a hands-on course worth it in my fifties?"* came back absent from 18 sources with the engine volunteering
+  *"The search didn't turn up anything about age or older learners"*. The field is course catalogues, not
+  the institutional wall and not platform vendors on their own product, so it clears the winnability gate
+  that kills most of this log; and a buyer asking it has a confidence objection rather than idle curiosity,
+  so it clears converting too. **It was declined anyway**, because the honest answer - age is not the
+  variable, prior technical skill is - is the *floor* argument the programme pages already make, and a
+  guide that stopped there is a near-duplicate with an age hook. What would make it a real page is the one
+  thing nobody has published: **the career-stage spread across five cohorts, and one example of the least
+  technically confident attendee and what they actually finished by 17:00.** Filed as **G-20** under a new
+  **Cluster D** in `guide-pipeline.md`. That is the mechanism built yesterday doing precisely the job it
+  was built for - a reason-2 decline carried forward with its shopping list attached instead of being
+  written up and thrown away.
+- **The competitor count, and it is the strongest version yet of the Eventbrite ask.** Probe 4 asked a
+  *logistics sector* question. The engine's "closest match", named first and described at length, was
+  *"Agentic AI Bootcamp Day: Build an AI Agent with Claude"* on `eventbrite.co.uk` - a London one-day
+  hands-on day for business leaders where you *"build your own AI agents, step by step"* and leave
+  *"knowing how to apply them to their recurring manual tasks"*. **That is our own promise in different
+  words, and it is the third time in eleven days the same listing has won it** (26 November and 3 December
+  on the undated product description, now on a sector phrasing sharing none of those words). Three
+  unrelated questions, one competitor, one platform, while our `Organization` node still carries **no
+  `sameAs` at all**. Recorded in `outreach/review-list.md` as reinforcement of an ask that is already top
+  of that list, with the limit stated plainly: it does **not** prove a listing of ours would rank where
+  theirs does, only that the platform is where these answers are being drawn from. **Nothing was
+  contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+- **The other two declines**, in full in `seo-data/geo-citations.md` and indexed as backlog 181.
+  **Education as a sector** is the institutional wall at its thickest in this log - twelve of sixteen
+  results are universities or education-sector bodies writing about education - and a sector page besides.
+  **The vendor's own official training** collapses into the free-alternative axis
+  `ai-bootcamp-vs-course-vs-exec-education` already argues, and its only novel form names Anthropic and
+  OpenAI on a selling page, which is backlog 162/177 and Drummond's call. One detail from that probe is
+  worth keeping: the engine hunted for instructor feedback, supervised projects and **employer
+  credentials** and found no evidence, and the 13 September decisions bar this site from saying anything
+  about certificates - so the differentiator it went looking for is one we may not claim.
+- **The dedupe was run first and all 348 strings were read in full**, per the GEO log's own header, and it
+  is what made the four choices defensible: education was the last unprobed sector of fourteen, the age
+  axis scored 0 on `too old`, `older` and `fifties` and its nearest neighbour asks the *ceiling* question
+  (is this too basic) rather than the floor, and the vendor-training axis was taken only once the
+  vendor-*neutrality* axis was read and found to ask a different thing - whether the trainer sells
+  software, not whether the software vendor teaches it free.
+- **Known candidates 1 and 2 from the standing brief re-checked and both still clean.**
+  `indexnow-ping.mjs` maps `src/lib/home.ts` to `/` and nothing else. `check:dates` reports **58 indexable
+  pages carrying no passed cohort date written as upcoming across 6 past cohorts**, with the only forecast
+  window on 28 January 2027 - Cohort 5's own sweep, which has to land the morning the day passes.
+  **Known candidate 3 (a Q&A block on an existing guide) was available and deliberately not used for the
+  third cycle running**, because no probe this cycle showed a gap a published page does not already fill.
+- **One new off-page host checked and deliberately not added**: `ciltuk.org.uk`, genuinely absent from
+  every record here, but it is a sector-specific competitor giving away a funded four-part series in a
+  sector this business does not target. Written down so no later cycle spends a find on it.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: internal links **3,346 across 69 pages all
+resolve**, outbound 67 absolute self-links resolve, `check:schema` **69 pages valid** (21 Event nodes,
+22 `FAQPage`, 128 offset-bearing publication dates, 1,591 resolving internal graph references, 59
+well-formed breadcrumb trails, all titles and descriptions unique), and `check:dates` green on all five
+gates. **All 210 built files byte-identical** to the pre-change build, verified by diffing `dist` before and
+after, because the four files this cycle touches are records and not pages. The built site was served
+locally and inspected in headless Chromium at 375px and 1280px to prove the inspection can run, as the
+standing decision requires. The non-blocking lines are unchanged: the 28 January 2027 forecast at 4 windows
+on 4 pages with 5 source files typing that date, and 11 outbound warnings at 0/11 third-party reachability,
+which is the sandbox's egress policy and has been since 12 October. **IndexNow submits nothing for this
+commit**, confirmed by running `indexnow-ping.mjs --dry-run` over this cycle's exact four paths rather than
+by reasoning about the allowlist: it printed *"no page URLs affected by this push; nothing to submit"*.
+**Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403)
+and returns `ENOTFOUND` to the fetch tool - so `build.txt` was not polled and deployment state came from
+the Actions API, as on every cycle since 12 October.
 
 ### 7 Dec 2026 (06:40 UTC, Drummond's session, not a cloud cycle) - NO SITE CHANGE. Drummond asked for a new guide roughly every other day. The blocker was never the cap, it was that 350 declined axes were written up and thrown away; they now go in a queue. New `seo-data/guide-pipeline.md`, three pointers, 19 seeded candidates. All 210 built files byte-identical
 

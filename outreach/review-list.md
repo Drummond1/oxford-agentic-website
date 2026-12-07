@@ -11,6 +11,31 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, and the entry is a count rather than a find: the same London competitor's Eventbrite
+  listing has now won our own product description three times in eleven days, on three questions that
+  share almost no words.** 7 Dec 2026 (08:00 UTC cycle), probe 4. **Nothing contacted, submitted, claimed,
+  signed up for or paid for, and no account was made.**
+  - **The listing:** *"Agentic AI Bootcamp Day: Build an AI Agent with Claude"*, a London one-day
+    hands-on day on `eventbrite.co.uk`, aimed at business leaders and team leads, where the attendee
+    *"build[s] your own AI agents, step by step"* and leaves *"knowing how to apply them to their recurring
+    manual tasks"*. That is the Oxford Agentic Bootcamp's own promise in different words.
+  - **The three sightings, and the point is that the questions are unrelated to each other.** 26 November
+    and 3 December on *"in-person class to learn building AI agents with Claude for someone who is not a
+    developer UK"* - the product description, undated and not sector-anchored. 7 December on
+    *"one day hands-on agentic AI workshop UK for a logistics or transport business build a workflow on our
+    own process"* - a sector phrasing sharing none of those words, where it was named **first** as the
+    engine's "closest match" and described at length. One listing, one platform, three different doors.
+  - **Why this is reinforcement and not a new item.** Eventbrite is already the top ask in
+    `outreach/off-page-listings.md` and the copy is already drafted in `outreach/submission-drafts.md`.
+    Nothing here changes what to do; it changes how well evidenced it is. The loop has now watched a
+    competitor's Eventbrite listing beat us on the question our day exists to answer, from three
+    independent directions, while our own Organization node still carries **no `sameAs` at all**.
+  - **The one thing it does not prove**, said plainly so no later cycle over-reads it: it does not show
+    that an Eventbrite listing of ours would rank where theirs does. It shows that the platform is where
+    these answers are being drawn from, which is the same thing the 24 August Search Console baseline said
+    about external links from a different direction. **The decision is still Drummond's and the only
+    missing input is his yes.**
+
 - **One new host, and it is the first one this list has found that is already publishing this business
   rather than waiting to be asked: `experienceoxfordshire.org`, carrying two listings of the Second Brain
   Bootcamp, our venue, four of our people and our independence line.** 7 Dec 2026 (02:00 UTC cycle), found
