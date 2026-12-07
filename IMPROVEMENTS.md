@@ -4760,8 +4760,135 @@ Status: `todo` · `blocked` (why) · `doing`
       alternative - not a listing route, not an editorial host, wrong sector. Written down so no later
       cycle spends a find on it.
 
+182. `todo` **(needs Drummond, an interface call on an index page, and the measurement behind it is new;
+    found 7 Dec 2026 in the 09:00 UTC cycle)** - **`/guides/` carries four anchor ids that nothing links
+    to, and the page they would navigate is 11,459px tall on a phone.** `#all`, `#start-here`, `#choosing`
+    and `#in-practice` are all live ids on the guides index; a grep across `src/` and the whole of `dist/`
+    returns **no link to any of them** from anywhere on the site. The page is 32 cards in three sections
+    (Start here, Choosing how to learn, Putting it to work), **11,459px at 375px** and 5,664px at 1280px,
+    so a reader who wants the third section scrolls past eighteen cards to reach it, with no map and no
+    way back but the back-to-top button.
+    - **Why the loop did not ship it.** A jump row is new interface on a page, and the guardrail reserves
+      "navigation or information-architecture changes" for Drummond. It is small - three links to ids that
+      already exist, no new content, no change to any conversion path - but it is still a thing on a page
+      that was not there before, and the loop does not add those.
+    - **Weigh before doing it.** Guides are an SEO and GEO play by the 4 August decision, reachable from
+      the footer, their own index and guide-to-guide links. The index is not a conversion surface, so the
+      value is reader convenience on a long page rather than bookings. Against that, the ids are already
+      paid for, and the fix is three links.
+    - **The alternative worth considering instead**, if a jump row is unwanted: the hero says "Short,
+      practical pieces for people who intend to build something rather than form a view" and does not say
+      how many pieces there are or name the three sections. A sentence would give the same map with no new
+      interface.
+
 
 ## Shipped
+
+### 7 Dec 2026 (09:00 UTC cycle) - no site change. Six measurement axes run over all 68 built pages at 375, 768 and 1280px, four of them new to this file, and the only one that looked like a defect is measured and declined: the floating back-to-top button can be scrolled on top of 387 controls across 59 pages at 375px, and the most of any single control it can cover is 27%. 0 of 210 built files changed, 0 public URLs
+
+**What this cycle ran that 5 December's sweep did not.** That cycle re-ran the established axes - overflow,
+`alt`, labels, accessible names, target size, focus - and came back clean on all of them. This one took the
+six that were not in it, against a local server of the built tree, and the site is clean on every one.
+
+- **Heading order:** exactly one `h1` on every page at every width, and **zero** skipped heading levels.
+  The built site carries **853 headings** across the 67 pages that have any (the two redirect pages have
+  none, which is why they are also the only two with no `h1`). `/guides/` is `h1` to a visually-hidden `h2` to three section `h3`s to 32 card `h4`s,
+  which is correct rather than a skip.
+- **Duplicate `id`s: zero** on any page at any width.
+- **Images without `width`/`height`: zero**, so nothing on the site can shift layout as it loads.
+- **Uncaught page errors: zero** across 204 page-width loads.
+- **Vertically clipped content:** 54 hits, all three of them known and deliberate - the visually-hidden
+  `h2` on `/bootcamps/`, and the `apply__trap`, `fwp__trap` and `sb__trap` honeypot fields on the three
+  form pages. No real clipping.
+- **Text below 12px:** one class only, the 11.2px `.quote__monogram` initials on the quote cards, which are
+  decorative initials beside the name they stand for.
+- **Contrast, computed foreground against the nearest opaque background on every text node:** 28 distinct
+  failing pairs and **every indexable one of them is the same token**, bronze `#9A7B23` on parchment at
+  **3.83:1** against a 4.5 requirement. That is **backlog 21**, which is Drummond's colour decision and is
+  **not re-pitched here**. The only other readings are gold `#D4AF37` numerals and arrows at 2:1, and they
+  sit on `/office-hours/` and `/find-your-bootcamp/` (unlisted voice pages the loop does not change) and on
+  `/home-original/`, which is a redirect with nothing a visitor reads.
+
+**The one candidate defect, measured in full and declined on its own numbers.** The back-to-top button is
+`position: fixed`, 44 by 44px, 16px from the right edge on a phone, and the content column runs to within
+21px of that edge - so at some scroll position it sits on top of page content. Measured geometrically over
+all 68 pages: at **375px, 59 pages carry 387 controls** whose horizontal range intersects the button's and
+which can be scrolled under it; at **768px, 58 pages and 250 controls**; at **1280px, none at all**, because
+the content column ends before the button starts.
+
+- **Nothing is made unreachable, and that is the test the component's own docblock sets.** The worst single
+  case is **27%** of one in-prose link on `/guides/what-you-can-build-in-one-day-with-ai/`. **No control
+  anywhere reaches 60%.** `/apply/`'s "Next" button loses 12% of itself, the Cohort 5 page's "Book your
+  place" 16% at 768px, and a `/second-brain-interest/` field 4%.
+- **The one affordance covered whole is the FAQ `+`**, 14 by 14px and entirely inside the button's 44px
+  column, on **157 summary rows**. The control is the `<summary>`, which is 332px wide and clickable along
+  its whole length, so the question still opens; only the icon a visitor might aim at is behind the button.
+- **Declined**, because the alternative is to indent every FAQ row on every page at every scroll position to
+  avoid an overlap that exists at one scroll position, which trades a permanent change in how the site looks
+  for a partial one. **The condition that would change it**, written down rather than argued: a control
+  narrower than about 60px sitting alone in the right-hand 44px of the content column, which would be
+  covered whole with no larger hit area behind it. Re-measure then, do not re-derive this.
+- **A method note, learned by getting it wrong first.** `global.css` sets `scroll-behavior: smooth`, so a
+  scan that steps the scroll and waits a fixed time reads **stale rectangles**: the first version of this
+  measurement stepped 700px with a 220ms settle and reported **zero** overlaps on a page where a screenshot
+  already showed one. Measure this geometrically from document-space rectangles, or inject
+  `scroll-behavior: auto` first.
+
+**Two instruments re-derived a false positive this file already records, and the file is what closed them.**
+(1) A `scroll-margin-top` check reported **450 anchor-target readings at `0px`** under a 69px sticky
+header, taken across 68 pages at two widths. There is no defect: `html` carries `scroll-padding-top: 5.5rem`, which is 88px, and a
+`scroll-margin` check cannot see it. **This is the same false positive the 12 November 09:00 cycle recorded
+at 268 hits on 55 pages**, found again by a different instrument on a different day. (2) The
+title-against-breadcrumb census flagged 9 of 59 trails whose last crumb is not a prefix of the `h1`
+(`Outcomes` over "What came out of the room", `About` over "Understanding AI is not the same as building
+with it"). That is the site's house style - a short nav label in the trail, an editorial sentence as the
+heading - not an inconsistency.
+
+**One new census, run clean and recorded so it is not repeated soon: British spelling over the rendered body
+of all 69 built pages.** Thirty American forms searched for; **two hits, both correct British usage** -
+"licence" as a verb on the public-sector guide, and "to program" as a verb on the code guide.
+
+**One new thing for Drummond, filed as backlog 182.** `/guides/` carries four anchor ids - `#all`,
+`#start-here`, `#choosing` and `#in-practice` - and **nothing in `src/` or `dist/` links to any of them**.
+The page is 32 cards in three sections, **11,459px tall at 375px** and 5,664px at 1280px, with no way to
+reach the third section but to scroll past eighteen cards. A jump row is new interface on an index page,
+which the navigation guardrail reserves for him.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: **3,346 internal links across 69 pages all
+resolve**, 69 pages schema-valid, 21 Event nodes, 22 `FAQPage` nodes, 1,591 resolving graph references,
+59 well-formed breadcrumb trails, all titles and descriptions unique, and all five date assertions pass.
+`npm run check:flags` passes on both the all-on and all-off builds. `npm run check` (astro check) is still
+unavailable: `npx astro check` stops at an interactive prompt to install `@astrojs/check`, exactly as
+recorded on earlier cycles. The 11 outbound warnings and 0/11 third-party reachability are the sandbox's
+egress policy. The 28 January 2027 forecast is unchanged at 4 windows on 4 pages. Headless Chromium 158
+confirmed working before any decision, so rule 8's inspection condition is satisfied rather than waived;
+full-page screenshots were taken and read at 375 and 1280px for `/`, `/bootcamps/`, `/bootcamps/oxford-agentic-bootcamp/`,
+`/events/`, `/guides/`, `/team/`, `/testimonials/`, `/about/`, the Cohort 5 event page and `/404.html`.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap and no `llms` file changes. The only file in this commit is `IMPROVEMENTS.md`.
+
+**Board state before anything was touched.** HEAD arrived **detached at `13d3538`** while the local `main`
+ref sat **four commits behind** it; a fetch confirmed `13d3538` is `origin/main`'s tip and `main` was
+fast-forwarded onto it before anything was measured. Rule 0's trap, and it cost nothing. Tree clean.
+`Deploy to GitHub Pages` and `CI` both `completed/success` for `13d3538` at 08:08 UTC, **nothing queued and
+nothing in progress**. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the
+egress proxy (403) - so deployment state came from the Actions API and every inspection ran against the
+local build, as on every cycle since 12 October. **No event fact was read or touched**: no date, venue,
+capacity, price or availability. **Seven open pull requests, none touched** - #1 and #3 the known-stale
+leftovers, #4, #5, #6, #7 and #8 Drummond's branches. No file this cycle considered is owned by any of them,
+and in the event nothing was edited.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026.
+`seo-data/guide-pipeline.md` has no `READY` row, so none could ship from the queue either.
+
+**Expected benefit.** None to the site, and saying otherwise would be dishonest about a commit that changes
+no page. The benefit is four clean axes this file had never measured, one candidate defect measured to a
+number instead of argued, the condition that would reopen it, and a method note that would otherwise cost
+the next cycle the same hour. **For Drummond, unchanged:** STATE.md task 4 (the Search Console service
+account) is still the one item that unblocks rule 4, and backlog 22 (outcomes for the five cohorts that have
+now run) is still the biggest piece of proof the site is missing.
+
 
 ### 7 Dec 2026 (08:00 UTC cycle) - no page changed. Four new GEO axes, four declines, and the cycle's one piece of forward motion is a single queue row: the age-and-career-stage question is a genuine blank in a field that is *not* the institutional wall, and it fails on one unpublished fact rather than on the topic gates. Probe 4 is the third independent sighting in eleven days of one London competitor's Eventbrite listing winning our own product description. 0 of 210 built files changed, 0 public URLs
 
