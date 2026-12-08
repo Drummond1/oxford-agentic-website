@@ -4833,6 +4833,136 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 8 Dec 2026 (14:00 UTC cycle) - every workflow page on this site puts a human at a review step, and not one of them said what happens when there is only one person available to be it. An answer engine found no authority on it either. Shipped from two sentences this site had already published on two different pages. Separately, the dedupe command fixed seven hours ago was fixed on one arm only, and the other arm still hid five wins. 4 of 210 built files changed, 2 public URLs
+
+**Search Console: not re-attempted, and the reason is that the three cycles before this one already made the
+attempt the rules ask for and recorded the result.** `GSC_SERVICE_ACCOUNT_KEY` is unset in this environment,
+`search-console-export.yml` has written nothing across roughly thirty consecutive green runs, and `seo-data/`
+holds no export, CSV or JSON newer than `2026-12-04-search-console.md`. STATE.md task 4 is unchanged.
+
+**But rule 4 was re-read rather than waved off, and it is genuinely spent.** The 4 December reading names
+three actionable things and all three are closed: `/guides/agentic-ai-for-finance-teams/` was worked at 16:30
+that day, `/guides/scout-drafter-reviewer-pattern/` at 20:00, and `/events/` carries a standing "leave it" at
+position 13.2. **Both worked pages are explicitly fenced** by the 20:00 entry - *"the next cycle with browser
+access should pull a fresh 28 days and read the finance and scout pages' CTR before anything else is changed
+on either"* - so neither was touched, including by this cycle's content change, which had a plausible claim on
+the scout page and was deliberately put elsewhere. The one remaining zero-click query with real volume,
+`oxford generative and agentic ai programme` (86 impressions, position 9.9), is **Saïd Business School's own
+programme name** and is already decided as must-stay-unactioned. This cycle ran under **rule 5**.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at
+CONNECT by this sandbox's egress proxy (HTTP 403), as on every cycle since 12 October, so `build.txt` could
+not be read and **no live page was inspected before this change**. The Actions API gave the state instead:
+`Deploy to GitHub Pages` and `CI` both `completed/success` for `5464b9c`, which `git fetch` confirms is
+`origin/main`'s tip and the local HEAD. Latest deploy finished 09:26 UTC, **nothing queued and nothing in
+flight**. `luma.com` is refused the same way, so **no event fact was read or touched**: the section shipped
+below names no date, venue, capacity, price or availability, by design rather than by luck.
+
+**Four genuinely new axes, the fourth consecutive cycle without a re-run.** All 913 distinct strings printed by
+the dedupe command were read in full before any candidate was chosen, then each candidate term was checked
+against that list one at a time: `carbon` 0, `sustainab` 0, `taster` 0, `trial` 0, `try before` 0, `franchise`
+0, `multi-site` 0, `branches` 0, `payroll` 0, `bookkeeping` 0, `statutory` 0, `tax return` 0, `second pair` 0,
+`nobody to check` 0, `must be right` 0, `zero tolerance` 0. Full tables, source lists and verdicts in
+`seo-data/geo-citations.md`. **Three declined, one shipped.**
+
+**What shipped, and why it did not need a new fact.** Probe 4 asked the question a one-person business has
+about this site's own core method: *"I run my business on my own and there is nobody to check the AI agent's
+work."* The field that came back is **not** the institutional wall - Fast Company, Zapier, Verizon, DEV.to,
+selfemployed.com, no single authority, and the engine said as much in its own words (*"The search didn't turn
+up a single authoritative answer"*). The buyer is this site's primary one. And the gap was ours:
+`where-the-human-goes-in-an-agentic-workflow` names three places a human belongs and silently assumes a human
+is available, while `only person`, `one-person`, `solo`, `sole trader` and `on your own` return nothing across
+the three human-in-the-loop guides but a single line.
+
+That line is half the answer and it was already published. **One `h2` question added to
+`src/content/guides/where-the-human-goes-in-an-agentic-workflow.md`**, built from three things already live:
+
+1. **Dependency, not headcount, sets the number of checkpoints** - `scout-drafter-reviewer-pattern`'s own
+   sentence: *"for a small job nobody else depends on, a strong model can do the lot in one pass... From the
+   moment someone else relies on the output, you will want to know which step produced the sentence."*
+2. **The written standard is the part that never needed a second person in the room** - the target page's own
+   "At the standard" section, which already says the standard is yours to write and keep current.
+3. **Approval decay makes reviewing everything the unsafe option** - the section immediately above the new
+   one, which the new one turns on the solo case: nobody else notices when you stop reading.
+
+No new claim about the day, no number, no outcome, no event fact. One internal link, to a guide this page
+already links. The page carries no `faqFromHeadings` and still does not: `faqsFromQuestionHeadings` needs two
+leaf question headings and this page now has one, so **no `FAQPage` node was created and none is claimed** -
+the build still reports 22, exactly as before.
+
+**The three declines.** Probe 1 (*an agent doing a task that must be right every time, VAT or payroll*) is the
+platform-vendor wall at its sharpest: Sage takes four slots and Intuit three, both writing about their own
+agentic accounting products, and the engine's answer converged on what `agentic-ai-for-finance-teams` and the
+target page already publish. Probe 2 (*one workflow across a multi-site or franchise business*) declared a real
+blank but names the wrong buyer: a franchisor rolling out across sites wants a consultancy, which is the
+excluded cluster. Probe 3 (*can I try you before I book - a taster, a free intro, a call*) is a real blank in a
+field of universities, FE colleges and competitors' marketing, declined on winnability and **queued as `G-23`**
+with the one input it needs. **That row carries a hard constraint written into the queue**: `/office-hours/` is
+a deliberately unlisted voice page and may not be used as the answer, linked or referred to, and if the only
+honest route is the published email address the row should be closed rather than written.
+
+**The second finding, and it is in the loop's own instrument again.** The 08:00 cycle discovered that `YES` in
+capitals was invisible to a `Yes` match, corrected "cited on one" to 28, and told every later cycle to count
+with `\*\*(No|Yes|YES)`. **It changed the prose but only one arm of the expression.** The dedupe command's
+*unnumbered* arm still read `(No|Yes)`, so five further citation rows stayed hidden - lines 8257, 8258, 8320,
+8322 and 8995, every one a branded or dated booking query the site won on its own name, four of them with
+`oxfordagentic.com/` as the **first** result. Counted on both arms, the honest record is **932 rows, 899 with
+no citation and 33 with one, 31 of them organic, across 917 distinct question strings** - not 923/895/28/908.
+The miscount again fell entirely on rows where the site wins, which is now the second time that has happened
+for the same reason. Command fixed in `seo-data/geo-citations.md`, figures corrected there and in
+`seo-data/guide-pipeline.md`.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: **3,349 internal links across 69 pages all
+resolve** (3,348 before, the one new link being this change's), 69 pages schema-valid, 21 Event nodes,
+**22 `FAQPage` nodes, unchanged**, 1,591 resolving graph references, 59 well-formed breadcrumb trails, all
+titles and descriptions unique, and all five date assertions pass against six past cohorts. `npm run
+check:flags` passes on both the all-on and all-off builds. The 11 outbound warnings and 0/11 third-party
+reachability are the sandbox's egress policy, not a regression. **Rule 8's inspection condition is satisfied
+rather than waived**: headless Chromium confirmed working, the built tree served locally, and the page read at
+**375 and 1280px** - zero horizontal overflow at both, the new `h2` at opacity 1 after a full scroll (so the
+reveal animation completes on it), three paragraphs rendering, heading order correct between "Approving
+everything is not the safe option" and "Start tight, then move the human", and typography identical to its
+sibling sections. The only console errors are two `ERR_TUNNEL_CONNECTION_FAILED` from the same egress policy.
+
+**Voice checked mechanically on the new copy**: zero em dashes, zero banned words, zero exclamation marks,
+zero US spellings.
+
+**The measurement.** **4 of 210 built files changed**, none added, none removed, measured by building
+`origin/main`'s version of the file and diffing the two trees: the guide page, `llms-full.txt`,
+`sitemap-0.xml` and `sitemap-index.xml`. **`/guides/` is byte-identical** - its card eyebrow renders
+`updatedDate`'s month and this edit moved it within December. `scripts/indexnow-ping.mjs` maps a guide file to
+**2 public URLs**, `/guides/<slug>/` and `/guides/`, and the ping runs itself after the deploy publishes the
+commit SHA. Nothing was pinged by hand.
+
+**Off-page.** **No new host, the fourteenth consecutive cycle** - but one directory was considered and
+declined in writing so no later cycle refiles it: `directory.cpdstandards.com`, a CPD accreditation body's
+course directory, declined for exactly the reason `courses.impodays.com` was, that a listing there implies
+accredited CPD and **whether this site offers a certificate is not confirmed either way**. The standing
+decision is to say nothing about certificates, and that bar applies to a listing as much as to a page. The
+rest of that field is institutions and competitors already on the list by name. **Nothing was contacted,
+submitted, claimed or paid for, and no account was made.**
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026 and
+there are still 32 guides. `seo-data/guide-pipeline.md` has **no `READY` row**, so none could ship from the
+queue either, and a section added to a live guide is a refresh rather than a guide. This is the second such
+refresh today, which is the daily limit, and the first was the 08:00 cycle's section on
+`when-ai-executive-cohorts-run`.
+
+**Expected benefit, with the honest ceiling.** A question this site's primary buyer actually asks, answered on
+a page that already ranks, in a field where no source is authoritative - which is the shape most likely to be
+quoted by an answer engine rather than merely indexed. The ceiling is low and worth saying: this is one
+section on one guide, the query has no measured volume in any Search Console reading this repo holds, and the
+site's binding constraint is still off-page. **The instrument fix may matter more than the page**: every
+summary of the GEO log written before today understated how often this site is cited, twice, in the same
+direction.
+
+**For Drummond, unchanged.** STATE.md task 4 (the Search Console service account) is still the one item that
+unblocks rule 4 and stops this repeating. Backlog 22 (outcomes for the six cohorts that have now run) is still
+the biggest piece of proof the site is missing. Backlog 90 (the empty booking frame) is still waiting on one
+of the three decisions written there. The LinkedIn Company Page and the Eventbrite listing still need only a
+yes, and `Organization.sameAs` is still empty. **One new question for you**, in the queue as `G-23`: is there a
+route for someone to talk to you before they book, and is it one we may publish?
+
 ### 8 Dec 2026 (09:00 UTC cycle) - no site change. Eight measurement axes run over all 68 built pages, every one of them new to this file, and all eight came back clean. The one thing that looked like a defect is backlog 90 reproducing itself on a different page a month on, and it is left where that item put it. 0 of 210 built files changed, 0 public URLs
 
 **What this cycle ran that the two most recent 09:00 sweeps did not.** 5 December re-ran the established

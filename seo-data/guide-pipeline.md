@@ -5,12 +5,15 @@ GEO. This file is how that happens without the site filling up with thin pages.
 
 ## Why this file exists
 
-`seo-data/geo-citations.md` holds **923 probe rows** (recounted 8 December 2026, 08:00
-cycle, by direct count; the 02:00 figure of 918 was one out, and so was the 7 December chain before it).
-On **895 of them oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
-long tail of blogs are. **On 28 it is cited, 26 of those organically, and several at #1.** (28, not 27: the
-08:00 cycle found that the numbered table shape holds one win after all, missed by every previous count
-because it is written `YES` in capitals and the counting expression matches `Yes`.) So
+`seo-data/geo-citations.md` holds **932 probe rows** (recounted 8 December 2026, 14:00
+cycle, by direct count; 08:00 read 923 and was five short, 02:00 read 918, and so was the 7 December chain
+before it).
+On **899 of them oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
+long tail of blogs are. **On 33 it is cited, 31 of those organically, and several at #1.** (33, not 28: the
+08:00 cycle found that `YES` in capitals was invisible to a `Yes` match and fixed the *numbered* arm of the
+counting expression, but the unnumbered arm still read `(No|Yes)` and hid five more wins - all of them
+branded booking queries, four with `oxfordagentic.com/` as the first result. Both arms are fixed in that
+file's header as of the 14:00 cycle.) So
 more good pages is still a reasonable answer to the first number, which is why this file stands.
 
 > **Corrected 7 December 2026 (13:00 cycle). This paragraph said "probed 355 buyer questions, on
@@ -135,9 +138,17 @@ material the site does not hold. That is reason 2, which this file exists to cat
 |---|---|---|---|---|
 | G-21 | How do I work out what my team already knows about AI before I book training? | `questions-to-ask-before-booking-ai-training` (asks about the provider, not about your own team); `who-should-take-the-seat` (who goes, not what they know) | What he actually asks a company before a group booking, and the honest spread of levels in one real cohort | NEEDS INPUT |
 | G-22 | Should I run a new AI workflow alongside the old manual process, and for how long? | `how-to-run-an-ai-pilot-that-survives` (plan for week two, but never says to run both); `how-to-notice-when-an-ai-workflow-is-wrong` (adjacent) | His own rule for how long he runs both, and what he looks at before dropping the manual one | NEEDS INPUT |
+| G-23 | Can I try you before I book - is there a taster session, a free intro, or a call with the facilitator? | `questions-to-ask-before-booking-ai-training` (what to ask a provider, never whether you can talk to this one); the contact route published is `hello@oxfordagentic.com` | Whether a prospective attendee can have a conversation before booking, and which published route it goes through | NEEDS INPUT |
 
-**Read the winnability note before writing either.** Neither field is winnable as it stands - G-21 is owned
-by gov.uk and G-22 by automation vendors - so a page here is a bet on being the thing an engine quotes
+**G-23 added 8 December 2026 (14:00 cycle), and it carries a hard constraint.** The axis is a real blank -
+the engine found no general rule and closed by telling the buyer to confirm taster and reschedule terms with
+the provider directly - but **`/office-hours/` is a deliberately unlisted voice page and may not be used as
+the answer, linked, or referred to.** If the only honest route is the published email address, the row should
+be closed rather than written: "email us and ask" is not a guide.
+
+**Read the winnability note before writing any of the three.** None of these fields is winnable as it stands -
+G-21 is owned by gov.uk, G-22 by automation vendors, and G-23 by universities, FE colleges and competitors'
+own marketing - so a page here is a bet on being the thing an engine quotes
 rather than on outranking them. Both are worth writing only if the input is specific enough to be the only
 concrete answer in the field; a general one restates what gov.uk and IBM already say.
 
@@ -167,3 +178,6 @@ Keep declines here so no cycle re-pitches them.
 | Dated commercial queries for a cohort's own date and venue (28 January 2027, Jesus College) | the event page itself | Probed 8 Dec 2026 (02:00). Not a guide axis and never will be: the Oxford institutional wall takes ten of twenty slots on our own college and our own date, and a dated page is a location page by another name, barred since cycle 25. Recorded so no cycle pitches one |
 | Does company data stay in the UK when an agent uses Claude or ChatGPT (data residency)? | `is-it-safe-to-put-company-documents-in-a-second-brain`, `getting-an-ai-workflow-past-it-and-legal` (both adjacent) | Probed 8 Dec 2026 (08:00). **Closed outright rather than queued, which is unusual for a reason-2 decline and is the point of the row.** OpenAI's own pages take 6 of 15 results, so it fails winnability; but it also fails in a way no input from Drummond could fix. The answer turns on the reader's plan tier and on at-rest versus inference residency, the sources already contradict each other on whether the UK is live for ChatGPT at all, and it moves month to month. Publishing it would be a claim this site cannot verify once, let alone keep verified |
 | When in the year should a seasonal business take the day out for AI training? | `when-ai-executive-cohorts-run` | Probed 8 Dec 2026 (08:00) and **answered without a new guide**. A declared blank in a winnable field - the engine said no source addresses timing for seasonal businesses and then reasoned its way to "book it in your quiet period" - but both halves of the honest answer were already published, on two pages that had never been joined. Shipped as one section on `when-ai-executive-cohorts-run`. Not a guide |
+| Can an AI agent do a task that has to be right every time, like a VAT return or payroll? | `agentic-ai-for-finance-teams`, `where-the-human-goes-in-an-agentic-workflow` | Probed 8 Dec 2026 (14:00). Platform-vendor wall at its sharpest: Sage takes 4 slots and Intuit 3, both writing about their own agentic accounting products, and the rest is Which?, IRIS, TechRadar, Dext and the CFO trade press. Conversion fails as well - the searcher is deciding whether to trust accounting software, not booking a build day - and the engine's own answer (agent flags mismatches, a person signs off) is what these two pages already publish |
+| Will one AI workflow work across all branches of a multi-site or franchise business? | none | Probed 8 Dec 2026 (14:00). Vendor-plus-trade-body wall, one intranet vendor taking five of eighteen slots alongside the BFA, franchise.org and Entrepreneur. The engine did declare a blank on UK hands-on training across branches, but the buyer behind the question is a franchisor rolling out across sites, who wants a consultancy or a platform. That is the excluded consultancy cluster, not a seat on a one-day course |
+| I run the business on my own - who reviews the agent's work when there is nobody else? | `where-the-human-goes-in-an-agentic-workflow` | Probed 8 Dec 2026 (14:00) and **answered without a new guide**. A genuine blank in a field that is *not* the institutional wall (Fast Company, Zapier, DEV.to, Verizon, no single authority, and the engine said so), on this site's own core method: every workflow page here puts a human at a review step and none said what happens when only one person is available to be it. Both halves were already published - the dependency threshold in `scout-drafter-reviewer-pattern`, the written standard in the target page itself - so it shipped as one `h2` question there. Not a guide |

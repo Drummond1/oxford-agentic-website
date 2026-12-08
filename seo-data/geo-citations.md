@@ -19,11 +19,20 @@ only the numbered shape, so it indexed **351 rows out of the 907 that existed be
 silently hid the rest. Read both:
 
     { grep -oE '^\| *[0-9]+ *\| [^|]{15,}\|' seo-data/geo-citations.md | sed -E 's/^\| *[0-9]+ *\| //; s/ *\|$//'; \
-      grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes)$//'; } \
+      grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **904 distinct question strings** (recounted 8 December 2026, 02:00 cycle). It is long, and reading it in full is still the job: the
+That prints **917 distinct question strings** (recounted 8 December 2026, 14:00 cycle, after that cycle's four
+rows were appended). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
+
+**The command above was corrected a second time on 8 December 2026 (14:00 cycle), and the fix is the same
+one the 08:00 cycle made to the other half of it.** 08:00 found that `YES` in capitals was invisible to a
+`Yes` match and told every later cycle to count with `\*\*(No|Yes|YES)` - but it only changed the prose, not
+the expression, and the expression's *unnumbered* arm still read `(No|Yes)`. So five more citation rows
+stayed hidden, all of them branded booking queries the site won outright, at lines 8257, 8258, 8320, 8322
+and 8995. They are now in the index, which is why the distinct count moves by more than this cycle's four
+rows.
 
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
@@ -34,11 +43,16 @@ as a `NEEDS INPUT` row naming that one input. Only an axis a live page already a
 closed outright, and it is closed in the pipeline's own table so nobody re-pitches it.
 
 **How often this site is actually cited, measured 7 December 2026 (13:00), corrected from "cited on
-one", recounted on 8 December 2026 (02:00) and corrected again on 8 December 2026 (08:00).** Across both
-table shapes, counted after the 08:00 cycle's four rows were appended: **350 `No` and 1 `YES` in the
-numbered shape, 545 `No` and 27 `Yes` in the unnumbered one**, across **923 rows** and **908 distinct
-question strings**. So the record is **895 probes with no citation and 28 with one**, of which
-**26 are organic** (two were domain-restricted or forced).
+one", and recounted on 8 December at 02:00, 08:00 and again at 14:00.** Across both table shapes, counted
+after the 14:00 cycle's four rows were appended: **354 `No` and 1 `YES` in the numbered shape, 545 `No`,
+27 `Yes` and 5 `YES` in the unnumbered one**, across **932 rows** and **917 distinct question strings**.
+So the record is **899 probes with no citation and 33 with one**, of which **31 are organic** (the same two
+exceptions as before were domain-restricted or forced).
+
+**The 08:00 figure of 28 citations was five short, for its own stated reason applied to the other arm of
+the expression.** Each of the five is a branded or dated booking query the site won on its own name - four
+of them `oxfordagentic.com/` as the *first* result - so the miscount again fell entirely on rows where the
+site wins. Counting with `\*\*(No|Yes|YES)` on **both** arms is what makes 33 reproducible.
 
 > **Two corrections made on 8 December (08:00), both found by recounting rather than by carrying the chain
 > forward, which is what this header tells every cycle to do.** First, the 02:00 figures of "918 rows" and
@@ -48,11 +62,47 @@ question strings**. So the record is **895 probes with no citation and 28 with o
 > recommended answer**` - and every count of this file has missed it because `YES` is in capitals and the
 > counting expression matches `Yes`. Use `\*\*(No|Yes|YES)` when counting, or case-insensitively.
 
-**Almost every citation this log has recorded sits in the shape the old index could not see** - 27 of 28 -
+**Almost every citation this log has recorded sits in a shape some version of the index could not see** - 32 of 33 -
 which is still not a coincidence worth passing over: the instrument used to summarise this file filtered out
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-08 (14:00 UTC cycle) - FOUR GENUINELY NEW AXES, FOURTH CONSECUTIVE CYCLE WITHOUT A RE-RUN, AND ONE OF THEM IS THE SOLO OPERATOR'S VERSION OF THIS SITE'S OWN CORE METHOD. THE SITE PUBLISHES A HUMAN REVIEW STEP ON EVERY WORKFLOW AND HAD NEVER SAID WHAT HAPPENS WHEN THERE IS ONLY ONE PERSON TO BE IT. SHIPPED FROM PUBLISHED COPY. THE OTHER THREE DECLINE ON VENDOR AND INSTITUTIONAL WALLS
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands.
+
+**Axis selection.** All 913 distinct strings printed by the corrected dedupe command were read in full, then
+each candidate term was checked against that list before a search was fired: `carbon` 0, `environment` 0,
+`sustainab` 0, `taster` 0, `trial` 0, `try before` 0, `free session` 0, `franchise` 0, `multi-site` 0,
+`branches` 0, `overnight` 0, `out of hours` 0, `bookkeeping` 0, `payroll` 0, `statutory` 0, `tax return` 0,
+`second pair` 0, `nobody to check` 0, `no one to check` 0, `must be right` 0, `has to be right` 0,
+`zero tolerance` 0, `double check` 0. Four genuinely new axes, fourth consecutive cycle.
+
+| # | question put to the engine | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | can an AI agent do a task that has to be right every time like a VAT return or payroll small business UK | **No** | Sage (4 slots, its own MTD agentic product), Intuit/QuickBooks (3, incl. its own VAT AI Agent beta), Which?, IRIS, TechRadar, Dext, CityAM, CFOtech, ITBrief, sleek.com | **DECLINED, and closed rather than queued.** Platform-vendor wall: the two incumbent UK accounting platforms hold 7 of 15 slots writing about their own agents. Conversion fails too - the searcher is deciding whether to trust accounting software, not booking a build day. And the engine's own answer converged on what this site already publishes: an agent flags mismatches, a person signs off. `agentic-ai-for-finance-teams` publishes the verdict and `where-the-human-goes-in-an-agentic-workflow` publishes the review step |
+| 2 | will one AI workflow work across all branches of a multi-site or franchise business hands-on training UK | **No** | claromentis.com (5 slots, vendor), HubSpot, thebfa.org, franchise.org, Entrepreneur (2), FranchiseIndia, contextual.io, metacto.com, cypherlearning.com, aismartventures.com, elitefranchisemagazine.co.uk | **DECLINED, closed.** Vendor-plus-trade-body wall, with one intranet vendor taking five slots. The engine did declare a blank (*"I did not find UK-specific evidence on how well hands-on training works with AI across branches"*), but the buyer behind it is a franchisor rolling out across sites, who wants a consultancy or a platform. That is the excluded consultancy cluster, not a seat on a one-day course |
+| 3 | can I try an AI training provider before booking a taster session or intro call UK one day workshop | **No** | eventbrite.co.uk (a competitor's 30-minute taster), brinsbury.ac.uk, directory.cpdstandards.com, lilachbullock.com (2), globalknowledge.com (2), training.cam.ac.uk (2), qa.com, brainstation.io, shortcourses.lsbu.ac.uk, wiseowl.co.uk (2), azuremarketplace | **DECLINED on winnability, and QUEUED as `G-23`.** Institutional and provider-marketing wall. But it is a real blank: the engine found no general rule and closed by telling the buyer to *"confirm any free taster, refund, or reschedule terms directly with the provider"*, which is reason 2 exactly. The honest answer turns on whether there is a published route to a conversation before booking, and that is not published. **`/office-hours/` is deliberately unlisted and may not be used as the answer** |
+| 4 | I run my business on my own and there is nobody to check the AI agent's work, how to use an AI workflow safely with no second pair of eyes | **No** | Fast Company (3), Verizon, DEV.to (4), Zapier (2), Stacker, selfemployed.com, ymeadows.com, process.st, sureprompts.com, indiehackers.com, thegardenisland.com | **SHIPPED, and the only one of the four worth the cycle.** Not the institutional wall: general business media and workflow vendors, no single authority, and the engine said so itself (*"The search didn't turn up a single authoritative answer"*). Converting: a one-person operator is this site's primary buyer. And the gap is on this site's own core method - every workflow page here puts a human at a review step, and **no page said what happens when there is only one person available to be it**. Checked: `only person`, `one-person`, `solo`, `sole trader`, `on your own` return nothing across the three human-in-the-loop guides except one line of `scout-drafter-reviewer-pattern`, which publishes half the answer |
+
+**What probe 4 exposed, and why it could ship without a new fact.** The field's advice is to gate irreversible
+actions, limit what the agent may touch, and earn autonomy in stages - all of which
+`where-the-human-goes-in-an-agentic-workflow` already published. What the field does not say, and what this
+site had the material for, is the two things that actually answer the solo operator:
+
+1. **Dependency, not headcount, sets the number of checkpoints.** Already published, in
+   `scout-drafter-reviewer-pattern`: *"for a small job nobody else depends on, a strong model can do the lot
+   in one pass, and you should let it. From the moment someone else relies on the output, you will want to
+   know which step produced the sentence you are being asked about."*
+2. **The written standard is the part that never needed a second person in the room.** Already published, in
+   that page's own "At the standard" section.
+
+Plus the page's own point that approval decay makes reviewing everything the unsafe option, which is worse
+for a solo operator because nobody else notices they have stopped reading. One `h2` question added, no new
+fact, no new claim about the day. The page carries no `faqFromHeadings` and still does not: the extractor
+needs two leaf question headings and this page now has one, so no `FAQPage` node was created or claimed.
 
 ## 2026-12-08 (08:00 UTC cycle) - FOUR GENUINELY NEW AXES, TWO OF THEM FIELDS IN WHICH THE ENGINE ITSELF SAID NO SOURCE ANSWERS THE QUESTION, AND THE DIFFERENCE BETWEEN THEM IS THE ONLY THING THAT DECIDED THIS CYCLE. ONE BLANK SITS BEHIND A GOV.UK POLICY WALL AND GOES TO THE QUEUE; THE OTHER SITS IN A FIELD OF COURSE LISTINGS, SO IT WAS ANSWERED ON A PAGE THIS SITE ALREADY OWNS
 

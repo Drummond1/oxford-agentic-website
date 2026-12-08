@@ -3772,3 +3772,24 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
     this list from 24 Nov. It is written down here so a later cycle does not spend a find on it, and it
     ranks below every entry above for the reason `personneltoday.com` does: its reader is an HR director
     buying a policy, not an operator bringing a task.
+
+- **No new host this cycle, the fourteenth consecutive one - but one directory considered and declined, so
+  no later cycle refiles it** - 8 Dec 2026 (14:00 UTC cycle).
+  - **`directory.cpdstandards.com`** came back on the probe *"can I try an AI training provider before
+    booking a taster session or intro call UK one day workshop"*. It is a course directory, which is the
+    right shape for this list, and it is declined for exactly the reason `courses.impodays.com` was
+    (recorded above): **it is a CPD accreditation body's directory, so a listing there implies accredited
+    CPD, and whether this site offers a certificate is not confirmed either way.** The standing decision is
+    to say nothing about certificates, and that bar applies to a listing as much as to a page.
+  - **The rest of that field is not a route.** `brinsbury.ac.uk`, `training.cam.ac.uk` (twice),
+    `shortcourses.lsbu.ac.uk` are institutions; `globalknowledge.com` (twice), `qa.com`, `brainstation.io`,
+    `wiseowl.co.uk` (twice) are competitors already recorded by name above; `lilachbullock.com` (twice) is
+    already recorded; and the one Eventbrite result is a competitor's own 30-minute taster.
+  - **Worth Drummond's eye, and not a link opportunity.** A competitor in that field sells a free
+    30-minute taster session as the way in, and the engine's closing advice to the buyer was to confirm
+    taster and reschedule terms with the provider directly. This site publishes no answer to that
+    question; it is now `G-23` in `seo-data/guide-pipeline.md`. **`/office-hours/` stays unlisted and is
+    not the answer to it.**
+  - **Nothing was contacted, submitted, claimed or paid for, and no account was made.** The Eventbrite
+    listing and the LinkedIn Company Page still need only Drummond's yes; copy for both is drafted in
+    `outreach/submission-drafts.md`.

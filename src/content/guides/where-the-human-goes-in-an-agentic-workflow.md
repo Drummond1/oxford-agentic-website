@@ -12,7 +12,7 @@ capsule: >-
   workflow was meant to save.
 author: drummond-gilbert
 publishDate: "2026-09-11T18:00:00+01:00"
-updatedDate: "2026-12-03T20:30:00+00:00"
+updatedDate: "2026-12-08T14:10:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 ---
@@ -40,6 +40,14 @@ If the answer is "a client, next week", a human belongs before that step. If the
 It feels cautious to review every output. In practice it decays fast. By the fortieth draft that was fine, you are clicking approve without reading, which gives you the look of oversight with none of the substance, and a false sense of safety on the day it matters.
 
 Fewer checkpoints, placed where the risk actually is, get read properly. That is worth more than many checkpoints nobody reads.
+
+## What if every one of those three places is me?
+
+In a one-person business all three are, and that is the fair objection to everything above: the checkpoints are meant to buy safety, and each one spends the time the workflow was supposed to give back.
+
+The test earlier in this guide is also the answer to this. What sets the number of checkpoints is not how many people you employ but how many people depend on the output. A draft nobody else relies on can run end to end and be read once at the finish; [the scout, drafter, reviewer split](/guides/scout-drafter-reviewer-pattern/) starts earning its keep from the moment somebody is going to ask you which step produced a particular sentence. Working alone moves that threshold. It does not remove it.
+
+Two things follow. The standard is the part of this that never needed a second person in the room: what good looks like is written down once, and a review step can then check against it without you reading every line. And approval decay is worse on your own rather than better, because there is nobody else to notice that you have stopped reading what you are approving.
 
 ## Start tight, then move the human
 
