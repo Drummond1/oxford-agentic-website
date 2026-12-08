@@ -11,6 +11,38 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **A partnership lead rather than a listing, and the first one this list has found that is both in Oxford and
+  already sitting in front of a room of Oxfordshire SME owners: the Small Business Charter, and specifically
+  Oxford Brookes Business School's delivery of Help to Grow: Management.** 8 Dec 2026 (08:00 UTC cycle), found in
+  the sources of a GEO probe on how a company audits its own AI knowledge before booking training.
+  **Nothing contacted, submitted, claimed, signed up for or paid for, and no account was made.** `oxfordagentic.com`
+  and most third-party hosts are refused at CONNECT by this sandbox's egress proxy, so **everything below is what
+  two searches returned and nothing was read on any page.**
+  - **Why it surfaced at all.** The probe "how do I find out what my team already knows about AI before booking
+    training" returned 19 sources, 13 of them gov.uk, and `smallbusinesscharter.org` among them. Zero hits for
+    `smallbusinesscharter`, `Small Business Charter`, `Help to Grow`, `Chartered ABS` or `brookes` anywhere in
+    `IMPROVEMENTS.md`, `STATE.md`, `seo-data/geo-citations.md` or any of the three files in this folder, so none
+    of it has been filed before, as a find or as a decline.
+  - **What the second search returned.** The Small Business Charter accredits business schools to deliver
+    Help to Grow: Management, a government-backed nine-week programme for SME leaders. **Oxford Brookes Business
+    School delivers it**, and the search described Oxford Brookes' Dean, Tim Vorley, as Vice Chair of the Small
+    Business Charter. The Charter's own page says the government's Small Business Plan confirms the programme
+    continues. King's, ESCP London, Strathclyde and Hertfordshire also deliver it.
+  - **Why it is worth Drummond's attention.** Help to Grow cohorts are Oxfordshire SME owners taking time out
+    for structured business learning, which is the Lean Owner-Operator buyer almost exactly, assembled and
+    local, and the digital-adoption module is said to be part of the curriculum. The plausible shapes are a guest
+    session, an alumni-facing add-on, or simply being the hands-on day a Help to Grow cohort is pointed at
+    afterwards. **It is a relationship, not a submission**, so it is not something this loop could or should
+    action.
+  - **What is not established, and should not be assumed.** Nothing in either search confirms whether Oxford
+    Saïd is a Small Business Charter member; the search said so explicitly and named the Charter's business
+    school portal and the Chartered ABS site as where to check. Nothing confirms the current Oxford Brookes
+    cohort dates, whether the programme accepts external contributors at all, or that a route exists.
+    **Those are the three things to check before any approach, and none of them can be checked from here.**
+  - **Decision needed from Drummond:** whether to approach Oxford Brookes at all, and through whom. This is
+    squarely in the territory the standing decision reserves - it is adjacent to the consultancy question he has
+    not settled - so the loop has filed it and stopped.
+
 - **One new host, and it is the second this list has found that is already publishing this business rather
   than waiting to be asked: `allai.events`, carrying a listing titled "The Oxford Agentic Bootcamp". And a
   second finding from the same two probes that is more urgent than the host: the two Luma pages answer

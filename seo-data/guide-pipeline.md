@@ -5,10 +5,12 @@ GEO. This file is how that happens without the site filling up with thin pages.
 
 ## Why this file exists
 
-`seo-data/geo-citations.md` holds **918 probe rows** (recounted 8 December 2026, 02:00
-cycle, by direct count rather than by carrying the 7 December chain forward, which was one out).
-On **891 of them oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
-long tail of blogs are. **On 27 it is cited, 25 of those organically, and several at #1.** So
+`seo-data/geo-citations.md` holds **923 probe rows** (recounted 8 December 2026, 08:00
+cycle, by direct count; the 02:00 figure of 918 was one out, and so was the 7 December chain before it).
+On **895 of them oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
+long tail of blogs are. **On 28 it is cited, 26 of those organically, and several at #1.** (28, not 27: the
+08:00 cycle found that the numbered table shape holds one win after all, missed by every previous count
+because it is written `YES` in capitals and the counting expression matches `Yes`.) So
 more good pages is still a reasonable answer to the first number, which is why this file stands.
 
 > **Corrected 7 December 2026 (13:00 cycle). This paragraph said "probed 355 buyer questions, on
@@ -123,6 +125,22 @@ actually been in the room, which is what turns a restatement of the floor into a
 |---|---|---|---|---|
 | G-20 | Am I too old to learn to build AI agents - is a hands-on day worth it in my fifties? | `who-should-take-the-seat` (delegation, not fit); programme pages carry the floor | The career-stage spread across five cohorts, and one example of the least technically confident attendee and what they finished by 17:00 | NEEDS INPUT |
 
+### Cluster E - the team buyer, and the workflow's first fortnight
+
+Two rows added 8 December 2026 (08:00 cycle). Both are axes where the answer engine said in its own words
+that no source answers the question, and both were declined only because answering them here would need
+material the site does not hold. That is reason 2, which this file exists to catch.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-21 | How do I work out what my team already knows about AI before I book training? | `questions-to-ask-before-booking-ai-training` (asks about the provider, not about your own team); `who-should-take-the-seat` (who goes, not what they know) | What he actually asks a company before a group booking, and the honest spread of levels in one real cohort | NEEDS INPUT |
+| G-22 | Should I run a new AI workflow alongside the old manual process, and for how long? | `how-to-run-an-ai-pilot-that-survives` (plan for week two, but never says to run both); `how-to-notice-when-an-ai-workflow-is-wrong` (adjacent) | His own rule for how long he runs both, and what he looks at before dropping the manual one | NEEDS INPUT |
+
+**Read the winnability note before writing either.** Neither field is winnable as it stands - G-21 is owned
+by gov.uk and G-22 by automation vendors - so a page here is a bet on being the thing an engine quotes
+rather than on outranking them. Both are worth writing only if the input is specific enough to be the only
+concrete answer in the field; a general one restates what gov.uk and IBM already say.
+
 ---
 
 ## Rows closed without writing
@@ -147,3 +165,5 @@ Keep declines here so no cycle re-pitches them.
 | Agentic AI versus RPA (robotic process automation) for a business process | `agentic-ai-glossary`, and the agent-versus-Zapier comparisons already published | Probed 8 Dec 2026 (02:00). A genuinely new vocabulary (`RPA` returns zero hits across 900 worked axes) and a decline on both gates: the field is TechTarget, Zapier and JumpCloud, and the reader is an enterprise sizing an automation platform, not an operator booking one day with one task. The RPA vocabulary names a different buyer |
 | Best hands-on agentic AI bootcamps in the UK, compared | `/events/`, `/bootcamps/` | Probed 8 Dec 2026 (02:00). The aggregator-and-institution list query: Eventbrite, Edinburgh, Cambridge JBS, Imperial, UCL, Essex, NobleProg, AWS, Microsoft. A comparison page of our own on this query would be writing a directory, and the real gap it exposed is off-page, filed to `outreach/review-list.md` |
 | Dated commercial queries for a cohort's own date and venue (28 January 2027, Jesus College) | the event page itself | Probed 8 Dec 2026 (02:00). Not a guide axis and never will be: the Oxford institutional wall takes ten of twenty slots on our own college and our own date, and a dated page is a location page by another name, barred since cycle 25. Recorded so no cycle pitches one |
+| Does company data stay in the UK when an agent uses Claude or ChatGPT (data residency)? | `is-it-safe-to-put-company-documents-in-a-second-brain`, `getting-an-ai-workflow-past-it-and-legal` (both adjacent) | Probed 8 Dec 2026 (08:00). **Closed outright rather than queued, which is unusual for a reason-2 decline and is the point of the row.** OpenAI's own pages take 6 of 15 results, so it fails winnability; but it also fails in a way no input from Drummond could fix. The answer turns on the reader's plan tier and on at-rest versus inference residency, the sources already contradict each other on whether the UK is live for ChatGPT at all, and it moves month to month. Publishing it would be a claim this site cannot verify once, let alone keep verified |
+| When in the year should a seasonal business take the day out for AI training? | `when-ai-executive-cohorts-run` | Probed 8 Dec 2026 (08:00) and **answered without a new guide**. A declared blank in a winnable field - the engine said no source addresses timing for seasonal businesses and then reasoned its way to "book it in your quiet period" - but both halves of the honest answer were already published, on two pages that had never been joined. Shipped as one section on `when-ai-executive-cohorts-run`. Not a guide |

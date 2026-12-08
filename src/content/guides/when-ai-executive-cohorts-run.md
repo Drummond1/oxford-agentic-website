@@ -11,7 +11,7 @@ capsule: >-
   understand, then build, then bring it back.
 author: drummond-gilbert
 publishDate: "2026-08-25T09:00:00+01:00"
-updatedDate: "2026-12-03T20:30:00+00:00"
+updatedDate: "2026-12-08T08:30:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - agentic-coding-bootcamp
@@ -48,6 +48,14 @@ There is a version of this where you wait for the right cohort, the quieter quar
 The tools improve every month. The ability to build with them does not improve on its own, and the distance between the two is what widens. Someone who understood agentic AI well in March and has still built nothing understands it slightly less well now, because the thing they understood has moved.
 
 If you have already finished a programme, the next step is not another one - [that gap has its own page](/guides/after-the-ai-executive-programme/). If you have not, you can honestly do either first. What does not work is doing the understanding twice.
+
+## What if your busy season is real?
+
+The section above is about the quarter that never arrives. A business with a genuine peak is a different case and deserves a straighter answer: work around the peak, but choose the date by the fortnight that follows it rather than by the day it costs you.
+
+The day itself is one day, and it is not the part that fails. What decides whether the workflow is still running a month later is week two, once the attention has gone and the rest of the job has come back. That is [where pilots quietly die](/guides/how-to-run-an-ai-pilot-that-survives/). So a date landing three weeks before your peak is the worse choice, even though it looks like the cheaper day to lose.
+
+Because in-person days are set one at a time rather than by season, there is usually more than one date to weigh up. [The events page](/events/) is the list that stays current.
 
 ## What to do between cohorts
 

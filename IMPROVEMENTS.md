@@ -4833,6 +4833,119 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 8 Dec 2026 (08:00 UTC cycle) - two of this cycle's four new axes came back with the engine stating in its own words that no source answers the question, and the cycle turns entirely on the difference between them. One blank sits behind a gov.uk policy wall and went to the queue; the other sits in a field of course listings, and both halves of the honest answer were already published on two pages that had never been joined. One section added to one guide. 1 of 69 built pages changed, 2 public URLs submitted
+
+**Search Console: unavailable from this checkout, one attempt as the rules ask, and the freshest reading is still
+the 4 December one.** `GSC_SERVICE_ACCOUNT_KEY` is unset in this environment and the attempt was made against the
+export workflow's own run list rather than inferred from missing files: `search-console-export.yml` last ran
+**7 December at 17:26 UTC**, `completed/success`, and has written nothing across roughly thirty consecutive green
+runs. `seo-data/` holds no export, CSV or JSON newer than `2026-12-04-search-console.md`. STATE.md task 4 is
+unchanged and is still the only thing that unblocks rule 4, so this cycle ran under **rule 5**. **No number in
+this entry comes from anywhere but a file in this repository or a tool's own output, and nothing was estimated.**
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at CONNECT by
+this sandbox's egress proxy (HTTP 403) and the fetch tool returns `ENOTFOUND` for it, so `build.txt` could not be
+read and **no live page was inspected before or after this change**. The Actions API gave the state instead:
+`Deploy to GitHub Pages` and `CI` are both `completed/success` for `1f5f00d`, the Cohort 5 room-booking merge,
+which `git fetch` confirms is `origin/main`'s tip and the local HEAD. Latest deploy finished 05:32 UTC today,
+nothing queued, nothing in flight. The Pages API path is refused through this proxy, so run status is the
+instrument, not `pages/builds/latest`.
+
+**`luma.com` is refused the same way, so no event fact was checked and none was touched.** The section shipped
+below names no date, venue, capacity, price or availability, by design rather than by luck.
+
+**Axis selection, and the instrument held for a third cycle.** All **904** distinct strings printed by the dedupe
+command corrected on 7 December were read in full, then each candidate term was checked against that list one at a
+time before a search was fired: `residency` 0, `sovereign` 0, `stored` 0, `servers` 0, `skills audit` 0, `assess`
+0, `baseline` 0, `parallel` 0, `alongside` 0, `seasonal` 0, `busy season` 0, `time of year` 0. Four genuinely new
+axes, third consecutive cycle. Full tables, source lists and verdicts in `seo-data/geo-citations.md`.
+
+**What shipped: one section on `when-ai-executive-cohorts-run`, and the case for it is that two pages each held
+half of an answer the field does not have at all.**
+
+Asked the way a seasonal business types it - *"best time of year to take a day out for AI training when your
+business is seasonal"* - the engine returned **16 sources, none of them this site**, and said so outright: *"The
+search didn't turn up any source that addresses timing for seasonal businesses, so the advice below is my own
+reasoning, not something the results establish."* It then reasoned its way to *"book the day in your quiet or
+shoulder period"*, which is the obvious answer and the wrong one.
+
+- **Both topic gates pass, which is the whole reason this axis was taken and the skills-audit axis below was
+  not.** **Winnable:** the field is course listings and provider blogs describing fixed curricula - UCLan, LSBU,
+  York St John, UCL, BrainStation, Global Knowledge, Eventbrite, Wise Owl, four marketing blogs - and not one
+  institutional publisher writing about its own subject. **Converting:** a buyer asking *when* in the year has
+  already decided to come.
+- **The page was answering a different person's question, and reading as a brush-off to this one.** The guide
+  already carried a section called "The mistake in waiting", about the person who waits for *"the quieter quarter,
+  the moment the diary clears"*. A business with a genuine trading peak is not that person, and the new section
+  says so in its first line before answering.
+- **Not one new claim, and that is checkable rather than asserted.** The claim that week two is where it fails is
+  published in `how-to-run-an-ai-pilot-that-survives`: *"Week one has attention. Week two has the rest of the job.
+  This is where most pilots quietly die"*, and that guide's capsule says to plan for week two. That in-person days
+  are *"scheduled one date at a time rather than in a season"* and that *"the events page is the list that stays
+  current"* are both already in the edited guide. **Put together they say something neither page said alone:
+  choose the date by the fortnight that follows it, not by the day it costs you.** No date, venue, price,
+  capacity, agenda timing or availability appears in the new text.
+- **Why a section and not an `faqFromHeadings` Q&A, which is what the last two question-shaped wins shipped as.**
+  This guide does not carry the flag and should not: `src/lib/faq.ts` is explicit that *"a handful of question
+  headings scattered through an essay is not an FAQ"*, and this guide is an essay with four statement headings.
+  Setting the flag to collect one node would be gaming the gate the flag exists to hold. The site total is
+  unchanged at **22 `FAQPage` nodes**, and the gain here is a page that answers the question in the buyer's words
+  at all. It also adds a new internal link from the timing guide to the pilot guide, which did not exist.
+
+**The three declines, and the second one is the one worth reading.**
+
+1. **UK data residency for Claude and ChatGPT.** Absent from 15. **Closed outright rather than queued**, which is
+   unusual for a reason-2 decline and is the point of the row. OpenAI's own pages take 6 of the 15, so it fails
+   winnability; but it also fails in a way no input from Drummond could fix. The answer turns on the reader's plan
+   tier and on at-rest versus inference residency, the sources already contradict each other on whether the UK is
+   live for ChatGPT at all, and it moves month to month. Publishing it would be a claim this site cannot verify
+   once, let alone keep verified.
+2. **How a company audits what its team already knows about AI before booking training.** Absent from 19, and the
+   engine volunteered the same kind of blank as the winner: *"The search didn't turn up a step-by-step guide to
+   auditing AI knowledge in a small UK business."* **Converting** - the person doing that audit is the team buyer
+   this business wants - but **not winnable**: gov.uk takes 13 of the 19 results, an institutional publisher
+   writing about its own subject, which is exactly the gate's wording. **Queued as `G-21`.** The two declared
+   blanks in this cycle differ only in who owns the field, and that is what decided which one was written.
+3. **Running a new AI workflow alongside the old manual process, and for how long.** Absent from 17. The engine:
+   *"No source gives a fixed trust threshold."* New vocabulary for this log and absent from every live page here,
+   but the field is IBM, Zapier, Adobe, ClickUp and a row of automation vendors writing about their own category.
+   A reason-2 decline, not a reason-1 one, so **queued as `G-22`** rather than closed.
+
+**Two counting corrections, both found by recounting rather than by carrying the chain forward, which is what
+`geo-citations.md`'s own header tells every cycle to do.** The 02:00 figures of "918 rows" and "27 cited" were each
+one out: there were 919 rows and 28 citations before this cycle. The reason for both is the same and it is worth
+keeping: **the numbered table shape is not citation-free after all.** It holds exactly one win, a dated commercial
+probe for the Coding line recorded as `**YES - third result, and the engine's recommended answer**`, and every
+count of that file has missed it because `YES` is capitalised and the counting expression matches `Yes`. The header
+now says to match `YES` too. After this cycle's four rows: **923 rows, 908 distinct strings, 895 uncited, 28 cited,
+26 of those organic.**
+
+**Off-page: one new lead, and it is a relationship rather than a submission.** The skills-audit probe's own sources
+produced `smallbusinesscharter.org`, which returns **zero hits across `IMPROVEMENTS.md`, `STATE.md`,
+`seo-data/geo-citations.md` and all three files in `outreach/`**. A second search established that the Small
+Business Charter accredits business schools to deliver Help to Grow: Management, and that **Oxford Brookes Business
+School delivers it**, with Oxford Brookes' Dean named as the Charter's Vice Chair. A Help to Grow cohort is a room
+of Oxfordshire SME owners already taking time out for structured business learning. **Nothing was contacted,
+submitted, claimed, signed up for or paid for, and no account was made**, and the row states plainly that nothing
+confirms whether Oxford Saïd is a member, what the current Brookes cohort dates are, or that a route exists. Filed
+to `outreach/review-list.md` as a decision for Drummond, because it sits next to the consultancy question he has
+not settled.
+
+**Checks run.** `npm ci` then `npm run build` green, exit 0: **69 pages of valid schema** (21 Event nodes,
+22 FAQPage nodes, 1591 resolving internal graph references, 59 breadcrumb trails, all titles and descriptions
+unique), **3348 internal links across 69 pages all resolve** including the new one to the pilot guide, 67 absolute
+self-links resolve, and all five date checkers pass - 58 indexable pages carry no passed cohort date written as
+upcoming, 6 past event pages carry 0 booking promises. The one non-blocking warning is the expected Cohort 5 one
+for 28 January 2027. Third-party link checks report 0 of 11 reachable, which is the egress proxy and not the site.
+**Headless inspection ran and is recorded because the standing rule makes it a gate:** Chromium against the built
+site served locally, `/guides/when-ai-executive-cohorts-run/` and `/guides/` at 375px and 1280px, all four HTTP
+200, **0px horizontal overflow at both widths**, correct titles and `h1`s, the new heading present and the two
+links resolving at both sizes, and the only console errors are blocked external resources (`ERR_NAME_NOT_RESOLVED`),
+which is the sandbox. Screenshots were read, not just taken. **IndexNow:** the ping script excludes `^seo-data/`,
+`^outreach/` and `IMPROVEMENTS.md` by name, so none of this commit's three record files triggers a whole-site
+ping. A changed guide maps to two URLs by design (line 196-197): `/guides/when-ai-executive-cohorts-run/` and
+`/guides/`, the hub that lists it. Submission is not indexing and is never claimed as such.
+
 ### 8 Dec 2026 (02:00 UTC cycle) - four genuinely new axes, all four correctly declined, and the cycle's finding is in none of the four verdicts. Two unrelated probes returned this brand through Luma and neither returned this domain, and the Luma page one of them served to the buyer is Cohort 1, a day that ran in July, described as having spots remaining. Records only: no public page changed, 0 public URLs, 0 IndexNow submissions
 
 **Search Console: unavailable from this checkout, one attempt as the rules ask, and the freshest reading

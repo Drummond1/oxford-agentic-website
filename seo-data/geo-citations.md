@@ -34,17 +34,69 @@ as a `NEEDS INPUT` row naming that one input. Only an axis a live page already a
 closed outright, and it is closed in the pipeline's own table so nobody re-pitches it.
 
 **How often this site is actually cited, measured 7 December 2026 (13:00), corrected from "cited on
-one", and recounted on 8 December 2026 (02:00).** Across both table shapes, counted after the 02:00
-cycle's four rows were appended: **350 `No` and 0 `Yes` in the numbered shape, 541 `No` and 27 `Yes` in the
-unnumbered one**, across 918 rows. (The 7 December entries said 888 and 915; both were one out in their own
-arithmetic, and the figures here are the direct counts rather than that chain carried forward.) So the
-record is **891 probes with no citation and 27 with one**, of which
-**25 are organic** (two were domain-restricted or forced). **Every single citation this log has ever
-recorded sits in the shape the old index could not see**, which is not a coincidence worth passing over:
-the instrument used to summarise this file filtered out exactly the rows where the site won, and that is
-how "cited on one" came to be written and believed. The honest shape of the record is that the site is
+one", recounted on 8 December 2026 (02:00) and corrected again on 8 December 2026 (08:00).** Across both
+table shapes, counted after the 08:00 cycle's four rows were appended: **350 `No` and 1 `YES` in the
+numbered shape, 545 `No` and 27 `Yes` in the unnumbered one**, across **923 rows** and **908 distinct
+question strings**. So the record is **895 probes with no citation and 28 with one**, of which
+**26 are organic** (two were domain-restricted or forced).
+
+> **Two corrections made on 8 December (08:00), both found by recounting rather than by carrying the chain
+> forward, which is what this header tells every cycle to do.** First, the 02:00 figures of "918 rows" and
+> "27 cited" were one out each: there were 919 rows and 28 citations before this cycle. Second, and the
+> reason for the first, **the numbered shape is not citation-free after all.** It holds exactly one win -
+> a dated commercial probe for the Coding line, recorded as `**YES - third result, and the engine's
+> recommended answer**` - and every count of this file has missed it because `YES` is in capitals and the
+> counting expression matches `Yes`. Use `\*\*(No|Yes|YES)` when counting, or case-insensitively.
+
+**Almost every citation this log has recorded sits in the shape the old index could not see** - 27 of 28 -
+which is still not a coincidence worth passing over: the instrument used to summarise this file filtered out
+very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-08 (08:00 UTC cycle) - FOUR GENUINELY NEW AXES, TWO OF THEM FIELDS IN WHICH THE ENGINE ITSELF SAID NO SOURCE ANSWERS THE QUESTION, AND THE DIFFERENCE BETWEEN THEM IS THE ONLY THING THAT DECIDED THIS CYCLE. ONE BLANK SITS BEHIND A GOV.UK POLICY WALL AND GOES TO THE QUEUE; THE OTHER SITS IN A FIELD OF COURSE LISTINGS, SO IT WAS ANSWERED ON A PAGE THIS SITE ALREADY OWNS
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N sources
+returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at CONNECT by the
+egress proxy (HTTP 403) and the fetch tool returns `ENOTFOUND` for it, so no live page and no `build.txt` was
+read. **`luma.com` is unreachable the same way, so no event fact was checked and none was touched** - the change
+shipped this cycle names no date, venue, capacity, price or availability. Deployment state came from the Actions
+API: `Deploy to GitHub Pages` and `CI` both `completed/success` for `1f5f00d`, which `git fetch` confirms is
+`origin/main`'s tip and the local HEAD, finishing 05:32 UTC today, nothing queued and nothing in flight.
+
+**Axis selection.** All 904 distinct strings printed by the corrected dedupe command were read in full, then each
+candidate term was checked against that list one at a time before a search was fired: `residency` 0, `sovereign` 0,
+`stored` 0, `servers` 0, `skills audit` 0, `assess` 0, `baseline` 0, `parallel` 0, `alongside` 0, `seasonal` 0,
+`busy season` 0, `time of year` 0. Third consecutive cycle in which the command fixed on 7 December has produced
+four genuinely new axes rather than four re-runs.
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| does company data stay in the UK when an AI agent uses Claude or ChatGPT, data residency for a UK small business | **No** (absent from 15) | OpenAI's own pages take 6 of 15 (`the-next-chapter-for-uk-sovereign-ai`, `introducing-data-residency-in-europe`, `expanding-data-residency-access`, the help centre, plus two locale mirrors); ITPro x2, TechRadar, Yahoo x2, UiPath docs, spotdev.co.uk | **Declined and closed outright, not queued.** Platform-vendor wall at its purest - the vendor is the subject. And it fails rule 7 in a way no input from Drummond would fix: the answer turns on plan tier and on at-rest versus inference residency, the sources already contradict each other on whether the UK is live for ChatGPT at all, and it changes month to month. A page here would be a claim this site cannot verify and would have to keep re-verifying |
+| how do I find out what my team already knows about AI before booking training, AI skills audit small business UK | **No** (absent from 19) | gov.uk takes 13 of 19 (AI Skills for Life and Work, Skills for AI employer guide, AI Skills for the UK Workforce, Flexible AI Upskilling Fund evaluation); Skills England blog, Small Business Charter, TechRadar | **Declined this cycle, queued as `G-21`.** The engine said outright that it "didn't turn up a step-by-step guide to auditing AI knowledge in a small UK business" - a real blank. **Converting** (the person auditing before booking is the team buyer) but **not winnable today**: gov.uk is an institutional publisher writing about its own subject and owns the field. It goes to the pipeline rather than being closed, because the one thing that would make a page here worth writing is something only Drummond holds |
+| should I run an AI workflow alongside the manual process at first, how long before I trust it to replace the old way | **No** (absent from 17) | IBM x2, Zapier x3, Adobe, ClickUp, Parabola, DZone, metacto, verytechnology x2, workd, thedigitalprojectmanager, ones.com x2, conversionsystem | **Declined this cycle, queued as `G-22`.** The engine's own summary: "No source gives a fixed trust threshold." The vocabulary is new to this log (`parallel` and `alongside` both 0 across 904 axes) and no live page here uses it. Not winnable on the field as it stands - automation vendors writing about their own category - but it is a reason-2 decline, not a reason-1 one, so it is a shopping list rather than a dead end |
+| best time of year to take a day out for AI training when your business is seasonal UK one day workshop | **No** (absent from 16) | UCLan, LSBU, York St John, UCL, BrainStation, Global Knowledge, Eventbrite x2, Wise Owl, lilachbullock x3, profiletree, ipsofacto, codebreak, internshala | **Taken. This cycle's change.** See below |
+
+**Why the fourth was taken when the other three were not, stated as the two gates rather than as a preference.**
+
+- **Winnable.** The field is course listings and training-provider blogs describing fixed curricula - the same
+  shape the 7 December cycle judged winnable - and not one institutional publisher writing about its own subject.
+  That is the whole difference between this axis and the skills-audit axis above, which is a declared blank too.
+- **Converting.** A buyer asking *when* in the year to take the day out has already decided to take it.
+- **A declared blank, in the engine's own words:** "The search didn't turn up any source that addresses timing
+  for seasonal businesses, so the advice below is my own reasoning, not something the results establish." It then
+  reasoned its way to "book it in your quiet period", which is the obvious answer and the wrong one.
+
+**What was already on the site, and what was not.** `when-ai-executive-cohorts-run` already carried a section
+called "The mistake in waiting", whose subject is the person who waits for "the quieter quarter, the moment the
+diary clears". Read by someone with a genuine trading peak, that section answers a different person's question
+and reads as a brush-off. The honest answer for the seasonal buyer was in a second guide and had never been
+joined to the first: `how-to-run-an-ai-pilot-that-survives` publishes "Week one has attention. Week two has the
+rest of the job. This is where most pilots quietly die", and its capsule says to plan for week two. **Put
+together, those two published claims say something neither page said on its own and nothing in the field says at
+all: choose the date by the fortnight that follows it, not by the day it costs you.** Not one new claim was
+written, and the new text names no date, venue, price, capacity or availability.
 
 ## 2026-12-08 (02:00 UTC cycle) - FOUR GENUINELY NEW AXES, ALL FOUR DECLINED, AND THE CYCLE'S FINDING IS NOT IN ANY OF THE FOUR VERDICTS. TWO SEPARATE PROBES RETURNED THIS BRAND AND NEITHER RETURNED THIS DOMAIN: WHAT THEY RETURNED WAS A LUMA PAGE FOR COHORT 1, A DAY THAT RAN IN JULY 2026, WHICH AN ENGINE READ AS CURRENT AND DESCRIBED TO A BUYER AS "HELD AT ST ANNE'S COLLEGE" WITH SPOTS REMAINING
 
