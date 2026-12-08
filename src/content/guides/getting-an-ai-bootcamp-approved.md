@@ -64,4 +64,4 @@ Then the question is not approval but who goes, and [the seat belongs to whoever
 
 Four sentences, in this order: the task, the deliverable, the date, and the offer to demonstrate it. If the request runs longer than that, something in it is about the subject rather than about the task.
 
-Cohort 5 is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/), 09:00 to 17:00, where the room booking is being finalised, and its booking page carries the figure to attach.
+Cohort 5 is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/), 09:00 to 17:00, and its booking page carries the figure to attach.
