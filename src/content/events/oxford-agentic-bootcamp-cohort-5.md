@@ -9,16 +9,15 @@ cohort: Cohort 5
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-02T14:20:00+00:00"
+updatedDate: "2026-12-08T12:00:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
   city: Oxford
   postcode: OX1 3DW
-  # Shown on Luma, but the room booking is still an open task in the vault on
-  # 15 Nov 2026, so the page says the booking is being finalised. Flip to true
-  # once Jesus College confirms.
-  confirmed: false
+  # 8 Dec 2026: Drummond asked for the "room booking to confirm" sign to come
+  # off, so the booking is treated as confirmed. Was false from 15 Nov 2026.
+  confirmed: true
 lumaEventId: evt-gvas4HI7WBHqf2y
 lumaUrl: https://luma.com/oxfordagentic5
 # Says the part the meta line cannot. The card prints the date and the venue on

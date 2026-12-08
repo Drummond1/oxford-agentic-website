@@ -212,15 +212,14 @@ faqs:
   # The dates are deliberately listed against the venue rather than with a forward
   # verb ("Cohorts 2, 3 and 4 are all at Worcester", not "Cohort 3 is there on"),
   # so the sentence stays true the morning after each day runs instead of needing a
-  # tense sweep. Cohort 5's room is `confirmed: false` in its event file and its
-  # page says "Room booking being finalised": that qualifier travels with the
-  # claim here too, and must stay until the vault records the booking.
+  # tense sweep. Cohort 5's room was provisional until 8 Dec 2026, when Drummond
+  # had the "being finalised" qualifier removed; it is now stated plainly.
   - q: Where in Oxford is it held?
     a: >-
       In central Oxford, and which college depends on the cohort. Cohorts 2, 3 and 4 are
       all at Worcester College on Walton Street - 16 September, 19 November and
       3 December 2026 - and Cohort 5 moves to Jesus College on Turl Street for Thursday
-      28 January 2027, where the room booking is being finalised. Cohort 1 ran at
+      28 January 2027. Cohort 1 ran at
       St Anne’s College in July 2026, in a seminar room laid out cabaret-style for
       small-group work, so an older listing may still show that address. Each event page
       confirms its own venue and date, and that is the page to go by.
