@@ -50,8 +50,8 @@ faqs:
       A practical, hands-on day in Oxford for people who run their own practice or a
       small team. In a small group you build the skills and workflows that take real
       work off your plate - set up in your own accounts and running by the time you
-      leave: a connected stack, six working skills and two workflows, ready to use on
-      Monday.
+      leave: a connected stack, six working skills and two workflows, ready to use the
+      next morning.
   - q: How is this different from the Oxford Agentic Bootcamp?
     a: >-
       Same build-it-yourself approach, aimed at a different working week. The Oxford
@@ -88,8 +88,7 @@ faqs:
       hello@oxfordagentic.com and we will arrange it.
   - q: Who runs it?
     a: >-
-      Dr Emine Gokce Phillips (Novaria, AI Centre for Business), who chairs the AI for
-      SMEs Working Group, together with Drummond Gilbert, who tutors in AI in Management
+      Dr Emine Gokce Phillips (Novaria, AI Centre for Business), together with Drummond Gilbert, who tutors in AI in Management
       at Saïd Business School and runs Oxford’s Practical AI meetup.
 ---
 

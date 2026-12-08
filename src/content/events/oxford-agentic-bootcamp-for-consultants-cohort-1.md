@@ -24,7 +24,7 @@ lumaEventId: evt-kF6Ty6DrQkdKiAJ
 lumaUrl: https://luma.com/oxfordagenticconsultants
 summary: Bring your laptop and your real business. Leave with six working AI skills and two workflows running in your own accounts.
 shortTitle: Oxford Agentic Bootcamp for Consultants
-promise: A connected stack, six working skills and two workflows you built yourself, ready to use on Monday.
+promise: A connected stack, six working skills and two workflows you built yourself, ready to use the next morning.
 capsule: >-
   Cohort 1 of the Oxford Agentic Bootcamp for Consultants and Small Business Owners
   runs on Wednesday 20 January 2027 at Oxford North, 09:00 to 17:00. It is a
@@ -69,7 +69,7 @@ faqs:
   - q: What do I need to bring?
     a: >-
       A laptop and your real business. Everything is set up in your own accounts, so
-      what you build is what you use on Monday.
+      what you build is what you use the next morning.
   - q: Can my organisation pay by invoice?
     a: >-
       Yes. If you would rather pay by invoice than book on a card form, email
