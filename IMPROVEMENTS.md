@@ -4833,6 +4833,96 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 8 Dec 2026 (09:00 UTC cycle) - no site change. Eight measurement axes run over all 68 built pages, every one of them new to this file, and all eight came back clean. The one thing that looked like a defect is backlog 90 reproducing itself on a different page a month on, and it is left where that item put it. 0 of 210 built files changed, 0 public URLs
+
+**What this cycle ran that the two most recent 09:00 sweeps did not.** 5 December re-ran the established
+axes (overflow, `alt`, labels, accessible names, target size, focus) and 7 December added six more
+(heading order, duplicate ids, image dimensions, page errors, clipping, small text, contrast). This one
+took eight that are in neither, against a local server of the built tree, and the site is clean on every
+one. Named here so no cycle re-derives them.
+
+1. **Reflow at 320px (WCAG 1.4.10), all 68 pages: zero horizontal overflow.** The narrowest width any
+   earlier sweep used was 375. `scrollWidth` equals `innerWidth` on every page at 320.
+2. **Text spacing (WCAG 1.4.12), 136 page-width loads at 375 and 1280.** Line height forced to 1.5,
+   letter spacing to 0.12em, word spacing to 0.16em and paragraph spacing to 2em: **zero** horizontal
+   overflow and **zero** new clipping. The only clipped boxes are the 54 already on the record - the
+   `visually-hidden` section headings and the `apply__trap`, `fwp__trap` and `sb__trap` honeypot fields.
+3. **Scroll-reveal completion, all 68 pages scrolled to the bottom in 400px steps.** No text is left
+   below 0.2 opacity anywhere, so nothing the reveal animation hides can fail to arrive. The only
+   zero-opacity nodes are the `.heading-anchor` `#` handles on the 32 guides, which carry
+   `pointer-events: none` and are already established as non-targets.
+4. **Input purpose (WCAG 1.3.5), every `<input>` in `src/`.** Every text, email, tel and url field
+   carries an `autocomplete` token. The three without one are free-text "other" boxes
+   (`opportunities_other`, `tools_other`, and the picker's `task`) for which no token exists.
+5. **Image right-sizing, 272 page-width-density loads** (68 pages x 375/1280 x DPR 1/2), comparing each
+   image's chosen `currentSrc` intrinsic width against its rendered CSS width times the device ratio.
+   **Two readings** anywhere above 1.6x, both the same thing: a 320px team headshot rendered at 176 CSS
+   px at **DPR 1**, which at DPR 2 needs 352px and is therefore sized for the screens that matter. No
+   oversized image on the site.
+6. **Reduced motion, all 68 pages under `prefers-reduced-motion: reduce`, scrolled end to end.**
+   `document.getAnimations()` returns **no running animation and no infinite one** on any page. The
+   site gates motion component by component rather than with a blanket reset, so this was the axis
+   most likely to hold a gap, and it holds none.
+7. **Zoom, language and new-window hygiene, read off the built HTML.** One `viewport` meta sitewide
+   and it locks neither scale nor zoom; one `<html lang="en-GB">`; **zero** `target="_blank"` links
+   without `rel="noopener"`.
+8. **Internal fragment links: 80 checked, 0 broken.** The build's link check resolves pages, not
+   anchors, so every `#fragment` in the built HTML was resolved against the ids of the page it points
+   at. All 80 land on an element that exists. (The reverse - four ids on `/guides/` that nothing links
+   to - is backlog 182 and stays Drummond's.)
+
+**The one candidate defect, and it is already decided.** With `luma.com` refused at CONNECT by this
+sandbox, the Cohort 5 booking area renders as an empty 520px bordered box at 375px with
+`Having trouble? Register on Luma →` as 15px body text beneath it. That is **backlog 90** exactly,
+measured there on 11 November in three failure modes, with the obvious fix built, measured, reverted and
+the decision escalated. It is recorded here only because it has now reproduced on a different page a
+month later, which says the shape is stable rather than incidental. **Not re-pitched, not re-measured.**
+
+**Search Console: not re-attempted, because the 08:00 cycle seven hours ago made the attempt the rules
+ask for and recorded the result.** `GSC_SERVICE_ACCOUNT_KEY` is unset, the export workflow has written
+nothing across roughly thirty green runs, and `seo-data/` still holds nothing newer than
+`2026-12-04-search-console.md`. STATE.md task 4 is unchanged. This cycle ran under rule 5.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: **3,348 internal links across 69 pages all
+resolve**, 69 pages schema-valid, 21 Event nodes, 22 `FAQPage` nodes, 1,591 resolving graph references,
+59 well-formed breadcrumb trails, all titles and descriptions unique, and all five date assertions pass.
+`npm run check:flags` passes on both the all-on and all-off builds. `npm run check` (astro check) is
+still unavailable: `npx astro check` stops at an interactive prompt to install `@astrojs/check`, exactly
+as recorded on earlier cycles. The 11 outbound warnings and 0/11 third-party reachability are the
+sandbox's egress policy. The 28 January 2027 forecast is unchanged at 4 windows on 4 pages. Headless
+Chromium confirmed working before any decision, so rule 8's inspection condition is satisfied rather
+than waived; full-page screenshots were taken and read at 375 and 1280px for `/`, `/bootcamps/`, the
+Coding and Second Brain programme pages, `/events/` and the Cohort 5 event page, plus two viewport
+screenshots of the Cohort 5 booking area with the embed blocked.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page,
+no sitemap and no `llms` file changes. The only file in this commit is `IMPROVEMENTS.md`.
+
+**Board state before anything was touched.** HEAD arrived **detached at `049acfc`** while the local
+`main` ref sat **ten commits behind** it; a fetch confirmed `049acfc` is `origin/main`'s tip and `main`
+was fast-forwarded onto it before anything was measured. Rule 0's trap for the third sweep running, and
+it cost nothing. Tree clean. `Deploy to GitHub Pages` and `CI` both `completed/success` for `049acfc`
+at 08:11 UTC, **nothing queued and nothing in progress**. **Production could not be read** -
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (403) - so deployment state came from the
+Actions API and every inspection ran against the local build, as on every cycle since 12 October. **No
+event fact was read or touched**: no date, venue, capacity, price or availability, and `luma.com` is
+refused the same way. **Eight open pull requests, none touched** - #1 and #3 the known-stale leftovers,
+#4, #5, #6, #7 and #8 Drummond's branches, and **#10 (`feat/consultants-bootcamp`) is new since this
+file last counted them**. No file this cycle considered is owned by any of them, and nothing was edited.
+
+**New guides this week: 0.** The newest `publishDate` in `src/content/guides/` is still 20 October 2026.
+`seo-data/guide-pipeline.md` has no `READY` row, so none could ship from the queue either.
+
+**Expected benefit.** None to the site, and saying otherwise would be dishonest about a commit that
+changes no page. The benefit is eight axes this file had never measured, all clean, including the two
+WCAG AA criteria (1.4.10 reflow and 1.4.12 text spacing) no sweep had ever tested, and a dated
+confirmation that the reduced-motion gating holds on all 68 pages despite being written one component at
+a time. **For Drummond, unchanged:** STATE.md task 4 (the Search Console service account) is still the
+one item that unblocks rule 4, backlog 22 (outcomes for the six cohorts that have now run) is still the
+biggest piece of proof the site is missing, and backlog 90 (the empty booking frame) is still waiting on
+one of the three decisions written out there.
+
+
 ### 8 Dec 2026 (08:00 UTC cycle) - two of this cycle's four new axes came back with the engine stating in its own words that no source answers the question, and the cycle turns entirely on the difference between them. One blank sits behind a gov.uk policy wall and went to the queue; the other sits in a field of course listings, and both halves of the honest answer were already published on two pages that had never been joined. One section added to one guide. 1 of 69 built pages changed, 2 public URLs submitted
 
 **Search Console: unavailable from this checkout, one attempt as the rules ask, and the freshest reading is still
