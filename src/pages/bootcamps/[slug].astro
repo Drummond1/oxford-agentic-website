@@ -136,7 +136,7 @@ const bands = {
   {/* "in Oxford" dropped from the suffix: both programme names already contain
       Oxford, and the repetition took the Second Brain title to 64 characters,
       past what a search result shows. The city is still in the title, once. */}
-  titleOverride={`${data.name} | One-day AI bootcamp`}
+  titleOverride={data.serpTitle ?? `${data.name} | One-day AI bootcamp`}
   description={metaDescription}
   path={path}
   ogImage={ogPathFor(path)}

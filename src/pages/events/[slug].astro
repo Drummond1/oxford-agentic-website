@@ -175,9 +175,11 @@ const monthYear = formatMonthYear(data.startDate);
 const titleWithBrand = `${data.title} | ${monthYear} | ${config.brand.name}`;
 const titleWithMonth = `${data.title} | ${monthYear}`;
 const titleWithoutArticle = `${data.title.replace(/^The /, '')} | ${monthYear}`;
+const titleShort = data.shortTitle ? `${data.shortTitle} | ${monthYear}` : null;
 const title =
-  [titleWithBrand, titleWithMonth, titleWithoutArticle].find((t) => t.length <= SERP_TITLE_LIMIT) ??
-  titleWithoutArticle;
+  [titleWithBrand, titleWithMonth, titleWithoutArticle, titleShort].find(
+    (t): t is string => t !== null && t.length <= SERP_TITLE_LIMIT,
+  ) ?? titleWithoutArticle;
 
 const eyebrow = [programme.data.name, data.edition ?? data.cohort].filter(Boolean).join(' - ');
 
