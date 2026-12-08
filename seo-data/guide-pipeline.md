@@ -5,8 +5,9 @@ GEO. This file is how that happens without the site filling up with thin pages.
 
 ## Why this file exists
 
-`seo-data/geo-citations.md` holds **915 probe rows** (recounted 7 December 2026, 20:00
-cycle). On **888 of them oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
+`seo-data/geo-citations.md` holds **918 probe rows** (recounted 8 December 2026, 02:00
+cycle, by direct count rather than by carrying the 7 December chain forward, which was one out).
+On **891 of them oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
 long tail of blogs are. **On 27 it is cited, 25 of those organically, and several at #1.** So
 more good pages is still a reasonable answer to the first number, which is why this file stands.
 
@@ -142,3 +143,7 @@ Keep declines here so no cycle re-pitches them.
 | What if the AI tool a course teaches is discontinued or repriced? | Probed 7 Dec 2026 (20:00). Twenty results, all CIO, CISO, analyst-house or law-firm publications writing to enterprise procurement - the institutional wall. The transferable-skills answer is already in `ai-bootcamp-vs-course-vs-exec-education` and the durability guides |
 | Do non-executive directors or trustees need hands-on agentic AI training? | Probed 7 Dec 2026 (20:00). Fails winnability (IoD, ICAEW, CGI, NPC, Charity Digital, two business schools, a law firm) and fails conversion: the IoD's own position is that a NED needs to ask good questions, not to build, which is a briefing and this business sells a build day. Cambridge Judge and INSEAD already own that buyer |
 | Does an AI agent need its own login or licence, and who pays? | Probed 7 Dec 2026 (20:00). Software-licensing law and SaaS-pricing analysis for enterprise procurement, and the honest answer turns on the reader's own vendor contracts and on prices this site does not publish. Nothing Drummond could supply would make it answerable |
+| Should I build a custom GPT or an agentic AI workflow for my business? | `agentic-ai-glossary`, `what-is-an-agentic-workflow-for-business` (adjacent) | Probed 8 Dec 2026 (02:00). Platform-vendor wall in its purest form: a vendor whose domain is the query term takes six of twenty slots, Make, Kore and eesel six more. No UK or Oxford anchor and no path from the question to a day in a room |
+| Agentic AI versus RPA (robotic process automation) for a business process | `agentic-ai-glossary`, and the agent-versus-Zapier comparisons already published | Probed 8 Dec 2026 (02:00). A genuinely new vocabulary (`RPA` returns zero hits across 900 worked axes) and a decline on both gates: the field is TechTarget, Zapier and JumpCloud, and the reader is an enterprise sizing an automation platform, not an operator booking one day with one task. The RPA vocabulary names a different buyer |
+| Best hands-on agentic AI bootcamps in the UK, compared | `/events/`, `/bootcamps/` | Probed 8 Dec 2026 (02:00). The aggregator-and-institution list query: Eventbrite, Edinburgh, Cambridge JBS, Imperial, UCL, Essex, NobleProg, AWS, Microsoft. A comparison page of our own on this query would be writing a directory, and the real gap it exposed is off-page, filed to `outreach/review-list.md` |
+| Dated commercial queries for a cohort's own date and venue (28 January 2027, Jesus College) | the event page itself | Probed 8 Dec 2026 (02:00). Not a guide axis and never will be: the Oxford institutional wall takes ten of twenty slots on our own college and our own date, and a dated page is a location page by another name, barred since cycle 25. Recorded so no cycle pitches one |

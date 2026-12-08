@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **900 distinct question strings** (recounted 7 December 2026, 20:00 cycle). It is long, and reading it in full is still the job: the
+That prints **904 distinct question strings** (recounted 8 December 2026, 02:00 cycle). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
 
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
@@ -34,15 +34,72 @@ as a `NEEDS INPUT` row naming that one input. Only an axis a live page already a
 closed outright, and it is closed in the pipeline's own table so nobody re-pitches it.
 
 **How often this site is actually cited, measured 7 December 2026 (13:00), corrected from "cited on
-one", and recounted at 20:00 the same day.** Across both table shapes, counted after the 20:00 cycle's
-four rows were appended: **350 `No` and 0 `Yes` in the numbered shape, 537 `No` and 27 `Yes` in the
-unnumbered one**, across 915 rows. So the record is **888 probes with no citation and 27 with one**, of which
+one", and recounted on 8 December 2026 (02:00).** Across both table shapes, counted after the 02:00
+cycle's four rows were appended: **350 `No` and 0 `Yes` in the numbered shape, 541 `No` and 27 `Yes` in the
+unnumbered one**, across 918 rows. (The 7 December entries said 888 and 915; both were one out in their own
+arithmetic, and the figures here are the direct counts rather than that chain carried forward.) So the
+record is **891 probes with no citation and 27 with one**, of which
 **25 are organic** (two were domain-restricted or forced). **Every single citation this log has ever
 recorded sits in the shape the old index could not see**, which is not a coincidence worth passing over:
 the instrument used to summarise this file filtered out exactly the rows where the site won, and that is
 how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-08 (02:00 UTC cycle) - FOUR GENUINELY NEW AXES, ALL FOUR DECLINED, AND THE CYCLE'S FINDING IS NOT IN ANY OF THE FOUR VERDICTS. TWO SEPARATE PROBES RETURNED THIS BRAND AND NEITHER RETURNED THIS DOMAIN: WHAT THEY RETURNED WAS A LUMA PAGE FOR COHORT 1, A DAY THAT RAN IN JULY 2026, WHICH AN ENGINE READ AS CURRENT AND DESCRIBED TO A BUYER AS "HELD AT ST ANNE'S COLLEGE" WITH SPOTS REMAINING
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position. **Production could not be read:** `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403), `luma.com` the same way, and `allai.events` returns `ENOTFOUND` to
+the fetch tool, so **no live page, no `build.txt`, no Luma page and no third-party listing was read, and no
+event fact was touched** - no date, venue, capacity, price or availability. Everything attributed to a
+third party below is what a search returned, not what was read on its page. Deployment state came from the
+Actions API: `Deploy to GitHub Pages`, `CI` and the `indexnow` job all `completed/success` for `11593be`,
+which `git fetch` confirms is `origin/main`'s tip, the latest deploy finishing 20:10 UTC on 7 December,
+nothing queued and nothing in flight.
+
+**The corrected dedupe was run first and all 900 strings were read in full.** All four axes below are
+absent from that list, and the four terms they turn on were checked against it one at a time before a
+search was fired: `custom GPT` 0 hits, `RPA` 0, `robotic` 0, `28 January` 0. Second cycle running in which
+the fixed command has produced four genuinely new axes rather than four re-runs.
+
+| Question put | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| one day agentic AI bootcamp Oxford 28 January 2027 Jesus College book a place | **No** (0 of 20) | `conted.ox.ac.uk` (four), `lifelong-learning.ox.ac.uk` (six), `sbs.ox.ac.uk`, `eventbrite.co.uk`, `allai.events`, `meetup.com`, `docs.science.ai.cam.ac.uk`, and **`luma.com/oxfordagentic2` and `luma.com/k7c2rm5s`, which are this business's own Cohort 2 and Cohort 1 pages** | **Declined as a content target, and the reason it is still the most useful probe of the cycle is what it returned instead of us.** This is the exact-date commercial query for the only day currently on sale, and the Oxford institutional wall owns it: the University's own continuing-education and Saïd pages take ten of twenty slots on a query naming a college we hire and a date they do not run. No page this site could write changes that, and no guide is implied. **The finding is that the brand did come back and the domain did not.** The two of ours that ranked are both Luma pages for days that have gone. The engine reported it could not confirm a January 2027 listing at all. Logged against backlog 2b, not against the guide queue. |
+| should I build a custom GPT or an agentic AI workflow for my business | **No** (0 of 20) | `customgpt.ai` (six), `eesel.ai` (four), `fayedigital.com` (two), `make.com`, `kore.ai`, `metacto.com`, `firstlinesoftware.com`, `techhelp.ca`, `agentwiki.org`, `dev.to` | **Declined on winnability, in the platform-vendor form of the wall rather than the institutional one.** Every ranking source sells the thing it is comparing: a vendor whose domain is the query term itself takes six slots, and Make, Kore and eesel take six more between them. The standing topic-probe rule bars exactly this field. Conversion is weak as well: the query is tool selection with no UK or Oxford anchor, and the engine's own answer was a build-versus-buy decision tree ending in "check current plan features", which is not a reader on the way to a day in a room. **One line worth keeping, because the field agrees with this site's own framing from the other side:** the distinction every source reached for was that a custom GPT informs while an agentic workflow acts. Not a queue row. |
+| what is the difference between agentic AI and RPA robotic process automation for a business process | **No** (0 of 10) | `techtarget.com` (three), `zapier.com`, `jumpcloud.com` (two), plus four LinkedIn profile pages | **Declined twice over, and it closes a vocabulary this log had never tested.** `RPA` returns zero hits across 900 worked axes, so the axis is new, but the field is an enterprise-IT publisher and two platform vendors, which fails winnability on the standing rule. It fails conversion more clearly still: a reader weighing agentic AI against robotic process automation is sizing an automation platform for an enterprise estate, which is a procurement decision, not a one-day booking for an operator who brings a single task. **The adjacent published material already covers the question this site's buyer actually asks**, which is the agent-versus-Zapier-or-n8n comparison, probed repeatedly above and answered on the glossary and the agentic-workflow guides. Close the RPA vocabulary as a target: it names a different buyer. |
+| best hands-on agentic AI bootcamps in the UK 2027 one day in person compared | **No** (0 of 19) | `eventbrite.co.uk` (three), `business-school.ed.ac.uk` and `efi.ed.ac.uk` (three), `jbs.cam.ac.uk` (two), `imperial.ac.uk`, `ucl.ac.uk`, `essex.ac.uk` (two), `nobleprog.co.uk` (two), `aws.amazon.com`, `developer.microsoft.com`, **`luma.com/k7c2rm5s` and `luma.com/oxfordagentic2`** | **Declined: this is the aggregator-and-institution query the 24 August baseline and backlog 2b have both described, and it is the second probe of this cycle to return a passed Luma page in place of the site.** The engine built a comparison table of UK one-day options and put the Oxford Agentic Bootcamp in it, which is the good news, and then described it as **"held at St Anne's College"** with "5 Spots Remaining". `luma.com/k7c2rm5s` is recorded in this repository as **Cohort 1's** Luma URL, St Anne's College, Tuesday 21 July 2026 (`src/content/events/oxford-agentic-bootcamp-cohort-1.md`), so the engine is reading a day that ran nearly five months ago as a day a buyer can book. Nothing on this site can be written to fix that, and the site already pre-empts it in prose: the venue answer in `llms-full.txt` says Cohort 1 ran at St Anne's "so an older listing may still show that address". **Off-page, and Drummond's.** |
+
+### What the four verdicts have in common, said plainly so the next cycle does not read four declines as a quiet cycle
+
+Three of the four failed the winnability gate on a field of institutions and platform vendors, which is
+the ordinary result and needs no comment. **The thing worth carrying forward is that two unrelated probes,
+sharing almost no words, both retrieved this brand through Luma and neither retrieved this domain, and in
+both cases the Luma page retrieved was for a day that has passed.** On the dated query it was Cohort 1 and
+Cohort 2; on the comparison query it was Cohort 1, described to the buyer as current. The Cohort 5 page -
+the one day actually on sale, 28 January 2027 - appeared in neither.
+
+That is not an on-page defect and no on-page change addresses it. The Cohort 5 page was checked this cycle
+and is sound: canonical self-referential, no `robots` meta, in the sitemap, a complete `EducationEvent`
+node with a full `location`, `offers`, `organizer`, `performer`, `subEvent` and `superEvent`, and it renders
+clean at 375px and 1280px. It is a retrievability and off-page problem of exactly the shape the 24 August
+Search Console baseline named: 257 inbound internal links and no external ones.
+
+### Hosts checked against the repository before anything was written
+
+`conted.ox.ac.uk`, `lifelong-learning.ox.ac.uk`, `sbs.ox.ac.uk`, `eventbrite.co.uk`, `jbs.cam.ac.uk`,
+`imperial.ac.uk`, `nobleprog.co.uk`, `techtarget.com`, `make.com` and `meetup.com` are **all already
+recorded** in `outreach/review-list.md`, `outreach/off-page-listings.md` or earlier entries in this file, so
+nothing was duplicated. **One returns zero hits anywhere in the repository and is genuinely new:
+`allai.events`**, and it is the unusual kind of find, because the search returned it already carrying a
+listing titled "The Oxford Agentic Bootcamp". **It is added to `outreach/review-list.md`.** Also new but
+deliberately not added, written down so no later cycle spends a find on them: `customgpt.ai`, `eesel.ai`,
+`kore.ai`, `jumpcloud.com`, `fayedigital.com`, `metacto.com`, `firstlinesoftware.com`, `agentwiki.org`,
+`efi.ed.ac.uk`, `business-school.ed.ac.uk`, `ucl.ac.uk`, `essex.ac.uk`, `docs.science.ai.cam.ac.uk`,
+`aws.amazon.com` and `developer.microsoft.com` - the first eight sell competing products, the rest are
+universities and platform vendors publishing their own programmes. **Nothing was contacted, submitted,
+claimed, signed up for or paid for, and no account was made.**
 
 ## 2026-12-07 (20:00 UTC cycle) - FOUR GENUINELY NEW AXES CHOSEN OFF THE CORRECTED DEDUPE, AND FOR THE FIRST TIME IN FIVE CYCLES ONE OF THEM PRODUCED A SHIPPABLE CHANGE RATHER THAN A DECLINE. PROBE 1 IS A BLANK ON THIS SITE'S OWN FORMAT - THE ENGINE FOUND NOTHING THAT SAYS WHETHER YOU MAY BRING SEVERAL TASKS TO A ONE-DAY WORKSHOP AND TOLD THE BUYER TO GO AND ASK THE PROVIDER - AND EVERY SENTENCE OF THE ANSWER WAS ALREADY PUBLISHED SOMEWHERE ON THIS SITE, JUST NEVER AS A QUESTION. THE OTHER THREE DECLINE ON THE INSTITUTIONAL WALL
 

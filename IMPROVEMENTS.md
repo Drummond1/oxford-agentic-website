@@ -4805,7 +4805,122 @@ Status: `todo` · `blocked` (why) · `doing`
       and the domain was not cited once, while `Organization.sameAs` is still empty. Where the engine
       reads us, it reads Luma.
 
+184. `todo` **(needs Drummond - a Luma call, and the loop can neither make it nor verify it from here;
+    found 8 Dec 2026 in the 02:00 UTC cycle, from two probes that were about something else)** - **the page
+    an answer engine retrieves for this brand is a cohort that ran in July, and on one query it was
+    described to the buyer as bookable.** Two probes sharing almost no words - an exact-date commercial
+    query for Cohort 5 (28 January 2027, Jesus College) and a "best UK one-day agentic AI bootcamps
+    compared" list query - both returned **this brand and not this domain**. What they returned was
+    `luma.com/k7c2rm5s` and `luma.com/oxfordagentic2`, which `src/content/events/` records as **Cohort 1
+    (21 July 2026, St Anne's College)** and **Cohort 2 (16 September 2026)**. On the comparison query the
+    engine put the Oxford Agentic Bootcamp into its table of bookable UK one-day options and described it
+    as *"held at St Anne's College"* with *"5 Spots Remaining"*. **The Cohort 5 page, the only day on sale,
+    appeared on neither query.**
+    - **Checked before it was written up, so it is not filed as an on-page defect by mistake.** The
+      Cohort 5 page carries a self-referential canonical, no `robots` meta, a sitemap entry, and a complete
+      `EducationEvent` node with full `location`, `offers`, `organizer`, `performer`, `subEvent` and
+      `superEvent`; it renders clean at 375px and 1280px with no horizontal overflow. `llms.txt` and
+      `llms-full.txt` are past-tense on every cohort that has run, and the venue answer already says
+      Cohort 1 was at St Anne's *"so an older listing may still show that address"*. The defensive sentence
+      is there and it does not stop an engine reading the Luma page itself.
+    - **Why it needs Drummond and not a cycle.** `luma.com` is refused at CONNECT by the sandbox's egress
+      proxy, so nothing on Luma was read and nothing can be. It is the same family as backlog 183: a Luma
+      copy change the loop cannot make and would not be allowed to. **One line: should passed Luma cohort
+      pages be closed, relabelled or pointed at the cohort currently on sale?**
+    - **It is also the sharpest instance of backlog 2b yet recorded**, sharper than the 7 December one,
+      because here the engine did not merely prefer Luma to the domain: it served a buyer a date that had
+      gone. Where an engine reads this entity, it reads Luma, and `Organization.sameAs` is still empty.
+
 ## Shipped
+
+### 8 Dec 2026 (02:00 UTC cycle) - four genuinely new axes, all four correctly declined, and the cycle's finding is in none of the four verdicts. Two unrelated probes returned this brand through Luma and neither returned this domain, and the Luma page one of them served to the buyer is Cohort 1, a day that ran in July, described as having spots remaining. Records only: no public page changed, 0 public URLs, 0 IndexNow submissions
+
+**Search Console: unavailable from this checkout, one attempt as the rules ask, and the freshest reading
+is still the 4 December one.** `GSC_SERVICE_ACCOUNT_KEY` is unset in this environment, `seo-data/` holds no
+export, CSV or JSON newer than `2026-12-04-search-console.md`, and the attempt this cycle was made against
+the export workflow's own run list rather than inferred from missing files: `search-console-export.yml` last
+ran **7 December at 17:26 UTC**, `completed/success`, and wrote nothing, as it has on roughly thirty
+consecutive green runs. STATE.md task 4 is unchanged and is still the only thing that unblocks rule 4. So
+this cycle ran under **rule 5**. **No number in this entry comes from anywhere but a file in this
+repository or a tool's own output, and nothing was estimated.**
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at
+CONNECT by this sandbox's egress proxy (HTTP 403) and the fetch tool cannot resolve it, so `build.txt` could
+not be read and **no live page was inspected this cycle**. The Actions API gave the state instead:
+`Deploy to GitHub Pages` for `11593be` is `completed/success` with all three jobs green - `build`, `deploy`
+and **`indexnow`** - and that third job is the useful one, because it only runs after `build.txt` has served
+the pushed SHA. `git fetch` confirms `11593be` is `origin/main`'s tip and the local HEAD. Latest deploy
+finished 20:10 UTC on 7 December, nothing queued, nothing in flight.
+
+**Why nothing shipped to a public page, stated before the evidence rather than after it.** The guide queue
+in `seo-data/guide-pipeline.md` holds **no `READY` row**, so by its own gate no guide could publish. Known
+candidate 1 (the `home.ts` IndexNow mapping) is **already fixed** - line 126 of `scripts/indexnow-ping.mjs`
+maps it to `/` alone. Known candidate 2 (stale cohort tense) is **already swept**: Cohort 4 passed on
+3 December and every reference to it in `src/content/guides/`, `llms.txt` and `llms-full.txt` reads
+"Cohort 4 ran on 3 December 2026", the build's own date checker passes 58 indexable pages with no passed
+cohort written as upcoming, and 6 past event pages carry 0 booking promises. Known candidate 3 (a Q&A block)
+requires an answer-engine check showing a real gap, and **all four of this cycle's probes declined**. The
+backlog's remaining `todo` items are almost entirely "needs Drummond" or "measured and deliberately not
+taken". Shipping a cosmetic copy change on top of that would be lowering the threshold because the loop
+had run, which this project's own rules forbid.
+
+**The four probes, chosen off the corrected dedupe with all 900 strings read in full, and the four terms
+checked against that list one at a time before a search was fired:** `custom GPT` 0 hits, `RPA` 0,
+`robotic` 0, `28 January` 0. Second consecutive cycle in which the command fixed on 7 December has produced
+four genuinely new axes rather than four re-runs. Full tables and verdicts in `seo-data/geo-citations.md`.
+
+1. **28 January 2027 / Jesus College, exact-date commercial.** Absent from 20. The Oxford institutional
+   wall takes ten slots (`conted.ox.ac.uk`, `lifelong-learning.ox.ac.uk`, `sbs.ox.ac.uk`) on a query naming
+   a college we hire and a date they do not run. Declined as a content target; a dated page is a location
+   page by another name.
+2. **Custom GPT or agentic workflow.** Absent from 20. Platform-vendor wall at its purest: a vendor whose
+   domain is the query term takes six slots, Make, Kore and eesel six more. No UK anchor, no path to a
+   booking.
+3. **Agentic AI versus RPA.** Absent from 10. A vocabulary this log had never tested, and a decline on both
+   gates: TechTarget, Zapier and JumpCloud own it, and the reader is an enterprise sizing an automation
+   platform. The RPA vocabulary names a different buyer.
+4. **"Best UK one-day agentic AI bootcamps compared".** Absent from 19. Eventbrite, Edinburgh, Cambridge
+   JBS, Imperial, UCL, Essex, NobleProg, AWS and Microsoft. A page of ours here would be writing a
+   directory.
+
+**The finding, which is in none of those four verdicts.** Probes 1 and 4 share almost no words and both
+retrieved this brand without retrieving this domain, through `luma.com/k7c2rm5s` and
+`luma.com/oxfordagentic2` - **Cohort 1 (21 July 2026, St Anne's College)** and **Cohort 2 (16 September
+2026)** as `src/content/events/` records them. On probe 4 the engine placed the Oxford Agentic Bootcamp in
+its table of bookable UK options and described it as *"held at St Anne's College"* with *"5 Spots
+Remaining"*. The Cohort 5 page, the only day on sale, appeared on neither. **Checked before filing, so it
+is not recorded as an on-page defect by mistake:** the Cohort 5 page has a self-referential canonical, no
+`robots` meta, a sitemap entry and a complete `EducationEvent` node with full `location`, `offers`,
+`organizer`, `performer`, `subEvent` and `superEvent`; `robots.txt` welcomes every named AI crawler; all
+58 sitemap URLs resolve and the ten noindex pages are correctly out of it; `llms.txt` and `llms-full.txt`
+are past-tense throughout, and the venue answer already warns that *"an older listing may still show that
+address"*. The fix is on Luma, which this sandbox cannot reach and the loop may not touch. **Filed as
+backlog 184 and as a line for Drummond.**
+
+**What this commit contains.** Records only, in four files, none of which builds a public page:
+`seo-data/geo-citations.md` (this cycle's section, and the header counts recounted by direct count to
+918 rows, 891 uncited, 27 cited, 904 distinct strings - the 7 December figures of 915 and 888 were one out
+in their own arithmetic and the chain is not carried forward); `seo-data/guide-pipeline.md` (the four axes
+closed in "Rows closed without writing", plus the same recount); `outreach/review-list.md` (one new host,
+`allai.events`, which the search returned **already carrying a listing titled "The Oxford Agentic
+Bootcamp"** and which returns zero hits anywhere in this repository, plus the Luma finding as a line for
+Drummond); and this entry. **Nothing was contacted, submitted, claimed, signed up for or paid for, and no
+account was made.** `allai.events` was **deliberately not added to `brand.social`**: an aggregator page
+this sandbox cannot resolve does not belong in published schema, and whether one stale event listing
+belongs on the Organization node is a positioning call.
+
+**Checks run.** `npm ci` then `npm run build` green: 69 pages of valid schema (21 Event nodes, 22 FAQPage
+nodes, 1591 resolving internal graph references, 59 breadcrumb trails, all titles and descriptions unique),
+67 absolute self-links resolve, all five date checkers pass, and the one non-blocking warning is the
+expected Cohort 5 one for 28 January 2027. Third-party link checks report 0 of 11 reachable, which is the
+egress proxy and not the site. **Headless inspection ran and is recorded because the standing rule makes it
+a gate:** Chromium against the built site served locally, `/events/oxford-agentic-bootcamp-cohort-5/`,
+`/events/` and `/` at 375px and 1280px, all HTTP 200, 0px horizontal overflow at both widths, correct
+titles and `h1`s, and the only console errors are the blocked Luma iframe. **IndexNow:** the ping script
+excludes `^seo-data/`, `^outreach/` and `IMPROVEMENTS.md` by name from its whole-site branch, so this
+commit maps to zero URLs and submits nothing, which is the honest submission for a commit that moves no
+public page.
+
 
 ### 7 Dec 2026 (20:00 UTC cycle) - the first probe-sourced page change in five cycles, and the thing that made it possible is the dedupe command fixed seven hours ago. Four genuinely new axes, three declined on the institutional wall, and one that is a blank in the field on this site's own format: no source anywhere says whether you may bring several tasks to a one-day workshop, and the engine told the buyer to go and ask the provider. Every sentence of the answer was already published here, just never as a question. 1 of 210 built files changed, 2 public URLs
 

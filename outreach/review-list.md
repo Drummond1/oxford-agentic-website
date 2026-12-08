@@ -11,6 +11,46 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new host, and it is the second this list has found that is already publishing this business rather
+  than waiting to be asked: `allai.events`, carrying a listing titled "The Oxford Agentic Bootcamp". And a
+  second finding from the same two probes that is more urgent than the host: the two Luma pages answer
+  engines retrieve for this brand are both for days that have passed, and one of them is being described to
+  buyers as bookable.** 8 Dec 2026 (02:00 UTC cycle), probes 1 and 4. **Nothing contacted, submitted,
+  claimed, signed up for or paid for, and no account was made.** `allai.events` returns `ENOTFOUND` to the
+  fetch tool, and `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's egress
+  proxy, so **everything below is what two searches returned and nothing was read on any page.**
+  - **`allai.events` - an AI-event aggregator, already listing us.** Zero hits across `IMPROVEMENTS.md`,
+    all three files in this folder, `seo-data/geo-citations.md` and `STATE.md`, so it has never been filed
+    as a find or as a decline. The search returned `allai.events/event/the-oxford-agentic-bootcamp`,
+    described as the Oxford Agentic Bootcamp running 09:00 to 17:00 in Oxford on 21 July 2026. That date
+    matches **Cohort 1** as this repository records it, so the listing looks genuine and stale rather than
+    wrong, and it is probably not one we created.
+  - **Why it is worth Drummond's attention, and it is a cheap one.** It is an existing third-party page
+    carrying the brand, on a domain with no relationship to us, which is the nearest thing this business has
+    to the external mention `Organization.sameAs` has lacked since July. **The first thing to check is
+    whether it can be claimed and updated**, because a claimed listing refreshed to the day actually on sale
+    is both an off-page link and a correction. **It was deliberately not added to `brand.social` this
+    cycle**: an unverified aggregator page that this sandbox cannot even resolve is not something to put
+    into published schema, and whether a single stale event listing belongs on the Organization node at all
+    is a positioning call rather than a technical one.
+  - **The sharper finding, and it is not about `allai.events`.** On two probes sharing almost no words - an
+    exact-date query for Cohort 5 and a "best UK one-day bootcamps compared" query - the engine returned
+    **this brand and not this domain**, and what it returned was `luma.com/k7c2rm5s` and
+    `luma.com/oxfordagentic2`. Those are **Cohort 1 (21 July 2026, St Anne's College) and Cohort 2
+    (16 September 2026)** as recorded in `src/content/events/`. On the comparison query the engine put the
+    Oxford Agentic Bootcamp into its table of bookable UK options and described it as **"held at St Anne's
+    College"** with **"5 Spots Remaining"**, which is a day that ran nearly five months ago. The Cohort 5
+    page, the only day on sale, appeared on neither query.
+  - **Why the loop is reporting this and not fixing it.** Nothing on this site causes it and no on-page
+    change addresses it. The Cohort 5 page was checked this cycle and is sound in every respect that could
+    be read from here. The site already anticipates the confusion in prose - the venue answer tells a reader
+    Cohort 1 ran at St Anne's "so an older listing may still show that address" - which is the right
+    defensive sentence and does not stop an engine reading the Luma page itself. **The fix is on Luma, and
+    it is Drummond's**, in the same family as backlog 183: whether passed cohort pages should be closed,
+    redirected or relabelled on Luma so that the page an engine retrieves for this brand is the day a buyer
+    can actually book. **One line for Drummond: should passed Luma cohort pages be pointed at the cohort
+    currently on sale?**
+
 - **One new host, and it is a membership body for this site's exact buyer rather than a listing site:
   `iod.com`, the Institute of Directors, which has an Oxfordshire branch with its own events programme.**
   7 Dec 2026 (20:00 UTC cycle), found by probe 3, a governance question this site correctly declined to
