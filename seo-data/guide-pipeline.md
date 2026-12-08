@@ -5,10 +5,10 @@ GEO. This file is how that happens without the site filling up with thin pages.
 
 ## Why this file exists
 
-`seo-data/geo-citations.md` holds **932 probe rows** (recounted 8 December 2026, 14:00
-cycle, by direct count; 08:00 read 923 and was five short, 02:00 read 918, and so was the 7 December chain
-before it).
-On **899 of them oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
+`seo-data/geo-citations.md` holds **936 probe rows** (recounted 8 December 2026, 20:00
+cycle, by direct count, after that cycle's four rows were appended; 14:00 read 932, 08:00 read 923 and was
+five short, 02:00 read 918, and so was the 7 December chain before it).
+On **903 of them oxfordagentic.com is not cited at all** - Udemy, Eventbrite, NobleProg, City Lit, lifelong-learning.ox.ac.uk and a
 long tail of blogs are. **On 33 it is cited, 31 of those organically, and several at #1.** (33, not 28: the
 08:00 cycle found that `YES` in capitals was invisible to a `Yes` match and fixed the *numbered* arm of the
 counting expression, but the unnumbered arm still read `(No|Yes)` and hid five more wins - all of them
@@ -151,6 +151,43 @@ G-21 is owned by gov.uk, G-22 by automation vendors, and G-23 by universities, F
 own marketing - so a page here is a bet on being the thing an engine quotes
 rather than on outranking them. Both are worth writing only if the input is specific enough to be the only
 concrete answer in the field; a general one restates what gov.uk and IBM already say.
+
+
+### Cluster F - the workflow that went wrong because the business changed, not the tool
+
+Two rows added 8 December 2026 (20:00 cycle). **`G-24` is the first `READY` row this file has carried**, and
+it is `READY` rather than `NEEDS INPUT` because it needs nothing from Drummond: both halves of the answer are
+already published here and are named below. It was queued rather than written only because 8 December had
+already used both of its two permitted guide refreshes, at 08:00 and 14:00.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-24 | We changed how we do the process and the AI agent is now wrong. How do you keep a workflow in step with a process that changes? | `how-to-notice-when-an-ai-workflow-is-wrong` (names only *external* causes: a model update, a source that reorganised itself, a document that moved); `where-the-human-goes-in-an-agentic-workflow` ("At the standard" - the standard is yours to write and keep current) | Nothing. This is a `READY` row | READY |
+| G-25 | My business software has no API and no export. Can an agent work with it at all, and could I build that on the day? | `agentic-ai-for-business-leaders-where-to-start`; the nearest worked axes are 902 (legacy systems) and 900/901 (will it connect to Xero or HubSpot) - neither answers the no-API case | Whether a person has actually built against a system with no API on one of these days, and what they got working by 17:00. Without that the honest answer is "probably, through a browser agent", which is what the vendors already say | NEEDS INPUT |
+
+**Why `G-24` is `READY`, written out so the cycle that takes it does not have to re-derive it.** Every
+durability axis this log has worked - 542, 884, 903 to 913 - explains a workflow going wrong by something
+*outside* the business changing: the model, the tool, the source. **The case where nothing outside changed is
+not on this site and is not in the field.** The agent is still doing exactly what it was told; the business
+changed its own process; the instruction is now the wrong instruction. Two already-published claims answer it
+and have never been joined:
+
+1. **The written standard is the thing that goes out of date, not the agent.**
+   `where-the-human-goes-in-an-agentic-workflow`'s "At the standard" section already says the standard is
+   yours to write and keep current. A process change is a change to the standard.
+2. **The canary cannot catch this one, and the same guide says why without saying it.**
+   `how-to-notice-when-an-ai-workflow-is-wrong` recommends keeping "one input whose answer you already know"
+   and running it through occasionally. Against a changed process that device gives a false all-clear: the
+   agent still produces the old right answer, which is now the wrong one. **That is the sentence the field
+   does not have**, and it follows from two things this site already publishes rather than from any new fact.
+
+**The field, measured 8 December 2026 (20:00 cycle):** AWS Well-Architected Agentic AI Lens
+`AGENTOPS07-BP03`, three arXiv papers, a granted US patent, TechTarget, Fast Company and one freelance
+developer's blog. Every one is written for a platform team - change-classification matrices, governed rule
+stores, versioned integration contracts. **Not one is written for a person who runs a business**, which is
+the gap. Not winnable on authority; winnable on being the only plain-English answer, which is the bet this
+file already describes.
+
 
 ---
 

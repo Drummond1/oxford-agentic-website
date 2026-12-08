@@ -68,6 +68,55 @@ very nearly every row where the site won, and that is how "cited on one" came to
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
 
+## 2026-12-08 (20:00 UTC cycle) - FOUR GENUINELY NEW AXES, FIFTH CONSECUTIVE CYCLE WITHOUT A RE-RUN, AND ALL FOUR DECLINED. THREE OF THEM SIT BEHIND THE SAME WALL AND IT IS THE HARDEST ONE IN THIS LOG: GOV.UK PLUS THE UK LEGAL PROFESSION. THE CYCLE'S CHANGE CAME FROM A LINK CENSUS INSTEAD, AND THE ONE PROBE WORTH KEEPING NAMES A CAUSE OF WORKFLOW FAILURE NO PAGE HERE HAS EVER NAMED
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N sources
+returned", not a position.
+
+**Production could not be read, as on every cycle since 12 October.** `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403) and the fetch tool returns `ENOTFOUND` for it, so no live page and no `build.txt`
+was read. **`luma.com` is unreachable the same way, so no event fact was checked and none was invented**: the one
+date this cycle wrote is copied verbatim from a sentence already live on another guide in this repository.
+Deployment state came from the Actions API: `Deploy to GitHub Pages` and `CI` both `completed/success` for
+`02948a8`, which `git fetch` confirms is `origin/main`'s tip and the local HEAD, the deploy finishing 14:20 UTC,
+nothing queued and nothing in flight.
+
+**Axis selection.** All 917 distinct strings printed by the corrected dedupe command were read in full, then each
+candidate term was checked against that list one at a time before a search was fired: `bias` 0, `unfair` 0,
+`discriminat` 0, `equality` 0, `protected` 0, `fairness` 0, `ethic` 0, `special category` 0, `safeguard` 0,
+`no api` 0, `export` 0, `no integration` 0, `process change` 0, `changed the process` 0, `the process changes` 0,
+`rewrite` 0, `redesign` 0, `complaint` 0, `younger` 0, `junior` 0, `reverse` 0, `mentor` 0. **Two candidates were
+dropped before a search was fired, on the full read rather than on a count**: the owner-outpaced-by-their-own-staff
+axis is rows 53, 54, 656, 657, 688 and 872 in different words, and an evening-or-weekend variant is row 527.
+
+| # | question put to the engine | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | how do I stop an AI agent making unfair or biased decisions about people in my business recruitment HR UK | **No** (absent from 16) | gov.uk `responsible-ai-in-recruitment` (developed with the ICO and EHRC), then eleven law firms - Lewis Silkin x2, Pinsent Masons x3, Osborne Clarke, Irwin Mitchell, Mishcon, Bird & Bird, Wiggin, Davidson Morris - plus CREST, HRreview, FCSA | **DECLINED, closed outright rather than queued.** The institutional wall with a statutory floor under it: a government publication written with two regulators, and a field of employment solicitors. It also fails rule 7 in a way no input from Drummond could fix - the honest answer runs through the Equality Act 2010, UK GDPR Article 22 and uncapped tribunal awards, and this business is not a source on any of them. Nothing here should be written |
+| 2 | we changed how we do the process and the AI agent is now wrong, how do you keep an AI workflow in step when the business process changes | **No** (absent from 10) | AWS Well-Architected Agentic AI Lens `AGENTOPS07-BP03` x2, three arXiv papers, a granted US patent, TechTarget, Fast Company, one freelance developer's blog | **DECLINED THIS CYCLE, QUEUED as `G-24`, and it is the one of the four worth keeping.** Not the institutional wall and not the vendor wall: it is the *enterprise-architecture* wall, which is a shape this log has not recorded before. Every source is written for a platform team - change-classification matrices, governed rule stores, versioned integration contracts - and **not one is written in English for a person who runs a business.** The axis is new in vocabulary too: `process change` and its variants return 0 across all 917 worked axes |
+| 3 | my business software has no API or export can an AI agent still work with it small business UK | **No** (absent from 18) | Sage x3 (its own agentic product), gov.uk `AI Insights - Integrated Agents`, Asian Efficiency x2, sista.ai x2, vida.io, DEV.to, pixelfield.co.uk, OneAdvanced, ExpertSure, Enterprise Nation, CFOtech, IDM | **DECLINED, queued as `G-25`.** Vendor-led with a gov.uk publication over it. More to the point it is a reason-2 decline: the honest answer turns on computer-use agents and on how reliable they are against a specific product, and **what a person can actually build on the day against a system with no API is a product fact this repository does not hold.** The nearest worked axes are 902 (legacy systems) and 900/901 (will it connect to Xero or HubSpot), and this is the harder case neither of them answers |
+| 4 | do I have to tell customers they are talking to an AI agent and not a person UK small business disclosure | **No** (absent from 14) | gov.uk / CMA `complying-with-consumer-law-when-using-ai-agents` x2, then eight law firms - Taylor Wessing, Cooley, HSF Kramer, Osborne Clarke x2, Ashfords, Sterling Law, Inside Privacy - plus Dig Watch x2, Yahoo Finance, Daktela | **DECLINED, closed outright rather than queued.** Same wall as probe 1 and the same bar under it. The answer is CMA guidance, the Consumer Protection from Unfair Trading rules and, for EU customers, the EU AI Act. The existing rows 228, 229, 260 and 261 cover the *professional-services* form of disclosure ("did AI do part of my client's work"); this is the live consumer-interaction form, which is genuinely different and genuinely not ours |
+
+**What probe 2 found, stated precisely, because it is the row a later cycle should take.** Every guide here that
+discusses a workflow going wrong explains it by something *outside* the business changing.
+`how-to-notice-when-an-ai-workflow-is-wrong` names the causes in one sentence - *"a model update, a source that
+reorganised itself, a document that is no longer where it was"* - and the durability axes already worked in this
+log (542, 884, 903 to 913) are all model-churn or tool-churn. **Nothing on this site names the case where nothing
+outside changed at all: the business changed its own process, the agent is still doing exactly what it was told,
+and the instruction is now the wrong instruction.** That failure is invisible to the one early-warning device the
+same guide recommends, because a known-answer canary tests the agent against the old standard and the agent still
+passes it.
+
+**Why `G-24` is queued rather than written tonight**, and the reason is a rule rather than a judgement: this is the
+third guide refresh of 8 December and **the standing limit is two a day**. The 08:00 cycle used one on
+`when-ai-executive-cohorts-run` and the 14:00 cycle used the second on
+`where-the-human-goes-in-an-agentic-workflow`. The row is marked `READY` rather than `NEEDS INPUT` because it needs
+no fact from Drummond: both halves of the answer are already published here, and the queue row names them.
+
+**Recount after this cycle's four rows.** The numbered shape gains four `**No**` rows, so counted with the
+corrected expression on both arms the record is now **936 rows, 903 with no citation and 33 with one, 31 of them
+organic, across 921 distinct question strings**. The citation count does not move: all four declined.
+
 ## 2026-12-08 (14:00 UTC cycle) - FOUR GENUINELY NEW AXES, FOURTH CONSECUTIVE CYCLE WITHOUT A RE-RUN, AND ONE OF THEM IS THE SOLO OPERATOR'S VERSION OF THIS SITE'S OWN CORE METHOD. THE SITE PUBLISHES A HUMAN REVIEW STEP ON EVERY WORKFLOW AND HAD NEVER SAID WHAT HAPPENS WHEN THERE IS ONLY ONE PERSON TO BE IT. SHIPPED FROM PUBLISHED COPY. THE OTHER THREE DECLINE ON VENDOR AND INSTITUTIONAL WALLS
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
