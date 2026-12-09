@@ -4941,7 +4941,171 @@ Status: `todo` · `blocked` (why) · `doing`
       exists for. If it is ever taken, take it as backlog 85 describes - read what moved in `dist` - and
       not as a seventh special case in a map of filenames.
 
+190. `todo` (**loop-actionable in principle but it needs a design decision first, so it is filed rather than
+    built; found 9 Dec 2026 in the 20:00 cycle, by the inbound-link census that produced that cycle's
+    change**) - **nothing on this site can see an indexable page linking, in its body, to an event page for a
+    day that has gone.** Every assertion in `check-dates.mjs` reasons about a *date*, and the six guides this
+    cycle found were all factually correct: "Cohort 4 ran on 3 December 2026 at Worcester College" is true,
+    past-tense and green on every gate. The defect was the *link target*, which no check reads.
+    - **The evidence, so it is not re-derived.** Counting unique inbound internal links per sitemap URL across
+      all 69 built pages: `/events/oxford-agentic-bootcamp-cohort-4/` scored **8** six days after it ran, six
+      of them from guide bodies, against **3** for Cohort 3 and **3** for Cohort 2. **A passed cohort page
+      with more in-body inbound links than its two predecessors is the signature of this fault**, and it is
+      cheap to compute. Four of the six were fixed this cycle; the two on the Coding line were left, correctly,
+      because that line has no next date (backlog 188).
+    - **Why a blunt check would be worse than none.** Linking a passed event page is *usually right*:
+      `/events/` lists them all, the Agentic programme page's "Previous cohorts" band links each one, and
+      `when-ai-executive-cohorts-run` deliberately links six of them because its whole subject is the
+      sequence. A check that fired on the mere presence of such a link would warn on three pages that are
+      correct, every build, which is how a warning stops being read.
+    - **If it is ever taken**, the discriminating question is not "does this page link a passed event" but
+      "is this page's *last* link to one of our own days a day that has gone" - a guide's final programme
+      pointer, not its historical references. That is the shape that catches these six and spares the three.
+      Take it warn-only, and measure it against the three known-good pages before trusting it.
+
 ## Shipped
+
+### 9 Dec 2026 (20:00 UTC cycle) - four guides that rank were spending the only dated, named, linked day in their one conversion sentence on a day that had already gone, with the bookable one reachable only through a hub link. The 3 December sweep put those sentences into the past tense correctly and left the forward half pointing at `/events/`. They now name Cohort 5, in this repo's own published wording, lifted from the one guide of six that already had it. 7 of 210 built files changed, 4 public URLs
+
+**What was wrong, and it is a routing fault rather than a factual one.** Every sentence involved was true.
+`who-should-take-the-seat`, `what-you-can-build-in-one-day-with-ai`, `getting-an-ai-workflow-past-it-and-legal`
+and `where-the-human-goes-in-an-agentic-workflow` each closed with, word for word:
+
+> Cohort 4 ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and
+> [the events page](/events/) carries the dates currently on sale.
+
+Both halves are accurate. The fault is where each half **points**: the specific, dated, named, linked day is
+one that ran six days ago, and the day a reader can actually book is behind a hub link with no date on it. A
+guide gets one conversion sentence, and on these four it spent its only concrete pointer on a passed page.
+
+**All four were last touched at 20:30 on 3 December, the evening Cohort 4 ran, which is the whole history.**
+That cycle swept these paragraphs into the past tense - the hard date gate requires it and is green - and left
+the forward half as it found it. So this is not a new defect and not a missed sweep: it is the half of the
+3 December sweep that the date checks cannot see, because every check in `check-dates.mjs` reasons about a date
+and there is no wrong date here.
+
+**Nothing was written for this commit, and the replacement is this repo's own convention rather than a
+judgement.** The same closer, done correctly, has been live on `claude-cowork-claude-code-or-codex` since
+Cohort 5 went on sale:
+
+> Cohort 4 ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and
+> Cohort 5 is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/).
+
+That is the sentence the four now carry, byte for byte. The date, the weekday and the venue are already typed
+in four other source files (the Cohort 5 event file, the Agentic programme page, `getting-an-ai-bootcamp-approved`
+and `claude-cowork-claude-code-or-codex`), so **no event fact was read and none was needed.** `luma.com` does
+not resolve from this sandbox and nothing in this diff would have required it.
+
+**Six instances were found and two were deliberately left, which is the part worth writing down.** The same
+hub-pointing closer sits on `claude-cowork-claude-code-or-codex` (its *second* closer, for the Coding line) and
+on `why-the-code-an-agent-wrote-is-not-live`, both ending *"Cohort 1 ran on 26 November 2026 at Worcester
+College, and the events page carries the dates currently on sale."* **The Coding line has no announced second
+cohort**, so there is no day to name and the hub link is the correct thing to point at. That is **backlog 188**,
+the routing question still waiting on Drummond, and it is the second time in one day a cycle has stopped at the
+same line: the 14:00 cycle left the Coding Cohort 1 page untrimmed for exactly this reason. The convention this
+commit applies is therefore complete and symmetrical - **name the day on sale where there is one, point at the
+hub only where there is not** - and the two Coding guides are already on the right side of it.
+
+**The cost, stated plainly rather than buried, because it is real.** Typing the date on four more pages moves
+`check:dates`' forward forecast from **5 windows on 5 pages from 6 source files** to **9 windows on 9 pages
+from 10 source files** for 28 January 2027. The sweep on 29 January is now bigger. It was taken anyway, for the
+reason the check's own output gives: a typed date is gated by a hard-failing check on the morning it goes
+stale, where an undated link to whichever cohort was next when the guide was written goes stale **silently** -
+which is precisely how these four got here. The alternative that avoids the forecast cost, linking the Cohort 5
+page without naming the date, buys a smaller sweep by removing the thing that forces one.
+
+**The evidence this is worth doing at all came from this morning's own probe, not from a hunch.** The 08:00
+GEO entry records an engine, asked for the next cohort after the December day, saying **in its own words that
+it could not find a January 2027 date** and recommending Saïd's and Imperial's online programmes instead. That
+entry's conclusion was that *"every on-domain half of this is already done"*. It was right about the surfaces
+it listed and had not looked at the guides. Measured on the built site, counting indexable pages whose visible
+text carries the exact string "28 January 2027": **10 of 58 before this change, 14 of 58 after**.
+
+**Search Console: unavailable, attempted rather than assumed.** `search-console-export.yml` ran at 19:18 today
+on `b9b43ec` and is green, with every step `success`, and it wrote nothing - which is its documented behaviour
+while `GSC_SERVICE_ACCOUNT_KEY` is unset. `seo-data/` still holds no export newer than
+`2026-12-04-search-console.md`, which four cycles have now worked from. **STATE.md task 4 is still the one item
+that unblocks rule 4.** This cycle ran under rule 5. **Rule 4's two live candidates stay fenced** where the
+8 December 20:00 entry fenced them - `/guides/scout-drafter-reviewer-pattern/` and
+`/guides/agentic-ai-for-finance-teams/`, both pending a cycle with browser access - and neither was touched.
+`/events/` keeps its standing "leave it" at position 13.2. **None of the four guides edited here is a fenced
+page, and none is in the 4 December reading's top ten**, which is said rather than glossed: the case for this
+change is routing and correctness, not a CTR reading.
+
+**GEO: four genuinely new axes, all four declined on the winnability clause.** Full rows in
+`seo-data/geo-citations.md`. The index was rebuilt with the two-arm command and read in full - **933 distinct
+question strings** - and five further candidates were dropped before a probe was fired because the index
+already held them in other words. **The index is close to saturated on topic**, so all four changed the frame
+instead: three roles never put to an engine from this log (new-in-post operations lead, managing partner, chief
+of staff) and one seasonal (one free day in January). Not cited on any. The fields are the strategy houses and
+the platform vendors, including one SAP page returned six times in six locales and one playbook returned in
+five languages. **Two of the four answers arrived unprompted at this site's own published positions** - "an AI
+agent needs every workflow, rule and edge case written down", and "pick one task you already do every week, not
+a tutorial" - which is the second consecutive cycle to record that, and it is a positioning fact rather than a
+content gap.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` still holds no `READY` row. **A queue with
+no `READY` row means no guide ships**, so none did, and none of the four declines above went to the pipeline as
+a `NEEDS INPUT` row, because none was declined for want of material Drummond holds. 32 guides, newest
+`publishDate` still 20 October, **0 new guides this week against a limit of 3**.
+
+**Checks.** `npm ci` then `npm run build` green before and after, **exit 0**: **3,362 internal links across 69
+pages all resolve - unchanged**, because each edit swapped one internal link for another; 69 pages
+schema-valid; 22 `FAQPage` nodes, 21 Event nodes, 1,591 resolving graph references, 59 breadcrumb trails, all
+titles and descriptions unique - every one unchanged. All five date assertions pass, including "58 indexable
+pages carry no passed cohort date written as upcoming" and "6 passed event page(s) carry 0 booking promise(s)".
+The long-month assertion moves from 121 dates to 125, all four new ones carrying their year inline. The 11
+outbound warnings and 0/11 third-party reachability are this sandbox's egress policy.
+
+**The measurement.** **7 of 210 built files changed**, measured by building the stashed tree and diffing
+`dist` rather than inferred: the four guide pages, `llms-full.txt` and the two sitemaps. None added, none
+removed. All four sitemap `lastmod` values moved to `2026-12-09T20:00:00.000Z`, which is the `updatedDate`
+contract working. **4 public URLs actually moved, and `node scripts/indexnow-ping.mjs --dry-run` on the four
+source files prints 5** - the four guides plus `/guides/`, whose card excerpts do not change but whose hub it
+is. **That is the mapping behaving well, and it is worth recording beside backlog 189**, which measured the
+event-file branch of the same script submitting 58 URLs for a one-page change this afternoon. The guide branch
+is accurate to one over-submission; the event branch is not. Nothing was pinged by hand.
+
+**Inspection, and rule 8's condition is satisfied rather than waived.** Headless Chromium against the built
+site served locally, all four pages at 375px and 1280px, device ratio 2, consent banner dismissed, scrolled
+with `behavior: 'instant'`: **0px horizontal overflow on all eight**, the new sentence renders on all eight,
+the old hub sentence is absent on all eight, and the "Thursday 28 January 2027 at Jesus College" link resolves
+to `/events/oxford-agentic-bootcamp-cohort-5/` on all eight. The changed paragraph was screenshotted on its own
+at both widths and reads correctly.
+
+**A third artefact class for the reveal-completion check, and it would otherwise read as a defect on every
+guide on this site.** The 14:00 entry named the closed mobile navigation; filtering on the bounding rect as it
+prescribes is **not sufficient**. A first run of this cycle's check reported 6 to 18 elements still at opacity
+0 after a full scroll on the four pages. Inspected one by one: **11 of 12 on the first page are
+`a.heading-anchor`**, the anchor link beside each `h2` and `h3`, which is `opacity: 0` by design until its
+heading is hovered or focused - so the count is simply that page's heading count and scales with guide length.
+The twelfth is `aside.card.capture`, a scroll-reveal element below the fold. **Exclude `.heading-anchor` as
+well as zero-size nodes, or this check reports one false defect per heading on all 32 guides.** With both
+exclusions: 0 on all eight runs.
+
+**Board state before anything was touched.** `git fetch` first: HEAD arrived at `b9b43ec` and matched
+`origin/main` exactly, working tree clean, so rule 0's detached-HEAD trap did not fire. `Deploy to GitHub
+Pages` `completed/success` for `b9b43ec` twice (14:12 and 16:34 UTC), `CI` `completed/success` for the same
+SHA, and `Search Console export` `completed/success` at 19:18 - **nothing queued and nothing in progress**, and
+the newest commit was nearly six hours old. **Production could not be read**: `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403), as on every cycle since 12 October, so `build.txt` was not read and no
+live page was inspected before this change. Deployment state came from the Actions API and every inspection ran
+against the local build of the same SHA.
+
+**Off-page: nothing attempted.** The four probes returned 58 distinct sources; nine are already on
+`outreach/review-list.md`, checked by grep, and the rest are platform vendors on their own products, a playbook
+publisher, a course aggregator and three Substacks. **No new host filed, the eighteenth consecutive cycle.**
+Nothing contacted, submitted, claimed or paid for, and no account was made.
+
+**Expected benefit, and it should not be oversold.** Four indexed guides stop spending their single conversion
+pointer on a day that has gone, and the only day on sale gains four in-body links from content pages and four
+more pages naming its date, its weekday and its venue in text an answer engine can lift - which is the exact
+thing an engine told us this morning it could not find. **It is a routing fix on four mid-traffic pages, not a
+lever on demand.** For Drummond, unchanged and not re-pitched: STATE.md task 4 is still the one item that
+unblocks rule 4, backlog 22 (outcomes for the six cohorts that have run) is still the biggest piece of proof
+the site is missing, backlog 2b and 184 are still the `sameAs` and Luma question, and **backlog 188 has now
+stopped two consecutive cycles at the same line** - when a cohort has run and its line has no next date, where
+does its page route?
 
 ### 9 Dec 2026 (14:00 UTC cycle) - two pages for days that have already run were still answering a buyer, in their `FAQPage` markup as well as on screen: the Cohort 3 page (19 November) and the Cohort 4 page (3 December) each carried eleven questions, ten of them written to close a booking, including a laptop answer opening "Worth checking before you book" on a page with no booking form. Both are now the two questions a reader of a past page needs. This is backlog 37's rule, applied on its own precedent, twenty days and six days after the two days ran. 5 of 210 built files changed, 2 public URLs
 

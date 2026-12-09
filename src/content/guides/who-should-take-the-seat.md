@@ -11,7 +11,16 @@ capsule: >-
   build the next one. If all three point at you, go yourself.
 author: drummond-gilbert
 publishDate: "2026-10-19T14:15:00+01:00"
-updatedDate: "2026-12-03T20:30:00+00:00"
+updatedDate: "2026-12-09T20:00:00+00:00"
+# The closer was repointed on 9 December 2026. The 3 December sweep put this
+# paragraph into the past tense on the evening Cohort 4 ran, correctly, but left the
+# forward half of the sentence as "the events page carries the dates currently on
+# sale", a hub link, so the only dated and named day in the guide's one conversion
+# sentence was a day that had gone. The replacement is this repo's own convention,
+# already published on `claude-cowork-claude-code-or-codex`: name the day on sale
+# where there is one, and point at the hub only where there is not. No fact is new.
+# The same date, weekday and venue are typed on the Cohort 5 event file, the Agentic
+# programme page and two other guides.
 relatedProgrammes:
   - oxford-agentic-bootcamp
 # The three bold paragraph leads under `## Three questions that settle most cases` were
@@ -112,4 +121,4 @@ With one seat, the owner of the task goes, and you book an hour in the same week
 
 That usually means there are two tasks and one ambition, and it is worth saying out loud which one the day is being bought for. Deciding whether to adopt something and getting a specific morning back are both good reasons to spend a day. They are just not the same purchase, and a seat bought for the first while hoping for the second tends to deliver neither.
 
-Cohort 4 ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and [the events page](/events/) carries the dates currently on sale. If you are still deciding between sending a few people and bringing a day in-house, [that comparison is a separate one](/guides/in-house-ai-day-or-send-people-to-a-cohort/) and worth settling first.
+Cohort 4 ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and Cohort 5 is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/). If you are still deciding between sending a few people and bringing a day in-house, [that comparison is a separate one](/guides/in-house-ai-day-or-send-people-to-a-cohort/) and worth settling first.

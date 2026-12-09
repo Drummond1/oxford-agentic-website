@@ -12,7 +12,16 @@ capsule: >-
   workflow was meant to save.
 author: drummond-gilbert
 publishDate: "2026-09-11T18:00:00+01:00"
-updatedDate: "2026-12-08T14:10:00+00:00"
+updatedDate: "2026-12-09T20:00:00+00:00"
+# The closer was repointed on 9 December 2026. The 3 December sweep put this
+# paragraph into the past tense on the evening Cohort 4 ran, correctly, but left the
+# forward half of the sentence as "the events page carries the dates currently on
+# sale", a hub link, so the only dated and named day in the guide's one conversion
+# sentence was a day that had gone. The replacement is this repo's own convention,
+# already published on `claude-cowork-claude-code-or-codex`: name the day on sale
+# where there is one, and point at the hub only where there is not. No fact is new.
+# The same date, weekday and venue are typed on the Cohort 5 event file, the Agentic
+# programme page and two other guides.
 relatedProgrammes:
   - oxford-agentic-bootcamp
 ---
@@ -57,4 +66,4 @@ The order matters. Gathering usually earns trust first, drafting later, and judg
 
 ## Where this gets practical
 
-Deciding where the checkpoints go is much easier with a real task in front of you than in the abstract, which is why where to keep a human in the loop is part of the [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) curriculum. You bring one real task, build the workflow against it, and decide in the room where a human needs to stay. Cohort 4 ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and [the events page](/events/) carries the dates currently on sale. No coding required, and nothing hand-waved.
+Deciding where the checkpoints go is much easier with a real task in front of you than in the abstract, which is why where to keep a human in the loop is part of the [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) curriculum. You bring one real task, build the workflow against it, and decide in the room where a human needs to stay. Cohort 4 ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and Cohort 5 is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/). No coding required, and nothing hand-waved.

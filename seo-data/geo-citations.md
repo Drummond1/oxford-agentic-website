@@ -68,6 +68,70 @@ very nearly every row where the site won, and that is how "cited on one" came to
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
 
+## 2026-12-09 (20:00 UTC cycle) - FOUR GENUINELY NEW AXES, ALL FOUR DECLINED ON THE WINNABILITY CLAUSE, AND THE CYCLE'S CHANGE CAME FROM THE 08:00 PROBE RATHER THAN FROM THESE FOUR: THE ONE THING 08:00 PROVED AN ENGINE COULD NOT FIND WAS THE JANUARY 2027 DATE, AND FOUR RANKING GUIDES WERE STILL SPENDING THEIR ONLY DATED LINK ON A DAY THAT HAD GONE
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Axis selection.** The index was rebuilt with the two-arm command from this file's header and read in full:
+**933 distinct question strings**. None of the four below appears in it. Five further candidates were checked
+against the index and dropped before a probe was fired, because they were already worked in other words:
+continuity when the builder leaves, upkeep hours, model-drift, travelling to Oxford from London, and
+tender/bid drafting. **The index is close to saturated on topic, so all four below change the *frame* rather
+than the subject: three are roles this log has never put to an engine, and the fourth is a seasonal one.**
+
+| # | question | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | just promoted to head of operations want to use AI properly in my first 90 days where do I start (new-in-post frame - `new in post`, `first 90 days`, `first hundred days` and `just been promoted` all count 0) | **No** | BCG, Deloitte, Fast Company (twice), Spencer Stuart, HR Brew, PagerDuty's own ebook, Asana's own library, Phenom's own blog, three Substacks, Taskade's template page, one UK ops-software blog | **DECLINED on winnable.** The 30/60/90 genre belongs to the strategy houses and the business press, and the vendor half is platform vendors selling the onboarding tool. A buyer in their first 90 days is a good buyer, but there is no page shape here that is not BCG's or a template vendor's. |
+| 2 | managing partner professional services firm get my team using AI without a big software project (partner-level adoption frame - `managing partner` counts 0) | **No** | SAP's own research page returned **six times** in different locales, RSM (twice), Infosys, CIO.com, Deltek (three times), Consultancy.uk, K2 Integrity, Xebia | **DECLINED on winnable, and it is the clearest vendor wall in this log**: nine of eighteen results are one of four software vendors on their own subject, and six of those are the same SAP page served in six languages. |
+| 3 | chief of staff what AI workflow should I actually build for my principal (role frame - `chief of staff` counts 0) | **No** | BCG, Rework's chief-of-staff playbook returned in **five** languages, Single Grain (twice), Ragan, Asian Efficiency (twice), ChatPRD, get-alfred.ai, dev.to, a GitHub-pages starter kit | **DECLINED on winnable.** One playbook publisher and a row of vendors selling an "AI chief of staff" product. **Worth keeping, and it is the same agreement the 14:00 cycle recorded:** the engine's own answer arrived unprompted at *"an AI agent needs every workflow, rule, and edge case written down"* and at *"decisions must remain human-owned"*. Those are this site's second-brain argument and its human-review step in a stranger's words. Nothing to write. |
+| 4 | I have one free day in January what is the single most useful AI thing I could learn in it hands-on (seasonal frame, and the closest in shape to what this business actually sells - `one day free` and `most useful` both count 0) | **No** | eWeek in three locales, Salesforce's own blog (twice), martech.org (twice), DataCamp, General Assembly, Noble Desktop, Coursiv, MentorCruise, The Muse, Shelly Palmer, Hyperskill's own workshop page, an Apple App Store story | **DECLINED on winnable: it is the listicle field, and the listicles are owned by the training vendors whose courses the answer then recommends.** The finding is on the other side. Asked what to do with one free day, the engine answered *"pick one task you already do every week, pick one AI tool, and run it on that task"*, *"use a real task, not a tutorial"*, and that people *"stall out by treating learning AI like a subject to study instead of a skill to practice"*. **That is `what-hands-on-ai-training-actually-means` and the bring-one-real-task format, almost to the word.** It is the second consecutive cycle in which the field has independently restated this site's own positioning, which is a positioning fact and not a content gap. |
+
+### What these four settle
+
+- **Four declines, no guide, no Q&A block.** None was declined for want of material Drummond holds, so none
+  went to `seo-data/guide-pipeline.md` as a `NEEDS INPUT` row. The queue still holds no `READY` row.
+- **The agreement across probes 3 and 4 is now a pattern rather than an observation.** On 14:00 today all four
+  engine answers landed on this site's two published rules; here two of four did it again, one of them quoting
+  the bring-one-real-task format almost verbatim. **It cuts the same way it did at 14:00:** there is nothing to
+  write, because restating a field-wide consensus is the near-duplicate the rules forbid, and copy that leans
+  on this as a differentiator is leaning on something the vendors now say too.
+- **The seasonal frame is worth re-running in early January rather than now.** Probe 4 is the right question
+  three weeks before the only day on sale, and it was asked in December. If it is re-run, re-run it as the
+  buyer would type it in the first week of January, and note here that the field was the training-vendor
+  listicles when asked in December.
+
+### The link back to 08:00, which is where this cycle's change came from
+
+The 08:00 probe is the one that mattered today, and it had already been run: asked for the next cohort after
+the December day, an engine **said in its own words that it could not find a January 2027 date** and sent the
+buyer to Saïd and Imperial. That entry concluded that *"every on-domain half of this is already done"*, listing
+the January date on the homepage, on 12 of 68 indexable pages, in `llms.txt` and in the `/events/` `ItemList`.
+
+**That conclusion was right about the date and wrong about one surface, which this cycle measured and fixed.**
+Four guides that rank - `who-should-take-the-seat`, `what-you-can-build-in-one-day-with-ai`,
+`getting-an-ai-workflow-past-it-and-legal` and `where-the-human-goes-in-an-agentic-workflow` - closed with
+*"Cohort 4 ran on 3 December 2026 at Worcester College, and the events page carries the dates currently on
+sale."* The only dated, named, linked day in each guide's one conversion sentence was **a day that had already
+gone**, with the bookable one reachable only through a hub link.
+
+**Measured on the built site before and after, with my own denominator rather than 08:00's.** Counting
+indexable pages whose *visible* text carries the exact string "28 January 2027": **10 of 58 before, 14 of 58
+after.** (The 08:00 entry's "12 of 68" counted a different thing on a different base and is not contradicted
+here; `when-ai-executive-cohorts-run` types "28 January" with the year nearby, so it is in neither count.)
+Detail in `IMPROVEMENTS.md`.
+
+### Hosts checked against the repository before anything was written
+
+The four probes returned 58 distinct sources. `bcg.com`, `deloitte.com`, `fastcompany.com`, `salesforce.com`,
+`datacamp.com`, `themuse.com`, `dev.to`, `generalassemb.ly` and `cio.com` are **already on
+`outreach/review-list.md`**, checked by grep rather than assumed. The remainder are platform vendors writing
+about their own products (SAP, Infosys, Deltek, RSM, PagerDuty, Asana, Phenom, Hyperskill, get-alfred.ai,
+ChatPRD), a chief-of-staff playbook publisher, a careers-course aggregator and three Substacks. **None is a
+credible listing, mention or contributed-piece route for a one-day Oxford bootcamp. No new host filed, the
+eighteenth consecutive cycle. Nothing contacted, submitted, claimed or paid for, and no account was made.**
+
 ## 2026-12-09 (14:00 UTC cycle) - FOUR GENUINELY NEW TASK-LED AXES, ALL FOUR DECLINED ON THE PLATFORM-VENDOR CLAUSE, AND THE USEFUL FINDING IS WHAT THE FOUR ANSWERS AGREED ON: EVERY ONE OF THEM ARRIVED, UNPROMPTED, AT THIS SITE'S OWN TWO PUBLISHED RULES - START WITH ONE NARROW TASK, AND KEEP A HUMAN APPROVAL STEP
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the

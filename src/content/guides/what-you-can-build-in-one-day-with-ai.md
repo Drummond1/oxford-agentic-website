@@ -12,7 +12,16 @@ capsule: >-
   unwatched.
 author: drummond-gilbert
 publishDate: "2026-10-12T08:00:00+01:00"
-updatedDate: "2026-12-03T20:30:00+00:00"
+updatedDate: "2026-12-09T20:00:00+00:00"
+# The closer was repointed on 9 December 2026. The 3 December sweep put this
+# paragraph into the past tense on the evening Cohort 4 ran, correctly, but left the
+# forward half of the sentence as "the events page carries the dates currently on
+# sale", a hub link, so the only dated and named day in the guide's one conversion
+# sentence was a day that had gone. The replacement is this repo's own convention,
+# already published on `claude-cowork-claude-code-or-codex`: name the day on sale
+# where there is one, and point at the hub only where there is not. No fact is new.
+# The same date, weekday and venue are typed on the Cohort 5 event file, the Agentic
+# programme page and two other guides.
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - agentic-coding-bootcamp
@@ -120,4 +129,4 @@ You find that out before lunch, which is what the three passes are for. The firs
 
 Three things, if the day has gone well: a workflow running against a real task from your own work, a review step inside it that checks its own output, and a written recipe so you can rebuild and extend it on Monday. The recipe is the part people underrate. A workflow you cannot rebuild is a demo you happened to attend.
 
-That is a smaller claim than "transform your business in a day", and a much more useful one. Cohort 4 ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and [the events page](/events/) carries the dates currently on sale. The task you bring decides most of what you get.
+That is a smaller claim than "transform your business in a day", and a much more useful one. Cohort 4 ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and Cohort 5 is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/). The task you bring decides most of what you get.
