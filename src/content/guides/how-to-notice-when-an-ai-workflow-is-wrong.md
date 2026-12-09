@@ -8,10 +8,11 @@ capsule: >-
   An agentic workflow rarely breaks in a way you can see. It returns something
   plausible, in the right format, at the right time, and quietly stops being correct.
   Noticing takes deliberate checks rather than attention: a written standard, a known
-  answer you re-run, a spot-check habit, and knowing which step failed.
+  answer you re-run, a spot-check habit, knowing which step failed, and a standard you
+  update when your own process changes.
 author: drummond-gilbert
 publishDate: "2026-08-17T09:00:00+01:00"
-updatedDate: "2026-08-17T09:00:00+01:00"
+updatedDate: "2026-12-09T02:30:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 ---
@@ -35,6 +36,16 @@ This is not an argument for fewer steps. It is an argument for a check at the en
 **Spot-check on a schedule, not on a feeling.** Confidence in a workflow grows faster than its reliability does. After a fortnight of good output the temptation is to stop looking, which is exactly when a silent change starts costing you. One in ten, every week, opened properly.
 
 **Know which step failed, not just that it did.** When something is wrong, the useful question is which stage produced it: did the scout gather the wrong material, did the drafter ignore good material, or did the reviewer wave through something it should have caught. A workflow you cannot decompose is one you can only throw away and rebuild.
+
+## What if the process changed and the agent did not?
+
+Every check above is looking for something outside the workflow to move: a model update, a source that reorganised itself, a document that is no longer where it was. The harder case is the one where nothing outside moved. You did. The business now does the job a different way, the agent is still doing exactly what it was told, and the instruction is the thing that has gone wrong.
+
+The known-answer check cannot catch this, and it is worth being precise about why. That check compares today's output against an answer you already know, and after a process change the answer you already know is the old one. So the agent passes. It reproduces the previous right answer faithfully, and the previous right answer is no longer right. You get an all-clear, which is worse than having no check at all, because you believe it.
+
+What catches it is not a cleverer test but somebody owning the written standard. That standard - the paragraph describing what a good output looks like - is [yours to write and to keep current](/guides/where-the-human-goes-in-an-agentic-workflow/), and a change to how the work is done is a change to it. Keep it current and the known answer can be re-pointed: you change what good looks like, you change the input you keep, and the test starts failing in the way it should. Leave it and the standard goes on describing a process the business has stopped following.
+
+So the habit is a small one. When you change how the work is done, change the standard with it, and replace the known answer you keep. The question to ask of a workflow is not only whether something has broken, but whether the thing it is checked against still describes how you work.
 
 ## What good failure looks like
 

@@ -155,14 +155,15 @@ concrete answer in the field; a general one restates what gov.uk and IBM already
 
 ### Cluster F - the workflow that went wrong because the business changed, not the tool
 
-Two rows added 8 December 2026 (20:00 cycle). **`G-24` is the first `READY` row this file has carried**, and
-it is `READY` rather than `NEEDS INPUT` because it needs nothing from Drummond: both halves of the answer are
-already published here and are named below. It was queued rather than written only because 8 December had
-already used both of its two permitted guide refreshes, at 08:00 and 14:00.
+Two rows added 8 December 2026 (20:00 cycle). **`G-24` was the first `READY` row this file ever carried, and
+it was closed on 9 December 2026 (02:00 cycle) without a guide being written.** The row and the reason are kept
+below, because the sequence is the useful part: a `READY` verdict is a claim about a field, and a field is worth
+re-asking once in a buyer's own words before a cycle spends a guide on it. The insight survived and shipped; the
+page did not need to exist.
 
 | ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
 |---|---|---|---|---|
-| G-24 | We changed how we do the process and the AI agent is now wrong. How do you keep a workflow in step with a process that changes? | `how-to-notice-when-an-ai-workflow-is-wrong` (names only *external* causes: a model update, a source that reorganised itself, a document that moved); `where-the-human-goes-in-an-agentic-workflow` ("At the standard" - the standard is yours to write and keep current) | Nothing. This is a `READY` row | READY |
+| G-24 | We changed how we do the process and the AI agent is now wrong. How do you keep a workflow in step with a process that changes? | `how-to-notice-when-an-ai-workflow-is-wrong` - which **now answers it**, under the heading "What if the process changed and the agent did not?" | Nothing | **PUBLISHED 2026-12-09 as a section on `how-to-notice-when-an-ai-workflow-is-wrong`, not as a guide** |
 | G-25 | My business software has no API and no export. Can an agent work with it at all, and could I build that on the day? | `agentic-ai-for-business-leaders-where-to-start`; the nearest worked axes are 902 (legacy systems) and 900/901 (will it connect to Xero or HubSpot) - neither answers the no-API case | Whether a person has actually built against a system with no API on one of these days, and what they got working by 17:00. Without that the honest answer is "probably, through a browser agent", which is what the vendors already say | NEEDS INPUT |
 
 **Why `G-24` is `READY`, written out so the cycle that takes it does not have to re-derive it.** Every
@@ -187,6 +188,25 @@ developer's blog. Every one is written for a platform team - change-classificati
 stores, versioned integration contracts. **Not one is written for a person who runs a business**, which is
 the gap. Not winnable on authority; winnable on being the only plain-English answer, which is the bet this
 file already describes.
+
+**Re-measured 9 December 2026 (02:00 cycle), in a buyer's phrasing rather than ours, and the `READY` verdict
+did not survive it.** The same axis asked as *"the way we do the job changed and our AI agent is still following
+the old instructions"* returned 18 sources, and two of the 20:00 claims weaken against them. **"Not one is
+written for a person who runs a business"** is no longer safe: `automation.com` carries "The procedure changed.
+Did AI get the memo?", titled for this question, and a freelance developer's blog carries "How to maintain AI
+workflows during system changes". **"Winnable on being the only plain-English answer"** is weaker still,
+because the engine did not declare a blank - it returned a confident six-point method and a name for the
+failure mode, *drift*. The rest of the field is platform vendors writing about their own products (AWS,
+ServiceNow, Salesforce, Microsoft, Augment, Unblocked) and institutional publishers (CIO, the American Bar
+Association), which is exactly the shape the standing winnability rule excludes. Conversion was always the
+weaker half: the searcher already has an agent running and wants to fix an instruction.
+
+**What survived, and where it went.** The one sentence the field still does not have is the second half above:
+**a known-answer canary gives a false all-clear after a process change, because the agent faithfully reproduces
+the old right answer.** It did not need a new page. It needed to be on the page that recommends the canary, and
+on 9 December it shipped there as a question heading, with that guide's capsule extended to carry it. The
+lesson for this file, in one line: **a `READY` row is a hypothesis about a field, and the cheapest test of it is
+one re-ask in the buyer's words immediately before writing.**
 
 
 ---
@@ -217,4 +237,7 @@ Keep declines here so no cycle re-pitches them.
 | When in the year should a seasonal business take the day out for AI training? | `when-ai-executive-cohorts-run` | Probed 8 Dec 2026 (08:00) and **answered without a new guide**. A declared blank in a winnable field - the engine said no source addresses timing for seasonal businesses and then reasoned its way to "book it in your quiet period" - but both halves of the honest answer were already published, on two pages that had never been joined. Shipped as one section on `when-ai-executive-cohorts-run`. Not a guide |
 | Can an AI agent do a task that has to be right every time, like a VAT return or payroll? | `agentic-ai-for-finance-teams`, `where-the-human-goes-in-an-agentic-workflow` | Probed 8 Dec 2026 (14:00). Platform-vendor wall at its sharpest: Sage takes 4 slots and Intuit 3, both writing about their own agentic accounting products, and the rest is Which?, IRIS, TechRadar, Dext and the CFO trade press. Conversion fails as well - the searcher is deciding whether to trust accounting software, not booking a build day - and the engine's own answer (agent flags mismatches, a person signs off) is what these two pages already publish |
 | Will one AI workflow work across all branches of a multi-site or franchise business? | none | Probed 8 Dec 2026 (14:00). Vendor-plus-trade-body wall, one intranet vendor taking five of eighteen slots alongside the BFA, franchise.org and Entrepreneur. The engine did declare a blank on UK hands-on training across branches, but the buyer behind the question is a franchisor rolling out across sites, who wants a consultancy or a platform. That is the excluded consultancy cluster, not a seat on a one-day course |
+| What happens to a workflow my business depends on if Claude or ChatGPT has an outage? | `how-to-notice-when-an-ai-workflow-is-wrong` ("a workflow that fails well is one that stops rather than guesses") | Probed 9 Dec 2026 (02:00). Analyst houses and the IT trade press on enterprise business continuity - TechRadar Pro, Forrester, two Cloud Security Alliance research notes on AI provider concentration risk, BusinessCloud, QA.com, TechRound. The institutional wall, and the searcher wants a continuity plan and a second provider rather than a day in a room. **One arm is kept for a later cycle**: the engine's "keep a manual fallback for anything irreversible" is this site's published "fails well means stops rather than guesses", and an outage is the extreme case. A future question heading on an existing page, never a guide |
+| Can an AI agent handle customer emails in more than one language? | none | Probed 9 Dec 2026 (02:00). The platform-vendor wall at its purest: Zendesk, Klaviyo, Salesforce, Ada, Help Scout, DeepL, eesel, Robylon and myaifrontdesk all writing about their own email agents, and the only non-vendor results are two Fiverr gigs selling the build. The buyer is shopping for a tool or a contractor. Even with an input this page would be arguing with Zendesk on a query whose searcher wants Zendesk |
+| A client has told us not to use AI on their work. How should a UK consultancy handle it? | none | Probed 9 Dec 2026 (02:00). **Closed outright although the engine declared a blank** ("no single guide for this exact situation"), which is usually this loop's buy signal. The answer it assembled runs entirely through engagement letters, explicit client consent, contractual AI restrictions and termination rights, and the field is ACCA (ten regional copies), Linklaters, Beale & Co, RICS, the CLSB ethics hub, ICAEW and Mills & Reeve. Rule 7 applies to writing an unverifiable claim in the first place: this site is not a source on engagement-letter drafting. Same ground as the 8 Dec Equality Act and consumer-disclosure closures |
 | I run the business on my own - who reviews the agent's work when there is nobody else? | `where-the-human-goes-in-an-agentic-workflow` | Probed 8 Dec 2026 (14:00) and **answered without a new guide**. A genuine blank in a field that is *not* the institutional wall (Fast Company, Zapier, DEV.to, Verizon, no single authority, and the engine said so), on this site's own core method: every workflow page here puts a human at a review step and none said what happens when only one person is available to be it. Both halves were already published - the dependency threshold in `scout-drafter-reviewer-pattern`, the written standard in the target page itself - so it shipped as one `h2` question there. Not a guide |

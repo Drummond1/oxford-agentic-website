@@ -68,6 +68,50 @@ very nearly every row where the site won, and that is how "cited on one" came to
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
 
+## 2026-12-09 (02:00 UTC cycle) - THREE GENUINELY NEW AXES AND ONE DELIBERATE RE-ASK OF LAST NIGHT'S `G-24` IN A BUYER'S OWN WORDS, WHICH IS THE FINDING: THE RE-ASK RETURNS A FULLER FIELD THAN THE 20:00 PROBE RECORDED, INCLUDING A TRADE PUBLICATION WRITING PLAIN ENGLISH ON EXACTLY THE QUESTION, AND THE ENGINE ANSWERS IT CONFIDENTLY RATHER THAN DECLARING A BLANK. `G-24` IS THEREFORE NOT WRITTEN AS A GUIDE. THE ONE SENTENCE THE FIELD STILL LACKS SHIPPED ONTO THE PAGE THAT NEEDED IT
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N sources
+returned", not a position.
+
+**Production could not be read, as on every cycle since 12 October.** `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403), so no live page and no `build.txt` was read. `luma.com` is unreachable the same
+way, so **no event fact was read and none was written**: this cycle's change names no date, venue, price or
+cohort. Deployment state came from the Actions API: `Deploy to GitHub Pages` and `CI` both `completed/success`
+for `75d57d7`, which `git fetch` confirms is `origin/main`'s tip and the local HEAD, the deploy finishing
+20:16 UTC on 8 December, nothing queued and nothing in flight.
+
+**Axis selection.** All 921 distinct strings printed by the corrected dedupe command were read in full. Probe 1
+is a **deliberate re-ask**, declared as such, and is the only re-ask in six cycles: it re-puts the axis the
+20:00 cycle queued as `READY`, in a buyer's phrasing rather than ours, because the standing topic-probe rule
+requires a search immediately before writing a guide and because a `READY` verdict is worth testing once before
+it is spent. Probes 2 to 4 are new in vocabulary as well as in substance: `outage` 0, `downtime` 0, `goes down`
+0, `resilience` 0, `continuity` 0, `multilingual` 0, `language` 0 (as a buyer axis), `translat` 0, `objects to
+AI` 0, `opt out` 0, `refuses` 0, across all 921 worked axes.
+
+| # | question put to the engine | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | the way we do the job changed and our AI agent is still following the old instructions, how do you keep an automation in step with a changed business process | **No** (absent from 18) | AWS Well-Architected `AGENTOPS07-BP03` x2 and `AGENTOPS02-BP01` x2, **automation.com "The procedure changed. Did AI get the memo?"**, American Bar Association Law Practice Magazine (Nov-Dec 2026), CIO.com, ServiceNow docs (version control for agentic workflows), Salesforce, Microsoft Learn (declarative agent instructions), getunblocked.com, augmentcode.com, Towards Data Science, No Jitter, DataCamp, vincentschmalbach.com "How to maintain AI workflows during system changes", two LinkedIn profiles | **`G-24` DOWNGRADED FROM `READY` AND CLOSED WITHOUT A GUIDE. This re-ask is the cycle's finding.** The 20:00 verdict rested on two claims and this phrasing weakens both. (a) *"Not one is written in English for a person who runs a business"* - automation.com's piece is titled for this question almost word for word, and a freelance developer's blog is titled "How to maintain AI workflows during system changes". (b) *"Winnable on being the only plain-English answer"* - the engine did not declare a blank here. It returned a confident six-point method (map agents to the processes they depend on, notify owners on change, find every affected artefact, review on a schedule, version the instructions, keep approval with the business) and a name for the failure, *drift*. An engine with that much to quote does not need us. On the standing rule the field is also **platform vendors writing about their own products** (AWS, ServiceNow, Salesforce, Microsoft, Augment, Unblocked) **plus institutional publishers** (CIO, the ABA), which is the shape the rule names as not winnable. Conversion is the weaker half anyway: this searcher has an agent running already and wants to fix an instruction, not book a build day |
+| 2 | what happens to the AI workflow my business depends on if Claude or ChatGPT has an outage, single provider dependency small business UK | **No** (absent from 16) | TechRadar Pro x3, Forrester, Cloud Security Alliance x2 (two 2026 research notes on AI provider concentration risk), BusinessCloud x3, QA.com x2, TechRound x2, Internet Retailing, expert-zoom.com, Hacker News | **DECLINED, closed outright.** Analyst houses and the IT trade press writing enterprise business-continuity, which is the institutional wall in its resilience costume. Conversion fails too: this searcher wants a continuity plan and a second provider, not a day in a room. **One arm is worth keeping for a later cycle and is noted in the pipeline**: the engine's own advice to "keep a manual fallback for anything irreversible" is this site's published "a workflow that fails well is one that stops rather than guesses", and an outage is the extreme case of it. That is a future question heading on an existing page, not a guide, and not this cycle's - the standing limit is one such improvement per cycle |
+| 3 | can an AI agent handle customer emails in more than one language for a small UK business, hands-on training build a multilingual workflow | **No** (absent from 16) | Zendesk x2, Klaviyo, Salesforce x2, Ada x2, Help Scout, DeepL, eesel, Robylon, myaifrontdesk x2, toolmage, **two Fiverr gig listings** | **DECLINED, closed outright.** The platform-vendor wall at its purest: every substantive source is a customer-service platform writing about its own email agent, and the only non-vendor results are freelancers selling the build. The buyer behind this query is shopping for a tool or a contractor, not for a day where they build their own. Even with an input from Drummond the page would be arguing with Zendesk on a query whose searcher wants Zendesk |
+| 4 | a client told us not to use AI on their work, how should a UK consultancy or agency handle a client who objects to AI being used | **No** (absent from 19) | ACCA `Engagement letters, AI and PCRT` x10 regional copies, Linklaters, Beale & Co, RICS `opting out of AI in surveying`, CLSB Ethics Hub (scenario: your client doesn't want you to use AI), AccountingWEB, ICAEW, Mills & Reeve, SprintLaw, O'Dwyer's PR, The Drum | **DECLINED, closed outright, and it is a near-miss worth recording.** The engine said in its own words that it found "no single guide for this exact situation", which is the declared blank this loop normally acts on - and the answer it then assembled runs entirely through engagement letters, explicit consent, contractual AI restrictions and termination rights. Professional bodies and law firms own it because it is their subject. Rule 7's "if a claim cannot be verified, remove it" applies to writing one at all: this site cannot be a source on engagement-letter drafting, and a general version would restate ACCA. Same reasoning as the 8 December closures of the Equality Act and consumer-disclosure probes |
+
+**What the re-ask changed, stated plainly so no later cycle re-pitches `G-24` as a guide.** The 20:00 cycle did
+everything right and its probe was honest; a second phrasing simply returned more of the field, which is what a
+second phrasing is for. The sentence it identified is still real and still absent from all 18 sources: **a
+known-answer canary gives a false all-clear after a process change, because the agent faithfully reproduces the
+old right answer.** The engine's "drift" covers responses going gradually stale; nothing in the field says the
+early-warning device actively misleads you in this one case. That sentence did not need a new page in a field
+owned by AWS and ServiceNow. It needed to be on the page that recommends the canary, which is where it now is -
+`how-to-notice-when-an-ai-workflow-is-wrong`, as the question heading "What if the process changed and the agent
+did not?", with the capsule extended to carry it. That is a refresh, the first of a permitted two today.
+
+**Off-page.** The four probes returned 69 distinct sources. `accountingweb.co.uk`, `techround.co.uk` and `qa.com`
+are already on `outreach/review-list.md`, checked rather than assumed. One new host is filed there:
+`businesscloud.co.uk`. Everything else is a platform vendor, a law firm, a professional body, an analyst house or
+a trade title, and none is a listing route for a one-day Oxford bootcamp. **Nothing was contacted, submitted,
+claimed or paid for, and no account was made.**
+
 ## 2026-12-08 (20:00 UTC cycle) - FOUR GENUINELY NEW AXES, FIFTH CONSECUTIVE CYCLE WITHOUT A RE-RUN, AND ALL FOUR DECLINED. THREE OF THEM SIT BEHIND THE SAME WALL AND IT IS THE HARDEST ONE IN THIS LOG: GOV.UK PLUS THE UK LEGAL PROFESSION. THE CYCLE'S CHANGE CAME FROM A LINK CENSUS INSTEAD, AND THE ONE PROBE WORTH KEEPING NAMES A CAUSE OF WORKFLOW FAILURE NO PAGE HERE HAS EVER NAMED
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the

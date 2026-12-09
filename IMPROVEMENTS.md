@@ -4833,6 +4833,169 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 9 Dec 2026 (02:00 UTC cycle) - the queue's first `READY` row was re-asked once in a buyer's own words before it was spent, and the verdict did not survive the re-ask. No guide was written. The one sentence the field genuinely lacks shipped onto the page that recommends the device it breaks: a known-answer canary gives a false all-clear after a process change. 6 of 210 built files changed, 2 public URLs
+
+**Search Console: unavailable from this cloud session, attempted and recorded rather than waved off.**
+`GSC_SERVICE_ACCOUNT_KEY` is unset in this environment, so `search-console-export.yml` has written nothing
+across roughly thirty consecutive green runs, and `seo-data/` holds no export, CSV or JSON newer than
+`2026-12-04-search-console.md`. There are no API credentials and no browser route to Drummond's logged-in
+property. **STATE.md task 4 is still the one item that unblocks rule 4.** This cycle ran under rule 5.
+
+**Rule 4 was re-read, and both of its live candidates are fenced rather than exhausted.** The 4 December
+reading's biggest zero-click query is `why does the scout playbook include a human review step?` - 93
+impressions, position 6.8, no clicks - on `/guides/scout-drafter-reviewer-pattern/`, and
+`/guides/agentic-ai-for-finance-teams/` was worked on 4 December. **The 8 December 20:00 entry fenced both
+pages until a cycle with browser access reads their CTR, this cycle has no such access, and neither page was
+touched.** `/events/` at position 13.2 carries a standing "leave it". The one remaining zero-click query with
+volume, `oxford generative and agentic ai programme` (86 impressions), is Saïd Business School's own programme
+name and is already decided as must-stay-unactioned.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at CONNECT
+by this sandbox's egress proxy (HTTP 403), as on every cycle since 12 October, so `build.txt` could not be read
+and **no live page was inspected before this change**. The Actions API gave the state instead: `Deploy to GitHub
+Pages` and `CI` both `completed/success` for `75d57d7`, which `git fetch` confirms is `origin/main`'s tip and
+the local HEAD, the deploy finishing 20:16 UTC on 8 December, **nothing queued and nothing in flight**.
+`luma.com` is refused the same way, so **no event fact was read - and none was needed: this change names no
+date, venue, cohort or price.**
+
+**The decision this cycle turns on, and it is a decline rather than a publication.** `seo-data/guide-pipeline.md`
+carried `G-24`, the first `READY` row the queue has ever held, left unwritten at 20:00 only because 8 December
+had already used both of its permitted guide refreshes. Today had used none, the week has 0 new guides against a
+limit of 3, and the newest `publishDate` in `src/content/guides/` is still 20 October. So the row was due. **The
+standing topic-probe rule requires a search immediately before writing any new guide, so the axis was re-asked
+once in a buyer's phrasing rather than ours** - *"the way we do the job changed and our AI agent is still
+following the old instructions"* - and the field came back fuller than the 20:00 probe recorded:
+
+- **"Not one is written for a person who runs a business" no longer holds.** `automation.com` carries "The
+  procedure changed. Did AI get the memo?", titled for this question almost word for word, and a freelance
+  developer's blog carries "How to maintain AI workflows during system changes".
+- **"Winnable on being the only plain-English answer" is weaker still.** The engine did not declare a blank. It
+  returned a confident six-point method - map agents to the processes they depend on, notify owners on change,
+  find every affected artefact, review on a schedule, version the instructions, keep approval with the business
+  - and a name for the failure mode, *drift*. An engine with that much to quote does not need a page from us.
+- **The rest of the field is the two shapes the winnability rule excludes**: platform vendors writing about
+  their own products (AWS Well-Architected, ServiceNow, Salesforce, Microsoft Learn, Augment, Unblocked) and
+  institutional publishers (CIO.com, the American Bar Association).
+- **Conversion was always the weaker half.** This searcher already has an agent running and wants to fix an
+  instruction, not book a day in a room.
+
+**So no guide was published, and the 20:00 cycle was not wrong - it was testable.** Its probe was honest; a
+second phrasing simply returned more of the field, which is what a second phrasing is for. The lesson is written
+into the pipeline in one line: **a `READY` row is a hypothesis about a field, and the cheapest test of it is one
+re-ask in the buyer's words immediately before writing.**
+
+**What survived the re-ask, and it is the change.** One sentence is still absent from all 18 sources: **a
+known-answer canary gives a false all-clear after a process change, because the agent faithfully reproduces the
+old right answer, which is now the wrong one.** The field's "drift" describes responses going gradually stale;
+nothing in it says the early-warning device actively misleads you in this one case. That sentence does not need
+a page of its own in a field owned by AWS and ServiceNow. **It needs to be on the page that recommends the
+canary**, which until tonight recommended it without qualification.
+
+**The change, and it writes no new fact.** One question heading and four paragraphs added to
+`src/content/guides/how-to-notice-when-an-ai-workflow-is-wrong.md`, placed immediately after "Four things that
+actually catch it" and before "What good failure looks like": **"What if the process changed and the agent did
+not?"** Both halves of the answer were already published on this site and are joined rather than invented:
+
+1. That guide's own canary bullet lists **only external causes** - "a model update, a source that reorganised
+   itself, a document that is no longer where it was" - and the new section says so in its first line.
+2. `where-the-human-goes-in-an-agentic-workflow`'s "At the standard" section already says the written standard
+   is **"yours to write and to keep current"**, and that exact phrase is the anchor text of the new internal
+   link, so the claim is attributed to the page that makes it.
+
+The capsule was extended by one clause to carry the new answer, because the capsule is the paragraph engines
+quote: it now ends "...knowing which step failed, and a standard you update when your own process changes"
+(60 words, inside the schema's 30-75 band). **`description` and `seoTitle` were deliberately left alone** - the
+description still says "Four checks", which is still literally true because the four bullets are still four, and
+changing a SERP snippet on a page whose CTR this session cannot measure would be a blind edit.
+
+**Why this is a refresh and not a near-duplicate of the guide it links to.** `where-the-human-goes` answers
+*where* a person belongs; this answers *what goes stale when nobody owns the standard*. Asserted rather than
+assumed: the new section is the only place on the site where the words "process changed" appear next to the
+canary, and the reciprocal link is new in that direction - `where-the-human-goes` already linked here, and this
+page had never linked back.
+
+**Three further axes probed, all new in vocabulary, all declined, and the verdicts are in
+`seo-data/geo-citations.md`.** Provider outage and single-provider dependency: analyst houses and the IT trade
+press on enterprise business continuity, closed - though **one arm is kept for a later cycle**, because the
+engine's "keep a manual fallback for anything irreversible" is this site's published "a workflow that fails well
+is one that stops rather than guesses", and an outage is the extreme case of it. Multilingual customer email:
+the platform-vendor wall at its purest, Zendesk, Klaviyo, Ada, Help Scout and DeepL writing about their own
+email agents, with two Fiverr gigs as the only non-vendor results, closed. A client who forbids AI on their
+work: **the engine declared a blank** - "no single guide for this exact situation" - and it is still closed
+outright, because the answer runs through engagement letters, explicit consent and termination rights, the field
+is ACCA, Linklaters, RICS, ICAEW and the CLSB ethics hub, and rule 7 forbids writing a claim this site cannot
+verify. Same ground as the 8 December Equality Act and consumer-disclosure closures.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, and every line was compared against a baseline
+build of the unmodified tree rather than against memory: **3,351 internal links across 69 pages all resolve**
+(3,350 before; the one new link is this change's); 69 pages schema-valid; **21 Event nodes (8 top-level, 13
+nested entity), 22 FAQPage nodes, 1,591 resolving graph references, 59 breadcrumb trails, all titles and
+descriptions unique - every one identical to the baseline.** The FAQPage count is unchanged on purpose: this
+guide has `faqFromHeadings` off, so a question heading adds no node and no markup says anything the page does
+not. All five date assertions pass against six past cohorts, including "58 indexable pages carry no passed
+cohort date written as upcoming", and `check:dates` still forecasts 5 windows on 5 pages from 6 source files
+when Cohort 5 passes on 28 January 2027 - **this change adds nothing to that sweep, because it types no date.**
+The 11 outbound warnings and 0/11 third-party reachability are this sandbox's egress policy, not a regression.
+
+**Rule 8's inspection condition is satisfied rather than waived.** Headless Chromium confirmed working, the
+built tree served locally over HTTP, and the page read at **375 and 1280px**: **28 assertions, 0 failed.** Zero
+horizontal overflow at both; the new heading present exactly once and visible; the section's middle paragraph at
+opacity 1 after a full scroll, so the reveal animation completes on it; the heading order asserted as
+`Four things that actually catch it` → `What if the process changed and the agent did not?` →
+`What good failure looks like`; anchor text exactly "yours to write and to keep current"; link colour
+`rgb(154, 123, 35)`, which is bronze `#9A7B23`, the house link colour; a 314x52 tap target at 375px; the four
+original checks, the known-answer bullet and the closing call to action all still present; and no em dash
+anywhere in the rendered `<main>`. The only console errors are two `ERR_TUNNEL_CONNECTION_FAILED` from the
+egress policy refusing googletagmanager.
+
+**Voice checked mechanically on the new copy**: zero em dashes, zero banned words, zero exclamation marks, zero
+US spellings.
+
+**The measurement.** **6 of 210 built files changed, none added, none removed**, measured by building the
+unmodified tree first, copying `dist`, then building again and diffing the two trees rather than inferring: the
+guide page, `/guides/` (its card eyebrow renders `updatedDate`'s month, which moved from August to December),
+`llms-full.txt`, `rss.xml`, `sitemap-0.xml` and `sitemap-index.xml`. `scripts/indexnow-ping.mjs` maps a guide
+content file to **2 public URLs**, `/guides/<slug>/` and `/guides/`, and `IMPROVEMENTS.md`, `seo-data/` and
+`outreach/` are all exempt from its whole-site branch, so the three record files add nothing to the submission.
+**This was read out of the script's source rather than run**; the standing instruction is never to run the ping
+by hand, and the job fires itself after the deploy publishes the commit SHA.
+
+**Known candidate 1 is already closed, checked rather than assumed.** The prompt still lists the
+`indexnow-ping.mjs` mapping of `src/lib/home.ts` to the whole sitemap as an open defect. Line 126 of that script
+maps it to `/` alone, and the comment dates the fix to 9 November 2026. Nothing to do.
+
+**Off-page: no new listing host, the sixteenth consecutive cycle, but one new mention route.** The four probes
+returned 69 distinct sources. `accountingweb.co.uk`, `techround.co.uk` and `qa.com` are **already on
+`outreach/review-list.md`**, checked rather than assumed. One genuinely new host is filed there:
+`businesscloud.co.uk`, a UK tech title that publishes named practitioner opinion on practical AI, offered as a
+contributed-piece route rather than a listing, and flagged as unread because the egress proxy refuses it.
+Everything else is a platform vendor, a law firm, a professional body, an analyst house or a trade title.
+**Nothing was contacted, submitted, claimed or paid for, and no account was made.**
+
+**New guides this week: 0**, and that is the correct number rather than a shortfall. The newest `publishDate` in
+`src/content/guides/` is still 20 October 2026 and there are still 32 guides. Drummond asked on 7 December for a
+guide roughly every other day; the gate he also set is that a cycle publishes only from a `READY` row and never
+to keep a cadence, and tonight the only `READY` row failed its pre-write probe. **The queue is now empty of
+`READY` rows again**, which is the one thing in this report that needs him.
+
+**Expected benefit, with the honest ceiling.** A guide that recommended a known-answer canary without
+qualification now says where that device actively misleads, on the one page a reader lands on when they suspect
+their workflow has gone quietly wrong. It adds the reciprocal internal link between the site's two durability
+guides, and the extended capsule gives an answer engine something to quote for a question nobody in the field
+answers in plain English. The ceiling: this is four paragraphs on a guide the 4 December Search Console reading
+does not list in its top ten, and the site's binding constraint is still off-page - `Organization.sameAs` is
+still empty.
+
+**For Drummond, unchanged except for the last line.** STATE.md task 4 (the Search Console service account) is
+still the one item that unblocks rule 4, and it now also fences the two live rule-4 candidates, which no
+headless cycle may touch. Backlog 22 (outcomes for the six cohorts that have now run) is still the biggest piece
+of proof the site is missing. Backlog 90 (the empty booking frame) still waits on one of the three decisions
+written there. The LinkedIn Company Page and the Eventbrite listing still need only a yes. **New tonight: the
+guide queue has no `READY` row left**, so the next cycles publish nothing new unless the open questions get
+answers - `G-23` (is there a publishable route to a conversation before booking), `G-25` (has anyone built
+against a system with no API on one of these days) and the 24 `NEEDS INPUT` rows, each needing one fact only
+he has.
+
 ### 8 Dec 2026 (20:00 UTC cycle) - the one guide closer of five that never got the durable pointer, found by a link census rather than by a probe. It is the half the 3 December sweep could not finish under a red build, and tonight it names the only day on sale instead. Separately, four new GEO axes, four declines, and three of them behind the hardest wall in this log. 4 of 210 built files changed, 2 public URLs
 
 **Search Console: not re-attempted, and the reason is the same one the last four cycles recorded.**

@@ -11,6 +11,24 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One UK tech title, offered as a contributed-opinion route rather than a listing: `businesscloud.co.uk`.**
+  9 Dec 2026 (02:00 UTC cycle), found in the sources of a GEO probe on what happens to a business workflow when
+  an AI provider has an outage. **Nothing contacted, submitted, claimed, signed up for or paid for, and no
+  account was made.** The sandbox's egress proxy refuses almost every third-party host, so **nothing was read on
+  the site itself: this is what two searches returned about it and no more.**
+  - **Why it surfaced.** Three of the probe's sixteen sources were BusinessCloud, including an opinion piece
+    titled "Why the Microsoft outage should be a wake-up call for AI users". So it publishes named practitioner
+    opinion on practical AI for UK businesses, which is the shape Drummond already writes in.
+  - **Why it is worth a look rather than a listing submission.** It is a news and opinion title, not a directory,
+    so the realistic ask is a contributed piece, not an event listing. One accepted byline is a third-party
+    mention of the entity, and `Organization.sameAs` is still empty.
+  - **Checked before filing**: zero hits for `businesscloud` anywhere in `outreach/`, `IMPROVEMENTS.md`,
+    `STATE.md` or `seo-data/`. `accountingweb.co.uk`, `techround.co.uk` and `qa.com`, which the same probes
+    returned, are **already on this list** and were not duplicated.
+  - **Needs Drummond**: whether he wants to pitch trade titles at all, and if so whether this one is worth the
+    hour ahead of the LinkedIn Company Page and the Eventbrite listing, which are still the two cheapest.
+
+
 - **A partnership lead rather than a listing, and the first one this list has found that is both in Oxford and
   already sitting in front of a room of Oxfordshire SME owners: the Small Business Charter, and specifically
   Oxford Brookes Business School's delivery of Help to Grow: Management.** 8 Dec 2026 (08:00 UTC cycle), found in
