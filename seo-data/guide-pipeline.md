@@ -146,6 +146,16 @@ the provider directly - but **`/office-hours/` is a deliberately unlisted voice 
 the answer, linked, or referred to.** If the only honest route is the published email address, the row should
 be closed rather than written: "email us and ask" is not a guide.
 
+**G-22 is weaker than it was, measured 9 December 2026 (08:00 cycle) and recorded so the next cycle does not
+take it on the old reading.** An unrelated probe - whether an agent you built can work alongside an outsourced
+bookkeeper - produced, unprompted, *"ask for a parallel run for a month or two, comparing the agent's output
+with the bookkeeper's close"*. That is G-22's question answered with a number, in a field (Sage, Intuit, Xero,
+IRIS, ICAEW, AccountingWEB) that does not need a page from us. It does not close the row: the field answered
+it inside one vertical, for one task, and the input the row actually wants is still his own rule. **But the
+bet this row rests on is narrower than it looked on 8 December**, and a cycle promoting it to `READY` has to
+beat "a month or two, run both, compare" rather than a blank. Probe it again before writing, in the buyer's
+words, as the 9 December 02:00 lesson requires.
+
 **Read the winnability note before writing any of the three.** None of these fields is winnable as it stands -
 G-21 is owned by gov.uk, G-22 by automation vendors, and G-23 by universities, FE colleges and competitors'
 own marketing - so a page here is a bet on being the thing an engine quotes

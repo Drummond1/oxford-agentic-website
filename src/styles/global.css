@@ -238,12 +238,20 @@ a {
  * Inline links in reading copy: rust, brightening to amber on hover — the one
  * link colour in the guidelines. Scoped to prose so it never touches nav,
  * buttons or card links, which carry their own treatment.
+ *
+ * `.facts__programme` and `.profile__teaches` are both one-sentence paragraphs
+ * outside a prose block whose links read as reading copy, so each is named here
+ * rather than given its own colour: a link in body type that is not rust is the
+ * only kind of link this site does not have. Measured the first time
+ * `.profile__teaches` shipped - it came out ink on all eight profiles at both
+ * widths, because a bare paragraph inherits `a { color: inherit }` above.
  */
 .prose a,
 .article a,
 .story a,
 .body-copy a,
-.facts__programme a {
+.facts__programme a,
+.profile__teaches a {
   color: var(--rust);
   text-decoration: underline;
   text-decoration-thickness: 1px;
@@ -261,7 +269,8 @@ a {
 .article a:hover,
 .story a:hover,
 .body-copy a:hover,
-.facts__programme a:hover {
+.facts__programme a:hover,
+.profile__teaches a:hover {
   color: var(--gold);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.12em;

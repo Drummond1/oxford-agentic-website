@@ -68,6 +68,54 @@ very nearly every row where the site won, and that is how "cited on one" came to
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
 
+## 2026-12-09 (08:00 UTC cycle) - FOUR GENUINELY NEW AXES, THREE DECLINED ON THE GATES AND THE FOURTH IS A REACH PROBE THAT IS THE FINDING: ASKED THE QUESTION EVERY BUYER WHO MISSED COHORT 4 WILL ASK THIS WEEK, THE ENGINE RETURNED TWO LUMA PAGES FOR DAYS THAT HAVE ALREADY RUN, NOT THIS DOMAIN, SAID IT COULD NOT FIND A JANUARY 2027 DATE, AND SENT THE BUYER TO SAID AND IMPERIAL INSTEAD. THE CYCLE'S CHANGE CAME FROM A LINK CENSUS
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N sources
+returned", not a position.
+
+**Production could not be read, as on every cycle since 12 October.** `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403) and `luma.com` fails to resolve through the fetch tool, so no live page, no
+`build.txt` and no Luma fact was read. **No event fact was needed: this cycle's change types no date, venue,
+cohort or price.**
+
+**Axis selection.** The index the header mandates was rebuilt with the corrected two-arm command and read in
+full: **925 distinct question strings**. The four below appear nowhere in it.
+
+| # | question | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | we are switching from Xero to QuickBooks will the AI agent workflow I built still work how much do I have to rebuild small business (business-software migration axis - distinct from the AI-provider lock-in and model-update axes already worked, which ask what happens when the *model* changes, never when the *system underneath* changes) | **No** | Intuit's own help articles (5 of 19), Xero's own app marketplace (5), migration vendors writing about their own converters (webgility, q2x, mmc convert), two API-comparison posts from integration vendors (apitracker.io, satvasolutions), one Intuit community thread | **DECLINED on winnable.** The field is the two vendors whose products the question names, plus the conversion tools that sell the move between them. There is no shape of page here that is not either Intuit's, Xero's, or a converter's. The honest answer is also mostly theirs: field mapping, OAuth re-auth, chart-of-accounts limits. Nothing this site could add is the part the searcher needs. |
+| 2 | our bookkeeper does our month end can an AI agent I built work alongside an outsourced accountant what do I tell them small business UK (the external-adviser axis - every prior workflow-handover probe asked about colleagues inside the business, never about a supplier who already does the work) | **No** | Sage (3 of 18), Intuit/QuickBooks UK blog (2), Xero, IRIS, ICAEW, AccountingWEB (2), one AI agency selling automation to accountants, one small-business title | **DECLINED on winnable, and it is the accountancy wall at full height**: the three accounting platforms, the professional body and the trade press, all on their own subject. **One thing in it is worth keeping and it belongs to the guide queue, not here:** the engine's own answer told the buyer to *"ask for a parallel run for a month or two, comparing the agent's output with the bookkeeper's close"*. That is `G-22`'s question (how long do you run the new workflow beside the old one), and it means the field does answer `G-22` after all, in at least one vertical. Recorded against that row. |
+| 3 | our weekly report has to go out at 9am Monday can I depend on an AI workflow for something with a hard deadline what happens if it fails overnight small business (the deadline axis - the reliability probes in this log all ask whether output is *correct*, never whether it arrives *in time*) | **No** | dev.to (4 of 10), hashnode, indiehackers, UiPath's own blog, Zendesk's own blog, one analytics consultancy | **DECLINED, and on the rarer limb: the field answers it, and answers it well.** The engine returned, unprompted, *"keep a manual fallback"*, *"make it fail loudly"*, *"add a check step"* and *"schedule an early run... so you have time to fix or fall back before 9am"*. The last of those is the one sentence this site does not publish anywhere, and the reason not to write it is that the field just did. Note what the first three are: they are this site's published *"a workflow that fails well is one that stops rather than guesses"*, its human review step, and `how-to-notice-when-an-ai-workflow-is-wrong`'s four checks, in a stranger's words. **This also closes the arm the 02:00 cycle kept open** - the manual-fallback-for-anything-irreversible idea it carried forward from the outage probe. The field holds it. Do not re-pitch. |
+| 4 | missed the December Oxford agentic AI bootcamp when is the next cohort January 2027 how do I book a place one day hands-on (dated commercial reach probe, in the words of the buyer who read about Cohort 4 after 3 December. The same shape as the 14 Nov "missed the November cohort" probe, re-aimed at the cohort that has just passed) | **No** | `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s`, **both for days that have already run**; sbs.ox.ac.uk twice; lifelong-learning.ox.ac.uk and conted.ox.ac.uk five times between them; enspire.ox.ac.uk; Edinburgh and Imperial business schools; one offshore training aggregator | **The finding, and it is the thirteenth independent recording of the same failure, now with a date on it.** `oxfordagentic.com` is **absent from all 15 results** - including the Cohort 5 page, which is the only day on sale and names 28 January 2027 in its title, its prose and its `Event` node. What the engine found instead was our own Luma listings for Cohort 1 (St Anne's, July) and Cohort 2 (Worcester, September), and it reported them as the place to book: *"The listings are at luma.com/k7c2rm5s and luma.com/oxfordagentic2, and the second page has a Get Tickets option... Sign up for updates there if the next cohort isn't posted yet."* It then said in its own words that it **could not find a January 2027 date**, and recommended Saïd's online Oxford Generative and Agentic AI Programme and Imperial's seven-week online course as the alternatives. |
+
+### What probe 4 settles, and what it does not
+
+- **It is not an on-page gap, and that was checked rather than assumed.** The January date is on the homepage in
+  prose twice, on 12 of 68 indexable pages, in `llms.txt`'s "Next events" section as the only entry, and inside
+  the `/events/` `ItemList` as a full `EducationEvent` with `startDate`, venue and `InStock` offer. Cohort 1's
+  own `Event` node already carries `sameAs: ["https://luma.com/k7c2rm5s"]`, so the site already ties the passed
+  listing the engine quoted to a page that says *"Took place on Tuesday, 21 July 2026"*. **Every on-domain half
+  of this is already done.**
+- **What is left is the half that needs Drummond**, and it is backlog 2b: `Organization.sameAs` is still empty,
+  there is still no third-party record of this business that an engine can reach, and the records it does reach
+  are two Luma pages for days that have run. **Nothing a cycle can ship changes that.**
+- **The new detail worth having**: this is the first probe in the log to catch the engine recommending named
+  competitors *by name* in direct answer to a dated query for our own cohort. Saïd's programme is also the
+  site's biggest zero-click Search Console query (86 impressions, position 9.9) and is decided as
+  must-stay-unactioned. Recorded, not actioned.
+
+### Hosts checked against the repository before anything was written
+
+The four probes returned 62 distinct sources. `enspire.ox.ac.uk`, `lifelong-learning.ox.ac.uk`,
+`conted.ox.ac.uk`, `learnersink.com`, `indiehackers.com`, `enterprisedna.co`, `accountingweb.co.uk`,
+`icaew.com`, `businesscloud.co.uk`, `sage.com`, `lilachbullock.com`, `dev.to` and `hashnode.com` are **already
+on `outreach/review-list.md`**, checked by grep rather than assumed. The four that are not - `uipath.com`,
+`optimizesmart.com`, `apitracker.io` and `webgility.com` - are an RPA vendor, an analytics blog, an API
+directory and an accounting-migration tool, none of them a credible listing, mention or contributed-piece route
+for a one-day Oxford bootcamp. **No new host filed, the seventeenth consecutive cycle. Nothing contacted,
+submitted, claimed or paid for, and no account was made.**
+
 ## 2026-12-09 (02:00 UTC cycle) - THREE GENUINELY NEW AXES AND ONE DELIBERATE RE-ASK OF LAST NIGHT'S `G-24` IN A BUYER'S OWN WORDS, WHICH IS THE FINDING: THE RE-ASK RETURNS A FULLER FIELD THAN THE 20:00 PROBE RECORDED, INCLUDING A TRADE PUBLICATION WRITING PLAIN ENGLISH ON EXACTLY THE QUESTION, AND THE ENGINE ANSWERS IT CONFIDENTLY RATHER THAN DECLARING A BLANK. `G-24` IS THEREFORE NOT WRITTEN AS A GUIDE. THE ONE SENTENCE THE FIELD STILL LACKS SHIPPED ONTO THE PAGE THAT NEEDED IT
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the

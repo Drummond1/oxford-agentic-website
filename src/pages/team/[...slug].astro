@@ -78,6 +78,36 @@ const profileLinks = speaker
   : [];
 
 /*
+ * The bootcamps this person runs part of, each linked to its programme page.
+ *
+ * The eight `/team/<person>/` pages were the one page group on this site that
+ * the dead-end sweep never covered. Counted inside `<main>` on the built site:
+ * every profile carried the breadcrumb, an optional external link to the
+ * person's own company or LinkedIn, and "Back to the team". Not one linked a
+ * bootcamp, a programme page or a date. So a visitor who had just searched a
+ * facilitator by name - which the 4 December Search Console reading says is
+ * happening, `/team/` at 9.4% CTR and `/team/drummond-gilbert/` at 30%, the two
+ * best click-through rates on the site - could read who runs the day and then go
+ * nowhere but back to the index. The past branch of `events/[slug].astro` and
+ * four guide closers both answer "where next?"; these pages did not.
+ *
+ * Nothing here is a new claim. `/team/` already publishes this association
+ * visibly, as the programme heading each person is grouped under, and that
+ * heading already links the programme page - so this is the same fact and the
+ * same link, moved to the page a search result actually lands on. The verb is
+ * the index's own: its subline reads "Each runs part of a day".
+ *
+ * Derived from `groups`, which the index branch builds, so the order follows
+ * the programmes' own `order` field and a person added to a programme appears
+ * here with no second edit. A person in no group simply gets no line.
+ */
+const teaches = speaker
+  ? groups
+      .filter(({ people }) => people.some((person) => person.id === speaker.id))
+      .map(({ programme }) => programme)
+  : [];
+
+/*
  * The profile's search snippet: who the person is, then as much of their own
  * bio as a search result will show.
  *
@@ -256,6 +286,21 @@ function profileDescription(name: string, role: string, company: string | undefi
                     {label} →
                   </a>
                 ))}
+              </p>
+            )
+          }
+
+          {
+            teaches.length > 0 && (
+              <p class="profile__teaches">
+                Runs part of the day on{' '}
+                {teaches.map((programme, i) => (
+                  <>
+                    {i > 0 && (i === teaches.length - 1 ? ' and ' : ', ')}
+                    <a href={paths.programme(programme.data.slug)}>{programme.data.name}</a>
+                  </>
+                ))}
+                .
               </p>
             )
           }
@@ -452,6 +497,16 @@ function profileDescription(name: string, role: string, company: string | undefi
     text-transform: uppercase;
     letter-spacing: 0.12em;
     font-size: var(--step-xs);
+  }
+
+  /* A sentence rather than a label row: the programme names are five and six
+     words long, and the uppercase label treatment the two rows above use would
+     set "THE OXFORD SECOND BRAIN BOOTCAMP" twice over in a line of small caps.
+     Body type, the measure every other paragraph on the site is held to, and
+     the house link colour the prose above it already uses. */
+  .profile__teaches {
+    margin-block-start: 1.75rem;
+    max-width: var(--measure);
   }
 
   /* Was a single LinkedIn link until people with more than one arrived, at

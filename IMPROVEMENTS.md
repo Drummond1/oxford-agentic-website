@@ -4831,7 +4831,203 @@ Status: `todo` · `blocked` (why) · `doing`
       because here the engine did not merely prefer Luma to the domain: it served a buyer a date that had
       gone. Where an engine reads this entity, it reads Luma, and `Organization.sameAs` is still empty.
 
+185. `todo` (**two censuses run in the cycle that fixed the team profiles, both new in shape, both measured
+    and deliberately not taken, recorded so no cycle re-derives either as a defect**; measured 9 Dec 2026 in
+    the 08:00 UTC cycle on the built site)
+    - **(a) 28 question-and-answer pairs are byte-identical across two or more pages, and the most repeated
+      sits on six.** Counted by parsing every `FAQPage` node in `dist` and keying on question plus the first
+      200 characters of the answer: **108 distinct questions, 188 instances, 31 questions on more than one
+      page, 28 of those with an identical answer too**. The top of the list is *"Who is it not for?"* (8
+      pages), *"Do I need to be technical?"*, *"Can my organisation pay by invoice?"* and *"Who runs it?"* (7
+      each). It is the natural consequence of `faq.ts` sharing one answer set across the homepage, three
+      programme pages and the event pages, which is the right thing for a reader: the cohort page should
+      answer the invoice question without sending anyone to the programme page.
+    - **Why it was not acted on.** The candidate action is to suppress a shared answer from the markup on all
+      but one page, and three things argue against it. First, the premise would be a Google guideline about
+      duplicated `FAQPage` content **which this cycle could not verify** - `developers.google.com` was not
+      read, rule 7 forbids acting on an unverified claim, and the loop has twice been caught arguing from a
+      remembered rule. Second, FAQ rich results have been restricted to a narrow class of site since 2023, so
+      the SERP upside being protected is close to nil, while the loss is real: these nodes are what an answer
+      engine lifts, and the invoice answer on the Cohort 5 page is the one a buyer on that page needs.
+      Third, it would make the machine-readable page describe less than the visible page, which is the exact
+      fault the `profile__links` fix of 30 Oct was written to remove. **If it is ever taken, verify the
+      guideline first and change only the markup, never the visible prose.**
+    - **(b) `/guides/` publishes 32 titles and URLs and not one description; `/events/` publishes whole
+      entities.** Both hub pages carry a `CollectionPage` whose `mainEntity` is an `ItemList`, and the two
+      are built to different depths: an `/events/` `ListItem` nests a full `EducationEvent` with
+      `description`, `startDate`, `endDate`, `eventStatus`, `location` and `offers`, while a `/guides/`
+      `ListItem` nests an `Article` with `@id`, `name` and `url` and nothing else. So the page an engine reads
+      to find out what this site answers carries 32 headlines and no summaries, which is the same shape as
+      the defect the 1 December cycle fixed on `/events/` - the dates it published were in the cards and not
+      in the list.
+    - **Why it was not taken either, and this is the weaker half of the pair.** The `/events/` fix had a
+      question behind it ("when is the next cohort?") that the page was failing to answer machine-readably,
+      and a Search Console query to point at. There is no equivalent question for `/guides/`: the capsule an
+      engine would quote is already on each guide's own page, in that page's own `Article` node, and every one
+      of the 32 is one internal link away and in the sitemap. The honest expected gain is that a retrieval of
+      `/guides/` alone returns 32 summaries rather than 32 titles, which is worth something and is not worth
+      guessing about. **Take it only with evidence that `/guides/` is itself being retrieved** - it is not in
+      the 4 December reading's top ten - and if taken, add `description` and `datePublished` only, from the
+      frontmatter already validated by `content.config.ts`, with no new prose.
+
 ## Shipped
+
+### 9 Dec 2026 (08:00 UTC cycle) - the one page group the dead-end sweep never covered, found by counting links inside `<main>` rather than by a probe: all eight `/team/` profiles ended on "Back to the team" and linked no bootcamp, on the two pages with the best click-through rates this site has. They now carry the association `/team/` already publishes, as a sentence in the index's own words. 9 of 210 built files changed for a real reason, 58 more only in a hashed stylesheet URL
+
+**Search Console: unavailable from this cloud session, attempted and recorded rather than assumed.**
+`GSC_SERVICE_ACCOUNT_KEY` is unset in this environment, so `search-console-export.yml` has written nothing
+across roughly thirty consecutive green runs - the latest at 17:01 on 8 December - and `seo-data/` holds no
+export, CSV or JSON newer than `2026-12-04-search-console.md`. There are no API credentials and no browser
+route to Drummond's logged-in property. **STATE.md task 4 is still the one item that unblocks rule 4.** This
+cycle ran under rule 5.
+
+**Rule 4 was re-read, and its two live candidates are fenced rather than exhausted.** The 4 December reading's
+biggest zero-click query, `why does the scout playbook include a human review step?` (93 impressions, position
+6.8), belongs to `/guides/scout-drafter-reviewer-pattern/`, worked on 8 December;
+`/guides/agentic-ai-for-finance-teams/` was worked on 4 December. **The 8 December 20:00 entry fenced both
+until a cycle with browser access reads their CTR, this cycle has no such access, and neither was touched.**
+`/events/` carries a standing "leave it" at position 13.2. `oxford generative and agentic ai programme` (86
+impressions) is Saïd Business School's own programme name and stays unactioned - **this cycle's probe 4 found
+an engine recommending that exact programme to a buyer asking for our January day**, which is recorded in
+`seo-data/geo-citations.md` and changes nothing about the decision not to target it.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at CONNECT
+by this sandbox's egress proxy (HTTP 403), as on every cycle since 12 October, so `build.txt` could not be read
+and **no live page was inspected before this change**. The Actions API gave the state instead: `Deploy to GitHub
+Pages` and `CI` both `completed/success` for `3b18e06`, which `git fetch` confirms is `origin/main`'s tip and
+this checkout's HEAD, the deploy finishing 02:10 UTC on 9 December, **nothing queued and nothing in flight**.
+The ledger's step 0 was followed: HEAD matched the Actions `head_sha`, while the local `main` branch sat two
+commits behind at `02948a8` and was deliberately not checked out. `luma.com` fails to resolve, so **no event
+fact was read - and none was needed: this change types no date, venue, cohort or price.**
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds no `READY` row: `G-24`, the only one
+it has ever carried, was demoted at 02:00 today when its pre-write probe returned a fuller field than the row
+assumed. **A queue with no `READY` row means no guide ships**, so none did. 32 guides, newest `publishDate`
+still 20 October, **0 new guides this week against a limit of 3**.
+
+**Four GEO probes, four axes new against the full 925-string index, three declined on the gates and the fourth
+is a reach probe.** Full verdicts in `seo-data/geo-citations.md`. The declines: business-software migration
+(Intuit and Xero on their own products, plus the converters that sell the move between them); the outsourced
+bookkeeper (Sage, Intuit, Xero, IRIS, ICAEW, AccountingWEB - the accountancy wall at full height); and the hard
+deadline, which **declines on the rarer limb, that the field answers it well**. That third one closed something
+open: the engine returned *"keep a manual fallback"*, *"make it fail loudly"*, *"add a check step"* and
+*"schedule an early run so you have time to fall back"* unprompted, which **retires the manual-fallback arm the
+02:00 cycle carried forward from the outage probe**. The bookkeeper probe also produced *"ask for a parallel run
+for a month or two"* - that is `G-22`'s own question answered with a number, and it is recorded against that
+row in the pipeline, which is now a weaker bet than it looked on 8 December.
+
+**Probe 4 is the finding, and it is the thirteenth recording of the same off-page failure with a date on it.**
+Asked the question every buyer who read about Cohort 4 too late will ask this week - *"missed the December
+Oxford agentic AI bootcamp, when is the next cohort, January 2027, how do I book"* - the engine returned 15
+sources, **not one of them this domain**, and two of them our own Luma listings for days that have already run
+(`luma.com/k7c2rm5s`, Cohort 1 at St Anne's in July, and `luma.com/oxfordagentic2`, Cohort 2 in September). It
+told the buyer to book there, said in its own words that it could not find a January 2027 date, and offered
+Saïd's online programme and Imperial's seven-week course instead. **The on-domain half was checked rather than
+assumed and is already done**: 28 January 2027 is on the homepage twice in prose, on 12 of 68 indexable pages,
+the only entry under "Next events" in `llms.txt`, and a full `EducationEvent` inside the `/events/` `ItemList`;
+Cohort 1's own node already carries `sameAs: ["https://luma.com/k7c2rm5s"]`, tying the listing the engine quoted
+to a page that says it took place in July. **What is left is backlog 2b and 184, and both are Drummond's.**
+
+**So the change came from a census, and it is the one page group the dead-end sweep never covered.** Counting
+links inside `<main>` on the built site, every one of the eight `/team/<person>/` pages carried the breadcrumb,
+an optional external link to the person's own LinkedIn or company, and "Back to the team". **Not one linked a
+bootcamp, a programme page, a date or `/events/`.** The sweep that produced "no guide dead-ends", "past event
+pages were checked for a dead end and have none" and the four guide closers of 29 November never reached these
+pages, and `/team/josh-lawman/` is a deliberate redirect rather than a ninth profile, checked before counting.
+
+**Why these pages and not some other eight.** They are where this site's click-through actually is. In the only
+fresh Search Console reading the loop has, **`/team/` is the second-most-clicked page on the site** - 6 clicks,
+64 impressions, **9.4% CTR at position 8.0** - and **`/team/drummond-gilbert/` has the highest CTR on the site
+at 30%**, position 4.9. People search a facilitator by name, land, read who runs the day, and until today the
+only thing the page offered them was the index they came from.
+
+**The change, and it writes no new fact.** One paragraph on the profile branch of
+`src/pages/team/[...slug].astro`, between the external links and "Back to the team": *"Runs part of the day on
+The Oxford Agentic Bootcamp, The Oxford Second Brain Bootcamp and The Oxford Agentic Coding Bootcamp."*, each
+name linking its programme page. Both halves are already published here and are joined rather than invented:
+
+1. **The association** is what `/team/` already shows - every person is listed under the programme heading they
+   belong to, and that heading already links the programme page. The same fact and the same link, moved to the
+   page a search result lands on.
+2. **The verb** is the index's own subline, *"Each runs part of a day"*.
+3. It is derived from `groups`, the structure the index branch already builds, so the order follows the
+   programmes' `order` field and a person added to a programme appears here with no second edit. A person in no
+   group gets no line at all.
+
+**It also brings the page level with the graph rather than ahead of it.** The join already existed machine-
+readably, pointing the other way: `CourseInstance.instructor` and 21 `Event.performer` entries name these people
+by their `/team/` `@id`. The visible page was the half that did not say so. **No schema was added or changed.**
+
+**Why this is not backlog 24 or 106, which are Drummond's call.** Those two measure *inbound* links to the
+profiles and turn on a positioning question - whether 32 guide bylines should anchor his name to his own page,
+against the 9 October preference that the site read as a team rather than as one person. This is the opposite
+direction, *outbound*, it anchors no personal name, and it is internal linking, which rule 5 names. **Neither
+item is advanced or pre-empted by it and both still need his answer.**
+
+**One assertion failed first, and the fault was real.** The links came out ink
+(`rgb(5, 24, 23)`) on all eight profiles at both widths, not the house bronze: a bare paragraph outside a prose
+block inherits `a { color: inherit }`. Fixed in the one place this codebase keeps the one link colour - the
+`.prose a, .article a, .story a, .body-copy a, .facts__programme a` list in `global.css`, where
+`.facts__programme` is the exact precedent, a one-sentence paragraph outside a prose block whose link reads as
+reading copy. **The cost of that choice, measured rather than estimated**: `global.css` is a hashed external
+asset, so its 46 added bytes rename `Base.<hash>.css` and change the `<link>` href on every page.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, every line compared against a baseline build of the
+unmodified tree rather than against memory: **3,362 internal links across 69 pages all resolve** (3,350 before;
+**+11, exactly the 3 + 2 + 1×6 the `/team/` grouping predicts**). 69 pages schema-valid, and **every schema
+figure identical to the baseline** - 21 Event nodes (8 top-level, 13 nested), 22 FAQPage nodes, 1,591 resolving
+graph references, 59 breadcrumb trails, all titles and descriptions unique. All five date assertions pass against
+six past cohorts, including "58 indexable pages carry no passed cohort date written as upcoming", and
+`check:dates` still forecasts 5 windows on 5 pages from 6 source files for 28 January 2027 - **this change adds
+nothing to that sweep, because it types no date.** The 11 outbound warnings and 0/11 third-party reachability are
+this sandbox's egress policy, identical on the baseline.
+
+**Rule 8's inspection condition is satisfied rather than waived.** Headless Chromium over all eight profiles plus
+`/team/` as a control, at **375 and 1280px**: **293 assertions, 0 failed.** Zero horizontal overflow and exactly
+one `h1` everywhere; the line present exactly once per profile and absent from the index; visible and at opacity
+1 after a full scroll, so the reveal animation completes on it; the sentence opens on *"Runs part of the day on
+"* and closes on a full stop; **zero em dashes, zero banned words, zero exclamation marks** in it; the link count
+on each profile equals that person's grouping on `/team/` (3, 2, 1, 1, 1, 1, 1, 1); every `href` matches
+`/bootcamps/<slug>/` and returns 200 when fetched; every link named, bronze `rgb(154, 123, 35)`, and a tap target
+of at least 40px wide; and a real click from Drummond's profile lands on the programme page. Screenshots read at
+both widths with the consent banner dismissed. The only console errors are `ERR_TUNNEL_CONNECTION_FAILED` from
+the egress policy refusing googletagmanager.
+
+**The measurement, taken by diffing two built trees rather than inferring.** **210 files before and after, none
+added, none removed. 9 differ for a real reason**: the eight profile pages and `/team/`, whose scoped component
+style changed while its `<main>` stayed byte-identical. **58 more differ only in the hashed stylesheet URL**,
+proved by normalising `Base.<hash>.css` in both trees and re-comparing, which leaves exactly those 9. The
+stylesheet itself goes 36,077 → 36,123 bytes, two selectors longer. `scripts/indexnow-ping.mjs --dry-run`
+reports **58 URLs**, the whole sitemap, because a template under `src/pages/` correctly falls through to the
+`wholeSite` branch - over-submitting in the safe direction, which is the standing decision on backlog 41 and 85.
+**The script was not run**; the deploy job fires it after the commit SHA is live.
+
+**Off-page: no new host, the seventeenth consecutive cycle.** The four probes returned 62 distinct sources.
+Thirteen of them - `enspire.ox.ac.uk`, `lifelong-learning.ox.ac.uk`, `conted.ox.ac.uk`, `learnersink.com`,
+`indiehackers.com`, `enterprisedna.co`, `accountingweb.co.uk`, `icaew.com`, `businesscloud.co.uk`, `sage.com`,
+`lilachbullock.com`, `dev.to`, `hashnode.com` - are **already on `outreach/review-list.md`**, checked by grep
+rather than assumed. The four that are not are an RPA vendor, an analytics blog, an API directory and an
+accounting-migration tool, none a credible route for a one-day Oxford bootcamp. **Nothing contacted, submitted,
+claimed or paid for, and no account was made.**
+
+**Two further censuses run, measured and deliberately not taken: backlog 185.** Cross-page `FAQPage`
+duplication (28 identical question-and-answer pairs across two or more pages, one on six) and the depth gap
+between the `/guides/` and `/events/` `ItemList` nodes. Both are written up there with the reason each was left,
+so neither is re-derived as a defect.
+
+**Expected benefit, with the honest ceiling.** Eight pages that ended in a dead end now route a reader who has
+just checked who teaches the day to the day itself, and the three programme pages gain 11 inbound internal links
+from the page group with the best click-through on the site. **The ceiling**: `/team/` drew 64 impressions in 28
+days, so the traffic being routed is small, this changes no ranking signal, and the site's binding constraint is
+still off-page - `Organization.sameAs` is still empty, and probe 4 is today's evidence of what that costs.
+
+**For Drummond, unchanged and not re-pitched.** STATE.md task 4 (the Search Console service account) is still the
+one item that unblocks rule 4 and still fences the two live rule-4 candidates. Backlog 22 (outcomes for the six
+cohorts that have run) is still the biggest piece of proof the site is missing. Backlog 2b, 183 and 184 are the
+Luma and `sameAs` question that probe 4 put a date on. **The guide queue still has no `READY` row**, so the next
+cycles publish nothing new unless `G-23`, `G-25` or one of the 24 `NEEDS INPUT` rows gets the one fact only he
+has. One small correction for STATE.md when someone next edits it: it still records Cohort 5's venue as
+`confirmed: false`, and the content file has said `true` since 8 December.
 
 ### 9 Dec 2026 (02:00 UTC cycle) - the queue's first `READY` row was re-asked once in a buyer's own words before it was spent, and the verdict did not survive the re-ask. No guide was written. The one sentence the field genuinely lacks shipped onto the page that recommends the device it breaks: a known-answer canary gives a false all-clear after a process change. 6 of 210 built files changed, 2 public URLs
 
