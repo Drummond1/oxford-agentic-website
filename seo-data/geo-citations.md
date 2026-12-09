@@ -68,6 +68,50 @@ very nearly every row where the site won, and that is how "cited on one" came to
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
 
+## 2026-12-09 (14:00 UTC cycle) - FOUR GENUINELY NEW TASK-LED AXES, ALL FOUR DECLINED ON THE PLATFORM-VENDOR CLAUSE, AND THE USEFUL FINDING IS WHAT THE FOUR ANSWERS AGREED ON: EVERY ONE OF THEM ARRIVED, UNPROMPTED, AT THIS SITE'S OWN TWO PUBLISHED RULES - START WITH ONE NARROW TASK, AND KEEP A HUMAN APPROVAL STEP
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Production could not be read, as on every cycle since 12 October.** `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403) and `luma.com` the same way, so no live page, no `build.txt` and no Luma fact was
+read. **No event fact was needed: this cycle's change types no date, venue, cohort or price.**
+
+**Axis selection.** The index the header mandates was rebuilt with the corrected two-arm command and read in
+full: **929 distinct question strings**. The four below appear nowhere in it. All four are *task-led* - the
+cluster `seo-data/guide-pipeline.md` names as the site's largest coverage gap - and three of them name a task
+no probe in this log has ever named: the diary, the competitor watch, the client newsletter.
+
+| # | question | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | can an AI agent manage my diary and schedule meetings for me small business UK hands-on training build a workflow (the diary and calendar task - probed tasks in this log run to inbox, invoices, contracts, CRM, meeting notes, SOPs, proposals, board packs, phone, customer bookings, tender, onboarding and the weekly report, and never the owner's own calendar) | **No** | Microsoft's own Outlook scheduling-assistant page, Salesforce, Zapier, ClickUp, ServiceNow's product docs, Reclaim AI, two UK listicle blogs, one Enterprise Nation lunch-and-learn, one Coggno e-learning course | **DECLINED on winnable**, and by the widest margin in this set: the first page of the field is the two suite vendors whose calendars the question is about, plus the schedulers that sell into them. **One thing in it is worth recording** - the engine said in its own words that *"the search didn't turn up a dedicated UK hands-on course"* and offered a general e-learning course as the closest match. That is the same admission probe 4 of the 08:00 cycle produced, and it is the same answer: it is backlog 2b, not a missing page. |
+| 2 | can an AI agent watch competitor websites and tell me what changed each week small business UK (the monitoring and research task - the nearest worked axis is 636, business information scattered across systems, which is about your own material and not about watching someone else's) | **No** | Apify (twice, including its own Actor listing), Visualping, Taskade, MindStudio, Activepieces, lowcode.agency, Cosmic, WebFX, two personal blogs, one PeoplePerHour gig | **DECLINED on winnable and on converting.** Every substantive source sells the monitor it recommends. The searcher also wants a tool this week, not a day in Oxford in January: the engine answered with three named products and a price, which is the shape of a buying decision, not of a training decision. Worth one line for the record: the day's own web-research artefact does this, and the field would not notice a page about it. |
+| 3 | can AI write our monthly client newsletter from our own notes and project updates UK small business build the workflow | **No** | Make and n8n template pages, Zapier, monday.com, AllClients' own product blog, four marketing blogs, one Substack | **DECLINED on winnable**, same clause. **And the answer is the finding below**: unprompted, the engine told the buyer not to ask for the whole newsletter, to feed it approved notes, to build it as a defined pipeline with inputs, rules, outputs and approval points, and to keep the owner checking before anything goes out. That is this site's published scout-drafter-reviewer shape and its human review step, in a stranger's words. |
+| 4 | can an AI agent read my customer feedback and reviews and tell me what to fix small business UK (the feedback-analysis task; the only `review` axes in this log are 81, 82 and 182, which ask about *our* reviews, not the buyer's) | **No** | HubSpot (seven of the eighteen results, all one article on query-string variants), Salesforce, Jotform, SurveySparrow, Genesys, Thryv (twice), Birdeye, Feefo, Yotpo, one Medium build-along | **DECLINED on winnable.** The cleanest platform-vendor field this log has recorded: of eighteen sources, sixteen sell a feedback or reviews product. The engine's own practical route was *"export your reviews... then paste them into a general AI assistant and ask it to group recurring complaints"*, which needs no page from anyone. |
+
+### What the four agreed on, which is the only thing in this set worth carrying forward
+
+Four unrelated tasks, four different vendor fields, and **four answers that converge on the same two rules**:
+start with one narrow task and widen only once it works, and keep a person approving anything that leaves the
+business. Probe 1: *"start with one job"*, and *"moving meetings with customer or board attendees should require
+human approval"*. Probe 2: filter the noise or the thing is unusable. Probe 3: *"a defined workflow with
+inputs, rules, outputs, and human approval points"*. Probe 4: *"a human agent or team member should be involved
+to review and validate the insights"*.
+
+Both rules are already published here - `how-to-choose-your-first-agentic-task`,
+`where-the-human-goes-in-an-agentic-workflow` and `scout-drafter-reviewer-pattern` are the three pages, and the
+message house asks for exactly this framing. **So the position this site argues is now the field's consensus,
+and that is a positioning fact rather than a content gap.** It cuts two ways and both are worth writing down:
+the argument is not contrarian any more, so copy that leans on it as a differentiator is leaning on something
+the vendors now say too; and there is nothing to write, because a page restating what four vendor fields
+already say would be the near-duplicate this loop's own rules forbid.
+
+**No row went to the guide queue.** A `NEEDS INPUT` row is for an axis declined because the site lacks the
+material to answer it. None of these four is that: all four were declined because the field is owned by the
+vendors whose products the question names, which no input from Drummond would change. Closed here instead, so
+no cycle re-pitches them.
+
 ## 2026-12-09 (08:00 UTC cycle) - FOUR GENUINELY NEW AXES, THREE DECLINED ON THE GATES AND THE FOURTH IS A REACH PROBE THAT IS THE FINDING: ASKED THE QUESTION EVERY BUYER WHO MISSED COHORT 4 WILL ASK THIS WEEK, THE ENGINE RETURNED TWO LUMA PAGES FOR DAYS THAT HAVE ALREADY RUN, NOT THIS DOMAIN, SAID IT COULD NOT FIND A JANUARY 2027 DATE, AND SENT THE BUYER TO SAID AND IMPERIAL INSTEAD. THE CYCLE'S CHANGE CAME FROM A LINK CENSUS
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the

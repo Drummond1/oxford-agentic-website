@@ -9,7 +9,7 @@ cohort: Cohort 4
 status: past
 startDate: "2026-12-03T09:00:00+00:00"
 endDate: "2026-12-03T17:00:00+00:00"
-updatedDate: "2026-12-03T20:30:00+00:00"
+updatedDate: "2026-12-09T14:00:00+00:00"
 venue:
   name: Worcester College
   street: Walton Street
@@ -108,17 +108,27 @@ speakers:
   - nicolai-thomson
   - emine-gokce-phillips
   - jonathan-waddingham
-# Cut from thirteen to seven on 17 Aug. Six answers were restating something the
-# same page already said: the date and venue (hero and facts card, twice),
-# transfers, lunch and recording, bringing a colleague (all three now sit in
-# `assurances`, directly under the form where they are actually needed), and how
-# to register (the form is on the page, and the embed carries its own Luma
-# fallback link). A thirteen-item accordion under a booking form reads as work,
-# and none of those six moved anyone closer to booking. Do not reinstate one
-# without checking it answers something the page does not already answer.
+# Trimmed on 9 December 2026, six days after the day ran, on the Cohort 2 precedent
+# (23 Sept) and the Second Brain Cohort 1 one (28 Oct), which is backlog 37's rule:
+# about a week after a cohort runs, cut its booking-era questions. Ten of the eleven
+# here were written to answer a booking objection - what to bring, the work laptop,
+# the manager, the invoice, the cohort size, what happens after - and a page for a day
+# that has gone cannot honestly ask anyone to act on them. The laptop answer still
+# opened "Worth checking before you book" on a page that carries no booking form, and
+# "What should I bring?" still told a reader what they would build against all day.
+# Every deleted answer was checked as published first on
+# /bootcamps/oxford-agentic-bootcamp/ and on Cohort 5's own page, the two
+# surfaces that can still take a booking, so no answer left the site and none moved.
+# What stays is what a reader of a past page needs: whether they can still join, and
+# the one sourced answer about what people actually built. Do not reinstate one
+# without checking it answers something this page does not already answer.
 faqs:
-  # "Will this work for MY task?" is the objection that stops this booking, and the
-  # only honest answer is what people actually brought last time. Sourced from the
+  - q: Can I still join this cohort?
+    a: >-
+      No - this date has passed. The next cohort is the one to book; it runs the same
+      format, in the same kind of small, capped room.
+  # "Will this work for MY task?" is the question a reader of a past page still has,
+  # and the only honest answer is what people actually brought. Sourced from the
   # Cohort 1 page, which is the one place this was already written down.
   - q: What did people in Cohort 1 actually build?
     a: >-
@@ -127,88 +137,4 @@ faqs:
       marketing content. The common shape was a step that gathers, a step that produces
       and a step that checks, handing off to each other. If your task has that shape,
       it will fit the day.
-  - q: Do I need to be technical?
-    a: >-
-      No, and that is not the whole answer. No coding is required and the day is
-      facilitated in the room, so nobody spends it stuck on setup. Nothing is
-      hand-waved either: part of the day goes on where these workflows break, how you
-      would notice and what you constrain. Engineers are welcome, and several people
-      who build AI for a living came to Cohort 1.
-  - q: What should I bring?
-    a: >-
-      A laptop, and one real task from your own work that currently costs you
-      meaningful time each week. That task is what you build against all day. A paid
-      plan such as ChatGPT Plus or Claude Pro gets you more out of it, but it is not
-      essential and we make sure everyone can take part either way.
-  # The day's whole premise is that you bring a real task from your own work, and
-  # the page never said what to do if that work is confidential. Its Second Brain
-  # sibling answers the same question on both its pages; the wording and the
-  # external-supplier test are that answer's, adapted from material to task.
-  - q: What if my task is confidential?
-    a: >-
-      You choose the task, so a useful test is to bring one you would be comfortable
-      describing to an external supplier, and leave the rest out. Credentials, keys and
-      other people’s personal data do not belong in an AI workflow in any form. You
-      build on your own machine, and the day is not recorded. That still leaves most of
-      the tasks that cost you a morning every week.
-  - q: Can I install software on my work laptop?
-    a: >-
-      Worth checking before you book. Corporate and government devices often block new
-      tool sign-ups, and the day involves setting things up on your own machine. This
-      caught people out in Cohort 1, so it is better found now than at 09:30 on the
-      day. If your laptop is locked down, email hello@oxfordagentic.com and we will
-      work out what you need beforehand.
-  - q: How do I justify this to my manager?
-    a: >-
-      If you need to put it in an email, this is the version that survives being
-      forwarded: a day out to build one working agentic workflow on a task we already
-      do by hand every week, and come back able to build the next one without help.
-      Pricing sits on each event’s booking page, so the numbers are easy to attach.
-  # The procurement question, and the only published answer to it was on the
-  # homepage FAQ. Nobody books a bootcamp from the homepage: an organisation that
-  # cannot put a card through reaches this page, sees a card form and stops. The
-  # wording is `src/lib/home.ts`'s own, so no new term is offered here.
-  - q: Can my organisation pay by invoice?
-    a: >-
-      Yes. If your organisation would rather pay by invoice than book on a card form,
-      email hello@oxfordagentic.com and we will arrange it.
-  - q: How big is the cohort?
-    a: >-
-      Small, and capped. Cohort 1 ran with sixteen. The day is facilitated rather than
-      lectured, which stops working in a large room. The places left in the next one
-      are shown on its booking page.
-  # Published on the homepage FAQ and nowhere else, while this is the page that
-  # takes the booking. Same wording, with this page's own `whatYoullBuild` recipe
-  # line and `assurances` recording line in front of it.
-  - q: What happens after the day?
-    a: >-
-      You leave with the workflow running, plus the written recipe for rebuilding and
-      extending it on Monday, rather than a recording. You also leave with the group:
-      everyone in the room has built the same thing, people stay in touch afterwards,
-      and you hear first when the next one is on - reunions and build sessions,
-      editions for particular functions, and the free meetups. Some of those are paid
-      and some are free. It is an upside rather than a reason to come.
-  - q: Who is it not for?
-    a: >-
-      People who want a conceptual overview of AI - this is a build day, not a briefing.
-      Anyone who cannot bring a real task from their own work, because the whole day
-      runs against one and without it you get a demonstration instead of an outcome.
-      And anyone expecting a vendor or platform pitch, because no tool is being sold.
-  # Same answer as the programme page, which is where the facts live. This line
-  # answered it on neither surface before this entry. Names unlinked, and the
-  # guest speakers stay unnamed.
-  # Corrected 12 Nov 2026 (20:00 cycle): this comment used to read "The Coding
-  # Bootcamp answers this on both its programme and its booking page", which was
-  # true of its programme page and false of its booking page. Measured on the
-  # built site - the string appeared nowhere in
-  # dist/events/oxford-agentic-coding-bootcamp-cohort-1/index.html - so the
-  # asymmetry this entry was meant to close had simply moved to the other line.
-  # That page now carries the same entry.
-  - q: Who runs it?
-    a: >-
-      Drummond Gilbert, who tutors in AI in Management at Saïd Business School and runs
-      Oxford’s Practical AI meetup, with Nicolai Thomson (founder, Jenesys AI), Emine
-      Gokce Phillips (co-founder and CEO, Novaria) and Jonathan Waddingham (product
-      consultant). Each runs part of the day, and the day is facilitated rather than
-      lectured, so there are people in the room with you while you build.
 ---

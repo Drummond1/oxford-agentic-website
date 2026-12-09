@@ -4904,7 +4904,193 @@ Status: `todo` · `blocked` (why) · `doing`
       commit and then typing 39 files**, which is a larger piece of work than one cycle, and it
       moves no page.
 
+188. `todo` **(needs Drummond, and it is the same decision the Second Brain page needed on 28 Oct; found
+    9 Dec 2026 in the 14:00 cycle, by the census that produced this cycle's change)** - **the Oxford
+    Agentic Coding Bootcamp Cohort 1 page ran on 26 November and still answers a buyer**, and it was the
+    one passed page this cycle deliberately did not touch. It carries eight booking-era questions - "Do I
+    need to be able to code?", "What should I bring?", "Can I bring my team?", "Can my organisation pay by
+    invoice?", "How do I justify this to my manager?", "Who is it not for?", "Who runs it?", "When and
+    where was it?" - on a page that has read "This event has run" since 26 November.
+    - **Why Cohorts 3 and 4 could be trimmed today and this one could not.** The Agentic trim works
+      because the answer to "can I still join?" is a published date: Cohort 5, 28 January 2027, on sale.
+      **The Coding line has no announced second cohort**, so the equivalent sentence has nowhere to point.
+      That is exactly the decision the 28 Oct entry flagged for the Second Brain page and recorded as
+      Drummond's: *"If no date exists, that page needs to route somewhere deliberate - the programme page,
+      or the other two bootcamps - and that is Drummond's call, not a default."* It was never answered,
+      and it is now due on a second page.
+    - **One line from Drummond closes it**: when a cohort has run and its line has no next date, does its
+      page route to that programme's own page, or to the bootcamp currently on sale? The loop will not
+      cross-sell between two programmes it spends the rest of the site keeping distinct.
+    - Everything else about the edit is ready and costs ten minutes once the routing is settled: all eight
+      answers are published on `/bootcamps/agentic-coding-bootcamp/`, checked page by page today.
+
+189. `todo` (**a measurement of this loop's own IndexNow mapping, taken on this cycle's own change, and a
+    third entry in the column backlog 85 and 144 keep**; found 9 Dec 2026 in the 14:00 cycle) - **an event
+    file's FAQ block moves one page and the ping script submits 58.** Measured rather than inferred, by
+    building before and after this cycle's edit: trimming the FAQ blocks on two event files changes
+    **5 of 210 built files** - the two pages, `llms-full.txt` and the two sitemaps - and `node
+    scripts/indexnow-ping.mjs --dry-run` on the same two files prints **58 URLs**. The whole-site branch is
+    right for the edit it was measured against on 22 Oct: a date, venue or status change moves 61 of 63
+    pages, because the header CTA and the footer print the next cohort's date everywhere. An FAQ, capsule
+    or prose change inside an event file moves only that page.
+    - **Not fixed, and for the reason backlog 144 gives.** Telling an FAQ edit from a date edit means the
+      script reading *which field* changed, and its whole contract is that it receives file paths and
+      nothing else. Adding git state to it is the new dependency backlog 41 and 85 were both put down on.
+    - **Low cost either way**, which is why it is recorded rather than taken: over-submitting an unchanged
+      URL to IndexNow wastes a hint, where under-submitting a changed one loses the thing the script
+      exists for. If it is ever taken, take it as backlog 85 describes - read what moved in `dist` - and
+      not as a seventh special case in a map of filenames.
+
 ## Shipped
+
+### 9 Dec 2026 (14:00 UTC cycle) - two pages for days that have already run were still answering a buyer, in their `FAQPage` markup as well as on screen: the Cohort 3 page (19 November) and the Cohort 4 page (3 December) each carried eleven questions, ten of them written to close a booking, including a laptop answer opening "Worth checking before you book" on a page with no booking form. Both are now the two questions a reader of a past page needs. This is backlog 37's rule, applied on its own precedent, twenty days and six days after the two days ran. 5 of 210 built files changed, 2 public URLs
+
+**What this is, and why it is a rule rather than a judgement call.** The repository already decided this twice
+and wrote the reasoning into the files. Cohort 2's own file carries the note, dated 23 September 2026: *"The
+seven questions here were written to answer a booking objection ('what should I bring', 'how do I justify this
+to my manager'), which a page for a day that has already happened cannot honestly ask anyone to act on. Cohort 3
+carries those."* The Second Brain Cohort 1 page got the same edit on 28 October, thirteen questions to three,
+and the 28 Oct entry names the pace: *"a week after the day ran."* **Cohort 3 has been past for twenty days and
+Cohort 4 for six, and neither had had it.** The sentence that gave Cohort 2 its cut - "Cohort 3 carries those" -
+stopped being true on 19 November, which is the quiet way this came due.
+
+**The four answers that were actually wrong rather than merely odd, which is the test the 28 Oct entry set.**
+*Does it, published today, tell a reader something untrue or ask them to do something they cannot do?*
+
+1. **"Can I install software on my work laptop?"** opened ***"Worth checking before you book"*** and closed
+   *"better found now than at 09:30 on the day"*. Both on a page whose own band reads "This event has run" and
+   which carries no booking form. This is the single clearest instance, and it is one the 28 November cycle
+   walked past: that cycle fixed three neighbouring answers on this very page for exactly this fault, and this
+   one has the same shape.
+2. **"What should I bring?"** - *"one real task from your own work... That task is what you build against all
+   day"* - instructs someone preparing for a day that has gone.
+3. **"How do I justify this to my manager?"** is a request to act, on a day nobody can be sent to.
+4. **"How big is the cohort?"** and **"Can my organisation pay by invoice?"** both answer a purchase that
+   cannot be made on this page.
+
+**What replaced them, and nothing in it is new.** Both pages now carry two questions. *"Can I still join this
+cohort?"* is Cohort 2's published answer, word for word - *"No - this date has passed. The next cohort is the
+one to book; it runs the same format, in the same kind of small, capped room."* - which names no date and
+therefore cannot go stale when Cohort 5 passes. *"What did people in Cohort 1 actually build?"* was already on
+both pages and is unchanged: it is the one sourced answer about what the room produced, and it is the question
+a reader of a past page still has. **No sentence was written for this commit.**
+
+**Every deleted answer was checked as published elsewhere first, question by question, on the built site rather
+than from memory.** That was the 28 Oct method and it is the condition for a trim being a consolidation rather
+than a loss. All ten survive, and all ten survive on a surface that can still take a booking:
+
+| Deleted question | Still published on |
+|---|---|
+| Do I need to be technical? | programme page, Cohort 5, homepage, Second Brain programme |
+| What should I bring? | Cohort 5, Coding programme and Coding Cohort 1 (and the programme page as "What do I need to bring?") |
+| What if my task is confidential? | programme page, Cohort 5 |
+| Can I install software on my work laptop? | programme page, Cohort 5, Second Brain programme |
+| How do I justify this to my manager? | programme page, Cohort 5, Coding programme, Coding Cohort 1 |
+| Can my organisation pay by invoice? | programme page, Cohort 5, and three more |
+| How big is the cohort? | Cohort 5 (and the programme page as "How many people are in the room?") |
+| What happens after the day? | programme page, Cohort 5, homepage |
+| Who is it not for? | nine pages |
+| Who runs it? | programme page, Cohort 5, and three more |
+
+**The second benefit, which is the SEO half and was measured before the edit rather than claimed after it.** A
+census of every `FAQPage` node on the built site - a new axis, and one no sweep in this file had run - found
+**175 question instances across 22 nodes and only 108 distinct question strings**. Twenty questions appear on
+more than one page with differing answers. Most of that is correct and was left alone: the same question asked
+of three different bootcamps earns three different answers, which is the point of having three programme pages.
+**What is not correct is the same answer offered three times for the same bootcamp**, once on the page that can
+take the booking and twice on days that have gone. "What should I bring?" sat identically on Cohorts 3, 4 and 5;
+"Who runs it?" on Cohorts 3, 4, 5 and the programme page. An engine choosing which page answers *what do I bring
+to the Oxford Agentic Bootcamp* had three candidates for one bootcamp, two of them dated pages for days that had
+passed. It now has one event page and the programme hub. **The census is in this entry so no cycle re-derives
+it**, and the three duplicates with *identical* answers that remain - "What if I book but cannot make the
+date?" on three programme pages and the homepage, "Has the Oxford Agentic Bootcamp run before?" on Cohorts 1 and
+2, "What did people in Cohort 1 actually build?" on Cohorts 2 to 5 - were checked and left: each is one policy or
+one sourced fact, stated once per surface that needs it.
+
+**The one passed page deliberately not touched, and it is backlog 188.** The Coding Bootcamp Cohort 1 page
+(26 November) carries the same eight-question problem. It was left because the Agentic trim rests on there being
+a published date to point at - Cohort 5, 28 January 2027 - and **the Coding line has no announced second
+cohort**, so "the next cohort is the one to book" has nowhere to go. That is the decision the 28 Oct entry
+flagged as Drummond's for the Second Brain page and which was never answered. Filed rather than defaulted.
+
+**No fact was invented, read or changed.** No date, venue, time, capacity, price, outcome, name or consent flag
+was touched in either file. `luma.com` is refused at CONNECT by this sandbox's egress proxy, so no event fact
+could have been re-verified and none needed to be: the diff types no date and no number. Both files' `startDate`,
+`endDate`, `status`, `venue` and `lumaEventId` are byte-identical to before.
+
+**Search Console: unavailable, attempted rather than assumed.** `GSC_SERVICE_ACCOUNT_KEY` is unset in this
+environment, `search-console-export.yml`'s latest run (17:01 on 8 December, on `02948a8`) is green and wrote
+nothing, and `seo-data/` holds no export newer than `2026-12-04-search-console.md`, which three cycles have
+already worked from. There is no browser route to Drummond's logged-in property from here. **STATE.md task 4 is
+still the one item that unblocks rule 4.** This cycle ran under rule 5, and the two live rule-4 candidates stay
+fenced where the 8 December 20:00 entry fenced them. Neither was touched.
+
+**GEO: four genuinely new task-led axes, all four declined, and the agreement between them is the finding.**
+Full rows in `seo-data/geo-citations.md`. The index was rebuilt with the two-arm command and read in full -
+**929 distinct question strings** - and none of the four appears in it: the owner's own diary, a competitor
+watch, the client newsletter, and customer-feedback analysis. **Not cited on any of the four**, and each field
+is the platform vendors whose products the question names: Microsoft and Salesforce on the diary, Apify and
+Visualping on the watch, Make and n8n on the newsletter, HubSpot and Salesforce on the feedback - sixteen of
+eighteen sources on the last one selling a reviews product. **All four declined on the winnability clause, and
+none went to the guide queue**, because none was declined for want of material Drummond holds. What is worth
+carrying: all four engine answers arrived unprompted at this site's own two published rules - start with one
+narrow task, and keep a person approving anything that leaves the business. *"A defined workflow with inputs,
+rules, outputs, and human approval points"* is `scout-drafter-reviewer-pattern` and
+`where-the-human-goes-in-an-agentic-workflow` in a stranger's words. **That is a positioning fact and not a
+content gap, and it cuts both ways**: the argument is no longer contrarian, so copy leaning on it as a
+differentiator leans on something the vendors now say too; and there is nothing to write, because restating a
+four-field consensus is the near-duplicate the rules forbid.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` still holds no `READY` row - `G-24` was
+demoted at 02:00 on 9 December and published instead as a section on an existing guide. **A queue with no
+`READY` row means no guide ships.** 32 guides, newest `publishDate` still 20 October, **0 new guides this week
+against a limit of 3**.
+
+**Checks.** `npm ci` then `npm run build` green before and after, **exit 0**: **3,362 internal links across 69
+pages all resolve - unchanged**, because no deleted answer carried an internal link; 69 pages schema-valid;
+**22 `FAQPage` nodes, unchanged** (both pages keep a node, with two entries instead of eleven); 21 Event nodes;
+1,591 resolving graph references - unchanged; 59 breadcrumb trails; all titles and descriptions unique; all five
+date assertions pass, including "58 indexable pages carry no passed cohort date written as upcoming" and "6
+passed event page(s) carry 0 booking promise(s)". `check:dates` still forecasts 5 windows on 5 pages from 6
+source files for 28 January 2027, unchanged. `npm run check:flags` passes on both the all-on and all-off builds.
+The 11 outbound warnings and 0/11 third-party reachability are this sandbox's egress policy.
+
+**The measurement.** **5 of 210 built files changed**: the two event pages, `llms-full.txt` and the two
+sitemaps. None added, none removed. The two sitemap `lastmod` values moved from 2026-11-28 and 2026-12-03 to
+2026-12-09, which is the `updatedDate` contract working. **2 public URLs actually moved**, against the 58 the
+IndexNow script would submit for an event-file change - measured with `--dry-run` and filed as backlog 189,
+not fixed here.
+
+**Inspection, and rule 8's condition is satisfied rather than waived.** Headless Chromium ran against the built
+site served locally. Both pages at 375px and 1280px, device ratio 2, full page, consent banner dismissed,
+scrolled with `behavior: 'instant'` as the 09:00 entry requires: **0px horizontal overflow on all four**, the
+Questions section renders exactly the two expected items on all four, and the only console errors are this
+sandbox blocking GTM at CONNECT. **One instrument note, because it would otherwise read as a defect.** The
+reveal-completion check reported **9 text nodes still at opacity 0** on both pages after a full scroll. All nine
+are the collapsed mobile navigation's `<li>` children, at 0x0 and inside a closed disclosure. **Filter that
+check on the element's bounding rect, or a closed menu reads as a failed animation on every page of this site.**
+
+**Board state before anything was touched.** HEAD arrived clean at `fe92c72`, matching `origin/main` after a
+fetch, so rule 0's detached-HEAD trap did not fire this time. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `fe92c72` at 09:20 UTC, nothing queued and nothing in progress, and the newest commit
+was four and a half hours old. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by
+the egress proxy (403), as on every cycle since 12 October - so deployment state came from the Actions API and
+every inspection ran against the local build of the same SHA.
+
+**Off-page: nothing attempted.** The four probes returned platform vendors and their own product pages, so no
+new contactable host surfaced and nothing was added to `outreach/review-list.md`. Nothing contacted, submitted,
+claimed or paid for, and no account was made.
+
+**Expected benefit.** Two indexed pages stop giving booking instructions for days that have gone, in the
+`FAQPage` markup answer engines read as well as on screen, and both now answer the one question their reader
+actually has by pointing at the day on sale. The duplicate-answer count for this bootcamp drops from three
+candidate pages to one event page plus the hub on five questions, which is a consolidation onto the page that
+can convert. **Modest and real, and it should not be oversold:** this is a cleanup of two low-traffic pages,
+not a lever on demand. **For Drummond, unchanged and not re-pitched:** STATE.md task 4 (the Search Console
+service account) is still the one item that unblocks rule 4, backlog 22 (outcomes for the six cohorts that have
+run) is still the biggest piece of proof the site is missing, backlog 2b and 184 are still the `sameAs` and Luma
+question, and **new today: backlog 188 needs one line from him** - when a cohort has run and its line has no
+next date, where does its page route?
 
 ### 9 Dec 2026 (09:00 UTC cycle) - no site change. Seven measurement axes over all 68 built pages, every one new to this file, and the site is clean on six. The seventh found a real sub-threshold reading on two dark form surfaces and it is a colour call rather than a defect, so it went to the backlog. The one thing this commit corrects is a fact in `STATE.md` that the 08:00 cycle flagged and could not fix from inside its own diff. 0 of 210 built files changed, 0 public URLs
 
