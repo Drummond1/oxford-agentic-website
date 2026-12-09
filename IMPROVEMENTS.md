@@ -4870,7 +4870,192 @@ Status: `todo` · `blocked` (why) · `doing`
       the 4 December reading's top ten - and if taken, add `description` and `datePublished` only, from the
       frontmatter already validated by `content.config.ts`, with no new prose.
 
+186. `todo` **(needs Drummond, a colour call on two form surfaces)** - **the text fields on the two
+    dark-background lead pages draw their boundary at 1.7:1 against the panel, where WCAG 1.4.11
+    asks for 3:1.** Measured 9 Dec 2026 in the 09:00 cycle, compositing each control's border
+    colour and alpha over its real background rather than reading the declared value: the
+    `--gold-hairline` border of `.field__input` on `/second-brain-interest/` and
+    `/first-workflow-picker/` resolves to `rgb(75, 75, 34)` on `rgb(11, 42, 39)`, which is
+    **1.7:1**. Every other form on the site passes: `/apply/` and `/ceo-roundtable/` put a cream
+    fill on an ink panel, and the fill carries the boundary at well over 3:1.
+    - **Why the loop did not take it.** It was read at 375px at device ratio 2 before being
+      written down, and **the fields are plainly legible** - the hairline is a brand token, not an
+      oversight, and raising it is a colour decision on the single accent the 5 Aug gold guide
+      settled. `/first-workflow-picker/` is also one of the pages the loop leaves unchanged by
+      standing rule. One line from him either raises the two borders to about 3:1 or records that
+      the hairline stays as drawn, and either answer closes this.
+    - The same sweep flagged every radio and checkbox at 1:1. **That is a measurement artefact,
+      not a defect**: these are native controls under `accent-color: var(--gold)` with a
+      transparent CSS background, so the browser paints a boundary the computed style never
+      carries. Recorded so nobody re-raises it.
+
+187. `todo` (loop-actionable in principle, **declined on scope 9 Dec 2026 in the 09:00 cycle**) -
+    **`npm run check` runs in this environment after all, and reports 92 type errors across 39
+    files.** Earlier cycles recorded it as unavailable because `npx astro check` stops at an
+    interactive prompt to install `@astrojs/check`; answering that prompt installs the package and
+    the command then completes. The errors are overwhelmingly `ts(7006)`, an implicit `any` on a
+    `.map` or `.filter` parameter in a page template, and **none of them is a defect a visitor can
+    reach** - the build, the link check, the schema check and the date assertions all pass.
+    - **Why it was not taken.** Accepting the prompt writes `@astrojs/check` and `typescript` into
+      `dependencies` in `package.json` and `package-lock.json`, which is a change to the build's
+      own toolchain rather than to the site, and it landed in `dependencies` rather than
+      `devDependencies`. The change was reverted the same minute it was noticed and nothing from it
+      is in this commit. **Taking it properly means adding both as devDependencies in their own
+      commit and then typing 39 files**, which is a larger piece of work than one cycle, and it
+      moves no page.
+
 ## Shipped
+
+### 9 Dec 2026 (09:00 UTC cycle) - no site change. Seven measurement axes over all 68 built pages, every one new to this file, and the site is clean on six. The seventh found a real sub-threshold reading on two dark form surfaces and it is a colour call rather than a defect, so it went to the backlog. The one thing this commit corrects is a fact in `STATE.md` that the 08:00 cycle flagged and could not fix from inside its own diff. 0 of 210 built files changed, 0 public URLs
+
+**What this cycle ran that the three most recent 09:00 sweeps did not.** 5 December re-ran the
+established axes (overflow, `alt`, labels, accessible names, target size, focus); 7 December added
+heading order, duplicate ids, image dimensions, page errors, clipping, small text and contrast;
+8 December added reflow at 320px, text spacing, scroll-reveal completion, input purpose, image
+right-sizing, reduced motion, zoom and language hygiene, and fragment resolution. This one took
+seven that are in none of them. Named here so no cycle re-derives them.
+
+1. **Focus not obscured (WCAG 2.4.11), all 68 pages at 375 and 1280px: zero.** Every focusable
+   control on every page was focused in turn and its box tested against every `fixed` or `sticky`
+   element on the page, using `elementFromPoint` at the overlap so an element merely sharing
+   coordinates with furniture that is painted behind it does not count. **Nothing is covered**, by
+   the header, the booking bar, the back-to-top button or anything else. With the consent banner
+   dismissed, which is backlog 31's territory and not re-opened here.
+2. **Sticky-header height against `scroll-padding-top`, all 68 pages at both widths.** The header
+   measures **69px everywhere** and `global.css` reserves `5.5rem` (88px), so a jump to any
+   `#fragment` lands the target 19px clear of the furniture rather than under it. The reserve was
+   the axis most likely to have drifted, because it is a hand-written number against a measured one.
+3. **Ambiguous link text inside `<main>`, all 68 pages.** One pattern on 4 of the 32 guides: both
+   the invoice sentence and the "Hear about new dates first" card render the link text
+   `hello@oxfordagentic.com`, pointing at `mailto:hello@oxfordagentic.com` and at the same address
+   with `?subject=New%20dates`. **Left alone deliberately** - WCAG 2.4.4 is satisfied in context,
+   each link sits in a sentence that says what it does, and the second is the degraded state of the
+   newsletter card that STATE.md task 1 closes properly with one endpoint. Nothing else on the site
+   gives the same name to two destinations.
+4. **ARIA validity, all 68 pages: zero findings.** No unknown `role`, no `aria-labelledby`,
+   `aria-describedby`, `aria-controls`, `aria-owns`, `aria-details`, `aria-errormessage` or
+   `aria-flowto` pointing at an id that does not exist, and no focusable element inside an
+   `aria-hidden="true"` subtree.
+5. **Consistent navigation (WCAG 3.2.3) and landmarks, all 68 pages.** The header renders **one**
+   link order on all 68. The footer renders **two**, and the difference is one link: 27 pages carry
+   the `?subject=New%20dates` mailto that the other 41 do not. Exactly one `main`, one `banner` and
+   one `contentinfo` per page, and **every `nav` is named**. The header's "Bootcamps" item points at
+   `/bootcamps/oxford-agentic-bootcamp/` while the footer's points at `/bootcamps/`; that is the
+   deliberate funnel decision recorded in the backlog and on 1 November, and it was not touched.
+6. **Landscape phone, 667x375, all 68 pages: zero horizontal overflow.** One page where the sticky
+   furniture takes more than a third of the viewport, and it is the one that should: the Cohort 5
+   event page, where the 69px header and the 67px booking bar come to **136px of 375**. Both are the
+   booking path, the page is the only Agentic day on sale, and shortening either is a conversion
+   decision rather than a defect.
+7. **Alt-text quality against captions, all 29 images sitewide.** No image whose `alt` repeats or
+   contains its own `figcaption`, no `alt` that is a filename, none that opens "image of" or "photo
+   of", and no missing `alt` attribute. 0 decorative images, which is consistent with a site that
+   carries 29 images across 68 pages.
+
+**The one sub-threshold reading, measured properly and sent to Drummond as backlog 186.** Form
+control boundaries were composited rather than read off the declared value: each border colour and
+its alpha were flattened over the control's own fill and then over the real page background. Every
+form on the site passes 3:1 except the text fields on `/second-brain-interest/` and
+`/first-workflow-picker/`, where the `--gold-hairline` border resolves to `rgb(75, 75, 34)` on
+`rgb(11, 42, 39)` and reads **1.7:1**. **It was read before it was written down** - the form was
+screenshotted at 375px at device ratio 2 and the fields are plainly legible - so this is a colour
+decision on the single accent the gold guide settled, not a fix. `/first-workflow-picker/` is also a
+page the loop leaves unchanged by standing rule. The same sweep flagged every radio and checkbox at
+1:1; that is an artefact of native controls under `accent-color`, and backlog 186 says so, so nobody
+raises it again.
+
+**One method trap tripped, and it is worth the eleven lines because it would have produced a false
+defect.** The first reveal-completion pass reported **35 text nodes still at opacity 0** on the
+Cohort 5 page after a full scroll, and a full-page screenshot showed a 1,447px cream band with
+nothing in it. That contradicts the 8 December sweep, which found none. The fault was the
+instrument: `global.css` sets `scroll-behavior: smooth`, so a loop of `window.scrollTo(0, y)` at
+50ms intervals **queues animations that interrupt each other** and the page never reaches the
+positions the script believes it visited. Re-run with `behavior: 'instant'` and 250ms a step, the
+same page reports **one** faint node, the `Loading the booking form…` placeholder behind the blocked
+Luma iframe, which is correct. **Scroll with `behavior: 'instant'` on this site, or measure a reveal
+that never fired.**
+
+**Search Console: unavailable, attempted rather than assumed.** `GSC_SERVICE_ACCOUNT_KEY` is unset in
+this environment, `search-console-export.yml` has written nothing across roughly thirty green runs
+(latest 17:01 on 8 December), and `seo-data/` holds nothing newer than `2026-12-04-search-console.md`.
+There is no browser route to Drummond's logged-in property from here. **STATE.md task 4 is still the
+one item that unblocks rule 4.** This cycle ran under rule 5. The two live rule-4 candidates stay
+fenced where the 8 December 20:00 entry fenced them, and neither was touched.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` still holds no `READY` row -
+`G-24` was demoted at 02:00 on 9 December when its pre-write probe returned a fuller field than the
+row assumed. **A queue with no `READY` row means no guide ships.** 32 guides, newest `publishDate`
+still 20 October, **0 new guides this week against a limit of 3**.
+
+**The one change in this commit, and it is a fact rather than a page.** The 08:00 cycle finished by
+noting that `STATE.md` still recorded Cohort 5's venue as `confirmed: false` while the content file
+has said `true` since 8 December. It could not fix it inside its own diff without carrying an
+unrelated file. Checked at source before editing: `src/content/events/oxford-agentic-bootcamp-cohort-5.md`
+reads `confirmed: true`, its own comment dates the change to 8 December and attributes it to
+Drummond, and `git log` ties it to commit `1f5f00d` ("Take the room booking sign off Cohort 5: Jesus
+College is booked (#9)"). **No event fact was changed** - the line in `STATE.md` now describes what
+the repository already publishes, and the same bullet now records that Cohort 4 has run and Cohort 5
+is the only Agentic day on sale.
+
+**`npm run check` runs here after all, and what it says is backlog 187.** Earlier cycles recorded
+`astro check` as unavailable because it stops at a prompt to install `@astrojs/check`. Answering the
+prompt installs the package and the command completes: **92 errors across 39 files, 0 warnings**,
+almost all `ts(7006)` implicit-`any` on a `.map` or `.filter` parameter in a page template. **None is
+reachable by a visitor** and none was introduced here, because nothing under `src/` moved. Accepting
+the prompt also wrote `@astrojs/check` and `typescript` into `dependencies` in `package.json` and
+`package-lock.json`; **both files were reverted and nothing from that install is in this commit.**
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: **3,362 internal links across 69 pages
+all resolve**, 69 pages schema-valid, 21 Event nodes (8 top-level, 13 nested), 22 `FAQPage` nodes,
+128 offset-bearing publication dates, 1,591 resolving graph references, 59 well-formed breadcrumb
+trails, all titles and descriptions unique, and all five date assertions pass against six past
+cohorts, including "58 indexable pages carry no passed cohort date written as upcoming".
+`check:dates` forecasts **5 windows on 5 pages from 6 source files** for 28 January 2027, unchanged.
+`npm run check:flags` passes on both the all-on and all-off builds. `npm run check` is the 92 errors
+above. The 11 outbound warnings and 0/11 third-party reachability are this sandbox's egress policy.
+Headless Chromium was confirmed working before any decision was taken, so rule 8's inspection
+condition is satisfied rather than waived: full-page screenshots read at 375, 768 and 1280px for `/`
+and the Cohort 5 event page, the mobile menu opened and tabbed through at 375px, and the
+`/second-brain-interest/` form captured at device ratio 2.
+
+**The mobile menu, checked end to end because nothing in this file had ever checked it.** At 375px
+the toggle carries `aria-label="Menu"`, `aria-controls="mobile-nav"` and an `aria-expanded` that
+flips true on open and false on Escape; the panel exposes **9 links** including the three programme
+pages and "Next Bootcamp - 28 Jan 2027"; the body is scroll-clipped while it is open; and the tab
+sequence runs through all nine in visual order before continuing into the page. It is a disclosure
+rather than a modal, so it does not trap focus, which is the right behaviour for what it is.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built
+page, no sitemap, no `llms` file and no schema node moves. **210 built files before and after, none
+added, none removed, none changed.** The only files in this commit are `IMPROVEMENTS.md` and the one
+corrected bullet in `STATE.md`. `scripts/indexnow-ping.mjs` was not run and had nothing to submit.
+
+**Board state before anything was touched.** HEAD arrived **detached at `8cc76f1`** while the local
+`main` ref sat **four commits behind** at `02948a8`; a fetch confirmed `8cc76f1` is `origin/main`'s
+tip and `main` was fast-forwarded onto it before anything was measured. Rule 0's trap for the fourth
+sweep running. Tree clean. `Deploy to GitHub Pages` and `CI` both `completed/success` for `8cc76f1`
+at 08:16 UTC, **nothing queued and nothing in progress**. **Production could not be read** -
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (403), as on every cycle since 12
+October - so deployment state came from the Actions API and every inspection ran against the local
+build of the same SHA. **No event fact was read from Luma**: `luma.com` is refused the same way.
+**Eight open pull requests, none blocking and none touched** - #1 and #3 the known-stale leftovers,
+#4, #5, #6, #7, #8 and #10 Drummond's branches. No file this cycle considered is owned by any of
+them.
+
+**Off-page: nothing attempted.** No probe was fired this cycle, so no new host could surface and
+none did. Nothing contacted, submitted, claimed or paid for, and no account was made.
+
+**Expected benefit.** None to the site, and saying otherwise would be dishonest about a commit that
+changes no page. The benefit is seven axes this file had never measured, six of them clean, including
+two WCAG criteria (2.4.11 focus not obscured and 3.2.3 consistent navigation) no sweep had tested;
+one sub-threshold reading put in front of Drummond with the measurement rather than left to be
+re-derived; a scrolling trap written down that would have produced a false reveal defect on any
+future sweep; and one stale fact in the file every cycle reads first brought into line with the
+repository. **For Drummond, unchanged and not re-pitched:** STATE.md task 4 (the Search Console
+service account) is still the one item that unblocks rule 4, backlog 22 (outcomes for the six
+cohorts that have run) is still the biggest piece of proof the site is missing, backlog 90 (the empty
+booking frame) is still waiting on one of its three decisions, and backlog 2b and 184 are still the
+`sameAs` and Luma question. **The guide queue still has no `READY` row.**
 
 ### 9 Dec 2026 (08:00 UTC cycle) - the one page group the dead-end sweep never covered, found by counting links inside `<main>` rather than by a probe: all eight `/team/` profiles ended on "Back to the team" and linked no bootcamp, on the two pages with the best click-through rates this site has. They now carry the association `/team/` already publishes, as a sentence in the index's own words. 9 of 210 built files changed for a real reason, 58 more only in a hashed stylesheet URL
 

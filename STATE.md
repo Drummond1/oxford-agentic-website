@@ -47,8 +47,10 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
 > **/events/oxford-agentic-bootcamp-cohort-4/** (Thu 3 Dec 2026, Worcester College, `luma.com/oxfordagentic4`) and
 > **/events/oxford-agentic-bootcamp-cohort-5/** (Thu 28 Jan 2027, Jesus College, `luma.com/oxfordagentic5`).
 > Both were copied from the Cohort 3 file. Date, times, venue, hosts and Luma ids were read from Luma on 15 Nov.
-- **Cohort 5's venue is `confirmed: false`**, so the page says "Room booking being finalised". Flip it to
-  `true` only once the vault records the Jesus College booking as confirmed.
+- **Cohort 5's venue is `confirmed: true` since 8 Dec 2026** (commit `1f5f00d`, issue #9): Drummond asked
+  for the "Room booking being finalised" sign to come off, so Jesus College is treated as booked and the
+  page prints the venue plainly. It read `false` from 15 Nov 2026 until then. Cohort 4 has now run
+  (3 Dec 2026), so **Cohort 5 is the only Agentic day on sale.**
 - **Not yet updated:** /find-your-bootcamp/ still offers Cohort 3 in its `choices`, and its agent prompt
   and finder brief still list the older dates (see that section below). Changing the agent is a live
   change, so it needs Drummond's yes.
