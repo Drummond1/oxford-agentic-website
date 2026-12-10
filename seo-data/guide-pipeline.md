@@ -139,6 +139,7 @@ material the site does not hold. That is reason 2, which this file exists to cat
 | G-21 | How do I work out what my team already knows about AI before I book training? | `questions-to-ask-before-booking-ai-training` (asks about the provider, not about your own team); `who-should-take-the-seat` (who goes, not what they know) | What he actually asks a company before a group booking, and the honest spread of levels in one real cohort | NEEDS INPUT |
 | G-22 | Should I run a new AI workflow alongside the old manual process, and for how long? | `how-to-run-an-ai-pilot-that-survives` (plan for week two, but never says to run both); `how-to-notice-when-an-ai-workflow-is-wrong` (adjacent) | His own rule for how long he runs both, and what he looks at before dropping the manual one | NEEDS INPUT |
 | G-23 | Can I try you before I book - is there a taster session, a free intro, or a call with the facilitator? | `questions-to-ask-before-booking-ai-training` (what to ask a provider, never whether you can talk to this one); the contact route published is `hello@oxfordagentic.com` | Whether a prospective attendee can have a conversation before booking, and which published route it goes through | NEEDS INPUT |
+| G-26 | Our team is fully remote and never meets. Does it make sense to send several of us to one in-person day in Oxford? | `in-house-ai-day-or-send-people-to-a-cohort` (in-house against open cohort, never a team that has no office); `who-should-take-the-seat` (which one person goes, not several from a team that never meets) | Whether a distributed team has actually sent two or three people to one of these days, what they did with it together afterwards, and whether he would recommend it over an in-house day for a team with no shared room | NEEDS INPUT |
 
 **G-23 added 8 December 2026 (14:00 cycle), and it carries a hard constraint.** The axis is a real blank -
 the engine found no general rule and closed by telling the buyer to confirm taster and reschedule terms with
@@ -156,12 +157,22 @@ bet this row rests on is narrower than it looked on 8 December**, and a cycle pr
 beat "a month or two, run both, compare" rather than a blank. Probe it again before writing, in the buyer's
 words, as the 9 December 02:00 lesson requires.
 
-**Read the winnability note before writing any of the three.** None of these fields is winnable as it stands -
-G-21 is owned by gov.uk, G-22 by automation vendors, and G-23 by universities, FE colleges and competitors'
-own marketing - so a page here is a bet on being the thing an engine quotes
+**Read the winnability note before writing G-21, G-22 or G-23.** None of those three fields is winnable as it
+stands - G-21 is owned by gov.uk, G-22 by automation vendors, and G-23 by universities, FE colleges and
+competitors' own marketing - so a page here is a bet on being the thing an engine quotes
 rather than on outranking them. Both are worth writing only if the input is specific enough to be the only
 concrete answer in the field; a general one restates what gov.uk and IBM already say.
 
+
+**G-26 added 10 December 2026 (02:00 cycle), and it is the cleanest reason-2 decline this file has taken in a
+week.** The engine's own verdict on the axis was *"nothing I found addresses AI workshops or UK logistics"*,
+and the eleven sources it did return are the remote-offsite genre written by the collaboration-software
+vendors - Atlassian, Miro, Salesforce, RingCentral, Logitech in three locales. So the field is not the
+institutional wall and it is not a vendor wall on *this* subject: it is simply empty. **The reason it is not
+`READY` is the usual one and it is worth stating exactly**: the honest answer turns on whether this has
+happened, and arguing from first principles that an in-person day suits a distributed team would be this
+site's own marketing dressed as analysis, which is what every source in that field already is. One answer
+from Drummond moves it.
 
 ### Cluster F - the workflow that went wrong because the business changed, not the tool
 

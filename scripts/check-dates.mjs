@@ -104,6 +104,11 @@ for (const name of (await readdir(EVENTS)).filter((f) => f.endsWith('.md'))) {
   const short = full.replace(/ \d{4}$/, '');                 // 21 October
   cohorts.push({
     file: name,
+    // The URL this day is published at, for the sixth check below, which reasons
+    // about link targets rather than about dates and therefore needs the slug
+    // rather than the filename. Derived here so the two agree by construction:
+    // `bySlug` below is keyed the same way.
+    slug: name.replace(/\.md$/, ''),
     cohort: field(src, 'cohort'),
     programme: field(src, 'programme'),
     // The forecast names one day and prints it alone, so it uses the full title:
@@ -514,6 +519,63 @@ const programmes = new Set(
 const upcomingByProgramme = (slug) =>
   cohorts.filter((c) => c.programme === slug && c.endDate >= now).length;
 
+/*
+ * The sixth check, warn-only: a page whose LAST link to one of our own days is a
+ * day that has gone, while a day of that same line is on sale and the page never
+ * links it.
+ *
+ * This is backlog 190, and it is the one fault in this family that reasons about
+ * a LINK TARGET rather than about a date, which is why every check above is
+ * blind to it. On 9 December 2026 four ranking guides closed with "Cohort 4 ran
+ * on 3 December 2026 at Worcester College, and the events page carries the dates
+ * currently on sale." Every word of that is true, past-tense and green on every
+ * gate here. The defect is where each half POINTS: the only dated, named, linked
+ * day is one that ran six days earlier, and the day a reader can actually book
+ * is behind a hub link with no date on it. A guide gets one conversion sentence,
+ * and those four spent theirs on a passed page.
+ *
+ * The rule backlog 190 proposed - "is this page's last link to one of our own
+ * days a day that has gone" - was measured before this was written and is not
+ * shippable on its own: over the built site on 10 December 2026 it returns NINE
+ * findings and every one is correct copy. `/events/`, the three programme pages
+ * and the Cohort 5 page all end on a passed day because they list our days in
+ * order; the two Coding guides and the two Second Brain guides end on one
+ * because their line has no next date, which is the convention the 9 December
+ * 20:00 commit settled - name the day on sale where there is one, point at the
+ * line's own page where there is not. A check that warns on nine good pages
+ * every build is how a warning stops being read.
+ *
+ * So two more conditions, and between them they take the nine to zero:
+ *
+ *  - a day of the SAME LINE as the passed one must be on sale. The line comes
+ *    off the event file the link points at, so no page needs to declare which
+ *    programme it is about. This spares the Coding and Second Brain pages, and
+ *    it is also what keeps the check quiet on the morning a cohort passes with
+ *    no replacement announced: there is nowhere to point, so there is nothing
+ *    to say. The hard gate above owns that morning.
+ *  - the page must not link that on-sale day ANYWHERE inside `<main>`. This
+ *    spares every listing and history band: `/events/`, the programme pages'
+ *    "Previous cohorts" rows and `when-ai-executive-cohorts-run`, which links
+ *    six of our days deliberately because the sequence is its whole subject.
+ *    A page that names the bookable day somewhere has not lost the reader.
+ *
+ * And one exception: the on-sale day's own page, which cannot link itself and
+ * links its predecessors for context.
+ *
+ * `<main>` and not the whole document, because the header CTA and the footer
+ * link the next cohort on every page, which would make condition three true
+ * everywhere and retire the check. The same reason bare `agentic` was rejected
+ * from `OURS` above.
+ *
+ * Warn and never fail, like the three warn-only checks it joins: every sentence
+ * it lists is true, and the fix is a routing judgement rather than a correction.
+ * Measured both ways before shipping - 0 findings on the tree as it stands, and
+ * exactly 4, the four guides above, on a rebuild of the tree as it stood before
+ * commit 8c0cdb3.
+ */
+const routing = [];
+let routingRead = 0;
+
 const errors = [];
 const warnings = [];
 const forecast = [];
@@ -558,6 +620,25 @@ for (const file of await walk(DIST)) {
   if (nextCohort) {
     const count = forwardWindows(text, nextCohort).length;
     if (count > 0) forecast.push({ page, count });
+  }
+
+  // The sixth check, documented where `routing` is declared above. Read off the
+  // raw `<main>` markup rather than `text`, because this one is about hrefs.
+  const main = html.match(/<main[^>]*>([\s\S]*)<\/main>/)?.[1];
+  const ourDays = main
+    ? [...main.matchAll(/href="\/events\/([a-z0-9-]+)\/"/g)].map((m) => m[1]).filter((s) => bySlug.has(s))
+    : [];
+  if (ourDays.length > 0) {
+    routingRead += 1;
+    const last = bySlug.get(ourDays[ourDays.length - 1]);
+    if (last.endDate < now) {
+      const onSale = cohorts
+        .filter((c) => c.programme === last.programme && c.endDate >= now)
+        .sort((a, b) => a.endDate - b.endDate)[0];
+      if (onSale && !ourDays.includes(onSale.slug) && page !== `/events/${onSale.slug}/`) {
+        routing.push({ page, last, onSale });
+      }
+    }
   }
 
   // A booking promise is only wrong on a page whose own day has gone, so the
@@ -675,6 +756,24 @@ if (between.length > 0) {
   console.log('  Say "each event\'s booking page" or "its booking page", which stay true between cohorts.\n');
 }
 
+// Printed with the two blocks above, and above the hard gate for the same
+// reason: the morning a cohort passes is the morning a sweeper puts these
+// sentences into the past tense, and putting the forward half right is the
+// second half of that same edit. On 9 December it was done as two commits six
+// hours apart because nothing printed this list.
+if (routing.length > 0) {
+  console.log(
+    `\n! ${routing.length} page(s) end on a day that has gone while a day of that line is on sale — not blocking:\n`,
+  );
+  for (const x of routing) {
+    console.log(`  ${x.page}`);
+    console.log(`    last links /events/${x.last.slug}/ — ${x.last.full}, which has run`);
+    console.log(`    never links /events/${x.onSale.slug}/ — ${x.onSale.full}, which is on sale`);
+  }
+  console.log('\n  The sentence is true; the link is pointed at a day nobody can book.');
+  console.log('  Name the day on sale, with its date and venue, the way the other closers do.\n');
+}
+
 if (errors.length > 0) {
   console.error(`\n✗ ${errors.length} stale forward-tense date(s):\n`);
   for (const error of errors) console.error(`  ${error}`);
@@ -772,4 +871,7 @@ if (forecastLine) console.log(forecastLine);
 console.log(sellingLine);
 console.log(
   `✓ dates: ${betweenCohortsRead} programme page(s) with no day on sale carry ${between.length} booking promise(s) — ${BOOKING_PROMISES.length} phrase(s) checked`,
+);
+console.log(
+  `✓ dates: ${routingRead} page(s) link one of our days in <main> — ${routing.length} end on a day that has gone while that line has one on sale`,
 );
