@@ -68,6 +68,51 @@ very nearly every row where the site won, and that is how "cited on one" came to
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
 
+## 2026-12-10 (08:00 UTC cycle) - FOUR PROBES, AND THREE OF THEM RETURNED THE SAME DECLARED BLANK IN THE ENGINE'S OWN WORDS: IT COULD NOT FIND A UK, ONE-DAY, IN-PERSON, HANDS-ON COURSE WHERE YOU BUILD AN AGENT. THAT IS WHAT THIS SITE SELLS. MEASURED ON THE BUILT SITE AFTERWARDS, THE ONLY DAY ON SALE HAD A BOOKING PAGE THAT NEVER USED THE WORDS "ONE DAY" OR "IN PERSON", AND THAT IS THIS CYCLE'S CHANGE
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Axis selection, and one of the four is declared a near-duplicate rather than passed off as new.** The index
+was rebuilt with the two-arm command from this file's header and read: **942 distinct question strings**.
+Keyword checks before firing: `practice manager` 0, `dental` 0, `veterinary` 0, `GP ` 0, `clinic` 0, `wealth`
+0, `financial adviser` 0, `estate agent` 0, `surveyor` 0, `Q1` 0, `quarter` 0, `by March` 0. **Probe 1 passed
+the keyword check and still fails the frame check**: it is last night's 02:00 probe 5 (one workflow running by
+the end of January) widened to a team and a quarter, and it came back with the same genre and the same shape of
+answer. Recorded as a near-duplicate so no later cycle reads it as independent evidence.
+
+| # | question | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | we want AI properly working across our team by the end of Q1 2027, what is realistic to achieve in three months small business UK (quarter-horizon team frame - **near-duplicate of the 02:00 cycle's probe 5**, which asked for one workflow running by end of January) | **No** | sage.com in three locales, bcs.org, hp.com, expertsure.com, employmenthero.com, agcc.co.uk, theaccessgroup.com, cambridgenetwork.co.uk, resultsense.com, issuu | **DECLINED on winnable, and the near-duplicate is itself the finding.** Same vendor-blog genre as last night, same answer: fix one workflow, 30 days, hard evaluation date, named owner. The engine's own caveat was *"most of these sources are written by vendors or consultancies with something to sell"*. Nothing here this site does not already publish across `how-to-choose-your-first-agentic-task` and `how-to-run-an-ai-pilot-that-survives`. |
+| 2 | hands-on AI agent training for a practice manager at a GP dental or veterinary practice UK one day in person course (clinical-practice management role, never probed: the worked role axes are founder, director, C-suite, ops lead, managing partner, chief of staff, consultant, engineer) | **No** | jellyfish.com, readynez.com, qa.com, cim.co.uk (twice), 13labs.au, pertamapartners.com, agiliosoftware.com, dreeam.ac.uk, nottingham.ac.uk, findcourses, findskill.ai, informaconnect.com, medall.org, dentistry.co.uk, eventbrite | **DECLINED on winnable and on material, and the useful half is the engine's opening sentence.** It said: *"I ran one search and found no course that matches all of your criteria: UK-based, one-day, in-person, hands-on AI agent training."* The field is vendor training companies and sector CPD, and a sector page for clinical practice would need a fact nobody here holds. **But the stated criteria are this day's own attributes**, which is what sent this cycle to measure the booking page. |
+| 3 | one day hands-on AI workflow training for an independent financial adviser or wealth management firm UK in person (regulated-advice sector, never probed; `agentic-ai-for-finance-teams` is written for a finance function inside a business, not for an advice firm) | **No** | cii.co.uk, business-school.ed.ac.uk and efi.ed.ac.uk (five between them), bdo.co.uk (three), events.icaew.com (three), ukfinance.org.uk (twice), bpp.com, yorksj.ac.uk, aicpa-cima.com, eventbrite, industry.gov.au, curtin.edu.au | **DECLINED on winnable - this is the institutional wall at full height**, professional bodies and accountancy firms with their own CPD, which the standing rule excludes. Second declared blank of the four: *"I found no UK course that exactly matches a one-day, in-person, hands-on AI workflow session"*, with the nearest options priced at £800 and £5,000 and both aimed elsewhere. |
+| 4 | hands-on AI agent workflow training for an estate agency or chartered surveying firm UK one day in person course (property sector, never probed) | **No** | citylit.ac.uk, rics.org (twice), cim.co.uk (three), aiawareness.ai (twice), propertycouncil.com.au (twice), udemy, growthhackers, propertyindustryeye.com, qa.com, fiverr, **a competitor's `luma.com` page first** | **DECLINED on winnable and on fit.** Third declared blank: *"none of the results is an in-person, hands-on agent workflow course aimed specifically at UK estate agents or chartered surveyors"*, and the nearest in-person option teaches prompting at £1,795 a day on site. The property angle is not one this site has any material for, and the standing decision bars sector-services content. |
+
+**The finding, and it is the first time in this log that a run of blanks has pointed at a word rather than at a
+page.** Three of four engines, asked about three unrelated sectors, each closed by saying it could not find a
+**UK, one-day, in-person, hands-on** course where you build an agent. That is the product. So the cycle stopped
+probing and measured the built site for those two attributes in visible copy, and found that
+`/events/oxford-agentic-bootcamp-cohort-5/` - **the only day on sale, and the page that takes the booking** -
+contained neither "one day" nor "in person" anywhere a reader or an engine could see, while the homepage
+renders a one-day form seven times and the programme page three. The format had to be inferred from
+09:00-17:00 and a college address. **This is not a new observation so much as an old miss with a cause**: on
+13 September 2026 this log recorded *"one-day in-person AI workshop UK build a workflow on your own task no
+coding"* as **No**, against a field of London providers, and read it as a national-query problem. The booking
+page did not carry the words then either. Fixed this cycle in the capsule, which is also the Event node's
+`description`.
+
+**What this does not claim.** Two words in one capsule will not move a national commercial query on their own,
+and the three blanks above are sector queries this site should not chase. The claim is narrower and testable:
+the page that sells the day now states the day's format in the words buyers and engines use for it, and the
+Event node that engines quote says it too.
+
+**One new off-page host, `bcs.org`, filed in `outreach/review-list.md`.** Every other distinctive host across
+the four fields was checked against `outreach/`: `findcourses`, `citylit.ac.uk`, `jellyfish.com`, `qa.com`,
+`aiawareness.ai`, `cambridgenetwork.co.uk`, `sage.com` and `employmenthero.com` are all already recorded there,
+and the rest are competitors, professional bodies with their own CPD to sell, Australian or US sites, or
+freelancer marketplaces. Nothing weak was added to show work.
+
 ## 2026-12-10 (02:00 UTC cycle) - FIVE GENUINELY NEW AXES, ALL FIVE DECLINED, AND TWO OF THEM CAME BACK WITH THE ENGINE SAYING IN ITS OWN WORDS THAT NOTHING IN THE FIELD ADDRESSES THE QUESTION. THE CYCLE'S CHANGE CAME FROM NEITHER: IT IS A DETECTOR FOR THE FAULT THE 9 DECEMBER 20:00 CYCLE FIXED BY HAND
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the

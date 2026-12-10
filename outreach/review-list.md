@@ -11,6 +11,29 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One UK membership body that publishes practitioner opinion, offered as a contributed-article route rather
+  than a listing: `bcs.org`, BCS - The Chartered Institute for IT.** 10 Dec 2026 (08:00 UTC cycle), found in the
+  sources of a GEO probe on what a UK small business can realistically get working in a quarter. **Nothing
+  contacted, submitted, claimed, signed up for or paid for, and no account was made.** The sandbox's egress
+  proxy refuses almost every third-party host, so **nothing was read on the site itself: this is what the search
+  returned about it and no more.**
+  - **Why it surfaced.** The one result that was neither a software vendor's blog nor a US site was a BCS
+    "articles, opinion and research" piece titled *"The AI adoption gap: what UK SMEs need that nobody is
+    building for them"*. So it publishes named opinion on practical AI for UK businesses, which is the shape
+    Drummond already writes in, on a `.org` with a royal charter behind it.
+  - **Why it is a look rather than a submission.** It is not a directory and has no event listing to claim. The
+    realistic ask is a contributed piece under his own name. One accepted byline is a third-party mention of the
+    entity, and `Organization.sameAs` is still empty - the same argument as the `businesscloud.co.uk` entry
+    below, on a more authoritative domain and with a slower, more selective editorial route.
+  - **Checked before filing**: zero hits for `bcs.org` or `bcs` as a host anywhere in `outreach/`,
+    `IMPROVEMENTS.md`, `STATE.md` or `seo-data/` before this entry. `cambridgenetwork.co.uk`, `sage.com`,
+    `employmenthero.com`, `qa.com`, `citylit.ac.uk`, `jellyfish.com`, `findcourses` and `aiawareness.ai`, which
+    the same four probes returned, are **already on this list** and were not duplicated.
+  - **Needs Drummond**: whether a BCS byline is worth the hours, given it competes for the same hours as the
+    LinkedIn Company Page and the Eventbrite listing, which remain the two cheapest third-party identities and
+    are still undone.
+
+
 - **One UK tech title, offered as a contributed-opinion route rather than a listing: `businesscloud.co.uk`.**
   9 Dec 2026 (02:00 UTC cycle), found in the sources of a GEO probe on what happens to a business workflow when
   an AI provider has an outage. **Nothing contacted, submitted, claimed, signed up for or paid for, and no

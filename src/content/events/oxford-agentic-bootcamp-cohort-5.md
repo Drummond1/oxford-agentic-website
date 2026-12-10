@@ -9,7 +9,7 @@ cohort: Cohort 5
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-08T12:00:00+00:00"
+updatedDate: "2026-12-10T08:00:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -26,8 +26,26 @@ lumaUrl: https://luma.com/oxfordagentic5
 # Oxford", which was the line above repeated word for word.)
 summary: Bring one real task from your own work and leave with an agentic workflow running against it.
 promise: Bring one real task from your own work. Leave with a working agentic AI workflow running against it.
+# 10 Dec 2026: "runs on" became "runs for one day, in person, on". Measured on the
+# built site first: this page - the only day on sale, and the page that takes the
+# booking - carried neither "one day" nor "in person" anywhere in its visible copy,
+# while the homepage renders a one-day form seven times and "in-person" once, and
+# the programme page three times and twice. A reader had to infer the format from
+# the 09:00-17:00 times and a college address, and the Event node's own
+# `description` is this capsule, so the quotable summary omitted it too. No new fact
+# is asserted: the date, the venue and the hours are published twice more on this
+# page, and the graph has said `OfflineEventAttendanceMode` since it was authored.
+#
+# Keep the verb `runs` in front of the date, and do not restack this as "is a
+# one-day, in-person bootcamp on 28 January". That phrasing was written, built and
+# measured first, and it takes this page OFF the date gate's forecast: `FORWARD` in
+# `scripts/check-dates.mjs` allows one optional word between `is` and `on`, so four
+# words of adjectives make the window tense-blind, and on 29 January 2027 a
+# present-tense claim about a day that has gone would pass the hard gate in silence.
+# The forecast counted 9 windows on 9 pages before and after this edit; the
+# adjective version counted 8, and the missing one was this page.
 capsule: >-
-  Cohort 5 of the Oxford Agentic Bootcamp runs on Thursday 28 January 2027 at Jesus College, Oxford. You bring one real task from your own work and leave having built a
+  Cohort 5 of the Oxford Agentic Bootcamp runs for one day, in person, on Thursday 28 January 2027 at Jesus College, Oxford. You bring one real task from your own work and leave having built a
   working agentic AI workflow against it, so the routine runs itself and the hours go back
   into the work only you can do. A small cohort, facilitated rather than lectured.
 # Deliberately unset. The published cap has to match whatever Luma will actually

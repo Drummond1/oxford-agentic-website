@@ -4968,7 +4968,136 @@ Status: `todo` · `blocked` (why) · `doing`
       pointer, not its historical references. That is the shape that catches these six and spares the three.
       Take it warn-only, and measure it against the three known-good pages before trusting it.
 
+191. (**a method note for any cycle about to reword a dated sentence, measured on this cycle's own first
+    draft and then discarded with it; found 10 Dec 2026 in the 08:00 cycle**) - **an adjective stack between
+    `is` and `on` takes a page off the hard date gate, silently.** `FORWARD` in `scripts/check-dates.mjs`
+    allows exactly one optional word between the verb and its preposition, which is deliberate and is argued
+    at length in that file: widening it to `at` fails the build on correct copy. The consequence is not
+    written down anywhere, and it bit this cycle. The first draft of the Cohort 5 capsule read *"is a
+    one-day, in-person bootcamp on Thursday 28 January 2027"*; four words sit between `is` and `on`, so no
+    forward verb governed the date, and the 28 January forecast **fell from 9 windows on 9 pages to 8, with
+    the missing page being the only day on sale**. On 29 January 2027 that sentence would have been a
+    present-tense claim about a day that had gone, and the hard gate would have passed it.
+    - **The rule, for the next cycle that rewords a dated clause**: keep a bare `runs`, `takes place`,
+      `starts`, `opens` or an `is on`/`is held on` in front of the date, and put the adjectives somewhere the
+      verb does not have to reach across. *"runs for one day, in person, on Thursday 28 January 2027"* carries
+      the same two words and keeps the window visible, which is what shipped.
+    - **Not a defect in the check**, and no change is proposed to it. The pattern is calibrated against false
+      positives that would block deploys on true sentences, which is the worse failure. The fix is to measure
+      the forecast count before and after any reword of a typed date - cheap, and it is the only thing that
+      would have caught this.
+
+
 ## Shipped
+
+### 10 Dec 2026 (08:00 UTC cycle) - three of four GEO probes closed with the engine saying, in its own words, that it could not find a UK, one-day, in-person, hands-on course where you build an agent. That is this product. The page that sells the only day on sale used neither "one day" nor "in person" anywhere a reader or an engine could see, and now does, in the capsule that is also the Event node's `description`. 6 of 210 built files changed, 1 page of visible copy, 3 public URLs
+
+**How this was found, and it came from the probes rather than from the backlog.** Four axes were put to an
+engine (full rows in `seo-data/geo-citations.md`). Three of them - a clinical practice manager, an independent
+financial adviser, an estate agency - are unrelated sectors with unrelated fields, and all three answers
+closed the same way:
+
+- *"no course that matches all of your criteria: UK-based, one-day, in-person, hands-on AI agent training"*
+- *"I found no UK course that exactly matches a one-day, in-person, hands-on AI workflow session"*
+- *"none of the results is an in-person, hands-on agent workflow course"*
+
+**Those stated criteria are this day's own attributes.** So the cycle stopped probing and measured the built
+site for them, in visible copy inside `<main>`:
+
+| page | "one day" / "one-day" | "in person" / "in-person" |
+|---|---|---|
+| `/events/oxford-agentic-bootcamp-cohort-5/` - **the only day on sale** | **0** | **0** |
+| `/` | 7 | 1 |
+| `/bootcamps/oxford-agentic-bootcamp/` | 3 | 2 |
+| `/events/` | 0 | 1 |
+
+A reader on the page that takes the booking had to infer the format from `09:00-17:00` and a college address.
+**The Event node's `description` is this page's capsule**, so the quotable summary an engine lifts omitted it
+too, as did `llms-full.txt`.
+
+**This is an old miss with a cause rather than a new idea.** On 13 September 2026 this log recorded the probe
+*"one-day in-person AI workshop UK build a workflow on your own task no coding"* as **No**, against a field of
+London and national providers, and read it as a national-query problem. The booking page did not carry the
+words then either.
+
+**The change: one clause of one capsule.** `src/content/events/oxford-agentic-bootcamp-cohort-5.md`, from
+*"runs on Thursday 28 January 2027 at Jesus College, Oxford"* to *"runs for one day, in person, on Thursday
+28 January 2027 at Jesus College, Oxford"*. 61 words to 66, inside the validator's 30-75 band; the editorial
+40-60 target was already exceeded by the live copy and is now exceeded by five more words, which is said
+rather than glossed. **No new fact is asserted**: the date, venue and hours are published twice more on the
+same page, and the graph has carried `OfflineEventAttendanceMode` since the file was authored on 15 November.
+`luma.com` does not resolve from this sandbox and nothing in this diff needed it. The wording is the
+programme page's own vocabulary, not new copy.
+
+**The first draft was built, measured and thrown away, and that is backlog 191.** It read *"is a one-day,
+in-person bootcamp on Thursday 28 January 2027"*. Four words between `is` and `on` mean no forward verb
+governs the date under `FORWARD` in `scripts/check-dates.mjs`, and the 28 January forecast **fell from 9
+windows on 9 pages to 8 - the missing page being this one**. On 29 January 2027 a present-tense claim about a
+day that had gone would have passed the hard gate in silence, which is the exact failure mode the 9 December
+cycles were spent on. Keeping the verb `runs` in front of the date carries both words and keeps the window
+visible. Filed as a method note so the next reword of a dated clause measures the forecast either side.
+
+**Search Console: unavailable, attempted rather than assumed.** `search-console-export.yml` ran at 19:18 on
+9 December on `b9b43ec`, `completed/success`, and wrote nothing - its documented behaviour while
+`GSC_SERVICE_ACCOUNT_KEY` is unset. `seo-data/` holds no export newer than `2026-12-04-search-console.md`,
+which six cycles have now worked from, so this cycle ran under **rule 5**. **STATE.md task 4 remains the one
+item that unblocks rule 4.** Rule 4's two live candidates stay fenced exactly where the 8 December 20:00 entry
+fenced them - `/guides/scout-drafter-reviewer-pattern/` and `/guides/agentic-ai-for-finance-teams/`, both
+pending a cycle that can read their CTR through Drummond's logged-in browser, which **a headless Chromium in
+this sandbox is not** - and neither was touched. `/events/` keeps its standing "leave it" at position 13.2.
+The page changed here is in none of those fences and is not in the 4 December reading's top ten: the case for
+it is the probe evidence above, not a CTR reading.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds no `READY` row, so none shipped.
+None of the four declines went to the queue as `NEEDS INPUT` either: all four decline on winnability or fit,
+not for want of material Drummond holds. 32 guides, newest `publishDate` still 20 October. **0 new guides this
+week (7-13 Dec, Europe/London) against a limit of 3, and 0 today against a limit of 1.**
+
+**One off-page find, filed not acted on.** `bcs.org` - BCS, The Chartered Institute for IT - added to
+`outreach/review-list.md` as a contributed-article route, found in probe 1's sources as the one host in that
+field that was neither a vendor blog nor a US site. Every other distinctive host across the four fields was
+checked against `outreach/` first; `findcourses`, `citylit.ac.uk`, `jellyfish.com`, `qa.com`, `aiawareness.ai`,
+`cambridgenetwork.co.uk`, `sage.com` and `employmenthero.com` are already there and were not duplicated.
+Nothing was contacted, submitted or signed up for.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, before and after: **3,362 internal links across 69
+pages all resolve - unchanged**, no link was added or removed; 69 pages schema-valid, 21 Event nodes, 22
+`FAQPage` nodes, 1,591 resolving graph references, 59 breadcrumb trails, all titles and descriptions unique -
+every figure identical to the baseline. All six date assertions pass, **including the forecast at 9 windows on
+9 pages from 10 source files, the same as before the edit**, which is the assertion the discarded draft broke.
+The 11 outbound warnings and 0/11 third-party reachability are this sandbox's egress policy.
+
+**The measurement, taken by building both trees rather than inferred.** **6 of 210 built files changed**: the
+Cohort 5 page, `/events/`, the homepage, `llms-full.txt` and the two sitemaps. None added, none removed.
+**Only the Cohort 5 page's visible text moved** - the homepage and `/events/` diffs are inside their JSON-LD,
+where the nested Event node's `description` is this capsule, so the format statement now sits in three pages'
+graphs and in `llms-full.txt` while only one page's prose changed. `lastmod` for the event URL moved to
+`2026-12-10T08:00:00.000Z`, the `updatedDate` contract working. **3 public URLs actually moved and
+`node scripts/indexnow-ping.mjs --dry-run` on the source file prints 58** - the whole-sitemap branch, which is
+**backlog 189** measured a second time on a second kind of event-file edit. Nothing was pinged by hand.
+
+**Inspection, and rule 8's condition is satisfied rather than waived.** Headless Chromium against the built
+site served locally at `127.0.0.1:4399`, `/events/oxford-agentic-bootcamp-cohort-5/` and `/` at 375px and
+1280px, device ratio 2, consent banner dismissed, scrolled with `behavior: 'instant'`: **0px horizontal
+overflow on all four**, the new sentence present on both widths of the event page, the old one absent, and the
+paragraph screenshotted on its own at both widths reads correctly and breaks cleanly at 375px. The residual
+`opacity: 0` nodes are the scroll-reveal blocks named in the 9 December 20:00 entry, present identically on the
+unchanged homepage.
+
+**Board state before anything was touched.** `git fetch` first: HEAD arrived at `b17bce4` and matched
+`origin/main` exactly, working tree clean, so rule 0's detached-HEAD trap did not fire. `Deploy to GitHub
+Pages` and `CI` both `completed/success` for `b17bce4`, finishing 02:11 UTC - **nothing queued and nothing in
+flight**. **Production itself could not be read**: `oxfordagentic.com` is refused at CONNECT by this sandbox's
+egress proxy (HTTP 403) and does not resolve, as on every cycle since 12 October, so `build.txt` was not read
+and no live page was inspected before this change. **Eight open pull requests, none touched**, and the file
+edited here appears in none of them: #10 (consultants bootcamp), #8 (Cohort 4 performers), #7 (coding bootcamp
+copy), #6, #5, #4, #3 and #1 between them hold `site.config.ts`, `src/lib/home.ts`, the programme page, two
+guides, three templates and `STATE.md`, all of which were deliberately left alone.
+
+**For Drummond.** PR #8 removes Jonathan Waddingham from the **Cohort 4** page and says in its own body that
+Cohort 5 still names him, deliberately and out of scope. Cohort 5 is the day on sale. If the 27 November
+facilitator decision applies to it as well, that page names a facilitator who is not running it; if it does
+not, nothing needs doing. **The loop cannot tell which, has not touched it, and will not.**
 
 ### 10 Dec 2026 (02:00 UTC cycle) - no page changed. The fault the 20:00 cycle found by hand six days after it went live now has a detector, and the rule that cycle proposed for it was measured before it was written and does not survive: as stated it returns nine findings on the built site and every one is correct copy. The shipped version returns 0 on this tree and exactly 4 on a rebuild of the tree as it stood before last night's commit. 0 of 210 built files changed, byte-identical, 0 public URLs
 
