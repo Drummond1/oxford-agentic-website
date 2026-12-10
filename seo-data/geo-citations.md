@@ -22,8 +22,9 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **917 distinct question strings** (recounted 8 December 2026, 14:00 cycle, after that cycle's four
-rows were appended). It is long, and reading it in full is still the job: the
+That prints **950 distinct question strings** (recounted 10 December 2026, 14:00 cycle, after that cycle's four
+rows were appended; it read 917 on 8 December at 14:00 and the cycles between have added rows, so recount rather
+than carrying a figure forward). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
 
 **The command above was corrected a second time on 8 December 2026 (14:00 cycle), and the fix is the same
@@ -43,11 +44,12 @@ as a `NEEDS INPUT` row naming that one input. Only an axis a live page already a
 closed outright, and it is closed in the pipeline's own table so nobody re-pitches it.
 
 **How often this site is actually cited, measured 7 December 2026 (13:00), corrected from "cited on
-one", and recounted on 8 December at 02:00, 08:00 and again at 14:00.** Across both table shapes, counted
-after the 14:00 cycle's four rows were appended: **354 `No` and 1 `YES` in the numbered shape, 545 `No`,
-27 `Yes` and 5 `YES` in the unnumbered one**, across **932 rows** and **917 distinct question strings**.
-So the record is **899 probes with no citation and 33 with one**, of which **31 are organic** (the same two
-exceptions as before were domain-restricted or forced).
+one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00.**
+Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
+reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
+match finds none of those six - the file now holds **938 `No`, 27 `Yes` and 6 `YES`**, across **971 rows**
+and **950 distinct question strings**. So the record is **938 probes with no citation and 33 with one**, of
+which **31 are organic** (the same two exceptions as before were domain-restricted or forced).
 
 **The 08:00 figure of 28 citations was five short, for its own stated reason applied to the other arm of
 the expression.** Each of the five is a branded or dated booking query the site won on its own name - four
@@ -67,6 +69,47 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-10 (14:00 UTC cycle) - FOUR PROBES, FOUR DECLINES, AND THE CYCLE'S CHANGE CAME OUT OF ONE ENGINE'S CLOSING ADVICE RATHER THAN OUT OF ANY VERDICT: IT TOLD THE BUYER TO ASK WHETHER THE TRAINERS HAVE WORKED IN THEIR SECTOR, AND THIS SITE'S OWN TEN-QUESTION BUYER CHECKLIST - THE ONE THAT RANKS #1 FOR ITS QUERY - ASKS NOTHING ABOUT WHO IS AT THE FRONT OF THE ROOM
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so
+the 26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Axis selection.** The index was rebuilt with the two-arm command from this file's header and read in full:
+**946 distinct question strings**. Keyword checks before firing: `no task` 1 (prose, not a probe), `no specific
+task` 0, `not sure what to bring` 0, `pay a supplier` 0, `place an order` 0, `audit or inspection` 0, `when an
+email arrives` 0. **One candidate axis was dropped before it was fired**: the event-driven-trigger frame ("can
+an agent react when an enquiry arrives rather than running weekly") is already closed by the 5 December verdict
+*"recorded so no cycle writes a scheduling or trigger guide"*, found by grepping the prose for the verdict after
+the keyword check passed. That is the check this file's header asks for, working as intended.
+
+| # | question | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | I do not have a specific task in mind, can I still attend a hands-on AI workshop where you bring your own work UK (the no-task buyer; the worked axes 173, 799, 800, 834 and 855 all assume the buyer **has** candidate work and is choosing between pieces of it) | **No** | `training.cam.ac.uk`, `ucl.ac.uk` (four pages, three of them dated future instances), `science.ai.cam.ac.uk`, `libcal.liverpool.ac.uk`, `lboro.ac.uk`, `eventbrite.co.uk` (three), `luma.com`, `meetup.com` (four), `artefact.com` | **DECLINED on reason 1 - a live page answers it, and in the negative, by decision.** The engine's own answer was per-listing - *"Some listings are for beginners with no project in mind, while others expect you to arrive with a problem or dataset. Check each event's details before booking"* - so it sends the buyer to the event page, which is where ours answers. `/events/oxford-agentic-bootcamp-cohort-5/` says it twice: "What should I bring?" names one real task that costs meaningful time each week, and "Who is it not for?" says plainly *"Anyone who cannot bring a real task from their own work"*. `how-to-choose-your-first-agentic-task` covers the buyer who has the work and cannot pick. Nothing to write. |
+| 2 | I am an executive assistant booking a one day AI workshop for my director, what do I need to arrange UK (the booker who is not the attendee - EAs appear at 132 and 300 as *attendees* and never as the person doing the buying) | **No** | `venuescanner.com` (three), `hirespace.com` (five), `tagvenue.com`, `giggster.com`, `spotvenues.co.uk`, `sas.ac.uk`, `contractsfinder.service.gov.uk` | **RECORDED AS OFF-TARGET, NOT AS A FIELD.** The engine read "booking a workshop" as **hiring a room** and returned venue-marketing pages; it said so itself - *"The search mostly returned venue-marketing pages and general event checklists. Nothing covered AI workshops specifically"*. The query is ambiguous in a way the buyer's real query would not be, so the blank is the instrument's, not the field's. Not re-runnable in this phrasing. |
+| 3 | will the trainers at a hands-on AI workshop understand my industry or will the examples be generic, one day UK course (the industry-fit objection; 892 and 893 ask who else is **in the room**, 912 asks practitioner against academic, and neither asks whether the people running it know the buyer's work) | **No** | `gov.uk` (four separate publications plus an `assets.publishing.service.gov.uk` PDF), `ucl.ac.uk` (two), `cardiff.ac.uk`, `curtin.edu.au`, `ukfinance.org.uk`, `brainstation.io`, `globalknowledge.com`, `profiletree.com`, `innovationvisual.com`, `propellernet.co.uk`, `activatelearning.ac.uk`, `azuremarketplace.microsoft.com` | **DECLINED on winnable - the institutional wall and the vendor wall in one field**, four gov.uk publications at the top and training vendors' own marketing underneath, which the standing rule excludes twice over. **But its closing advice is this cycle's finding**, and it is the second independent time the field has said it: *"I'd ask the provider for the agenda, whether the trainers have worked in your sector, and whether you can send your own use cases in advance"*. Backlog 65's probe recorded the same thing in the field's own words - the first checks are **does the instructor actually work in the field** and **can you verify their background independently**. Measured on the built site: `questions-to-ask-before-booking-ai-training` asks ten questions and **none of them is about who is teaching**, and `/team/` - the page that answers it - has **zero editorial inbound links**, reached inside `<main>` only from its own eight profiles. That is what shipped. |
+| 4 | can an AI agent place orders or pay suppliers for my small business, what should it never be allowed to do without my approval (outbound money and commitment; 517 asks whether an agent may take actions, 204 names must-be-right tasks, and neither asks about spend) | **No** | `scmr.com` (one article served as four URLs), `payhawk.com` (two locales), `smallbiztrends.com` (two, on Amazon Business), `chatgpt.ca`, a LinkedIn profile | **DECLINED on winnable, and it is the 5 December rule again**: naming a task a software category already owns puts this site in a field of vendors, here procurement and spend-management platforms writing about their own approval settings. The engine's own caveat was that *"several sources are vendor marketing"*. The governance half is also already published here - `where-the-human-goes-in-an-agentic-workflow` is the page - so there is no gap to fill even where the field is thin. No queue row: this is reason 1 and reason "not winnable" together, not a missing input. |
+
+**Reading.**
+
+- **Four probes, no citation, and that is the expected shape**: one axis the site answers by decision, one the
+  engine mis-read, and two behind walls the standing rules exclude. **A cycle that declines all four is a good
+  cycle**; what makes this one worth reading is that the shippable thing was in a declined probe's closing
+  paragraph rather than in any verdict.
+- **The advice the field keeps giving, twice now, is the one question our own checklist never asked.** This is
+  not a new axis, it is a hole in a page that already ranks: ten questions covering the result, the material,
+  the room, the ratio, getting stuck, what to bring, the peers, the scope, the cancellation terms and what
+  happens afterwards - and nothing at all about the people running it. Question 3 already asks *"who is helping
+  them"* and then never says what to check about them, which is where the paragraph went.
+- **The link half is a measurement, not a hunch.** `/team/` and `/team/drummond-gilbert/` are the two best
+  click-through rates the 4 December Search Console reading recorded - 9.4% at position 8.0 and 30% at
+  position 4.9 - and across all 69 built pages **no guide, no programme page, no event page and not the
+  homepage** links either one from inside `<main>`. The guide now does, from the block where this site's own
+  answers live, so the pitch stays out of the buyer's checklist.
+- **No new off-page target.** Every nameable source across the four fields is either already in
+  `outreach/review-list.md` (Eventbrite, Luma, Meetup), a university or government publisher that does not take
+  listings, or a competing vendor. Nobody was contacted.
 
 ## 2026-12-10 (08:00 UTC cycle) - FOUR PROBES, AND THREE OF THEM RETURNED THE SAME DECLARED BLANK IN THE ENGINE'S OWN WORDS: IT COULD NOT FIND A UK, ONE-DAY, IN-PERSON, HANDS-ON COURSE WHERE YOU BUILD AN AGENT. THAT IS WHAT THIS SITE SELLS. MEASURED ON THE BUILT SITE AFTERWARDS, THE ONLY DAY ON SALE HAD A BOOKING PAGE THAT NEVER USED THE WORDS "ONE DAY" OR "IN PERSON", AND THAT IS THIS CYCLE'S CHANGE
 

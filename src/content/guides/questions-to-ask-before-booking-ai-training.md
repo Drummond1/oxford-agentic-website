@@ -11,7 +11,7 @@ capsule: >-
   worth the day. Vagueness on the first two is the warning sign.
 author: drummond-gilbert
 publishDate: "2026-07-26T09:00:00+01:00"
-updatedDate: "2026-12-01T20:15:00+00:00"
+updatedDate: "2026-12-10T14:30:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - second-brain-bootcamp
@@ -24,6 +24,15 @@ relatedProgrammes:
 # is two paragraphs rather than an eleventh question, and the time clause added
 # on 1 December 2026 one paragraph. The probes behind both are in
 # `seo-data/geo-citations.md` under those dates.
+# 10 December 2026: the same pattern again, for the one check this list never
+# made. Ten questions and none of them asked who is at the front of the room,
+# while the field's own first checks are whether the person teaching actually
+# works in the field and whether you can verify that independently - recorded
+# under backlog 65 and returned again by this cycle's industry-fit probe, where
+# the engine's closing advice was to ask whether the trainers have worked in
+# your sector. It sits inside question 3, which already asks who is helping and
+# never said what to check about them, and our own answer stays in the "here
+# are ours" block, where this site's answers belong.
 faqFromHeadings: true
 ---
 
@@ -48,6 +57,8 @@ Ask whether you bring a real task, and what happens to it during the day. If you
 ## 3. How many people are in the room, and who is helping them?
 
 Cohort size decides what the format can actually be. Above roughly thirty people, a day cannot be facilitated in any meaningful sense; it becomes a lecture with exercises, however it is billed. Ask for the cap, not the typical number, and ask how many people are circulating to help.
+
+Then ask what those people do when they are not teaching. It is the cheapest check on this list and the one buyers most often skip: ask for the names of the people who will be in the room, and look them up before you pay. What you are looking for is current work rather than credentials. Someone who builds these things for a living this month can help you debug yours at half past three. Someone who teaches the tool can tell you what the tool does.
 
 ## 4. What is the ratio of talking to building?
 
@@ -105,4 +116,4 @@ The [Oxford Second Brain Bootcamp](/bootcamps/second-brain-bootcamp/) runs in a 
 
 The [Oxford Agentic Coding Bootcamp](/bootcamps/agentic-coding-bootcamp/) is for people who understand the concepts but have not yet built and shipped something of their own. It does not assume you can code - Claude Code and Codex do the typing - and what it teaches is everything around the code: the brief the agent reads first, the terminal, version control, deployment, databases and testing, and how to check what the agent wrote rather than trusting it. You leave with a personal website live on the internet and a working prototype that saves real data, both in your own GitHub repository. Question 6 is the one that matters most here: bring a laptop you can install software on, because it involves setting up a code editor, a terminal and a GitHub account on your own machine, and corporate or government devices often block that. If yours is locked down, email hello@oxfordagentic.com before you book and we will work out what you need.
 
-All three run 09:00 to 17:00, in person in Oxford, and all three answer question 9 the same way: places are not refundable, but if the date stops working your place transfers to a future cohort at no charge.
+All three run 09:00 to 17:00, in person in Oxford, and all three answer question 9 the same way: places are not refundable, but if the date stops working your place transfers to a future cohort at no charge. The second half of question 3 is answered on the [team page](/team/), which groups the people who run these days by bootcamp and says what each of them does the rest of the time.

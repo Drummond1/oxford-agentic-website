@@ -5009,9 +5009,136 @@ Status: `todo` · `blocked` (why) · `doing`
     - Same shape as backlog 186 and it should be answered in the same breath: both are the single
       gold accent read against a surface it does not separate from.
 
+193. `todo` (loop-actionable in principle, **the rest of the census deliberately not taken in the cycle that
+    opened it**; measured 10 Dec 2026 in the 14:00 cycle) - **`/team/` and the eight team profiles have the
+    best click-through rates on this site and almost no editorial inbound links.** Counted inside `<main>`
+    across all 69 built pages before this cycle's change: `/team/` was reached from **eight pages, and all
+    eight are its own profiles**; `/team/drummond-gilbert/` is reached from **one page, `/team/`**. No guide,
+    no programme page, no event page and not the homepage linked either, so the only non-navigational route
+    into the credibility pages was sideways between them. The 4 December Search Console reading puts
+    `/team/` at **9.4% CTR, position 8.0** and `/team/drummond-gilbert/` at **30% CTR, position 4.9** - the
+    two best rates recorded on the site - so these are pages buyers choose when they see them.
+    - **One link shipped today**, from `questions-to-ask-before-booking-ai-training`, in the "here are ours"
+      block where this site's own answers live. That is the first editorial inbound link `/team/` has ever
+      had.
+    - **Why the rest was not taken in the same commit, and this is the condition rather than a date.** A
+      link has to be earned by the sentence it sits in. The guide that shipped one has a reason - the field
+      twice told buyers to check who is teaching, and that guide is the buyer's checklist - and the obvious
+      next candidates do not: `what-hands-on-ai-training-actually-means` argues formats rather than people,
+      and the programme and event pages were already measured and left alone on 17 November, where the
+      finding *"no programme page, event page or the homepage links any individual guide"* was recorded with
+      the note that **sending a reader off a booking page is a conversion call**. The same caution applies in
+      this direction: `/team/` is not the booking form, and a link to it from a page that takes money is a
+      call about where the reader should go next, not a link-graph repair.
+    - **What would settle it**: either a cycle finding a sentence on another page that genuinely wants the
+      team page behind it, or Drummond saying the booking pages should name and link the people who run the
+      day. Until then one earned link is the honest number, not eight unearned ones.
+
+
 
 
 ## Shipped
+
+### 10 Dec 2026 (14:00 UTC cycle) - this site's buyer checklist asks ten questions before you book AI training and not one of them is about the person at the front of the room, while the field's own first check is exactly that, now said twice by an engine. One paragraph into question 3, and the first editorial link `/team/` has ever had - a page with 9.4% click-through and, until today, eight inbound links, all of them its own profiles. 4 of 210 built files changed, 2 public URLs
+
+**What the four probes found, and the change came out of one of them without being any of their verdicts.**
+Four genuinely new axes, checked against the rebuilt index of **946 distinct question strings** and a fifth
+candidate dropped before firing because the prose already carried its verdict (the event-driven-trigger frame,
+closed on 5 December with *"recorded so no cycle writes a scheduling or trigger guide"*). All four were
+declined: the no-task buyer, because `/events/oxford-agentic-bootcamp-cohort-5/` answers it twice and in the
+negative by decision; the executive-assistant booker, because the engine read "booking a workshop" as hiring a
+room and said so itself; industry fit, on the institutional wall with four gov.uk publications at the top of
+it; and agent spending authority, on the 5 December vendor rule. Rows and reasoning in
+`seo-data/geo-citations.md`. **A cycle that correctly declines all four is a good cycle** - what made this one
+shippable was the third probe's closing paragraph rather than its verdict.
+
+**The finding, and it is the second independent time the field has said the same thing.** Asked whether the
+people running a hands-on AI day would understand the buyer's industry, the engine closed with:
+*"I'd ask the provider for the agenda, whether the trainers have worked in your sector, and whether you can
+send your own use cases in advance."* Backlog 65's probe, recorded in this file, found the field's own first
+checks were **does the instructor actually work in the field** and **can you verify their background
+independently**. So the advice is stable across two probes months apart. Measured against the built site:
+
+| | |
+|---|---|
+| Questions in `questions-to-ask-before-booking-ai-training` | **10** |
+| Of those, about who is teaching | **0** |
+| Guides naming a practitioner, a facilitator or who teaches | **0 of 26** |
+| Pages linking `/team/` inside `<main>` | **8, and all eight are its own profiles** |
+| Pages linking `/team/drummond-gilbert/` inside `<main>` | **1, and it is `/team/`** |
+
+That guide is the one this log has twice recorded as **first** for its own query, and it covers the result,
+the material, the room, the ratio, getting stuck, what to bring, the peers, the scope, the cancellation terms
+and what happens afterwards. The hole is the people. **Question 3 already asks *"who is helping them"* and
+then never says what to check about them**, which is where the paragraph went.
+
+**The change, two edits to one file.**
+
+1. **One paragraph inside question 3**, which is the pattern this file's own frontmatter comment documents -
+   `faqFromHeadings` takes everything under a heading as its `acceptedAnswer`, so prose reaches the FAQ node
+   without an eleventh question and without making the title a lie. Verified in the built JSON-LD: the new
+   sentences are inside question 3's `acceptedAnswer`.
+
+   > Then ask what those people do when they are not teaching. It is the cheapest check on this list and the
+   > one buyers most often skip: ask for the names of the people who will be in the room, and look them up
+   > before you pay. What you are looking for is current work rather than credentials. Someone who builds
+   > these things for a living this month can help you debug yours at half past three. Someone who teaches
+   > the tool can tell you what the tool does.
+
+2. **One sentence in the "For the record, here are ours" block**, pointing at `/team/`. The split is
+   deliberate and it is the 17 November lesson applied: that cycle declined hanging our own FAQ off question
+   6 because it *"would trade that for a pitch"*. So the **check** stays buyer-side with no self-reference,
+   and the **answer** sits in the block that exists for this site's answers.
+
+**Nothing new is claimed about anybody.** The sentence says `/team/` groups the people who run these days by
+bootcamp and says what each does the rest of the time, which is what that page publishes - its own hero line
+is *"Eight practitioners who build with these tools daily, rather than commentators on them. Each runs part of
+a day."* No facilitator is named in the guide, no sector experience is asserted, and the open PR #8 on who is
+named for a cohort is untouched by this.
+
+**Why `/team/` and not another page.** The 4 December Search Console reading puts `/team/` at **9.4% CTR at
+position 8.0** and `/team/drummond-gilbert/` at **30% at position 4.9** - the two best rates on the site - and
+the census above says no editorial copy anywhere pointed at either. Buyers click these pages when they see
+them, and until today the only way to see them was the nav. The rest of that census is backlog 193, with the
+condition for taking it rather than a date: a link has to be earned by the sentence it sits in, and eight
+unearned ones would be worse than one earned one.
+
+**Checks, read by exit code and by measurement.** `npm run build` green: **69 pages**, **3,363** internal links
+resolve (3,362 before, so the one new link is the whole delta), schema valid across all 69 with 22 `FAQPage`
+nodes and all titles and descriptions unique, and all six date checks clean, including the two that watch for a
+page selling a day that has gone. Rendered-copy voice census over `<main>` on the changed page: **0 em dashes,
+0 emoji, 0 exclamation marks, 0 double spaces, 0 banned words, 0 US spellings**. Headless Chromium at **375px
+and 1280px** with `reducedMotion: 'reduce'`, screenshotted at device ratio 2 with the new paragraph and the new
+link both scrolled into view: both render, **0px horizontal overflow at both widths**, exactly one `/team/`
+link in `<main>`. The two console errors at both widths are `googletagmanager.com` refused by this sandbox's
+egress proxy, not a page fault. **4 of 210 built files changed** - the guide page, `llms-full.txt` and the two
+sitemap files - measured by rebuilding the tree without the edit and diffing, not inferred. IndexNow dry run
+over this cycle's files: **2 URLs**, `/guides/` and the guide itself.
+
+**Search Console: not re-attempted, and the reason is unchanged.** `GSC_SERVICE_ACCOUNT_KEY` is unset in this
+environment, `seo-data/` holds no export newer than `2026-12-04-search-console.md`, and STATE.md task 4 is still
+the single item that unblocks rule 4. **Rule 4 was re-read and is still spent**: of the three things the
+4 December reading names, `/guides/agentic-ai-for-finance-teams/` was worked on 4 Dec at 16:30,
+`/guides/scout-drafter-reviewer-pattern/` at 20:00 - both still fenced until a cycle with browser access reads
+their CTR, and neither was touched - and `/events/` keeps its standing "leave it" at position 13.2. The one
+remaining zero-click query with volume, `oxford generative and agentic ai programme`, is Saïd Business
+School's own programme name and stays unactioned by standing decision. **This cycle ran under rule 5**, and the
+4 December CTR figures were used as *evidence for which page to link to*, which is what that reading is for.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at CONNECT
+by this sandbox's egress proxy (HTTP 403) and the fetch tool returns `ENOTFOUND`, as on every cycle since
+12 October, so `build.txt` could not be read and **no live page was inspected before this change**. The Actions
+API gave the state instead: `CI` and `Deploy to GitHub Pages` both `completed/success` for `c41aed7`, the deploy
+finishing **09:54 UTC**, four hours before this cycle started, with **nothing queued and nothing in flight**.
+`git fetch` confirms `c41aed7` is both `origin/main`'s tip and the local HEAD - the step 0 check. `luma.com` is
+refused the same way, so **no event fact was read, verified or changed**.
+
+**No new guide, 0 of 3 for the week of 7-13 December** (0 guides carry a `publishDate` in that week; the newest
+on the site is 20 October). The queue in `seo-data/guide-pipeline.md` was read and still has **no `READY` row**,
+so none was taken. **No new queue row either**: all four declines today are reason 1 or not-winnable, not a
+missing input, which is the distinction that file exists to hold. **No new off-page target and no new
+review-list entry** - every nameable source across the four fields is already recorded there, or is a
+university, a government publisher or a competing vendor. Nobody was contacted.
 
 ### 10 Dec 2026 (09:00 UTC cycle) - the Book button on the page selling the only Agentic day on sale had no visible focus at all, because a gold ring on a gold band is the same colour twice. The design system already answers this three times over - the dash, the eyebrow and the ghost button all turn to ink on amber - and the focus ring was the one gold mark that never got the rule. One declaration in `global.css`, 67 of 210 built files changed, and every rendered byte identical
 
