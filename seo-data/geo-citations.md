@@ -22,9 +22,9 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **950 distinct question strings** (recounted 10 December 2026, 14:00 cycle, after that cycle's four
-rows were appended; it read 917 on 8 December at 14:00 and the cycles between have added rows, so recount rather
-than carrying a figure forward). It is long, and reading it in full is still the job: the
+That prints **954 distinct question strings** (recounted 10 December 2026, 20:00 cycle, after that cycle's four
+rows were appended; it read 950 at 14:00 and 917 on 8 December at 14:00, and the cycles between have added rows, so
+recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
 
 **The command above was corrected a second time on 8 December 2026 (14:00 cycle), and the fix is the same
@@ -44,11 +44,11 @@ as a `NEEDS INPUT` row naming that one input. Only an axis a live page already a
 closed outright, and it is closed in the pipeline's own table so nobody re-pitches it.
 
 **How often this site is actually cited, measured 7 December 2026 (13:00), corrected from "cited on
-one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00.**
+one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **938 `No`, 27 `Yes` and 6 `YES`**, across **971 rows**
-and **950 distinct question strings**. So the record is **938 probes with no citation and 33 with one**, of
+match finds none of those six - the file now holds **942 `No`, 27 `Yes` and 6 `YES`**, across **975 rows**
+and **954 distinct question strings**. So the record is **942 probes with no citation and 33 with one**, of
 which **31 are organic** (the same two exceptions as before were domain-restricted or forced).
 
 **The 08:00 figure of 28 citations was five short, for its own stated reason applied to the other arm of
@@ -69,6 +69,50 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-10 (20:00 UTC cycle) - FOUR GENUINELY NEW AXES, FOUR DECLINES, AND TWO OF THEM ARE QUESTIONS NO PAGE ON THIS SITE ANSWERS AT ALL. THE CYCLE'S CHANGE CAME FROM NEITHER: IT IS THIS MORNING'S OWN FINDING APPLIED TO THE ONE SURFACE THAT CYCLE DID NOT MEASURE, THE SEARCH SNIPPET OF THE PAGE THAT TAKES THE BOOKING
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Axis selection.** The index was rebuilt with the two-arm command from this file's header and read in full:
+**950 distinct question strings**, the same figure the 14:00 cycle recorded, because no cycle has appended
+since. Keyword checks before firing: `second time` 0, `repeat` 0, `attend twice` 0, `arrive late` 0, `leave
+early` 0, `pick up` 0, `childcare` 0, `carer` 0, `parent` 0, `stock` 0, `reorder` 0, `inventory` 0, `half
+day` 0. The four non-zero neighbours were read rather than counted: `alumni` 1 is *"do attendees stay in
+touch"*, which is the network after the day and not a second booking; `again` 3 are all "start again" on a
+tool switch; `native` 3 and `language` 2 are all large **language** models or an agent handling customer
+email in more than one language, never the attendee's own English.
+
+| # | question | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | can I attend the same one day hands-on AI workshop again with a different task, do past attendees come back UK (the repeat buyer; `alumni` appears once in this log and asks whether attendees stay in touch, never whether one may book a second day) | **No** | `training.cam.ac.uk` (four URLs), `mkfm.com`, `mgmt.ucl.ac.uk`, `sheffield.ac.uk`, `innovationvisual.com` (two locales), `brainstation.io`, `lboro.ac.uk`, `globalknowledge.com`, `eventbrite.co.uk`, `meetup.com`, `luma.com`, `azuremarketplace.microsoft.com` | **DECLINED on material, and it goes to the queue.** A declared blank in the engine's own words - *"The search didn't turn up a policy on whether past attendees can rejoin the same one-day hands-on AI workshop with a different task"* - and it closed by telling the buyer to email the organiser. Measured on the built site afterwards: **no page here says anything about attending a second time**, and `alumni` appears nowhere in 69 built pages. The honest answer needs one fact only Drummond holds. Filed in `guide-pipeline.md` as `G-27`, `NEEDS INPUT`. Not invented here: five cohorts have run and whether any attendee has come back is not the loop's to assert. |
+| 2 | can I arrive late or leave early from a one day in person AI workshop UK, school pick up and caring responsibilities (partial attendance; every worked timing axis asks what time the day starts and finishes, or how to get there, never whether you may be there for part of it) | **No** | `ascl.org.uk` (two), `gov.uk` (three including a `dera.ioe.ac.uk` PDF), `isaschools.org.uk` (two), `neu.org.uk`, `brentwoodschool.co.uk`, `stem.org.uk`, `eventbrite.co.uk` (two), `royalholloway.ac.uk`, `parentzone.org.uk`, `aieou.site.ox.ac.uk` | **DECLINED, and the field reading is only half trustworthy.** The engine read "school pick up" as the education sector and returned AI-in-schools training, so the hosts above are not this question's field - the same instrument fault probe 2 of the 14:00 cycle recorded, and worth naming twice in one day. **What survives the misread is the engine's own blank and its advice**: *"The search didn't turn up anything on whether you can arrive late or leave early from a one-day in-person AI workshop in the UK"*, followed by "contact the organiser before booking". Measured on the built site: the three programme pages answer *"What time does the day start and finish?"* and **no page anywhere says whether being there for part of it works**, which on a day built around building your own thing is a real answer, not a formality. One fact from Drummond. Filed as `G-28`, `NEEDS INPUT`. |
+| 3 | I am not a native English speaker, will I keep up at a fast paced hands-on AI workshop in the UK one day course (language-fit objection; the worked fit axes are dyslexia and ADHD, learning slowly, being the least technical person in the room and being in your fifties, and none is about the language the day is taught in) | **No** | `york.ac.uk` (four), `shortcourses.lsbu.ac.uk` (two), `globalknowledge.com` (two), `citylit.ac.uk`, `cademy.io`, `c2d3.cam.ac.uk`, `uea.ac.uk`, `imperial.ac.uk`, `mkcollege.ac.uk`, `englishuk.com` (two), `training.cam.ac.uk`, `eventbrite.co.uk` | **DECLINED on winnable - the institutional wall, and this time it is universities almost all the way down**, with the one adjacent field being English-language teaching bodies writing about AI *in* ELT, which is a different subject wearing the same words. **Its closing advice was checked, and unlike probes 1 and 2 it closes rather than opens**: *"Ask whether slides or written guides are provided, since these help non-native speakers follow along."* This site already answers that, on the page that takes the booking - *"A written recipe, so you can rebuild and extend it on Monday"* - and on five other pages besides. Reason 1, so nothing is filed. (The words `handout`, `workbook` and `step-by-step` appear nowhere on the site, which is a vocabulary gap rather than a content one, and not worth a row.) |
+| 4 | can an AI agent watch my stock levels and tell me what to reorder for a small shop UK, no coding (inventory task frame; the probed tasks run to inbox, invoices, contracts, CRM, meeting notes and prep, SOPs, proposals, board packs, phone, bookings, tender, onboarding, diary, the weekly report and supplier payment, and never stock) | **No** | `apps.shopify.com` (**eleven separate app listings**), `softr.io`, `noloco.io`, `knack.com` (two), `taskade.com`, `boxhero.io`, `gtstu.com`, `oneclickitsolution.com` | **DECLINED on winnable, and it is the 5 December rule at its most literal**: eleven of twenty sources are listings in one vendor's app store. The engine's own caveat was *"most results are vendor marketing"*. No queue row and no input missing - a page here would be competing with a reorder-alerts app on the question of whether to buy a reorder-alerts app. |
+
+**Reading.**
+
+- **Four probes, no citation, two declared blanks, and two queue rows.** The two blanks are the useful half:
+  both are **booking objections rather than subject-matter questions**, which is a different kind of gap from
+  the ones this log usually finds. A buyer who cannot commit to all of 09:00-17:00, and an attendee deciding
+  whether a second day is worth it, are both people trying to give this business money.
+- **The instrument mis-read a query for the second time today**, on "school pick up" as it did on "booking a
+  workshop" at 14:00. Both times the engine said so itself. Recorded as a pattern: a query carrying a word
+  with a strong sector meaning gets read as that sector, so the field reading is unreliable while the
+  declared blank still stands.
+- **Neither queue row was promoted and nothing was written from a guess.** `G-27` and `G-28` each turn on one
+  fact about how this business actually behaves, and rule 7 bars inventing either.
+- **The cycle's change is not from a verdict.** It is this morning's 08:00 finding - that the page selling
+  the only day on sale said neither "one day" nor "in person" - applied to the one surface that cycle's
+  measurement did not cover, because it counted words in **visible copy** and a search snippet is not visible
+  copy. See the ledger entry for this cycle.
+- **No new off-page target, said plainly.** Every distinctive host across the four fields was checked against
+  `outreach/`: `cademy.io`, `brainstation.io`, `globalknowledge.com`, `citylit.ac.uk`, `innovationvisual.com`,
+  `mkfm.com` and `knack.com` are all already recorded there. The rest are universities and schools-sector
+  bodies that do not take commercial listings, no-code SaaS vendors, or one vendor's app store. Nothing weak
+  was added to show work.
 
 ## 2026-12-10 (14:00 UTC cycle) - FOUR PROBES, FOUR DECLINES, AND THE CYCLE'S CHANGE CAME OUT OF ONE ENGINE'S CLOSING ADVICE RATHER THAN OUT OF ANY VERDICT: IT TOLD THE BUYER TO ASK WHETHER THE TRAINERS HAVE WORKED IN THEIR SECTOR, AND THIS SITE'S OWN TEN-QUESTION BUYER CHECKLIST - THE ONE THAT RANKS #1 FOR ITS QUERY - ASKS NOTHING ABOUT WHO IS AT THE FRONT OF THE ROOM
 

@@ -5034,10 +5034,144 @@ Status: `todo` · `blocked` (why) · `doing`
       team page behind it, or Drummond saying the booking pages should name and link the people who run the
       day. Until then one earned link is the honest number, not eight unearned ones.
 
+194. `todo` (loop-actionable, **measured in the cycle that opened it and deliberately not taken in the same
+    commit**; found 10 Dec 2026 in the 20:00 cycle) - **three of the six commercial pages say "one-day" in
+    their meta description and only two say "in person".** Counted over the `<meta name="description">` of all
+    58 indexable built pages, after this cycle's change:
+
+    | page | "one day" | "in person" | length |
+    |---|---|---|---|
+    | `/events/oxford-agentic-bootcamp-cohort-5/` | yes | yes | 155 |
+    | `/bootcamps/` | yes | yes | 145 |
+    | `/` | yes | **no** | 155 |
+    | `/bootcamps/oxford-agentic-bootcamp/` | yes | **no** | 157 |
+    | `/bootcamps/second-brain-bootcamp/` | yes | **no** | 136 |
+    | `/bootcamps/agentic-coding-bootcamp/` | yes | **no** | 144 |
+    | `/events/` | **no** | **no** | 126 |
+
+    - **Why it was not taken tonight.** The event page's clause is *derived* in a template, so it is one
+      expression that cannot go stale and applies to every future cohort. Every row above is **hand-authored
+      content** - the programme `description` fields and the events index - so changing them is five separate
+      copy edits in one commit, each needing its own reading at its own length budget, which is not one
+      focused change. `/` and `/bootcamps/oxford-agentic-bootcamp/` are also at 155 and 157 of 160, so neither
+      can take "in person" without something being cut, and what to cut is a copy call.
+    - **`/events/` is the one with a fence on it, and the fence is about the title, not this field.** Its
+      standing "leave it" at position 13.2 came from a 13 September **title** change that moved CTR from 2%
+      to 1.3%. Its description is a different field and names neither the format nor the city. Any cycle that
+      takes this row should say which it is touching.
+    - **The evidence is the same three declared blanks** the 08:00 and 20:00 cycles of 10 December both
+      worked from, so this is one row rather than a new finding each time a page is counted.
+
+
 
 
 
 ## Shipped
+
+### 10 Dec 2026 (20:00 UTC cycle) - this morning's cycle fixed the page that sells the only day on sale so it says "one day, in person", and measured the fix by counting those words in visible copy. A search snippet is not visible copy. It is composed in the event template, from the date, the venue and `summary`, and it still said neither - so the one surface where a buyer meets this page before they ever reach it carried no format at all. One expression in one template, 1 of 210 built files changed, body byte-identical, 1 public URL
+
+**The evidence is this morning's, not new, and that is the point of the entry.** The 08:00 cycle's three
+declared blanks all said the same thing in the engine's own words - that it could not find a **UK, one-day,
+in-person, hands-on** course where you build an agent - and the 13 September probe
+*"one-day in-person AI workshop UK build a workflow on your own task no coding"* is the same miss a quarter
+earlier. That cycle built the table below and fixed what it found:
+
+| surface on `/events/oxford-agentic-bootcamp-cohort-5/` | said "one day" / "in person" before 08:00 | after 08:00 | after this cycle |
+|---|---|---|---|
+| visible copy (the capsule) | **no** | **yes** | yes |
+| `EducationEvent.description` (the capsule again) | **no** | **yes** | yes |
+| `<meta name="description">`, `og:description`, `twitter:description` | **no** | **no** | **yes** |
+| `WebPage.description` in the graph (same string) | **no** | **no** | **yes** |
+
+**Why the measurement missed it, said plainly rather than filed as an oversight.** The 08:00 census counted
+occurrences in **rendered page text**, which is the right instrument for "would a reader see this" and the
+wrong one for "would a searcher see this". The meta description on a bookable event page is not `summary` and
+not the capsule: it is composed in `src/pages/events/[slug].astro`, for a reason that comment has carried
+since 12 October - `summary` is the card line, and a card prints the date and the venue directly above it
+while a search result has no line above. So the composed string already carried the date, the venue and the
+city, and the one thing it has never carried is what kind of day it is.
+
+**The change: a format clause at the front of the ladder, and the weekday pays for it.**
+
+- before: `Thursday, 28 January 2027 at Jesus College, Oxford. Bring one real task from your own work and leave with an agentic workflow running against it.` (143 characters)
+- after: `One day, in person. 28 January 2027 at Jesus College, Oxford. Bring one real task from your own work and leave with an agentic workflow running against it.` (155)
+
+The bookable branch now walks the same kind of rung ladder the past branch has had since 5 November, and it
+shrinks monotonically: **format + weekday + venue + summary**, then the weekday goes (10 characters), then the
+format clause (20), then the venue, then `summary` alone. The last two rungs are exactly the two expressions
+this branch returned before today, so any page long enough to need them reads as it did. Today's page takes
+rung 2 at 155 characters, which is why the snippet says `28 January 2027` and not `Thursday, 28 January 2027`.
+That trade is deliberate: a weekday is the least useful thing in a snippet for a day seven weeks out, and the
+format is the thing three engines said in one morning they could not find.
+
+**No new fact is asserted, and that was checked rather than assumed.** The same page prints `09:00-17:00` and
+`Jesus College, Oxford` in its hero, the capsule has said *"runs for one day, in person"* since 08:00, and the
+graph has carried `OfflineEventAttendanceMode` since the file was authored on 15 November. The clause is
+derived from the template, not typed into content, so it applies to every future cohort the moment it goes on
+sale and cannot go stale. `luma.com` is refused by this sandbox, and nothing in this diff needed it.
+
+**Backlog 191's method note was honoured, which is why there is a number here.** The 28 January forecast in
+`scripts/check-dates.mjs` counted **9 windows on 9 pages before the edit and 9 on 9 after** - rebuilt and read
+both ways, not inferred. No verb governs the date in the composed string, as none did before, so the clause
+adds no tense-blind present-tense claim of the kind the 9 December cycles were spent on.
+
+**Checks, read by exit code and by measurement.** `npm run build` green: **69 pages**, **3,363** internal links
+resolve (unchanged, as a head-only edit must leave them), schema valid across all 69 with 21 Event nodes,
+22 `FAQPage` nodes, 1,591 resolving graph references, 59 breadcrumb trails and all titles and descriptions
+unique, and all six date checks clean. **1 of 210 built files changed**, measured by keeping the pre-edit
+`dist` and diffing: `/events/oxford-agentic-bootcamp-cohort-5/index.html`, and inside it the `<body>` is
+**byte-identical** - the only moves are the three description metas and the `WebPage` node's `description`.
+Voice census over the 107 added lines across all three changed files: **0 em dashes, 0 emoji, 0 exclamation
+marks, 0 double spaces, 0 banned words, 0 US spellings**. Headless Chromium at **375px and 1280px**, device
+ratio 2, viewport and full-page: both render, HTTP 200, `scrollWidth === innerWidth` at both widths, the
+hero, the date line and the Book button all correct. The two console errors at each width are
+`googletagmanager.com` and `luma.com` refused by this sandbox's egress proxy, not page faults.
+
+**IndexNow, and it is a third entry in the column backlog 85, 144 and 189 keep.** The dry run over this
+cycle's changed source prints **58 URLs** for an edit that moves **one** page, because the map treats
+`src/pages/events/[slug].astro` as template-wide. It is template-wide, correctly - a layout change there does
+move every event page - and today's edit happens to move only the one page whose rung changed. Left alone for
+the reason 189 gives: over-submitting an unchanged URL wastes a hint, under-submitting a changed one loses the
+thing the script exists for, and telling the two apart means reading `dist` rather than filenames. **The one
+public URL that actually changed is the Cohort 5 event page.**
+
+**GEO: four genuinely new axes, four declines, and two of them are questions no page here answers.** Index
+rebuilt with the two-arm command and read in full - **950 distinct strings before, 954 after**. Keyword checks
+before firing: `second time` 0, `repeat` 0, `attend twice` 0, `arrive late` 0, `leave early` 0, `childcare` 0,
+`carer` 0, `stock` 0, `reorder` 0, `inventory` 0. Two probes came back with the engine declaring a blank in its
+own words, and **both are booking objections rather than subject-matter questions**: whether a past attendee
+may come again with a different task, and whether you may be there for part of the day. Measured on the built
+site afterwards, `alumni` appears on **0 of 69 pages** and nothing anywhere answers partial attendance. Both
+are one sentence from Drummond and rule 7 bars guessing either, so both went to `seo-data/guide-pipeline.md`
+as **`G-27` and `G-28`, `NEEDS INPUT`**, in a new cluster. The other two declined on winnability - the
+university wall for the non-native-English-speaker question, and eleven Shopify app listings in twenty results
+for the stock-reordering one. The engine's advice on probe 3 (*"ask whether written guides are provided"*) was
+**checked and closes**: this page already says *"A written recipe, so you can rebuild and extend it on
+Monday"*.
+
+**Search Console: unavailable, attempted rather than assumed.** `GSC_SERVICE_ACCOUNT_KEY` is unset in this
+environment, `seo-data/` holds no export newer than `2026-12-04-search-console.md`, and STATE.md task 4 is
+still the single item that unblocks rule 4. **Rule 4 is still spent** on that reading:
+`/guides/agentic-ai-for-finance-teams/` was worked on 4 Dec at 16:30 and
+`/guides/scout-drafter-reviewer-pattern/` at 20:00, both fenced until a cycle with browser access can read
+their CTR; `/events/` keeps its standing "leave it" at position 13.2; and
+`oxford generative and agentic ai programme` is a competitor's programme name by standing decision. **This
+cycle ran under rule 5.** The page changed here is not in the 4 December top ten - Cohort 5 was published on
+15 November and has no reading of its own - and the case for it is the probe evidence, not a CTR figure.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at
+CONNECT by this sandbox's egress proxy (HTTP 403) and the fetch tool returns `ENOTFOUND`, as on every cycle
+since 12 October, so `build.txt` could not be read and **no live page was inspected before this change**. The
+Actions API gave the state instead: `CI` and `Deploy to GitHub Pages` both `completed/success` for `6b38c75`,
+the last deploy finishing **18:03 UTC**, with **nothing queued and nothing in flight**. `git fetch` confirms
+`6b38c75` is both `origin/main`'s tip and this checkout's HEAD - the step 0 check.
+
+**No new guide, 0 of 3 for the week of 7-13 December.** No guide in `src/content/guides/` carries a
+`publishDate` in that week; the newest on the site is 20 October. The queue was read and still holds **no
+`READY` row**, so none was taken - and two rows were added to it, which is the queue doing its job rather than
+a cycle filling space. **No new off-page target**: every distinctive host across the four fields is already in
+`outreach/review-list.md`, or is a university, a schools-sector body that does not take commercial listings, a
+no-code SaaS vendor or one vendor's app store. Nobody was contacted.
 
 ### 10 Dec 2026 (14:00 UTC cycle) - this site's buyer checklist asks ten questions before you book AI training and not one of them is about the person at the front of the room, while the field's own first check is exactly that, now said twice by an engine. One paragraph into question 3, and the first editorial link `/team/` has ever had - a page with 9.4% click-through and, until today, eight inbound links, all of them its own profiles. 4 of 210 built files changed, 2 public URLs
 

@@ -391,10 +391,43 @@ const metaDescription = (() => {
   }
 
   if (isPast) return data.summary;
+
+  /*
+   * 10 Dec 2026: the format clause leads, and it is the second thing dropped.
+   *
+   * This morning's 08:00 cycle found that the page selling the only day on sale
+   * used neither "one day" nor "in person" anywhere a reader or an engine could
+   * see, and fixed the capsule, which is also the Event node's `description`.
+   * The search snippet is a different surface and still said neither. It is
+   * composed here rather than taken from `summary`, for the reason above, and
+   * `summary` is the card line - where the format is no more printed than the
+   * date is. Three of that cycle's four probes closed with an engine stating,
+   * in its own words, that it could not find a UK, one-day, in-person,
+   * hands-on course where you build an agent, which is this day.
+   *
+   * Nothing new is asserted: the hours, the venue and the capsule all say it in
+   * visible copy on the same page, the graph has carried
+   * `OfflineEventAttendanceMode` since each file was authored, and this is
+   * derived, so it cannot go stale. No verb governs the date here, as none did
+   * before, which keeps the clause off the `FORWARD` window in
+   * `scripts/check-dates.mjs` that backlog 191 is a method note about.
+   *
+   * The ladder shrinks monotonically: the weekday goes first (10 characters),
+   * then the format clause (20), then the venue, then everything but `summary`.
+   * The last two rungs are what this branch returned before today, so a page
+   * long enough to need them reads exactly as it did.
+   */
+  const format = 'One day, in person.';
   const withWeekday = `${formatDate(data.startDate)} at ${venue}. ${data.summary}`;
-  if (withWeekday.length <= 160) return withWeekday;
   const noWeekday = `${formatDate(data.startDate, { weekday: undefined })} at ${venue}. ${data.summary}`;
-  return noWeekday.length <= 160 ? noWeekday : data.summary;
+  const rungs = [
+    `${format} ${withWeekday}`,
+    `${format} ${noWeekday}`,
+    withWeekday,
+    noWeekday,
+    data.summary,
+  ];
+  return rungs.find((rung) => rung.length <= 160) ?? data.summary;
 })();
 ---
 

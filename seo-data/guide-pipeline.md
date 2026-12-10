@@ -230,6 +230,28 @@ lesson for this file, in one line: **a `READY` row is a hypothesis about a field
 one re-ask in the buyer's words immediately before writing.**
 
 
+### Cluster G - booking objections no page here answers
+
+Two rows added 10 December 2026 (20:00 cycle), from two probes that each came back with the engine declaring
+in its own words that it could not find an answer. **Both are different in kind from everything above them.**
+Clusters A to F are subject-matter questions - what an agent can do, how a workflow survives, who should come.
+These two are people who have already decided they want the day and are working out whether they are allowed
+to have it. The site answers neither, and the measurement is flat: across all 69 built pages, `alumni` appears
+nowhere, and nothing anywhere says whether being in the room for part of the day works.
+
+Neither can be written from this side. Both turn on how this business actually behaves, which is rule 7's
+territory, and both are **one sentence** from Drummond rather than a research task.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-27 | I came to a cohort already. Can I come again with a different task, and is there anything for people who have? | `questions-to-ask-before-booking-ai-training` answers transfers (*"to a future cohort at no charge"*) but that is moving a booking, not making a second one; no page mentions attending twice | Whether a past attendee may book another cohort, whether any has, and whether anything is offered to people who have already come. One sentence covers it | NEEDS INPUT |
+| G-28 | I cannot be there for the whole day - can I arrive late or leave early? | The three programme pages answer *"What time does the day start and finish?"*; nothing anywhere answers whether part of it works | Whether partial attendance is workable on a day built around building your own thing, and what he would tell someone who asked. A plain no is as publishable as a yes, and more useful than silence | NEEDS INPUT |
+
+**Why `G-28` is worth a row even though the honest answer may be no.** The day runs 09:00-17:00 and the build
+sessions are sequential, so "no, and here is why" is a real answer that would stop a buyer either booking
+wrongly or walking away unsure. The engine's advice to the buyer was *"contact the organiser before booking"*,
+which is a conversation this business is currently obliged to have one email at a time.
+
 ---
 
 ## Rows closed without writing
