@@ -4987,8 +4987,216 @@ Status: `todo` · `blocked` (why) · `doing`
       the forecast count before and after any reword of a typed date - cheap, and it is the only thing that
       would have caught this.
 
+192. `todo` **(needs Drummond, a colour call on the cream surface, and it is the other half of a
+    defect the loop fixed today)** - **the gold focus ring reads 2.0:1 against the cream page
+    background, where WCAG 1.4.11 asks for 3:1.** Measured 10 Dec 2026 in the 09:00 cycle by
+    tabbing through every page with `reducedMotion` set, which stops the 240ms `focus-in`
+    animation and leaves the settled ring readable: `#D4AF37` flattened over `#FFF9EC` is
+    **2.0:1** on **222 of 1,030 keyboard stops** at 375 and 1280px, which is every stop that sits
+    on a cream band - body links, heading anchors, event cards, FAQ summaries and the primary
+    button. On the ink surfaces the same ring reads 8.69:1 and on the deep teal 7.26:1, so this is
+    the cream surface alone.
+    - **Why the loop did not take it.** Gold on cream is the site's established accent-on-paper
+      relationship and the ring is plainly perceptible by eye - a strong hue shift rather than a
+      luminance one - so raising it is a decision about how focus looks on most of the site, not a
+      defect fix. Every way of closing it changes the look: a darker ring, a thicker one, or a
+      two-tone ring with an ink hairline outside the gold. That is Drummond's call, and one line
+      from him either picks one or records that the ring stays as drawn.
+    - **The 1.0:1 half of the same measurement was a defect and shipped today**, because gold on a
+      gold band is not a weak indicator, it is no indicator: see this cycle's entry. The two halves
+      are deliberately separated - one is invisible, the other is visible and merely under
+      threshold.
+    - Same shape as backlog 186 and it should be answered in the same breath: both are the single
+      gold accent read against a surface it does not separate from.
+
+
 
 ## Shipped
+
+### 10 Dec 2026 (09:00 UTC cycle) - the Book button on the page selling the only Agentic day on sale had no visible focus at all, because a gold ring on a gold band is the same colour twice. The design system already answers this three times over - the dash, the eyebrow and the ghost button all turn to ink on amber - and the focus ring was the one gold mark that never got the rule. One declaration in `global.css`, 67 of 210 built files changed, and every rendered byte identical
+
+**What this cycle ran that the four most recent 09:00 sweeps did not.** 5 December re-ran the
+established axes (overflow, `alt`, labels, accessible names, target size, focus); 7 December added
+heading order, duplicate ids, image dimensions, page errors, clipping, small text and contrast;
+8 December added reflow at 320px, text spacing, scroll-reveal completion, input purpose, image
+right-sizing, reduced motion, zoom, language hygiene and fragment resolution; 9 December added
+focus-not-obscured, sticky-header reserve, ambiguous link text, ARIA validity, consistent
+navigation, landscape phone and alt-text quality. This one took **fifteen** that are in none of
+them. Named here so no cycle re-derives them.
+
+**The defect, and it was measured before it was looked at and looked at before it was fixed.**
+Tabbing through all 68 built pages at 375 and 1280px produced **1,030 distinct keyboard stops**.
+For each, the settled outline colour was flattened over the background painted *behind* the
+element - the parent chain, not the element's own fill, because `outline-offset: 3px` puts the ring
+outside the control - and read as a contrast ratio. Twelve of those stops came back at **1.0:1**:
+`#D4AF37` on `#D4AF37`. They are the six controls that sit inside a `.band--gold` section, at both
+widths:
+
+| Page | Control |
+|---|---|
+| `/events/oxford-agentic-bootcamp-cohort-5/` | `.btn--onGold` **"Book your place"** in the final CTA band |
+| `/about/` | `.btn--onGold` `hello@oxfordagentic.com` in the contact band |
+| `/`, `/home-photos/`, `/home-original/` | the `hello@oxfordagentic.com` link in the "Hear about new dates first" band |
+| `/ceo-roundtable/` | the same link in its own gold band |
+
+The first row is the one that matters: **the page selling the only Agentic day on sale**, and the
+button a keyboard user lands on to book it. Screenshotted at device ratio 2 at both widths with the
+button genuinely focused (`:focus-visible` matching, `document.activeElement` confirmed) and read:
+**there is no ring in the picture.** Not faint, not low-contrast. Absent. The mailto links are the
+same, and worse in one respect - they carry a permanent underline, so a sighted keyboard user has
+no way at all to tell a focused one from an unfocused one.
+
+**Why this is the system's own rule rather than a colour decision.** `global.css` already says it
+three times, and once in a comment: *"Eyebrows are amber on ink, rust on paper, ink on amber."*
+`.band--gold .dash` turns the signature rule to ink. `.band--gold .btn--ghost` turns its border to
+ink. `.band--gold .eyebrow` turns its text to ink. The focus ring was the one gold mark on the site
+that was never given the amber-band branch, and the whole fix is to give it one:
+
+```css
+.band--gold :focus-visible {
+  outline-color: var(--ink-dark);
+}
+```
+
+**No token was added, no token was changed, and gold is still the single accent.** `--ink-dark` is
+already the text colour of every gold band, so the ring now matches the words beside it. Ink on gold
+measures **8.69:1**, which is the same figure gold on ink already scored everywhere else.
+
+**Measured after, on the same instrument.** The sweep re-run against the rebuilt site: the twelve
+1.0:1 stops are now twelve 8.69:1 stops, and **every other reading is identical** - 425 at 8.69:1 on
+ink, 340 at 7.07:1 on the translucent header, 222 at 2.0:1 on cream, 20 at 7.26:1 on the deep teal,
+8 at 17.41:1 for the cream ring on ink. The 222 cream stops are backlog 192 and deliberately not
+touched: 2.0:1 is under threshold but visible, where 1.0:1 is not an indicator at all.
+
+**The method trap, and it would have hidden this defect from any cycle that looked.** The ring is
+animated: `@media (prefers-reduced-motion: no-preference)` runs `focus-in` for 240ms **from**
+`outline-color: transparent`. Read the computed style straight after a `Tab` and every control on
+the site reports a transparent 2px outline at 9px offset - the first keyframe - so a naive sweep
+concludes the whole site has no focus indicator and either ships a false defect or, having disproved
+it once, stops looking. The first pass here did exactly that: 1,220 of 1,224 stops "unringed".
+Two ways out, and the second is the one to use: wait more than 240ms after every Tab (68 pages x 2
+widths x 40 stops = half an hour), or open the context with **`reducedMotion: 'reduce'`**, which
+removes the keyframes entirely and leaves the settled value readable at once. **Measure a focus ring
+on this site with reduced motion on, or measure the animation's first frame.**
+
+**The fourteen other axes, all of them new to this file, and the site is clean on every one.**
+
+1. **Bypass blocks (WCAG 2.4.1), all 68 pages.** `Skip to content` is the **first focusable element
+   on all 68**, points at `#main`, and the target exists on all 68. It is worth something real here:
+   the first focusable element *inside* `<main>` is the **21st** stop on every page, so the link
+   skips twenty header controls. Walked end to end: Tab, Enter, Tab lands on the first link in
+   `<main>`. **One note, not taken:** `<main id="main">` carries no `tabindex="-1"`, so Enter moves
+   the sequential-focus starting point without moving `document.activeElement`, which is correct in
+   Chromium and is the known-weak case in Safari. `src/layouts/Base.astro` is owned by open PR #5,
+   so it was not touched; it is one attribute whenever that branch lands.
+2. **Tab order against visual order (WCAG 2.4.3), all 68 pages at both widths: zero real
+   inversions.** Also a trap worth writing down: banding rows at 24px reports the header CTA as
+   inverted against the nav on 68 of 69 pages, because the button sits 14px higher than the links
+   it follows. Read the geometry and DOM order is left-to-right exactly: brand 94px, Events 564,
+   Bootcamps 646, Outcomes 774, Team 876, About 939, Next Bootcamp 1011. **Band at the row height,
+   not at an arbitrary 24px, or invent an inversion on every page.**
+3. **Links distinguishable without colour (WCAG 1.4.1), 568 in-prose links.** 111 carry no
+   underline, weight change, border or fill - and **all 111 are breadcrumb items**, each the only
+   content of its `<li>`, with no adjacent non-link text to be confused with. Satisfied in context;
+   nothing else on the site relies on colour alone.
+4. **New-window links, all 68 pages: 2.** Both on the voice pages, both to ElevenLabs, both already
+   `rel="noopener"`. Neither announces the new window, which is a 3.2.5 nicety rather than a failure,
+   and both sit on pages the loop leaves unchanged by standing rule.
+5. **Cumulative layout shift, all 68 pages at both widths.** Worst reading on the site is
+   **0.0044**, on `/find-your-bootcamp/`. Every other page is 0.000. Google's "good" threshold is
+   0.1, so the site is two orders of magnitude inside it.
+6. **Content on hover or focus (WCAG 1.4.13), all 68 pages: zero.** No `title`-attribute tooltip
+   anywhere outside `<iframe>` and `<abbr>`, so there is nothing that appears on hover and cannot be
+   dismissed or reached.
+7. **List semantics, all 68 pages: zero.** No `<ul>`/`<ol>` with a non-`<li>` element child, no
+   `<li>` outside a list.
+8. **Scrollable regions, all 68 pages at both widths: zero.** No element with `overflow: auto` or
+   `scroll` whose content exceeds it, so there is no scroll container a keyboard user cannot reach.
+9. **Rendered-copy voice census over `<main>` on all 68 pages.** **Zero em dashes. Zero emoji. Zero
+   double spaces.** 14 en dashes, all in date and time ranges. 11 exclamation marks, and every one
+   of them is the same sentence: the Cohort 1 testimonial *"highly recommend it!"*, syndicated to
+   eleven pages. **Not touched** - altering the punctuation of a quote alters the quote.
+   104 curly apostrophes against **2 straight ones**, both on `/find-your-bootcamp/` and
+   `/office-hours/`, which the loop leaves unchanged by standing rule. The house style holds
+   everywhere it is the loop's to hold.
+10. **Typographic measure, 727 body paragraphs.** At 1280px the median line is **64 characters** and
+    the widest **78**; at 375px, 31 and 43. Nothing over 85 and nothing under 22. The reading
+    measure is inside the comfortable band on every page of the site.
+11. **Heading size against heading level, all 68 pages.** Ten pages render a lower-level heading
+    larger than a higher-level one, and both patterns are deliberate and consistent: on the three
+    `/bootcamps/` pages an `h3` event-card title (24px) outsizes the `h2` band heading (21px), and
+    on seven guides the `h2.eyebrow` CTA label (13px) is smaller than the `h3`s above it. The
+    document outlines were read and are correct in both cases. A design decision applied
+    consistently, not an inconsistency. **Recorded so no cycle re-derives it as a defect.**
+12. **Image aspect-ratio distortion, 42 rendered images: zero.** No image rendered more than 2% off
+    its natural ratio, and none served at more than 2.5x its displayed width. 9 eager, 33 lazy.
+13. **Section spacing across all 68 pages: five distinct padding pairs and no one-offs.** 197 of 214
+    top-level sections use 112px/112px; the rest are 88, 144, 52 and one 62.4/80 pair used twice.
+    Vertical rhythm is consistent sitewide.
+14. **Focus-ring presentation, all 68 pages: five variants and no orphans.** 1,018 of 1,030 stops
+    take the base `2px solid var(--gold)` at 3px offset; the rest are the four deliberate per-component
+    overrides already in the codebase. **Two stops have no ring at all** and both are correct: the
+    Luma `<iframe>` (the vendor's own document) and the `/office-hours/` starter chip, on a page the
+    loop leaves alone.
+
+**The one defect this cycle found and did not fix is in front of Drummond as backlog 192**: the same
+ring reads 2.0:1 on the cream surface, on 222 of the 1,030 stops. It is under threshold and it is
+visible, which is a different thing from invisible, and every way of closing it changes how focus
+looks on most of the site. One line from him closes it, in the same breath as backlog 186.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, before and after: **3,362 internal links
+across 69 pages all resolve**, 69 pages schema-valid, 21 Event nodes (8 top-level, 13 nested), 22
+`FAQPage` nodes, 128 offset-bearing publication dates, 1,591 resolving graph references, 59
+well-formed breadcrumb trails, all titles and descriptions unique, and all six date assertions pass
+against six past cohorts. `check:dates` still forecasts **9 windows on 9 pages from 10 source files**
+for 28 January 2027, unchanged by this commit, which is the number the 08:00 cycle restored.
+`npm run check:flags` passes on both the all-on and all-off builds. `npm run check` is **92 errors
+across 39 files, 0 warnings, 3 hints** - byte-for-byte the 9 December reading in backlog 187, none
+of them introduced here and none of them reachable by a visitor, because `astro check` does not read
+CSS and nothing under `src/` moved except one stylesheet declaration. Accepting its install prompt
+again wrote `@astrojs/check` and `typescript` into `package.json` and `package-lock.json`; **both
+files were restored and nothing from that install is in this commit.** Full-page screenshots read at
+375, 768 and 1280px for `/`, `/about/` and the Cohort 5 event page: **zero horizontal overflow at
+all three widths on all three**. The Cohort 5 page was tabbed end to end at 375px - **37 stops**,
+four of them the Luma booking controls, all reachable, all pointing at `luma.com/oxfordagentic5`,
+and the one in the gold band now carrying the ink ring while the three on dark surfaces keep gold.
+
+**The measurement.** One declaration added to `src/styles/global.css`. **210 built files before and
+after, none added, none removed.** 67 HTML files changed, and once the hashed stylesheet filename is
+normalised **all 67 are byte-identical to their previous selves** - the only other change in `dist`
+is `Base.CWEdlF52.css` becoming `Base.BpjZsOS3.css`. No sitemap entry, no `llms` file, no schema
+node and no rendered pixel moves except a focus ring that only exists while a keyboard user is
+standing on it. `scripts/indexnow-ping.mjs` was not run: no page's content changed, so there is
+nothing to submit.
+
+**Board state before anything was touched.** HEAD arrived **detached at `895df4d`** while the local
+`main` ref sat **eight commits behind** at `02948a8`; a fetch confirmed `895df4d` is `origin/main`'s
+tip and `main` was fast-forwarded onto it before anything was measured. Rule 0's trap for the fifth
+sweep running, and it is now five for five - **assume the detached head, every cycle.** Tree clean.
+`Deploy to GitHub Pages` and `CI` both `completed/success` for `895df4d` at 08:12 UTC, **nothing
+queued and nothing in progress**. **Production could not be read** - `oxfordagentic.com`,
+`www.oxfordagentic.com` and `drummond1.github.io` are all refused at CONNECT by the egress proxy
+(403), as on every cycle since 12 October - so deployment state came from the Actions API and every
+inspection ran against the local build of the same SHA. **Eight open pull requests, none blocking
+and none touched** - #1 and #3 the known-stale leftovers, #4, #5, #6, #7, #8 and #10 Drummond's
+branches. `src/styles/global.css` is owned by none of them; `src/layouts/Base.astro` is owned by #5,
+which is why axis 1's one note was written down rather than taken.
+
+**Off-page: nothing attempted.** No probe was fired this cycle. Nothing contacted, submitted,
+claimed or paid for, and no account was made.
+
+**Expected benefit.** A keyboard user who tabs onto the Book button on the page selling the only
+Agentic day on sale can now see that they are standing on it. That is the whole of it, and it is
+worth saying plainly that it affects six controls on six pages rather than the whole site - but one
+of those six is the primary conversion control on the page taking the money, and the state it was in
+was not a weak indicator, it was none. The fourteen clean axes are worth about as much again: they
+are fourteen questions this file need never ask twice, two of them WCAG criteria (1.4.1 and 1.4.13)
+no sweep had tested, and two of them traps - the animated ring and the 24px tab-order banding - that
+would each have produced a confident false finding on any future sweep. **For Drummond, unchanged
+and not re-pitched:** STATE.md task 4 (the Search Console service account) is still the one item that
+unblocks rule 4, backlog 22 (outcomes for the six cohorts that have run) is still the biggest piece
+of proof the site is missing, and backlog 186 and the new 192 are now one question rather than two.
+**The guide queue still has no `READY` row.**
 
 ### 10 Dec 2026 (08:00 UTC cycle) - three of four GEO probes closed with the engine saying, in its own words, that it could not find a UK, one-day, in-person, hands-on course where you build an agent. That is this product. The page that sells the only day on sale used neither "one day" nor "in person" anywhere a reader or an engine could see, and now does, in the capsule that is also the Event node's `description`. 6 of 210 built files changed, 1 page of visible copy, 3 public URLs
 

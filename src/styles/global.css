@@ -309,6 +309,16 @@ a[href^='mailto:'] {
   }
 }
 
+/* A gold ring on a gold band is nothing to see: the two colours are the same
+   one, so a keyboard user tabbing onto the Book button in a gold band got no
+   indication at all that focus had landed there. The system already answers
+   this everywhere else — the signature dash, the eyebrow and the ghost button
+   all turn to ink on amber — and the focus ring is the one gold mark that was
+   never given the same rule. It is now. */
+.band--gold :focus-visible {
+  outline-color: var(--ink-dark);
+}
+
 /* ---- Layout primitives ---- */
 .wrap {
   width: 100%;
