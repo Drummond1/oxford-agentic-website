@@ -169,6 +169,14 @@ const events = defineCollection({
        */
       promise: z.string().max(200, 'the hero promise is one line — keep it ≤200 chars').optional(),
       /**
+       * A shorter name for the search-result <title> only, used as the last
+       * fallback when even the title without its leading "The" runs past 60
+       * characters with the month appended. Added 8 Dec 2026 for the
+       * Consultants and Small Business Owners day, whose full title is 91
+       * characters. The heading, breadcrumb and Event node keep `title`.
+       */
+      shortTitle: z.string().max(44, 'shortTitle plus " | <Month> <Year>" must fit 60 characters').optional(),
+      /**
        * The answer capsule — PRD §13. 40–60 words, self-contained, quotable,
        * front-loaded, no marketing fluff. Rendered as plain HTML above the fold.
        */
@@ -237,6 +245,12 @@ const programmes = defineCollection({
        * leaves the full-month form always able to fit.
        */
       metaPitch: z.string().max(129).optional(),
+      /**
+       * The complete search-result <title>, set only when the default
+       * "{name} | One-day AI bootcamp" runs past 60 characters. Added 8 Dec 2026
+       * for the Consultants and Small Business Owners bootcamp (91 characters).
+       */
+      serpTitle: z.string().max(60).optional(),
       /** Answer capsule for the programme — PRD §13. */
       capsule: z
         .string()
