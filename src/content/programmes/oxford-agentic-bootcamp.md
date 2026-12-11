@@ -108,8 +108,8 @@ faqs:
       morning every week, this is the day: you leave with a workflow running against
       it. If your AI answers come back generic because the tools know nothing about
       your business, the Oxford Second Brain Bootcamp builds that context from your own
-      material. If it is an idea you want to see running rather than described, the
-      Oxford Agentic Coding Bootcamp ships a website and a working prototype you own.
+      material. If you want to understand how software gets built by building some of it yourself, the
+      Oxford Agentic Coding Bootcamp is the day where you build a website in guided sessions.
       They compound, because a workflow gets better the moment it can read your second
       brain, so pick the one that matches the problem in front of you now.
   - q: What does “agentic” actually mean here?
