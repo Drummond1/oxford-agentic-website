@@ -5080,7 +5080,132 @@ Status: `todo` · `blocked` (why) · `doing`
 
 
 
+195. `todo` (loop-actionable in principle, **measured in the cycle that opened it and deliberately not taken
+    in the same commit**; found 11 Dec 2026 in the 08:00 cycle) - **this site publishes the undo button four
+    times and every instance is addressed to someone who writes code.** Counted across all 69 built pages
+    before this cycle's change: `undo` on **4 pages** - `/bootcamps/agentic-coding-bootcamp/`,
+    `/events/oxford-agentic-coding-bootcamp-cohort-1/`, `agentic-ai-glossary` (the repository entry) and
+    `why-the-code-an-agent-wrote-is-not-live` - and `version control` on **6**, the same four plus `/` and
+    `questions-to-ask-before-booking-ai-training`. `previous version` and `keep a copy`: **0**. So the
+    Agentic line's buyer, who builds out of prompts and written standards and has no repository anywhere,
+    could read every workflow guide here and never meet the idea that a change should be revertible.
+    - **One section shipped today**, on `how-to-notice-when-an-ai-workflow-is-wrong`, because that page
+      already owns the two halves of the answer: the written standard is its own first check, and its
+      process-change section is the case this one contrasts with.
+    - **Why the rest was not taken in the same commit, and it is the condition rather than a date.**
+      `where-the-human-goes-in-an-agentic-workflow` is about who signs off, not about what you keep;
+      `scout-drafter-reviewer-pattern` is a shape, not a maintenance practice; and
+      `how-to-run-an-ai-pilot-that-survives` is the one genuine candidate, where a sentence about keeping the
+      wording you replaced would sit beside its week-two advice. One page saying a thing well is worth more
+      than four saying it thinly, which is the rule backlog 193 settled for `/team/`.
+    - **What would settle it**: a cycle finding a sentence in the pilot guide that genuinely wants it, or a
+      GEO probe showing the answer is still not reachable after today.
+
 ## Shipped
+
+### 11 Dec 2026 (08:00 UTC cycle) - a probe asked the question this site's own subject implies and no page here answered: I edited my agent's instruction, the output got worse, how do I get back? The undo button is published here four times and every one of them is addressed to someone with a repository. One `h2` and one capsule clause on the guide that already owns both halves of the answer, 5 of 210 built files changed, 1 public URL
+
+**The evidence is probe 1 of four, and the engine wrote the gap out in its own words.** Asked
+*"I changed my AI agent's instructions and it got worse - how do I go back to the version that worked, small
+business no developer"*, the answer was fifteen platform vendors documenting their own version history -
+DigitalOcean five URLs, Lovable three, Zendesk two, Netlify two, plus Microsoft, ServiceNow, Ninjacat and
+codemie - and then this: *"If there's no version history... The search didn't cover this case, but the safe
+habit is to paste your working instructions into a document before every edit."* The buyer with no platform
+underneath is exactly this site's buyer. Measured on the built site before the change:
+
+| | pages, of 69 built |
+|---|---|
+| `undo` | **4**, and all four are Coding-line pages or the glossary's repository entry |
+| `version control` | **6**, the same four plus `/` and the buyer's checklist |
+| `previous version` | **0** |
+| `keep a copy` | **0** |
+
+So a leader who builds a workflow out of prompts and a written standard could read every guide here on
+noticing, reviewing and maintaining one, and never meet the idea that a change ought to be revertible. That
+census is backlog **195**, opened above.
+
+**The change, and why this page rather than a new guide.** `how-to-notice-when-an-ai-workflow-is-wrong`
+already publishes both halves. The written standard is its own first check - *"a paragraph describing what a
+good output looks like"* - and its existing section *"What if the process changed and the agent did not?"* is
+the exact opposite case, where the known-answer check hands you a **false all-clear**. The new section says
+plainly that this case is the one the known answer **does** catch, because what good looks like has not moved
+and neither has the input you keep, so a worse output fails on the first run. What is missing is not a test.
+It is the way back. So: take a dated copy of a step's wording before changing it, kept where the written
+standard lives, and change one step at a time, so two edits in one run do not leave you guessing which cost
+you. The one new internal link points at `why-the-code-an-agent-wrote-is-not-live`, where this site already
+says a repository is the undo button - the section joins two published positions rather than asserting a new
+one. **This is a refresh of an existing guide, not a new guide**, which is backlog 3's own rule, and the
+7-13 December guide budget is untouched.
+
+**No fact is asserted, and that was the test applied to every sentence.** Nothing here claims an event
+detail, a price, an outcome, a statistic or a person. The capsule gains one clause - *"and a copy of a step's
+wording before you rewrite it"* - taking it to **70 words**, inside the schema's 30-75 band, so the paragraph
+engines quote now carries the new answer instead of listing five of the page's six practices. `description`
+and `seoTitle` were left alone: the section `description` names, *"Four things that actually catch it"*, is
+still four things.
+
+**Checks, read by exit code and by measurement.** `npm run build` green: **69 pages**, **3,364** internal
+links resolve (3,363 before, the one new link being the only move), schema valid across all 69 with 21 Event
+nodes, 22 `FAQPage` nodes, 1,591 resolving graph references, 59 breadcrumb trails and all titles and
+descriptions unique, and all six date checks clean. **5 of 210 built files changed**, measured by keeping the
+pre-edit `dist` and diffing rather than inferred: the guide page, `llms-full.txt`, `rss.xml` and the two
+sitemaps. Voice census over the 14 added lines: **0 em dashes, 0 emoji, 0 exclamation marks, 0 banned words,
+0 US spellings**; the three double-space hits are the YAML block indent, which the folded scalar joins with a
+single space, confirmed in the rendered 70-word capsule. Headless Chromium at **375px and 1280px**, device
+ratio 2: both render, HTTP 200, **0px horizontal overflow at both widths** (`scrollWidth === innerWidth`),
+the new `h2` sits fourth of eight in document order, between the process-change section and *"What good
+failure looks like"*, and the new link resolves to `/guides/why-the-code-an-agent-wrote-is-not-live/`. The
+guide carries no `faqFromHeadings` flag and was not given one: two question headings in an essay is not an
+FAQ, which is that flag's own rule. The console errors at each width are `googletagmanager.com`,
+`snap.licdn.com` and `connect.facebook.net` refused by this sandbox's egress proxy, not page faults.
+
+**IndexNow.** The deploy workflow pings after the commit's SHA serves at `build.txt`, for URLs mapped from
+changed files; nothing was pinged by hand. A guide file genuinely can move the cards that carry its title, so
+the map's breadth is defensible here in a way the 02:00 cycle's programme edit was not. **The one public URL
+whose body changed is `/guides/how-to-notice-when-an-ai-workflow-is-wrong/`.** An IndexNow submission is a
+hint and guarantees no indexing.
+
+**GEO: four genuinely new axes, four declines, and the shipped change came out of the first one's field
+rather than its verdict.** Index rebuilt with the two-arm command and read in full - **958 distinct strings
+before, 962 after**. Keyword checks before firing: `rollback` 0, `revert` 0, `undo` 0, `worse` 0, `previous version` 0,
+`wheelchair` 0, `step-free` 0, `hearing loop` 0, `WhatsApp` 0, `Cyber Essentials` 0, `ISO 27001` 0. Rows and
+reasoning in `seo-data/geo-citations.md`. Probe 3 (WhatsApp as the enquiry channel) declined on the vendor
+wall with Meta itself standing in it, and on conversion: WhatsApp automation runs through the Business API
+and an approved provider, which is procurement rather than a task to bring to a day in Oxford. Probe 4
+(Cyber Essentials and ISO 27001) was **closed outright**, the third compliance axis closed this way after
+employment law and data residency - where the honest answer is read off somebody else's scope, regulation or
+audit, this site should be silent however clearly the engine declares a blank. Probe 2 is the one that needs
+Drummond, and it is flagged below.
+
+**Search Console: unavailable, attempted rather than assumed.** `GSC_SERVICE_ACCOUNT_KEY` is unset in this
+environment and `seo-data/` holds no export newer than `2026-12-04-search-console.md`. The scheduled
+`Search Console export` workflow ran green at **21:12 UTC on 10 December** and wrote nothing, for that same
+reason. STATE.md task 4 is still the single item that unblocks rule 4. **Rule 4 is still spent** on the
+4 December reading: `/guides/agentic-ai-for-finance-teams/` was worked on 4 Dec at 16:30 and
+`/guides/scout-drafter-reviewer-pattern/` at 20:00, both fenced until a cycle with browser access can read
+their CTR; `/events/` keeps its standing "leave it" at position 13.2; and `oxford generative and agentic ai
+programme` is a competitor's programme name by standing decision. **This cycle ran under rule 5.** The page
+changed here is not in the 4 December top ten and no CTR figure chose it; the case is the probe and the
+four-against-zero census above.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at
+CONNECT by this sandbox's egress proxy (HTTP 403) and the fetch tool returns `ENOTFOUND`, as on every cycle
+since 12 October, so `build.txt` could not be read and **no live page was inspected before this change**. The
+Actions API gave the state instead: `CI` and `Deploy to GitHub Pages` both `completed/success` for `8b72111`,
+the last deploy finishing **02:10 UTC**, with **nothing queued and nothing in flight**; the three CI runs
+after it are pull requests on other branches, not `main`. `git fetch` confirms `8b72111` is both
+`origin/main`'s tip and this checkout's HEAD - the step 0 check. `luma.com` is refused the same way, so **no
+event fact was read, verified or changed**; nothing in this diff needed one.
+
+**No new guide, 0 of 3 for the week of 7-13 December.** No guide in `src/content/guides/` carries a
+`publishDate` in that week; the newest on the site is 20 October. `seo-data/guide-pipeline.md` was read in
+full and still holds **no `READY` row**, so none was taken, and one was added: **`G-30`, `NEEDS INPUT`** -
+whether either venue is step-free, which is probe 2's finding and which Drummond's 13 September standing
+decision explicitly bars the loop from guessing. **No new off-page target**, and the two near-misses are
+named rather than quietly dropped: `cybersmart.co.uk` and `uk.entrepreneur.com` are the only commercial UK
+publishers across the four fields not already in `outreach/review-list.md`, and both surfaced on the
+certification query this cycle closed as out of scope, so neither is evidence of a venue that would take
+practitioner writing on agentic workflows. Nobody was contacted.
 
 ### 11 Dec 2026 (02:00 UTC cycle) - last night's cycle taught the cohort page's search snippet to say "one day, in person". The page behind it, the evergreen programme page that outlives every cohort and sits at position 7.6, still did not - and it could not, because its snippet is built from a sentence that has to fit beside a date in 160 characters. The mechanism for that was built on 2 November and never used here. One new field, `metaPitch`, 4 of 210 built files changed, 1 public URL, and not one visible word moved
 

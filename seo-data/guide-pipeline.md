@@ -273,6 +273,26 @@ on 11 December was *"check the booking terms, the privacy notice, or the photogr
 provider's website"* - three places a careful buyer looks here and finds nothing. The loop cannot write it:
 rule 7 bars inventing a consent practice, and getting a consent claim wrong is worse than silence.
 
+### Booking objections, continued - one row added 11 December 2026 (08:00 cycle)
+
+`G-30` is the second consent-and-practicalities row in two cycles, after `G-29` last night, and like `G-29` it
+is probably not a guide: its field is national disability charities and universities publishing their own
+event-access guidance, so a page of ours would be a policy page wearing a guide's clothes. The home for the
+answer is an event FAQ or the practical block on the programme page, beside the dietary and access line that
+already exists. **The loop is barred from writing any of it**: Drummond's standing decision of 13 September
+2026 records that step-free access at either venue is not confirmed, and rule 7 bars guessing it. A plain
+"we ask about access needs in advance and here is what the room is actually like" is publishable; an
+inferred claim about a listed Oxford college building is not.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-30 | Is the venue step-free, and what should I tell you about access before I book? | None that answers it. `wheelchair`, `step-free`, `accessib`, `mobility` and `hearing loop` appear on **0 of the 69 built pages**; `access needs` appears on exactly one, `/bootcamps/oxford-agentic-bootcamp/`, which says needs are asked in advance without saying what the venue offers | What access each venue actually has - step-free entry to the teaching room, lift, accessible toilet on the floor - confirmed with the college rather than assumed, and who an attendee should write to before booking. One sentence per venue | NEEDS INPUT |
+
+**Why it is worth a row.** The booking question a disabled buyer has to ask is the one this site makes them
+send an email to answer, and the engine's own advice was to ask the organiser in writing. Every other fit
+objection on this site is answered in public - the least technical person in the room, learning slowly,
+being in your fifties - and this one is not answered at all.
+
 ---
 
 ## Rows closed without writing

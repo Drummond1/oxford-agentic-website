@@ -8,11 +8,12 @@ capsule: >-
   An agentic workflow rarely breaks in a way you can see. It returns something
   plausible, in the right format, at the right time, and quietly stops being correct.
   Noticing takes deliberate checks rather than attention: a written standard, a known
-  answer you re-run, a spot-check habit, knowing which step failed, and a standard you
-  update when your own process changes.
+  answer you re-run, a spot-check habit, knowing which step failed, a standard you
+  update when your own process changes, and a copy of a step's wording before you
+  rewrite it.
 author: drummond-gilbert
 publishDate: "2026-08-17T09:00:00+01:00"
-updatedDate: "2026-12-09T02:30:00+00:00"
+updatedDate: "2026-12-11T08:30:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 ---
@@ -46,6 +47,16 @@ The known-answer check cannot catch this, and it is worth being precise about wh
 What catches it is not a cleverer test but somebody owning the written standard. That standard - the paragraph describing what a good output looks like - is [yours to write and to keep current](/guides/where-the-human-goes-in-an-agentic-workflow/), and a change to how the work is done is a change to it. Keep it current and the known answer can be re-pointed: you change what good looks like, you change the input you keep, and the test starts failing in the way it should. Leave it and the standard goes on describing a process the business has stopped following.
 
 So the habit is a small one. When you change how the work is done, change the standard with it, and replace the known answer you keep. The question to ask of a workflow is not only whether something has broken, but whether the thing it is checked against still describes how you work.
+
+## What if you changed the instruction and the output got worse?
+
+The checks above look for something to move underneath a workflow that is still being told the right thing. This is the other case, and it is the ordinary one: you read a fortnight of output, decided the drafter was too formal, rewrote that step, and the next run came back worse in a way you cannot quite name. Nothing underneath moved. You did, and the wording you replaced is gone.
+
+The known answer catches this one, which is worth saying plainly because the process change above is the exact opposite. There the test hands you a false all-clear. Here what good looks like has not changed and the input you keep has not changed, so a worse output fails on the first run and says so. The check does its job. What is usually missing is the way back.
+
+So take a copy of a step's wording before you change it, dated, kept wherever the written standard lives. That is the whole of the discipline: when an edit makes things worse you paste the old wording back, instead of trying to reconstruct from memory what you took out. People who build with code get this without thinking about it, because [a repository is the undo button](/guides/why-the-code-an-agent-wrote-is-not-live/) for anything an agent changed. A workflow made of prompts and written standards has no repository behind it, so the copy you took is the only undo it has.
+
+Change one step at a time while you are at it, for the same reason the arithmetic above matters: two edits in one run leave you guessing which of them cost you.
 
 ## What good failure looks like
 

@@ -22,9 +22,9 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **958 distinct question strings** (recounted 11 December 2026, 02:00 cycle, after that cycle's four
-rows were appended; it read 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at 14:00, and the
-cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
+That prints **962 distinct question strings** (recounted 11 December 2026, 08:00 cycle, after that cycle's four
+rows were appended; it read 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
+14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
 
 **The command above was corrected a second time on 8 December 2026 (14:00 cycle), and the fix is the same
@@ -47,8 +47,8 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **946 `No`, 27 `Yes` and 6 `YES`**, across **979 rows**
-and **958 distinct question strings** (recounted 11 December 2026, 02:00 cycle). So the record is **946 probes
+match finds none of those six - the file now holds **950 `No`, 27 `Yes` and 6 `YES`**, across
+**962 distinct question strings** (recounted 11 December 2026, 08:00 cycle). So the record is **950 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -70,6 +70,48 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-11 (08:00 UTC cycle) - FOUR GENUINELY NEW AXES, FOUR DECLINES, AND ONE OF THEM HANDED THIS SITE A GAP IN ITS OWN CORE SUBJECT: THE UNDO BUTTON IS PUBLISHED HERE FOUR TIMES AND EVERY ONE OF THEM IS ON A CODING PAGE
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Axis selection.** The index was rebuilt with the two-arm command from this file's header and read in full:
+**958 distinct question strings**, the figure the 02:00 cycle recorded, because no cycle has appended since.
+Keyword checks before firing: `rollback` 0, `revert` 0, `roll back` 0, `undo` 0, `worse` 0, `previous version` 0,
+`wheelchair` 0, `step-free` 0, `step free` 0, `mobility` 0, `hearing loop` 0, `WhatsApp` 0, `Cyber Essentials` 0,
+`ISO 27001` 0, `certifi` 0. The non-zero neighbours were read rather than counted: `version` 3 are all the
+*model* changing underneath a workflow (946, 943) or version control as a thing to learn on the Coding day
+(563), never an edit the builder made themselves; `accessib` 1 is the dyslexia and ADHD axis (484), which is
+about how the day is taught, not about getting into the room.
+
+| # | question | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | I changed my AI agent's instructions and it got worse - how do I go back to the version that worked, small business no developer (the self-inflicted regression; every durability axis in this log asks what happens when the *model*, the *source* or the *process* moves, and none asks what happens when the builder's own edit is the thing that broke it) | **No** | `docs.digitalocean.com` (five URLs), `lovable.dev` (three), `support.zendesk.com` (two), `netlify.com` (two), `learn.microsoft.com`, `servicenow.com`, `docs.ninjacat.io`, `codemie-ai.github.io`, `discuss.ai.google.dev` | **DECLINED as a guide on winnability - the platform-vendor wall, where every source documents its own product's version history - and TAKEN as a question heading on an existing page, which is this cycle's change.** The engine answered for people who built inside a platform and then said in its own words that it had nothing for anyone else: *"If there's no version history... The search didn't cover this case, but the safe habit is to paste your working instructions into a document before every edit."* That is a declared blank aimed exactly at this site's buyer, who builds out of prompts and written standards and has no platform underneath. Measured on the built site before the change: `undo` appears on **4 of 69 pages** and `version control` on **6**, and **every one of them is a Coding-line page or the glossary's repository entry** - the undo button is published here only for people who write code. `previous version` and `keep a copy` return **0**. Both halves of the honest answer were already published (the written standard, this page's own first check; the undo principle, in `agentic-ai-glossary` and `why-the-code-an-agent-wrote-is-not-live`), so it shipped as one `h2` on `how-to-notice-when-an-ai-workflow-is-wrong`. Not a guide. |
+| 2 | is a one day hands-on AI workshop UK wheelchair accessible step-free access what should I ask the organiser before booking (physical access to the room; the only worked fit axes are dyslexia and ADHD, learning slowly, language, being the least technical person present and being in your fifties, and not one is about getting in through the door) | **No** | `scope.org.uk`, `scie.org.uk` (two), `cvent.com` (two), `ucl.ac.uk`, `leeds.ac.uk`, `sheffield.ac.uk`, `uea.ac.uk`, `software.ac.uk`, `historicengland.org.uk`, `visitbritain.org`, `ytas.org.uk`, `aev` (asp.events), two Australian councils | **DECLINED on winnable and on rule 7, and the second reason is the binding one.** The field is a national disability charity, a social-care institute and five universities publishing their own event-access guidance - the institutional wall, and rightly so. The site gap is real: `wheelchair`, `step-free`, `accessib`, `mobility` and `hearing loop` return **0 across all 69 built pages**, and `access needs` appears on exactly one, `/bootcamps/oxford-agentic-bootcamp/`, which says needs are asked in advance without saying what either venue offers. Drummond's standing decision of 13 September is explicit that **step-free access at either venue is not confirmed and must never be claimed**, so the loop cannot write a word of this. Filed in `guide-pipeline.md` as `G-30`, `NEEDS INPUT`, with the note that its home is an event FAQ or the programme page's practical block, not a guide. |
+| 3 | can an AI agent handle customer enquiries that come in on WhatsApp for a small UK business, build the workflow yourself hands-on training (channel frame - the probed task list runs to email, inbox, phone, bookings and multilingual support, and never the messaging app a large share of UK small businesses actually sell on) | **No** | `wati.io` (two URLs), `respond.io`, `kore.ai`, `haptik.ai`, `whatsappbusiness.com` (two), `about.fb.com`, `codewords.ai`, `softomatesolutions.com`, `lorikeetcx.ai`, `completeaitraining.com`, `techradar.com`, `stuff.tv` (two), `slideshare.net` | **DECLINED on winnability, and it is the platform-vendor wall with the platform owner standing in it.** Meta documents its own Business Agent and nine messaging vendors document theirs; one of them quotes £4,500 to £15,000 for a build, which tells you what the searcher is being sold. The engine did note that *"the search didn't turn up a hands-on course specifically for building one"*, but the gate that fails is conversion rather than supply: WhatsApp automation runs through the WhatsApp Business API and an approved provider, which is a procurement decision, not a task a leader brings to a day in Oxford. No queue row. |
+| 4 | we are going through Cyber Essentials or ISO 27001 - does letting an AI agent use company data break our certification, UK small business (certification frame - the worked governance axes are IT and legal approval, GDPR, an internal AI policy and data residency, and none asks about an audited security certificate the business already holds) | **No** | `ncsc.gov.uk` (five URLs), `applytosupply.digitalmarketplace.service.gov.uk` (four), `bsigroup.com` (two), `iasme.co.uk`, `gov.uk`, `icaew.com`, `cybersmart.co.uk`, `uk.entrepreneur.com`, `csa.gov.sg`, `ccdc.cam.ac.uk` | **CLOSED OUTRIGHT rather than queued, and for the reason the 8 December data-residency axis was closed.** The scheme owner, the certification bodies and the government's own marketplace hold the field, which fails winnability on its own. It also fails in a way no input from Drummond could fix: the answer turns on the reader's own declared scope, their certification body's reading of it and the IASME requirements in force on the day, and those move. A page here would be this business issuing compliance opinions on somebody else's audit. Recorded so no cycle pitches it again. |
+
+**Reading.**
+
+- **Four new axes, no citation, and the one that matters is a hole in this site's own subject rather than a
+  new topic.** This site teaches people to build workflows out of written instructions. It has published, four
+  separate times, that a change which makes things worse should be revertible - and every one of those four is
+  addressed to someone with a repository. The buyer who does not write code was told how to notice a workflow
+  going wrong and never told how to get back. That is the kind of gap a probe is for.
+- **Probe 2 is the second consent-shaped blank in two cycles**, after `G-29` on photography last night. Both
+  are one sentence from Drummond, both are barred to the loop by rule 7 or by a standing decision, and both
+  belong on `/privacy/` or an event page rather than in a guide. Two rows in two cycles is a pattern worth him
+  seeing: the practical questions a careful buyer asks before booking are the ones this site answers least.
+- **Probe 4 is the third outright closure of a compliance axis** (employment law 11 Dec, data residency 8 Dec,
+  certification today). The rule that keeps emerging: where the honest answer is read off somebody else's
+  regulation, scope or audit, this site should be silent, however clearly the engine declares a blank.
+- **No new off-page target.** `cybersmart.co.uk` and `uk.entrepreneur.com` are the only commercial UK
+  publishers across the four fields that are not already in `outreach/review-list.md`, and both surfaced on a
+  certification query this loop has just closed as out of scope, so neither is evidence of a venue that would
+  take practitioner writing on agentic workflows. Not added. The rest are vendors, universities, councils,
+  a national charity, the NCSC and two certification bodies.
 
 ## 2026-12-11 (02:00 UTC cycle) - FOUR GENUINELY NEW AXES, FOUR DECLINES, AND THE MOST USEFUL OF THEM IS A PRICE QUERY THIS SITE CANNOT ENTER BY DECISION. THE CYCLE'S CHANGE CAME FROM NONE OF THEM: IT IS THE 10 DECEMBER FORMAT FINDING CARRIED FROM THE COHORT PAGE TO THE EVERGREEN PROGRAMME PAGE BEHIND IT
 
