@@ -35,7 +35,7 @@ import config from '../../site.config';
  * constant out of the config, and a homepage-copy commit hints at `/` and
  * nothing else.
  */
-export const homepageCopyLastmod = '2026-11-27T05:06:00Z';
+export const homepageCopyLastmod = '2026-12-11T03:43:00Z';
 
 /**
  * The homepage headline, set verbatim by the message house of 13 August 2026.
