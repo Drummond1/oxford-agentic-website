@@ -3,8 +3,24 @@ name: The Oxford Agentic Bootcamp
 slug: oxford-agentic-bootcamp
 accent: gold
 order: 1
-updatedDate: "2026-11-15T20:20:00+00:00"
+updatedDate: "2026-12-11T02:00:00+00:00"
 shortPitch: A one-day AI bootcamp in Oxford. You leave having built and run a working agentic AI workflow on a real task from your own work.
+# `shortPitch` above runs on the hero, the programme cards and in llms.txt, where
+# the next cohort's date is printed directly above it. This page's meta description
+# has no line above it, so the page composes its own from the date and the pitch -
+# and the pitch it composed from never said what kind of day this is. Three answer-engine
+# probes on 10 December each declared the same blank in their own words: they could
+# not find a UK, one-day, in-person day where you build an agent. The event page's
+# own snippet was fixed that night; this is the evergreen programme page, which
+# outlives every cohort.
+#
+# `metaPitch` changes no visible copy and asserts nothing new: the capsule below
+# already opens "a one-day, in-person bootcamp in Oxford", and the hero, the cards
+# and llms.txt keep the sentence written for them. "working" goes because
+# "build and run" carries it, and the budget is 129 characters.
+metaPitch: >-
+  A one-day, in-person AI bootcamp in Oxford. You build and run an agentic AI
+  workflow on a real task from your own work.
 capsule: >-
   The Oxford Agentic Bootcamp is a one-day, in-person bootcamp in Oxford for business
   leaders. Attendees bring one real task from their own work and leave having built a

@@ -5061,12 +5061,139 @@ Status: `todo` · `blocked` (why) · `doing`
       takes this row should say which it is touching.
     - **The evidence is the same three declared blanks** the 08:00 and 20:00 cycles of 10 December both
       worked from, so this is one row rather than a new finding each time a page is counted.
+    - **ONE ROW TAKEN 11 Dec 2026 (02:00 cycle): `/bootcamps/oxford-agentic-bootcamp/`, the `description`
+      field, via `metaPitch`.** Chosen on the 4 December reading rather than on impressions: position **7.6**,
+      page one, where a snippet is read, and it is the evergreen page that outlives every cohort. It now reads
+      *"Next cohort 28 January 2027. A one-day, in-person AI bootcamp in Oxford. You build and run an agentic
+      AI workflow on a real task from your own work."* (148). No visible copy moved - `shortPitch` still runs
+      the hero, the cards and `llms.txt`.
+    - **Four rows remain, and the reasons they were not taken are not "scope" any more.** `/events/` is at
+      **13.2**, page two, where a snippet change is read by almost nobody, and it is the row that needs a cycle
+      to say plainly that its 34 characters of headroom are the easiest edit on this list and the least
+      valuable. `/bootcamps/second-brain-bootcamp/` sits under the standing decision that Second Brain's
+      constraint is demand rather than ranking. `/bootcamps/agentic-coding-bootcamp/` has no cohort on sale, so
+      it is already serving the no-date fallback and has a `metaPitch` waiting for the next date; the clause
+      belongs in that `metaPitch`, not in `shortPitch`, and the cycle that schedules a Coding cohort should do
+      both at once. `/` is at 155 of 160 and needs a homepage copy call to make room.
 
 
 
 
 
 ## Shipped
+
+### 11 Dec 2026 (02:00 UTC cycle) - last night's cycle taught the cohort page's search snippet to say "one day, in person". The page behind it, the evergreen programme page that outlives every cohort and sits at position 7.6, still did not - and it could not, because its snippet is built from a sentence that has to fit beside a date in 160 characters. The mechanism for that was built on 2 November and never used here. One new field, `metaPitch`, 4 of 210 built files changed, 1 public URL, and not one visible word moved
+
+**The evidence is the same three declared blanks, and this is the third and last page they point at.** On
+10 December at 08:00, three answer-engine probes each said in the engine's own words that it could not find a
+**UK, one-day, in-person, hands-on** day where you build an agent. That morning's cycle fixed the visible copy
+on `/events/oxford-agentic-bootcamp-cohort-5/`; the 20:00 cycle fixed the same page's search snippet, and
+opened **backlog 194** on what it measured on the way past - that three of six commercial pages said "one day"
+in their meta description and only two said "in person". This cycle takes one row of that table, which is what
+194 asked a cycle to do, and says which: **`/bootcamps/oxford-agentic-bootcamp/`, the `description` field.**
+
+| | before | after |
+|---|---|---|
+| `<meta name="description">`, `og:`, `twitter:` | `Next cohort 28 January 2027. A one-day AI bootcamp in Oxford. You leave having built and run a working agentic AI workflow on a real task from your own work.` (157) | `Next cohort 28 January 2027. A one-day, in-person AI bootcamp in Oxford. You build and run an agentic AI workflow on a real task from your own work.` (148) |
+| `WebPage.description` in the graph | the same string | the same string |
+| hero subline, programme cards, `llms.txt`, 404 | `shortPitch`, unchanged | `shortPitch`, unchanged |
+
+**Why this page and not one of the other four rows.** `/bootcamps/oxford-agentic-bootcamp/` is the Agentic
+line's evergreen page: it sits at **position 7.6 with 60 impressions and 5% CTR** in the 4 December reading,
+page one, where a snippet is actually read, and it survives every cohort the event pages do not. The rows left
+on 194 are weaker for reasons worth keeping: `/events/` has the higher impressions (99) but sits at **13.2**,
+page two, where a better snippet is read by almost nobody; `/bootcamps/second-brain-bootcamp/` is under the
+standing decision that **Second Brain's constraint is demand, not ranking**; `/bootcamps/agentic-coding-bootcamp/`
+has no cohort on sale, so its page is already showing the no-date fallback; and `/` is at 155 of 160 and cannot
+take the clause without a homepage copy call. Backlog 194 is updated below rather than closed.
+
+**The change is one field, and the mechanism already existed with a comment explaining itself.** `shortPitch`
+does two jobs - hero subline and card line, where the date is printed directly above it, and this page's meta
+description, where nothing is above it - so the template composes `Next cohort <date>. <pitch>` and drops the
+date when the pair passes 160. On 2 November a cycle added **`metaPitch`**, a shorter form used only here, for
+exactly this squeeze, and set one on the Coding programme. The Agentic programme never got one because its
+pitch happened to fit. It fits at 157 of 160, which is why "in person" could not be added to `shortPitch`
+without pushing the composed string over and silently dropping the date from the page for the only day on sale.
+
+```yaml
+metaPitch: >-
+  A one-day, in-person AI bootcamp in Oxford. You build and run an agentic AI
+  workflow on a real task from your own work.
+```
+
+**No new fact is asserted, and the phrase is this page's own.** The capsule two fields below has opened
+*"The Oxford Agentic Bootcamp is a one-day, in-person bootcamp in Oxford for business leaders"* since the file
+was written, so the words are lifted from the page they describe rather than typed fresh. "working" goes
+because **"build and run"** carries it, and because the homepage's own description already says
+*"you build and run an agentic AI workflow"* - so the two commercial pages now read as one voice rather than
+two. The schema caps `metaPitch` at **129 characters** (derived from the longest date clause the template can
+build); this one is **119**, so the full-month form always fits, with 10 characters of headroom for a future
+cohort date.
+
+**Checks, read by exit code and by measurement.** `npm run build` green: **69 pages**, **3,363** internal links
+resolve (unchanged, as a frontmatter-only edit must leave them), schema valid across all 69 with 21 Event
+nodes, 22 `FAQPage` nodes, 1,591 resolving graph references, 59 breadcrumb trails and **all titles and
+descriptions unique**, and all six date checks clean. **4 of 210 built files changed**, measured by keeping the
+pre-edit `dist` and diffing rather than inferred: the programme page, `llms-full.txt` (its "Last updated" line)
+and the two sitemap files. Inside the programme page the `<body>` diff is **one string**, `Last updated
+15 November 2026` to `11 December 2026`, which is rule 4's own instruction to stamp content you touch; every
+other body byte is identical, so **no visible copy moved**. Voice census over the 17 added lines: **0 em
+dashes, 0 emoji, 0 exclamation marks, 0 banned words, 0 US spellings** (the two double-space hits are the YAML
+block indent, which the folded scalar joins with a single space - confirmed in the rendered 148-character
+string). Headless Chromium at **375px and 1280px**, device ratio 2, viewport and full page: both render,
+HTTP 200, **0px horizontal overflow at both widths**, hero subline still the unchanged `shortPitch`, the
+rendered meta description carrying the new string. The two console errors at each width are
+`googletagmanager.com` refused by this sandbox's egress proxy, not page faults.
+
+**IndexNow, and it is the fourth entry in the column backlog 85, 144 and 189 keep.** The dry run over this
+cycle's changed source prints **27 URLs** for an edit that moves **one** page. The map treats a programme file
+as reaching every page that links the programme, which is right in general - a programme edit can move cards
+and CTAs across the site - and happens to be wrong by 26 here, because this edit touched only a `<head>`.
+Left alone for 189's reason: telling the two cases apart means reading `dist`, not filenames. **The one public
+URL that actually changed is `/bootcamps/oxford-agentic-bootcamp/`.**
+
+**GEO: four genuinely new axes, four declines, and the useful one is a price query this site cannot enter.**
+Index rebuilt with the two-arm command and read in full - **954 distinct strings before, 958 after**. Keyword
+checks before firing: `photograph` 0, `filmed` 0, `camera` 0, `receipt` 0, `expense` 0, `CV` 0, `shortlist` 0,
+`how much does` 0. Rows and reasoning in `seo-data/geo-citations.md`. Two declined on the institutional wall
+(photography consent; CV screening, where the honest answer runs through the Data (Use and Access) Act 2025
+and the Equality Act and **this site should not be giving employment-law advice**), one on the 5 December
+vendor rule (receipt scanning, where the correct answer is "buy the app"). The fourth is the first
+price-shopping probe in 958 axes: the engine built a table - LSBU £360, Global Knowledge £495 and £950, Exeter
+£500, QA from £1,565 - **entirely from providers that publish a price**, and this site publishes none by
+decision. That is the standing decision's bill rather than a defect, and it is Drummond's to weigh, not the
+loop's to overturn. Probe 1 did find a real gap: **no page here says whether the day is photographed or
+filmed**, while the site publishes Cohort 1 photography. One sentence from Drummond, rule 7 bars guessing it,
+so it went to `seo-data/guide-pipeline.md` as **`G-29`, `NEEDS INPUT`** - with the note that its home is
+`/privacy/` or an event FAQ rather than a guide.
+
+**Search Console: unavailable, attempted rather than assumed.** `node scripts/fetch-search-console.mjs` was run
+and printed the three set-up steps and exited 0: `GSC_SERVICE_ACCOUNT_KEY` is unset. The scheduled
+`Search Console export` workflow ran green at **21:12 UTC on 10 December** and wrote nothing, for the same
+reason - that is now ~33 green runs that produce no data, and STATE.md task 4 is still the single item that
+unblocks rule 4. `seo-data/` holds no export newer than `2026-12-04-search-console.md`. **Rule 4 is still
+spent** on that reading: `/guides/agentic-ai-for-finance-teams/` was worked on 4 Dec at 16:30 and
+`/guides/scout-drafter-reviewer-pattern/` at 20:00, both fenced until a cycle with browser access can read
+their CTR; `/events/` keeps its standing "leave it" at position 13.2; and `oxford generative and agentic ai
+programme` is a competitor's programme name by standing decision. **This cycle ran under rule 5**, and used
+the 4 December position and CTR figures as *evidence for which of 194's five rows to take*, which is what that
+reading is for.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at
+CONNECT by this sandbox's egress proxy (HTTP 403), as on every cycle since 12 October, so `build.txt` could not
+be read and **no live page was inspected before this change**. The Actions API gave the state instead: `CI` and
+`Deploy to GitHub Pages` both `completed/success` for `25584e2`, the last deploy finishing **20:12 UTC**, with
+**nothing queued and nothing in flight**. `git fetch` confirms `25584e2` is both `origin/main`'s tip and this
+checkout's HEAD - the step 0 check. `luma.com` is refused the same way, so **no event fact was read, verified
+or changed**; nothing in this diff needed one.
+
+**No new guide, 0 of 3 for the week of 7-13 December.** No guide in `src/content/guides/` carries a
+`publishDate` in that week; the newest on the site is 20 October. The queue was read in full and still holds
+**no `READY` row**, so none was taken, and one row was added. **No new off-page target**, and the near-miss is
+named rather than quietly dropped: `smallbusiness.co.uk` is the only UK SME publisher across the four fields
+not already in `outreach/review-list.md`, and it surfaced as one entry in an expense-software roundup rather
+than as practitioner opinion, which is thinner than the evidence behind the `bcs.org` and `businesscloud.co.uk`
+rows. Not added. Nobody was contacted.
 
 ### 10 Dec 2026 (20:00 UTC cycle) - this morning's cycle fixed the page that sells the only day on sale so it says "one day, in person", and measured the fix by counting those words in visible copy. A search snippet is not visible copy. It is composed in the event template, from the date, the venue and `summary`, and it still said neither - so the one surface where a buyer meets this page before they ever reach it carried no format at all. One expression in one template, 1 of 210 built files changed, body byte-identical, 1 public URL
 

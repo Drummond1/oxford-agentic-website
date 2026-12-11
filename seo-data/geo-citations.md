@@ -22,9 +22,9 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **954 distinct question strings** (recounted 10 December 2026, 20:00 cycle, after that cycle's four
-rows were appended; it read 950 at 14:00 and 917 on 8 December at 14:00, and the cycles between have added rows, so
-recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
+That prints **958 distinct question strings** (recounted 11 December 2026, 02:00 cycle, after that cycle's four
+rows were appended; it read 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at 14:00, and the
+cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
 
 **The command above was corrected a second time on 8 December 2026 (14:00 cycle), and the fix is the same
@@ -47,9 +47,10 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **942 `No`, 27 `Yes` and 6 `YES`**, across **975 rows**
-and **954 distinct question strings**. So the record is **942 probes with no citation and 33 with one**, of
-which **31 are organic** (the same two exceptions as before were domain-restricted or forced).
+match finds none of those six - the file now holds **946 `No`, 27 `Yes` and 6 `YES`**, across **979 rows**
+and **958 distinct question strings** (recounted 11 December 2026, 02:00 cycle). So the record is **946 probes
+with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
+domain-restricted or forced).
 
 **The 08:00 figure of 28 citations was five short, for its own stated reason applied to the other arm of
 the expression.** Each of the five is a branded or dated booking query the site won on its own name - four
@@ -69,6 +70,45 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-11 (02:00 UTC cycle) - FOUR GENUINELY NEW AXES, FOUR DECLINES, AND THE MOST USEFUL OF THEM IS A PRICE QUERY THIS SITE CANNOT ENTER BY DECISION. THE CYCLE'S CHANGE CAME FROM NONE OF THEM: IT IS THE 10 DECEMBER FORMAT FINDING CARRIED FROM THE COHORT PAGE TO THE EVERGREEN PROGRAMME PAGE BEHIND IT
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Axis selection.** The index was rebuilt with the two-arm command from this file's header and read in full:
+**954 distinct question strings**, the figure the 20:00 cycle recorded, because no cycle has appended since.
+Keyword checks before firing: `photograph` 0, `filmed` 0, `camera` 0, `receipt` 0, `expense` 0, `CV` 0,
+`shortlist` 0, `applicant` 0, `how much does` 0. The non-zero neighbours were read rather than counted:
+`recruitment` 3 are all the recruitment *sector* as a buyer, or bias in hiring decisions, never CV screening
+as a task to build; `cost` appears in sixteen axes and every one asks the cost of *running* an agent or how
+to *justify* the training spend, never what a day costs to buy; `price` 2 are both this business's own
+decision not to publish prices.
+
+| # | question | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | will a hands-on AI workshop be photographed or filmed, will my face be used in their marketing, UK one day training course (in-room privacy; every worked consent axis in this log is about the buyer's *data* - confidentiality, GDPR, what you may bring - and none is about the buyer's *face*) | **No** | `leeds.ac.uk`, `imperial.ac.uk` (four URLs), `ucl.ac.uk` (two), `ed.ac.uk`, `essex.ac.uk`, `cumbria.ac.uk`, `marjon.ac.uk`, `uos.ac.uk`, `nwrc.ac.uk`, `norland.ac.uk`, `cheshirewestandchester.gov.uk` (two), `aoc.co.uk` | **DECLINED on winnable - the institutional wall again, and this time it is universities and councils publishing their own photography policies.** A guide here would be a company writing a policy page about itself and calling it a guide. **But the probe found a real site gap, and the engine named it**: it closed with *"check the booking terms, the privacy notice, or the photography section of the provider's website"*, and measured on the built site afterwards, **no public page says anything about whether the day is photographed or filmed** - `filmed` and `filming` return nothing across the built site and `photograph` returns exactly one page, `/home-photos/`, the noindex reference copy, in its own meta description; that is 0 of the 58 indexable pages. `/privacy/` runs Cookies, Changing your mind and Getting in touch with nothing on images. This site does publish Cohort 1 photography (consent-gated), so the question is live rather than hypothetical. One sentence from Drummond answers it, and rule 7 bars guessing it. Filed in `guide-pipeline.md` as `G-29`, `NEEDS INPUT` - and noted there that its natural home is `/privacy/` or an event FAQ, not a guide. |
+| 2 | can an AI agent sort out my expenses and read receipts for a small business UK, build the workflow myself without coding (task frame; the probed tasks run to inbox, invoices, contracts, CRM, meeting notes and prep, SOPs, proposals, board packs, phone, bookings, tender, onboarding, diary, the weekly report, supplier payment, stock, competitor watching and feedback, and never expenses) | **No** | `sparkreceipt.com` (four URLs), `xero.com` (three), `sourceforge.net` (two), `capterra.co.uk` (three), `expertsure.com` (two), `eweek.com` (two), `wise.com`, `spendesk.com`, `smallbusiness.co.uk` | **DECLINED on winnable, and it is the 5 December vendor rule for the second cycle running**: every source is a receipt-scanning vendor, a vendor's own comparison page, or an affiliate roundup carrying prices. The engine's own closing caveat was *"Most of the sources above are vendor or affiliate pages"*. No queue row and no missing input: the honest answer to this question is **buy the app**, which is the correct answer and not one that sells a day in Oxford. |
+| 3 | can an AI agent screen CVs and shortlist job applicants for a small business UK, is it allowed, build it yourself | **No** | `ico.org.uk` (two), `davidsonmorris.com` (two), `taylorwessing.com`, `lewissilkin.com`, `shlegal.com`, `kingsleynapley.co.uk`, `ashfords.co.uk`, `dlapiper.com`, `technologyslegaledge.com`, `sprintlaw.co.uk`, `bdo.co.uk`, `shrm.org`, `blogs.lse.ac.uk` | **DECLINED on both gates, and the second one is the harder of the two.** Not winnable: the regulator and eleven law firms hold the field. Not writable either - the engine's own answer turns on the Data (Use and Access) Act 2025, meaningful human involvement, DPIAs and the Equality Act, and **a page here that answered it would be giving employment and data-protection advice**, which this site does not do and should not start. Nothing filed. |
+| 4 | how much does a one day AI training course for business leaders cost in the UK, typical price per person 2027 (the price-shopping query; sixteen `cost` axes in this log ask the running cost of an agent or how to justify the spend, and none asks what the day itself costs) | **No** | `qa.com` (four URLs), `globalknowledge.com` (six), `business-school.exeter.ac.uk` (two), `salford.ac.uk`, `mgmt.ucl.ac.uk`, `executiveprofessional.cam.ac.uk`, `shortcourses.lsbu.ac.uk`, `flane.co.uk` | **DECLINED, and it is the only one of the four that is intelligence rather than a dead end.** The engine assembled a price table - LSBU £360, Global Knowledge £495 and £950, Exeter £500, QA from £1,565 - and concluded with a planning range of roughly £400-£1,000. **Every source in that answer is a provider that publishes a price.** This site publishes none, by decision, and prices live on Luma, so it is structurally absent from a question a real buyer asks. That is a consequence of a standing decision rather than a defect, and it is not the loop's to overturn: recorded for Drummond in the ledger, not actioned. No queue row - nothing is missing from the site that the loop may write. |
+
+**Reading.**
+
+- **Four new axes, no citation, four declines - and two of the four were unwinnable for reasons worth keeping
+  apart.** Probe 1 and probe 3 both hit institutions, but probe 1 hides a real site gap behind the wall and
+  probe 3 hides a subject this business should not write about. A decline is not one thing.
+- **The only finding that changes anything is probe 1's, and it is small.** No page says whether a camera is
+  in the room. One sentence closes it, from Drummond.
+- **Probe 4 is the first price-shopping probe in 958 axes, and its answer is the standing decision's own
+  bill.** Every provider cited published a price; publishing none keeps this site out of that answer. Written
+  down here so it stops being re-derived, and flagged to Drummond as his call rather than the loop's.
+- **No new off-page target, and one near-miss named.** `smallbusiness.co.uk` is the only host across the four
+  fields that is a UK SME publisher and is not already in `outreach/`, and it surfaced as one entry in an
+  expense-software roundup rather than as practitioner opinion, which is thinner evidence than the
+  `bcs.org` and `businesscloud.co.uk` entries were. Not added: a weak row to show work is worse than none.
+  `qa.com`, `globalknowledge.com`, `wise.com` and `eweek.com` are already recorded. The rest are universities,
+  councils, law firms, the ICO, or receipt-scanning vendors.
 
 ## 2026-12-10 (20:00 UTC cycle) - FOUR GENUINELY NEW AXES, FOUR DECLINES, AND TWO OF THEM ARE QUESTIONS NO PAGE ON THIS SITE ANSWERS AT ALL. THE CYCLE'S CHANGE CAME FROM NEITHER: IT IS THIS MORNING'S OWN FINDING APPLIED TO THE ONE SURFACE THAT CYCLE DID NOT MEASURE, THE SEARCH SNIPPET OF THE PAGE THAT TAKES THE BOOKING
 

@@ -252,6 +252,27 @@ sessions are sequential, so "no, and here is why" is a real answer that would st
 wrongly or walking away unsure. The engine's advice to the buyer was *"contact the organiser before booking"*,
 which is a conversation this business is currently obliged to have one email at a time.
 
+### Booking objections, continued - one row added 11 December 2026 (02:00 cycle)
+
+`G-29` belongs with `G-27` and `G-28` in shape - a buyer objection no page answers, one sentence from Drummond
+away from being answered - but it differs from both in where the answer should go, and that is written into
+the row rather than left for a later cycle to decide. **This one probably is not a guide.** Its field is
+universities and councils publishing their own photography policies, so a guide here would be this company
+writing a policy page about itself; the honest home is `/privacy/`, which today runs Cookies, Changing your
+mind and Getting in touch and says nothing about images, or an event-page FAQ beside the other practical
+answers. The row sits here because this file is where an axis waits for the one fact it needs, whatever
+surface eventually carries it.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-29 | Will the day be photographed or filmed, and could I end up in your marketing? | None. `filmed` and `filming` appear on 0 built pages and `photograph` on exactly 1 - `/home-photos/`, the noindex reference copy, in its own meta description. 0 of the 58 indexable pages. `/privacy/` covers cookies and contact only, and the site does publish Cohort 1 photography, consent-gated | Whether cohorts are photographed or filmed, who does it, what the images are used for, and how an attendee opts out. One sentence, or three | NEEDS INPUT |
+
+**Why it is worth a row.** The site already publishes photographs of a cohort, so this is not a hypothetical:
+a buyer who asks it is asking about something that has demonstrably happened. The engine's own closing advice
+on 11 December was *"check the booking terms, the privacy notice, or the photography section of the
+provider's website"* - three places a careful buyer looks here and finds nothing. The loop cannot write it:
+rule 7 bars inventing a consent practice, and getting a consent claim wrong is worse than silence.
+
 ---
 
 ## Rows closed without writing
