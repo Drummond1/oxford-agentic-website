@@ -467,6 +467,11 @@ length and the positioning is the same edit, done once, in three places.
 
 ## Facts worth not re-deriving
 
+- **Consultants day:** Wed 20 Jan 2027, 09:00–17:00, Oxford North, Thomas White Street,
+  OX2 8GD. Oxford North reception confirmed the booking by email on 10 Dec 2026 ("Booking
+  for 20 Jan"), so `venue.confirmed` is true; no room is named (Luma says The Red Hall,
+  the email names none). Pages: `/bootcamps/agentic-bootcamp-for-consultants/` and
+  `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` (PR #10).
 - **Cohort 1:** Tue 21 Jul 2026, St Anne's College, **16 attendees** (confirmed by
   Drummond 25 Jul 2026; the vault's per-person attendance record is incomplete, but the
   headline figure is right), three build cycles.

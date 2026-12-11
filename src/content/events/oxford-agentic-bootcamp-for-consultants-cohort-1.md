@@ -9,17 +9,16 @@ cohort: Cohort 1
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-08T12:00:00+00:00"
+updatedDate: "2026-12-11T03:50:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
   city: Oxford
   postcode: OX2 8GD
-  # The vault (8 Dec 2026) records the room as a tentative hold with the hire form
-  # still owed, and Luma names The Red Hall while the hold was for Seminar Room B,
-  # so no room is named and the page says the booking is being finalised. Flip to
-  # true, and name the room, once Oxford North confirms.
-  confirmed: false
+  # Oxford North reception emailed "Booking for 20 Jan" on 10 Dec 2026 10:47 GMT
+  # ("This has been booked for you"). The email names no room, so none is named
+  # here. Luma names The Red Hall; do not copy that until Oxford North confirms it.
+  confirmed: true
 lumaEventId: evt-kF6Ty6DrQkdKiAJ
 lumaUrl: https://luma.com/oxfordagenticconsultants
 summary: Bring your laptop and your real business. Leave with six working AI skills and two workflows running in your own accounts.
@@ -61,7 +60,7 @@ faqs:
   - q: When and where is it?
     a: >-
       Wednesday 20 January 2027, 09:00 to 17:00, at Oxford North on Thomas White
-      Street, OX2 8GD, where the room booking is being finalised.
+      Street, OX2 8GD.
   - q: Do I need to be able to code?
     a: >-
       No. It assumes you already use AI day to day. It does not assume you can code,

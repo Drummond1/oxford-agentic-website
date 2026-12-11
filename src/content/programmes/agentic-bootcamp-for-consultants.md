@@ -11,7 +11,7 @@ name: The Oxford Agentic Bootcamp for Consultants and Small Business Owners
 slug: agentic-bootcamp-for-consultants
 accent: gold
 order: 4
-updatedDate: "2026-12-08T12:00:00+00:00"
+updatedDate: "2026-12-11T03:50:00+00:00"
 shortPitch: A one-day bootcamp in Oxford for consultants and small business owners. Build the AI skills and workflows that run your week for you.
 serpTitle: Oxford Agentic Bootcamp for Consultants | One-day course
 metaPitch: A one-day Oxford bootcamp for consultants and small business owners. Build the AI workflows that run your week.
@@ -74,9 +74,8 @@ faqs:
       onboarding to invoice reminders.
   - q: Where in Oxford is it held?
     a: >-
-      Cohort 1 is at Oxford North, on Thomas White Street, OX2 8GD, where the room
-      booking is being finalised. The event page confirms its own venue and date, and
-      that is the page to go by.
+      Cohort 1 is at Oxford North, on Thomas White Street, OX2 8GD. The event page confirms its own venue and date,
+      and that is the page to go by.
   - q: What time does the day start and finish?
     a: >-
       The day runs 09:00 to 17:00, so it is worth checking both ends against your
