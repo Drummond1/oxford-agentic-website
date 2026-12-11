@@ -9,7 +9,7 @@ cohort: Cohort 4
 status: past
 startDate: "2026-12-03T09:00:00+00:00"
 endDate: "2026-12-03T17:00:00+00:00"
-updatedDate: "2026-12-09T14:00:00+00:00"
+updatedDate: "2026-12-10T05:30:00+00:00"
 venue:
   name: Worcester College
   street: Walton Street
@@ -107,7 +107,6 @@ speakers:
   - drummond-gilbert
   - nicolai-thomson
   - emine-gokce-phillips
-  - jonathan-waddingham
 # Trimmed on 9 December 2026, six days after the day ran, on the Cohort 2 precedent
 # (23 Sept) and the Second Brain Cohort 1 one (28 Oct), which is backlog 37's rule:
 # about a week after a cohort runs, cut its booking-era questions. Ten of the eleven
