@@ -9,11 +9,11 @@ capsule: >-
   plausible, in the right format, at the right time, and quietly stops being correct.
   Noticing takes deliberate checks rather than attention: a written standard, a known
   answer you re-run, a spot-check habit, knowing which step failed, a standard you
-  update when your own process changes, and a copy of a step's wording before you
+  update when your own process changes, and a copy of a step’s wording before you
   rewrite it.
 author: drummond-gilbert
 publishDate: "2026-08-17T09:00:00+01:00"
-updatedDate: "2026-12-11T08:30:00+00:00"
+updatedDate: "2026-12-11T20:10:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 ---
@@ -54,9 +54,19 @@ The checks above look for something to move underneath a workflow that is still 
 
 The known answer catches this one, which is worth saying plainly because the process change above is the exact opposite. There the test hands you a false all-clear. Here what good looks like has not changed and the input you keep has not changed, so a worse output fails on the first run and says so. The check does its job. What is usually missing is the way back.
 
-So take a copy of a step's wording before you change it, dated, kept wherever the written standard lives. That is the whole of the discipline: when an edit makes things worse you paste the old wording back, instead of trying to reconstruct from memory what you took out. People who build with code get this without thinking about it, because [a repository is the undo button](/guides/why-the-code-an-agent-wrote-is-not-live/) for anything an agent changed. A workflow made of prompts and written standards has no repository behind it, so the copy you took is the only undo it has.
+So take a copy of a step’s wording before you change it, dated, kept wherever the written standard lives. That is the whole of the discipline: when an edit makes things worse you paste the old wording back, instead of trying to reconstruct from memory what you took out. People who build with code get this without thinking about it, because [a repository is the undo button](/guides/why-the-code-an-agent-wrote-is-not-live/) for anything an agent changed. A workflow made of prompts and written standards has no repository behind it, so the copy you took is the only undo it has.
 
 Change one step at a time while you are at it, for the same reason the arithmetic above matters: two edits in one run leave you guessing which of them cost you.
+
+## What if nothing changed and the answer did anyway?
+
+Both cases above have a cause you can name: something underneath moved, or you did. The third has neither. You put the same input through the same workflow twice, with no model update, no reorganised source and no edited instruction, and the two outputs are not the same.
+
+That one is not a fault, and it is worth separating from the others before you go hunting for a culprit. These tools choose their words by probability rather than by rule, so a second run can take a slightly different path through the same job. Phrasing moves. Two paragraphs swap places. A sentence turns up that was not in the first version.
+
+It matters because it changes what the known answer can tell you. Compare today's output with the one you kept word for word and it will fail every week for reasons that have nothing to do with whether the work is right, and a check that cries wolf is a check you stop running. What the comparison has to hold fixed is the decision rather than the wording: which reconciliation breaks reached the top of the list, which figure got quoted, which clause got flagged, whether anything was promised to a customer that you would not promise yourself. The words are allowed to differ. The decision is not.
+
+So before you trust a new workflow, put the same input through it several times and read the set rather than the one. If the wording moves and the decision holds, you have something you can rely on. If the decision moves, you have found the step where the judgement has been left to the model, and judgement is the thing to take back: a fixed rule, a calculation done outside the model, or a person. That is far easier in [narrow steps you can test one at a time](/guides/scout-drafter-reviewer-pattern/) than in one long prompt, which is the other reason to build it that way.
 
 ## What good failure looks like
 

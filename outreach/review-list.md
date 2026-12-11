@@ -11,6 +11,30 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **Two Oxford business and tech networks that are not University surfaces, found through Oxford City Council's
+  own `local business networks` page: the `Oxford Technology and Media Network` and the Meetup group
+  `Oxford Leaders in Tech (OxLiT)`.** 11 Dec 2026 (20:00 UTC cycle), from a search for UK and Oxford event
+  calendars that take submissions. **Nothing contacted, submitted, claimed, signed up for or paid for, and no
+  account was made.** Most third-party hosts are refused at CONNECT by this sandbox's egress proxy, so
+  **nothing was read on either network's own pages**: this is what one search returned and no more, and both
+  need confirming before anything is planned around them.
+  - **Why it surfaced.** The same search's directory results were already on file (`createwith.com` and
+    Meetup both appear in `outreach/`), so the only new things in it were these two Oxford-anchored groups and
+    the council page that routes to them. The council page describes the Technology and Media Network as
+    connecting senior leaders and owners of media and technology businesses in Oxford, which is close to this
+    business's own buyer; the search found no public submission form for either, so the route is a person
+    rather than a listing.
+  - **Why it is worth a look.** `Organization.sameAs` is still empty (backlog 2b), a speaking or member
+    credit on either is a third-party mention of the entity, and unlike the `Oxford Digital Festival` filed
+    six hours ago **neither is a University of Oxford surface**, so it does not carry the independence
+    question that one does. The audience is also local and senior, which is the room the Agentic day sells to.
+  - **Checked before filing**: zero hits for `Technology and Media Network`, `oxford.gov.uk`, `OxLiT` or
+    `Oxford Leaders in Tech` anywhere in `outreach/`, `IMPROVEMENTS.md`, `STATE.md` or `seo-data/`.
+    `createwith.com`, `meetup.com`, Eventbrite and Luma from the same search are **already on file** and were
+    not duplicated.
+  - **Needs Drummond**: whether a local network is worth his time at all before Cohort 5, and if so which of
+    the two, since the route into both is an introduction rather than a form.
+
 - **One Oxford institutional platform with a real speaking and partner route rather than a listing, and the
   first one on this list with a published date far enough out to plan for: the `Oxford Digital Festival`, back
   at Rhodes House, Oxford, in **November 2027**.** 11 Dec 2026 (14:00 UTC cycle), found in a search for

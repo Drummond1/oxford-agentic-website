@@ -5126,6 +5126,145 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 11 Dec 2026 (20:00 UTC cycle) - the page whose whole subject is how an agentic workflow goes wrong enumerated two cases, something underneath moved and you moved, and had no third for the run where nothing moved and the answer changed anyway. That is not a missing paragraph: it is the page's own known-answer check telling a reader to compare word for word, which ordinary run-to-run variance fails every week. One section, one new internal link, 5 of 210 built files changed
+
+**The gap, found by probe rather than by browsing.** A new GEO axis - *why does my AI agent give a different
+answer each time I run it on the same input* - came back with this site absent from 10 sources, and the
+field is four arXiv papers, two dev.to posts, a telephony vendor's developer blog and a statistician's
+personal site. Written for people who call an API: sampling, temperature, seeds, batch non-determinism.
+Nothing in it speaks to a business owner deciding whether an agent can be trusted to do the same job every
+Monday. Then the more useful half: **the nearest page on this site did not answer it either, and it is the
+page that owns the subject.**
+
+`how-to-notice-when-an-ai-workflow-is-wrong` was built as a family. Four checks, then *"What if the process
+changed and the agent did not?"* - something underneath moved - then *"What if you changed the instruction
+and the output got worse?"* - you moved - added by **this morning's 08:00 cycle**. The page states the
+pattern itself: *"Every check above is looking for something outside the workflow to move... The harder case
+is the one where nothing outside moved. You did."* There is a third case and it was not there: **nothing
+moved, and the answer changed anyway.**
+
+**Why it is a correction and not an addition.** The page's central device is the known answer - keep one
+input whose answer you already know, re-run it, and a drift tells you something upstream changed. Compare
+the output word for word and a workflow with ordinary run-to-run variance **fails that check every week for
+reasons that have nothing to do with whether the work is right**, and a check that cries wolf is one a
+reader stops running. So the new section does two things: it tells a reader that two unequal runs of an
+unchanged workflow are not a fault, and it re-points the page's own test at the thing that must not move -
+*which* reconciliation breaks reached the top of the list, *which* figure got quoted, whether anything was
+promised to a customer you would not promise yourself. Wording may differ. The decision may not. It closes
+with the practical habit (run the same input several times before you trust a new workflow; if the decision
+moves, the judgement belongs in a fixed rule, a calculation outside the model, or a person) and links
+**[narrow steps you can test one at a time](/guides/scout-drafter-reviewer-pattern/)** - a new internal link
+into a page sitting at position 7.1 on 41 impressions in the 4 December reading.
+
+**Checked before writing, so the section is not restating a page that already ranks.** Across `src/`:
+`deterministic` appears only in a code comment about related-guide ordering, `temperature` and `variation`
+are absent entirely, `same input` appears once and is about assembling a board pack from the same inputs
+each month, and `reproduc` appears once - in this page, in the sentence explaining why the known answer
+*cannot* catch a process change. No live page answered the axis. This is the one Q&A-style refresh the
+standing brief allows per cycle, and the second today; the 08:00 cycle used the day's first on the same page,
+which is why the two sections read as consecutive members of one argument rather than two bolt-ons.
+
+**Deliberately not done: the `faqFromHeadings` flag.** The page now carries three leaf question headings,
+where `src/lib/faq.ts` has a floor of two, so a census will find it again. It stays off for the reason the
+08:00 cycle wrote down and the 14:00 census upheld: *two question headings in an essay is not an FAQ*, and
+three essay sections in a running argument are not three FAQs either. `FAQPage` node count is **22,
+unchanged**, which is the control on that decision.
+
+**One warning cleared while in the file.** `check:schema` had been reporting `straight apostrophe in
+rendered copy - step&#39;s` against this page since 08:00 this morning; it is non-blocking, and the 09:00
+and 14:00 builds both carried it without noticing. Both occurrences (the capsule and the 08:00 section) are
+now typographic apostrophes, so the build goes from **1 SEO warning to 0**. The capsule was otherwise left
+alone: it is at the top of its 30-75 word band and already lists six checks, and a seventh item would make
+worse prose than it would make a better summary.
+
+**GEO: four new axes, no citation on any, one acted on and three closed.** Index rebuilt with the two-arm
+command from the log's header and read in full - **966 distinct question strings before, 970 after**. Keyword
+checks before firing: `consistent` 0, `repeatab` 0, `same question` 0, `deterministic` 0, `complaint` 0,
+`holiday` 0, `absence` 0, `sick` 0, `rota` 0, `shift` 0, `carbon` 0, `environment` 0, `sustainab` 0. The two
+non-zero neighbours were read rather than counted: `energy` 1 is a sector probe (engineering and energy
+services) and `cover` 4 is "cover the cost" and "what the day covers", never covering a person's work. Rows
+and full reasoning in `seo-data/geo-citations.md`; the three closures are in the pipeline's own closure table
+so nobody re-pitches them.
+
+1. **Run-to-run variance** - acted on, above.
+2. **Can an agent cover a task while someone is on holiday or off sick** - **closed outright**. Vendor-owned
+   end to end (Sage, Salesforce, Homebase, Employment Hero, BrightHR, ClickUp, Enterprise Nation, each on
+   their own product) and the question underneath is shift cover and HR rather than building a workflow.
+   Distinct from the queued `G-12`, which asks what happens when the builder leaves for good.
+3. **Does building AI agents conflict with our net zero or ESG commitment** - **closed outright**, and the
+   binding reason is rule 7 rather than winnability. The field is institutional (Royal Academy of
+   Engineering's NEPC, BSI, a UK government report on data-centre water, CMS, techUK, ICAEW), and the honest
+   answer rests on national electricity and water figures that differ between those sources, move, and that
+   this site has no standing on or means of keeping verified. Same ground as the 8 December data-residency
+   closure. **A whole family was untouched after 966 probes** - `carbon`, `environment` and `sustainab` all
+   counted zero - which is worth recording even though it closed.
+4. **Answering a customer complaint before it becomes a bad review** - **closed outright**. The field is the
+   review-response software category arguing its own products (Thryv, Yotpo, GatherUp, Vendasta, Birdeye,
+   AskNicely, Alchemer), and the engine took the premise apart on its own: you cannot reply to a public
+   review before it is public.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 69 pages, **3,365 internal links resolve** (3,364
+before - the one new link), 69 pages schema-valid, 21 Event nodes, **22 `FAQPage` nodes, unchanged**, 1,591
+resolving graph references, 59 well-formed breadcrumb trails, titles and descriptions unique, **0 SEO
+warnings (1 before)**, and all six date assertions pass. The 28 January 2027 forecast is unchanged at 9
+windows on 9 pages, 10 source files typing that date. The 11 outbound warnings and 0 of 11 third-party
+reachability are this sandbox's egress policy, not the links.
+
+**Inspection, and the diff measured rather than asserted.** Headless Chromium served `dist` locally and
+loaded the page at **375px and 1280px**: HTTP 200 at both, `scrollWidth === innerWidth` at both, **zero
+elements in `<main>` overflowing the viewport** at both, the new `h2` present in the heading list in the
+intended position (third of the three "What if" sections, before "What good failure looks like"), four
+paragraphs under it, and the new link resolving to `/guides/scout-drafter-reviewer-pattern/`. Screenshots
+read at both widths: the heading wraps to three lines at 375 and two at 1280, both clean. The only console
+failures are `www.googletagmanager.com` refused by the egress proxy. **The build was then run twice, once
+with this change stashed, and the two `dist` trees compared: 5 of 210 files differ** - the guide page,
+`llms-full.txt`, `rss.xml`, `sitemap-0.xml` and `sitemap-index.xml`. Nothing else moved, so no other page's
+copy, schema or layout is in this commit.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at
+CONNECT by this sandbox's egress proxy (HTTP 403), as on every cycle since 12 October, so **`build.txt` was
+not polled and no live page was inspected**. The Actions API gave the state instead: `Deploy to GitHub Pages`
+run **582** for `af5bbc1` (push) is `completed/success`, and run **583** for the same SHA is the scheduled
+rebuild at 19:27 UTC, also `completed/success` - nothing queued, nothing in flight, 37 minutes before this
+cycle began. `git fetch` confirms `af5bbc1` is both `origin/main`'s tip and this checkout's HEAD; the step 0
+check mattered again, since the checkout arrived on a detached HEAD at the true tip. `luma.com` is refused
+the same way, so **no event fact was read, verified or changed**; nothing in this diff needed one.
+
+**Eight open pull requests, none of them this loop's and none of them touched** (#10, #8, #7, #6, #5, #4, #3,
+#1). None names this guide, so this commit hands Drummond no conflict.
+
+**Search Console: unavailable from the cloud, and the blocker is unchanged.** `GSC_SERVICE_ACCOUNT_KEY` is
+still unset; `.github/workflows/search-console-export.yml` ran green at 21:12 UTC on 10 December and
+committed nothing, as on every run. `seo-data/` holds nothing newer than `2026-12-04-search-console.md`, so
+**no figure in this entry is a fresh Search Console number**, and the two positions quoted (7.1 for the
+scout guide, and its 41 impressions) are read from that 4 December file. STATE.md task 4 stands. That
+reading's own rule-4 candidates are both spent: its named page was worked on 4 December, and its largest
+zero-click query, the scout playbook's human-review step, was worked in commit `04af24b`. Its largest
+remaining one, `oxford generative and agentic ai programme`, is Saïd Business School's own programme name and
+stays unactioned by standing decision.
+
+**No new guide. 0 of 3 for the week of 7-13 December.** No file in `src/content/guides/` carries a
+`publishDate` of today; the newest is 20 October. `seo-data/guide-pipeline.md` was read in full: **34 `NEEDS
+INPUT` rows and not one `READY` row**, so no guide ships, which is that file's rule rather than a judgement
+about the queue. Four rows closed without writing, none added, none promoted.
+
+**Off-page: one new entry, filed and not contacted.** Two Oxford networks that are **not** University
+surfaces - the `Oxford Technology and Media Network` and the Meetup group `Oxford Leaders in Tech (OxLiT)`,
+both reached through Oxford City Council's `local business networks` page - added to the top of
+`outreach/review-list.md`. Nothing was contacted, submitted, claimed, signed up for or paid for, and no
+account was made. Deduplicated first: zero prior hits for any of the three names, while `createwith.com`,
+`meetup.com`, Eventbrite and Luma from the same search are already on file and were not duplicated. Unlike
+the `Oxford Digital Festival` filed six hours ago, neither carries the independence question, which is the
+reason to file them beside it.
+
+**IndexNow.** One public URL changed, so the deploy job will submit
+`/guides/how-to-notice-when-an-ai-workflow-is-wrong/` and `/guides/` (the script pairs a guide with its hub).
+Nothing was pinged by hand, and submission is not indexing.
+
+**For Drummond, in one line.** Nothing in this cycle needs a decision from you; the two open asks are the
+ones already on the list - the Search Console export key (STATE.md task 4), and whether either Oxford network
+in `outreach/review-list.md` is worth an introduction before Cohort 5.
+
 ### 11 Dec 2026 (14:00 UTC cycle) - NO SITE CHANGE. Four genuinely new axes, four declines, and the one measurement under two of them is worth more than any of the four verdicts: across its 58 indexable pages this site names **no third-party business software and no operating system**, so a buyer who has already decided they want the day cannot check from any page here whether it fits their stack or the laptop on their desk. Records only: two queue rows, two outright closures, one new off-page host, three censuses. All 210 built files byte-identical
 
 **Why nothing shipped, said plainly before the detail.** Rule 4 had no fresh reading to work from and rule 5's

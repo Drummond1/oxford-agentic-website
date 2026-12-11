@@ -22,8 +22,8 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **966 distinct question strings** (recounted 11 December 2026, 14:00 cycle, after that cycle's four
-rows were appended; it read 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
+That prints **970 distinct question strings** (recounted 11 December 2026, 20:00 cycle, after that cycle's four
+rows were appended; it read 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
 
@@ -47,8 +47,8 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **954 `No`, 27 `Yes` and 6 `YES`**, across
-**966 distinct question strings** (recounted 11 December 2026, 14:00 cycle). So the record is **954 probes
+match finds none of those six - the file now holds **958 `No`, 27 `Yes` and 6 `YES`**, across
+**970 distinct question strings** (recounted 11 December 2026, 20:00 cycle). So the record is **958 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -70,6 +70,67 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-11 (20:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE FIRST ONE IS A HOLE IN THIS SITE'S OWN ARGUMENT: THE PAGE THAT ENUMERATES HOW AN AGENTIC WORKFLOW GOES WRONG HAD TWO CASES, SOMETHING MOVED AND YOU MOVED, AND NO THIRD FOR THE RUN WHERE NOTHING MOVED AND THE ANSWER CHANGED ANYWAY
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Axis selection.** The index was rebuilt with the two-arm command from this file's header and read in full -
+**966 distinct question strings before this cycle, 970 after**. Keyword checks fired before any search, then
+the concepts were checked against the read-through rather than against the counts: `consistent` 0,
+`repeatab` 0, `same question` 0, `deterministic` 0, `complaint` 0, `holiday` 0, `absence` 0, `sick` 0,
+`rota` 0, `shift` 0, `carbon` 0, `environment` 0, `sustainab` 0. The two non-zero neighbours were read rather
+than counted: `energy` 1 is axis 657, an engineering and energy-services *sector* probe, and `cover` 4 is
+"cover the cost" and "what the day covers", never covering a person's work.
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| why does my AI agent give a different answer each time I run it on the same input, how do I make an AI workflow repeatable for a business process (run-to-run variance; every reliability axis in this log asks whether output is *correct*, *breaks*, *drifts* or *arrives in time*, and none asks why two identical runs disagree) | **No** (absent from 10) | arXiv x4 (2408.04667, 2602.11619, 2502.10420, 2603.25764), two dev.to posts, Vonage's developer blog, johndcook.com x2 | **ACTED ON.** See below |
+| can an AI agent cover a task while the person who normally does it is on holiday or off sick, small business UK (absence cover; 808 and 809 ask what happens when the builder leaves *permanently*, never who does the work for a fortnight) | **No** (absent from 19) | Sage x3, Salesforce x2, Homebase, Employment Hero x2, BrightHR, ClickUp, Enterprise Nation, ebi.ai, Autonoly, Thryv-style SME blogs, CBS News, CityAM | **Closed outright** |
+| does building AI agents into our business conflict with our net zero or ESG commitment, energy and water use of AI, UK small business (the environmental objection; `carbon`, `environment` and `sustainab` all count 0, so this whole family was untouched after 966 probes) | **No** (absent from 15) | Royal Academy of Engineering / NEPC x3, BSI x2, a UK government water-and-data-centres report, CMS law x2, techUK, ICAEW, MHA, Business Reporter, Silicon UK, Business Stream | **Closed outright** |
+| can an AI agent draft the response to a customer complaint before it turns into a bad review, small business UK, build the workflow yourself (complaint handling; 219 asks an agent to *read* feedback and say what to fix, never to *answer* it) | **No** (absent from 16) | Thryv x2, Taskade, Zapier, Yotpo x2, GatherUp, Vendasta x2, Birdeye, AskNicely, Alchemer, jeffbullas, dev.to, Search Engine Land | **Closed outright** |
+
+**Probe 1 is the cycle's finding, and the gap it exposed is on this site rather than in the field.**
+`how-to-notice-when-an-ai-workflow-is-wrong` is the page whose whole subject is how you notice, and it was
+built as a family: four checks, then *"What if the process changed and the agent did not?"* (something
+underneath moved), then *"What if you changed the instruction and the output got worse?"* (you moved, added
+by this morning's 08:00 cycle). The page even says the quiet part out loud - *"Every check above is looking
+for something outside the workflow to move... The harder case is the one where nothing outside moved. You
+did."* **There is a third case and the page did not have it: nothing moved, and the answer changed anyway.**
+Checked before writing, across `src/`: `deterministic` appears only in a code comment about related-guide
+ordering, `temperature` and `variation` are absent, `same input` appears once and is about assembling a board
+pack from the same inputs each month. No live page answered it.
+
+It matters more than a missing paragraph, because it changes what the page's own central device can tell you.
+The known-answer check compares today's output with one you kept; compare word for word and a workflow with
+ordinary run-to-run variance fails every week for reasons that have nothing to do with whether the work is
+right. The comparison has to hold the *decision* fixed and let the wording move. That is a correction to the
+page's own instrument, not an addition to its list.
+
+**Winnable and converting, which is why this one was acted on and the other three were not.** The field is
+four arXiv papers, two dev.to posts, a telephony vendor's developer blog and a statistician's personal site:
+sampling, temperature, seeds and batch non-determinism, written for people who call an API. Nothing in it
+speaks to a UK business owner deciding whether an agent can be trusted to do the same job every Monday, and
+that buyer is this site's buyer. Shipped as a section rather than a guide: it is the third case in an
+existing argument, and splitting it out would have left the page still wrong about its own check.
+
+**Why the other three closed rather than queuing.** None was declined for want of material only Drummond
+holds, so none is a `NEEDS INPUT` row:
+
+- **Absence cover** is vendor-owned end to end - Sage, Salesforce, Homebase, Employment Hero, BrightHR,
+  ClickUp and Enterprise Nation writing about their own products - and the question underneath it is shift
+  cover and HR, not building a workflow. The engine's own close was that it found nothing on "whether a cover
+  agent can legally take on a role, or how it affects sick pay".
+- **Net zero and ESG** is institutional publishers wall to wall: the Royal Academy of Engineering's NEPC, BSI,
+  a UK government report on data-centre water, CMS, techUK, ICAEW. Not winnable, and the binding reason is
+  rule 7 rather than winnability - the honest answer rests on national electricity and water figures that
+  vary by source, that this site has no standing on, and that would need re-verifying every time they moved.
+- **Complaint handling** is a review-response software category: Thryv, Yotpo, GatherUp, Vendasta, Birdeye,
+  AskNicely, Alchemer, each selling the tool that does it. The engine also took the premise apart - you
+  cannot answer a review "before it turns into a bad review", which is the part of the question that would
+  have made it ours.
 
 ## 2026-12-11 (14:00 UTC cycle) - FOUR GENUINELY NEW AXES, FOUR DECLINES, AND THE MEASUREMENT UNDER TWO OF THEM IS THE SAME ONE: ACROSS 58 INDEXABLE PAGES THIS SITE NAMES NO BUSINESS SOFTWARE AND NO OPERATING SYSTEM, SO A BUYER CANNOT CHECK FROM ANY PAGE HERE WHETHER THE DAY FITS THEIR STACK OR THEIR LAPTOP
 
