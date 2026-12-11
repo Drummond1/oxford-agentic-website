@@ -5101,7 +5101,174 @@ Status: `todo` · `blocked` (why) · `doing`
     - **What would settle it**: a cycle finding a sentence in the pilot guide that genuinely wants it, or a
       GEO probe showing the answer is still not reachable after today.
 
+196. `todo` (loop-actionable in part, **measured in the cycle that opened it and deliberately not taken
+    in the same commit**; found 11 Dec 2026 in the 09:00 UTC cycle, while fixing the open menu's
+    backdrop) - **tapping outside the open phone menu does not close it, and the page scrolls behind
+    it.** Measured at 375 and 768 on `/`: with `aria-expanded="true"`, a click at (180, 700) - page
+    content, well below the 428px panel - leaves the menu open, and a wheel of 500px moves the
+    document from 0 to 500 underneath it.
+    - **The scroll half is already decided and is not a defect.** `body` carries `overflow-x: clip`
+      with the reason in the comment above it in `global.css`: `hidden` would turn body into a
+      scroll container and break every `position: sticky` descendant, the header included. The
+      26 August session recorded the same thing from the other direction. **Do not re-pitch a scroll
+      lock.** The visible consequence of it - the backdrop washing through the panel - is what the
+      11 December 09:00 cycle fixed, and that was the right half to take.
+    - **The outside-click half is a real gap and still not obviously this loop's.** Every other way
+      out of the panel already exists and was re-verified that morning: the toggle, Escape with
+      focus handed back, and tabbing past the last link, which closes the panel behind focus by the
+      9 November fix. What is missing is the gesture a phone user reaches for first. Against it:
+      this is the only navigation a phone has, the panel is a disclosure rather than a dialog by an
+      explicit decision in the script's own comment, and a document-level click listener that closes
+      it has to not fire on the toggle itself - which is the bug that pattern always ships with.
+    - **What would settle it**: Drummond saying the phone menu should dismiss on an outside tap, or
+      a cycle willing to take it as its whole change, with the toggle double-fire measured at 375,
+      768 and under `prefers-reduced-motion`, rather than as a line added to something else.
+
 ## Shipped
+
+### 11 Dec 2026 (09:00 UTC cycle) - the sticky header is 92% opaque because it is a 69px bar floating over the page. Opening the phone menu turns it into a 497px panel over a page that still scrolls, and the cream bands wash through it: a blurred seam between two backdrop colours that travels up the open menu a pixel for every pixel of scroll. One declaration in `Header.astro`, 69 of 210 built files changed, one new line in the stylesheet and nothing else
+
+**The defect, measured rather than described.** `.site-header` is `rgba(5, 24, 23, 0.92)` with
+`backdrop-filter: blur(10px)`, and the comment above it says why: *"Transparent at rest, amber
+hairline once the page has moved - it tells you the header is floating over content."* That is
+right for a bar. Below 62rem the same element also holds `.mobile-nav`, so opening the menu makes
+it **497px tall at 375 wide** - 61% of an iPhone viewport - while the page behind it keeps
+scrolling, because `body { overflow: clip visible }` is deliberate and recorded.
+
+Sampling the left gutter of the open panel on `/events/` at 375, scrolling in 100px steps:
+
+| scroll | backdrop above the seam | seam at y | backdrop below |
+|---|---|---|---|
+| 900 | - | none | rgb(13, 31, 30) whole panel |
+| 1000 | rgb(13, 31, 30) | 354-390 | rgb(5, 23, 22) |
+| 1100 | rgb(13, 31, 30) | 254-290 | rgb(5, 23, 22) |
+| 1200 | rgb(13, 31, 30) | 154-190 | rgb(5, 23, 22) |
+| 1300 | rgb(13, 31, 30) | 54-90 | rgb(5, 23, 22) |
+
+- **The seam moves one pixel for every pixel of scroll**, and it is 36px of gradient rather than a
+  line, because the blur spreads the band edge. `rgb(13, 31, 30)` is a cream band showing through
+  at 8%; `rgb(5, 23, 22)` is a dark one.
+- **It is not one seam on one page.** Clipping the panel and hashing it at four scroll positions
+  on `/`, `/events/` and `/guides/` at **375 and 768**: **4 distinct renders of 4** on every one of
+  the six combinations. The open menu never drew the same twice. On `/events/` at 1200 two sample
+  points read `rgb(5, 23, 22)` while four read `rgb(13, 31, 30)` **in the same frame** - the grid's
+  own card edges showing through as vertical bands as well.
+- **Read at 2x before it was written down.** The panel is visibly mottled, with the seam crossing
+  between "The Oxford Agentic Coding Bootcamp" and "OUTCOMES". Not a contrast failure - the text
+  is cream on a composite that is still near-black - a rendering artefact that reads as a bug.
+
+**The fix: opaque while the menu is open, and only then.**
+
+```css
+.site-header:has(.mobile-nav.is-open) {
+  background: var(--ink-dark);
+}
+```
+
+- **Inside the existing `@media (max-width: 62rem)` block**, beside `.nav-toggle { display: block }`,
+  so a panel left `.is-open` by a rotation to desktop cannot make the desktop bar opaque.
+- **No token added, none changed.** `--ink-dark` is `#051817`, which is what 0.92 over ink already
+  composites to, so the panel's appearance over a dark band does not move at all. What goes is the
+  8% of cream.
+- **`:has()` is already this repo's pattern** - `Footer.astro` uses it twice with the reasoning in a
+  comment, and `apply.astro` and `ceo-roundtable.astro` use it for checked states.
+- **`backdrop-filter` left in place.** It has no visible effect under an opaque fill and removing it
+  would drop a stacking context for no gain.
+
+**Measured after, on the rebuilt tree, same instrument.** The panel backdrop is **1 distinct render
+of 4** on all six page-width combinations, uniform `rgb(5, 24, 23)` at every sample point. Across
+**134 open-menu loads** - all 67 real pages at 375 and 768, transition settled - the header computes
+`rgb(5, 24, 23)` on **134 of 134** and horizontal overflow on **0**. The closed bar is untouched:
+`/events/` still reads `rgb(5, 23, 22)` over a dark band and `rgb(13, 31, 30)` over cream at 1280,
+and `getComputedStyle` returns `rgba(5, 24, 23, 0.92)` at 1280 and after Escape at 375 and 768.
+
+**A method trap, and it is the one already in this file under the focus ring.** `.site-header`
+transitions `background-color` over 240ms, so a check that clicks the toggle and reads the computed
+style straight away gets a value partway there: the first pass reported `rgba(5, 24, 23, 0.973)` on
+33 pages and called them failures. Wait past the transition, or open the context with
+`reducedMotion: 'reduce'`. Same shape as the 10 December note about `focus-in`, found on a different
+property.
+
+**Five further axes run over all 69 built pages, all new to this file, and the site is clean on
+every one.** Named so no cycle re-derives them.
+
+1. **Continuous width sweep, 320 to 1440 in 16px steps: zero horizontal overflow.** Earlier sweeps
+   tested 320, 375, 768 and 1280 - four readings. This is **71 widths x 69 pages = 4,899 readings**
+   and `scrollWidth` equals `innerWidth` on every one. Nothing breaks between the breakpoints.
+2. **Links distinguished by more than colour (WCAG 1.4.1), every `a` inside `p`, `li`, `dd` and `td`
+   in `<main>`.** Every in-prose link carries an underline or a bottom border. The only hits are
+   **breadcrumb crumbs** - "Home", "Team", "Second Brain Bootcamp" - where the whole trail is links
+   and there is no body text to confuse them with. Left alone deliberately.
+3. **Measured line length, every paragraph over 120 characters, at 375 and 1280: zero above 85
+   characters per line.** Measured against the element's own rendered `0` width in its own font,
+   not an assumed ratio.
+4. **Typographic consistency, `h1`, `h2`, `h3` and body paragraphs on all 69 pages at both widths.**
+   Three `h1` sizes at 375 and three at 1280, and each is a page family rather than a stray: 31.2 /
+   36px on 62 pages, 40 / 56px on `/`, `/home-photos/` and `/ceo-roundtable/`, 41.6 / 65.6px on the
+   two voice pages. `h2` resolves to three values and each is a role - the 13px Plex Mono eyebrow
+   and "More guides" label on the 32 guides, the 31.2 / 36px section head on 54 pages, and the
+   19.2px `.past__title` on the three programme pages. No outlier anywhere.
+5. **Above-the-fold images carrying `loading="lazy"`: one page, and it is correct.** `/team/`'s
+   headshots sit at y=740 in a 900px viewport, below the hero, so they are lazy by design rather
+   than by accident. No LCP candidate is deferred.
+
+**Two things measured and deliberately not taken**, both in backlog 196 so they are not re-derived:
+tapping outside the open menu does not close it, and the page scrolls behind it. The second is
+already decided - `body { overflow-x: clip }` carries its reason in the comment above it in
+`global.css`, and `hidden` would turn body into a scroll container - and the
+first is a behaviour change on the only navigation a phone has, which is worth its own cycle.
+
+**One instrument artefact worth writing down, because it cost a wrong conclusion before it was
+checked.** A full-page screenshot of this site paints the sticky header **over mid-page content**,
+wherever the capture happened to leave it. Reading one of those as if it were the page makes the
+`/events/` Upcoming card look as though it has no description line. It has one - *"Bring one real
+task from your own work and leave with an agentic workflow running against it."* - and the HTML says
+so. Check the markup before believing a full-page capture. Same family as backlog 174 and 175.
+
+**The lone Upcoming card is not a defect either**, checked and closed here rather than re-derived:
+`/events/` renders one card in a three-column grid, so two thirds of a 688px band is empty at 1280.
+`global.css` carries the decision in a comment above `.grid--3` - explicit column counts rather than
+`auto-fit`, because *"a card should stay card-sized whether there are three of them or one - and
+there is regularly one."* Not re-opened.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 3,364 internal links across 69 pages all
+resolve, 69 pages schema-valid, 21 Event nodes, 22 `FAQPage` nodes, 1,591 resolving graph references,
+59 well-formed breadcrumb trails, titles and descriptions unique, and all six date assertions pass.
+`npm run check:flags` passes on both the all-on and all-off builds. `npm run check` (astro check)
+**did not run**, and it is not claimed: `npx astro check` stops at an interactive prompt to install
+`@astrojs/check`, exactly as backlog 70 records. The 11 outbound warnings and 0/11 third-party
+reachability are the sandbox's egress policy. The 28 January 2027 forecast is unchanged at 9 windows
+on 9 pages. Headless Chromium confirmed working before any decision was taken, so rule 8's
+inspection condition is satisfied rather than waived. **Built-tree diff:** the two trees were built
+and compared file by file - **69 of 210 files differ, every one of them only in the hashed stylesheet
+URL**, and the stylesheet itself differs by **one declaration**. Keyboard re-checked at 375 and 768:
+Escape closes the menu, returns focus to the toggle and restores `rgba(5, 24, 23, 0.92)`; tabbing
+past the last link still closes the panel behind focus, as the 9 November fix intends.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused
+at CONNECT by this sandbox's egress proxy (HTTP 403), as on every cycle since 12 October, so **no
+live page was inspected before this change**. The Actions API gave the state instead: `CI` and
+`Deploy to GitHub Pages` both `completed/success` for `f7535c2`, the deploy finishing **08:09 UTC**,
+with nothing queued and nothing in flight. `git fetch` confirms `f7535c2` is both `origin/main`'s tip
+and this checkout's HEAD - the step 0 check, and it mattered: the checkout arrived on a detached HEAD
+at `f7535c2` with the local `main` branch two commits behind at `25584e2`. `luma.com` is refused the
+same way, so **no event fact was read, verified or changed**; nothing in this diff needed one.
+
+**Eight open pull requests, none of them this loop's and none of them touched.** PR #10
+(consultants bootcamp), #8 (DRU-22), #7 (DRU-13), #6 (DRU-18), #5 (DRU-17), #4 (DRU-12), #3 and #1
+are Drummond's branches plus the two known-stale leftovers already recorded in backlog 20. Their
+file lists were read before anything was edited: `Header.astro` is in none of them, so this commit
+hands him no conflict. Backlog 169 and 170 stay blocked on PR #7.
+
+**Search Console: `GSC_SERVICE_ACCOUNT_KEY` is still unset.** The export workflow ran green at
+21:12 UTC yesterday and committed nothing, and `seo-data/` holds nothing newer than
+`2026-12-04-search-console.md`. STATE.md task 4 is unchanged. This cycle ran under rule 5.
+
+**No new guide, 0 of 3 for the week of 7-13 December.** No guide in `src/content/guides/` carries a
+`publishDate` of today. `seo-data/guide-pipeline.md` was read and not drawn from, and that is the
+standing instruction for this cycle rather than a judgement about the queue: the 09:00 cycle's brief
+improves existing pages and shared components and is barred from writing new guides. No row was
+promoted, demoted or closed.
 
 ### 11 Dec 2026 (08:00 UTC cycle) - a probe asked the question this site's own subject implies and no page here answered: I edited my agent's instruction, the output got worse, how do I get back? The undo button is published here four times and every one of them is addressed to someone with a repository. One `h2` and one capsule clause on the guide that already owns both halves of the answer, 5 of 210 built files changed, 1 public URL
 

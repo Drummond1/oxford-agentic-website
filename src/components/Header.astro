@@ -465,6 +465,19 @@ const isActive = (item: { href: string; section?: string }) => {
     .nav-toggle {
       display: block;
     }
+
+    /* The header's translucency is sized for a 69px bar floating over the page.
+       Opening the menu turns it into a 497px panel while the page behind it
+       still scrolls, and at 0.92 the bands wash through: measured at 375 and
+       768 the backdrop reads rgb(13, 31, 30) where a cream band sits behind it
+       and rgb(5, 23, 22) where a dark one does, with a blurred seam between the
+       two that travels up the open menu a pixel for every pixel of scroll.
+       Opaque while it is open, so a panel reads as a panel. The bar itself is
+       untouched at rest and when stuck, and the dark-band appearance does not
+       move: rgb(5, 23, 22) is what 0.92 over ink already composites to. */
+    .site-header:has(.mobile-nav.is-open) {
+      background: var(--ink-dark);
+    }
   }
 
   @media (min-width: 62.0625rem) {
