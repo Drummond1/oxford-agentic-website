@@ -5126,6 +5126,152 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 11 Dec 2026 (14:00 UTC cycle) - NO SITE CHANGE. Four genuinely new axes, four declines, and the one measurement under two of them is worth more than any of the four verdicts: across its 58 indexable pages this site names **no third-party business software and no operating system**, so a buyer who has already decided they want the day cannot check from any page here whether it fits their stack or the laptop on their desk. Records only: two queue rows, two outright closures, one new off-page host, three censuses. All 210 built files byte-identical
+
+**Why nothing shipped, said plainly before the detail.** Rule 4 had no fresh reading to work from and rule 5's
+two best candidates were both already decided. The cycle's own probes produced no page change because two of
+them need a fact only Drummond has and two are not this site's subject. The `faqFromHeadings` census below
+found the one candidate it was looking for and then found this morning's cycle had already declined it, six
+hours ago, in writing. A cycle that stops there is doing the job; the alternative was re-opening a decision
+taken at 08:00 so that something could ship.
+
+**GEO: four new axes, no citation on any, two queued and two closed.** Index rebuilt with the two-arm command
+from the log's own header and read in full - **962 distinct question strings before, 966 after**. Keyword
+checks before firing: `Google Workspace` 0, `Gmail` 0, `Google Sheets` 0, `several clients` 0, `mixing` 0,
+`Mac` 0, `Windows` 0, `operating system` 0, `two factor` 0, `2FA` 0, `log in` 0. The two non-zero neighbours
+were read rather than counted: `password` 1 is axis 359, which stops at not sharing a password and never
+reaches a second factor, and `login` 1 is axis 292, which is about licences and who pays. Rows and full
+reasoning in `seo-data/geo-citations.md`.
+
+1. **Google Workspace rather than Microsoft 365** - queued as `G-31`, `NEEDS INPUT`. Sixteen of seventeen
+   results were the same DataCamp tutorial in sixteen localisations, and the engine narrowed a question about
+   *our* day into a question about *Google's* product before admitting *"I didn't find UK-based, in-person or
+   cohort training specific to Workspace Studio"*.
+2. **Keeping two clients' data apart inside one agent** - **closed outright**. The answer runs through tenant
+   identifiers, per-client vector namespaces, row-level security and tool-call gateways, taught by the cloud
+   and database vendors who sell them. Not this site's subject, and no input from Drummond would make it one.
+3. **Mac or Windows** - queued as `G-32`, `NEEDS INPUT`. Hardware vendors and five university kit-requirement
+   pages hold the field, and the engine's own close was *"check its prerequisites page for the exact list"*.
+   Ours does not have one.
+4. **Whether an agent can log in past two-factor authentication** - **closed outright**, the fourth in this
+   family after certification (this morning), data residency (8 Dec) and employment law (11 Dec). The engine
+   declared the blank and then said why nobody fills it: *"Whether automated logins are allowed is a question
+   for each vendor's terms, which I didn't find."*
+
+**The measurement that joins probes 1 and 3, and the reason it is the cycle's finding.** Both are pre-booking
+fit questions from a buyer who already wants the day, and both are unanswerable from this site for the same
+reason. Counted across the **68 built pages**: `Google Workspace`, `Gmail`, `Google Sheets`, `Xero`,
+`QuickBooks`, `HubSpot`, `Outlook`, `Slack`, `Zapier` and `Excel` return **0**; `Microsoft`, `Copilot` and
+`n8n` appear **only on noindex pages** (`/ceo-roundtable/`, `/first-workflow-picker/`, `/second-brain-interest/`),
+plus `n8n` on `/privacy/` as a named processor; `Notion` appears once, in `second-brain-for-ai-vs-note-taking`.
+**So across the 58 indexable pages the site names no business stack at all.** `macOS`, `Windows`, `Mac` and
+`operating system` return **0** as well, while `laptop` appears on **22** - the Agentic day asks you to bring
+one, warns that a locked-down work machine needs sorting beforehand, and never says which machines work. Both
+gaps are one sentence from Drummond and rule 7 bars the loop from writing either.
+
+**Census 1, and it is a re-run rather than a new axis - backlog 160 ran the FAQ-coverage census on 30 November
+and this repeats it with a different instrument.** That one counted `##` headings ending in a question mark in
+the source; this one runs a mirror of `src/lib/faq.ts` over `<main>` in the **built** HTML, so it reads `h2`
+and `h3`, applies the helper's own leaf rule and its floor of two, and measures what the node would actually
+contain rather than what the frontmatter claims. **Two guides carry two or more leaf question headings and
+emit no `FAQPage` node**, and both are correct as they stand:
+
+- `how-to-notice-when-an-ai-workflow-is-wrong` - 2 leaf questions, both added in the last nine days, and
+  **this morning's 08:00 cycle considered the flag and declined it in writing**: *"two question headings in an
+  essay is not an FAQ, which is that flag's own rule."* Not re-opened. The page crossed `faq.ts`'s own
+  threshold of two today, which is why a census finds it and why the decline needed to be found before acting.
+- `is-it-safe-to-put-company-documents-in-a-second-brain` - 3 leaf questions, and they are *"Question one:
+  which account is it going into?"*, *"Question two: what kind of information is it?"* and *"Question three:
+  whose information is it?"*. They are steps of a decision procedure, not standalone questions, and
+  publishing *"Question one: which account is it going into?"* as an FAQ `name` would be worse than publishing
+  nothing. Closed here again so no cycle re-derives it. **Backlog 160 reached the same conclusion on
+  30 November from the source side**, which is the useful part of re-running it: two instruments, same verdict.
+
+  Every other guide is consistent: **11 opted in and all 11 emit a node**, and no guide emits a node without
+  the flag. The de facto line the repo has been holding is three leaf questions, where the code's floor is two.
+  **One correction to backlog 160 while it is open:** it records *"the 12 guides that do set the flag"*. There
+  are 11, and there were 11 on 30 November too - checked by counting the flag on `origin/main`'s last tip
+  before 1 December, not just on today's tree. Nothing was removed; the figure was one out when written.
+
+**Census 2, new to this file: no noindex page's URL leaks into any machine-readable surface.** All 10 noindex
+pages (`/apply/`, `/ceo-roundtable/`, `/find-your-bootcamp/`, `/first-workflow-picker/`,
+`/first-workflow-picker/thanks/`, `/home-original/`, `/home-photos/`, `/office-hours/`,
+`/second-brain-interest/`, `/team/josh-lawman/`) were checked against `llms.txt`, `llms-full.txt`, `rss.xml`,
+`sitemap-0.xml` and `sitemap-index.xml`: **zero URL references in any of the five**. Worth recording because
+the standing rule about the two voice pages is absolute and a leak would be silent. The apparent hits on
+"apply" are the ordinary verb in prose, checked one by one.
+
+**Census 3: inbound internal links inside `<main>` for all 58 indexable pages, lowest first. One reading, and
+it is deliberately not actioned.** `/privacy/` has 0, the eight `/team/` profiles and `/testimonials/` have 1
+each, and **`/about/` has exactly 1, from `/privacy/`** - the entity page of this business, and the only page
+that links to it in prose is the privacy policy. **It is not a crawl-reachability fault**, which is why it is a
+reading rather than a defect: `/about/` sits in the header nav and the footer of every page, three `href`s per
+page, so it is one hop from all 58 and from every crawl entry point. It is not actioned because an editorial
+link needs a sentence that wants it, and no page's prose asked for one this cycle; adding one to even up a
+census is how a site acquires links nobody reads. Recorded so a later cycle looks for the sentence rather than
+re-running the count. **Not to be confused with backlog 115**, which is about `/about/`'s `pageTitle` being the
+nav label and carries its own "wants a reason better than consistency" note. Different question, same page.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 69 pages, 3,364 internal links resolve, 69 pages
+schema-valid, 21 Event nodes, **22 `FAQPage` nodes** (unchanged, which is the census's control), 1,591
+resolving graph references, 59 well-formed breadcrumb trails, titles and descriptions unique, and all six
+date assertions pass. The 28 January 2027 forecast is unchanged at **9 windows on 9 pages, 10 source files
+typing that date**. The 11 outbound warnings and 0 of 11 third-party reachability are this sandbox's egress
+policy, not the links. **Headless Chromium confirmed working before any decision was taken**, so rule 8's
+inspection condition is satisfied rather than waived: `dist` served locally and
+`/guides/how-to-notice-when-an-ai-workflow-is-wrong/` loaded at **375px and 1280px**, HTTP 200 at both,
+`scrollWidth === innerWidth` at both, 8 `main` headings at both. The only console failures are
+`www.googletagmanager.com` refused by the egress proxy. **No file under `src/`, `public/` or `scripts/` was
+touched, so all 210 built files are byte-identical** and the three files in this commit are records.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at
+CONNECT by this sandbox's egress proxy (HTTP 403) and returns `ENOTFOUND` to the fetch tool, as on every cycle
+since 12 October, so **`build.txt` was not polled and no live page was inspected**. The Actions API gave the
+state instead: `Deploy to GitHub Pages` run 581 for `9163d74` is `completed/success`, all three jobs green
+(build 09:24:55, deploy 09:25:09, indexnow 09:25:18 UTC), with nothing queued and nothing in flight four and a
+half hours later. `git fetch` confirms `9163d74` is both `origin/main`'s tip and this checkout's HEAD - the
+step 0 check, and it mattered again: the checkout arrived on a detached HEAD at the true tip while the local
+`main` branch sat three commits behind at `25584e2`. `luma.com` is refused the same way, so **no event fact
+was read, verified or changed**; nothing in this diff needed one.
+
+**Known candidate 1 from the standing brief is already fixed and was verified rather than assumed.**
+`scripts/indexnow-ping.mjs` line 126 maps `src/lib/home.ts` to `/` alone, with the comment explaining why. No
+action.
+
+**Eight open pull requests, none of them this loop's and none of them touched.** #10, #8, #7, #6, #5, #4, #3
+and #1 are Drummond's branches plus the two known-stale leftovers in backlog 20. This commit touches only
+`IMPROVEMENTS.md`, `seo-data/geo-citations.md`, `seo-data/guide-pipeline.md` and `outreach/review-list.md`, so
+it hands him no conflict in `src/`.
+
+**Search Console: unavailable from the cloud, and the blocker is unchanged.** `GSC_SERVICE_ACCOUNT_KEY` is
+still unset; `.github/workflows/search-console-export.yml` ran green at 21:12 UTC on 10 December (run 37) and
+committed nothing, as on all ~37 runs. `seo-data/` holds nothing newer than `2026-12-04-search-console.md`, so
+there is no fresh reading and **no figure in this entry is a Search Console number**. STATE.md task 4 stands.
+The 4 December reading's own candidates are spent: its rule-4 page was worked that day, and its largest
+remaining zero-click query, `oxford generative and agentic ai programme` (86 impressions, position 9.9), is
+Saïd Business School's own programme name and stays unactioned by standing decision.
+
+**No new guide. 0 of 3 for the week of 7-13 December.** No file in `src/content/guides/` carries a
+`publishDate` of today. `seo-data/guide-pipeline.md` was read in full: **34 `NEEDS INPUT` rows and not one
+`READY` row**, so no guide ships, which is that file's own rule rather than a judgement about the queue. Two
+rows added (`G-31`, `G-32`), two axes closed without writing, none promoted or demoted.
+
+**Off-page: one new host, filed and not contacted.** The `Oxford Digital Festival`, returning to Rhodes House
+in November 2027 with a published partner, sponsor and speaker route, added to the top of
+`outreach/review-list.md`. Nothing was contacted, submitted, claimed, signed up for or paid for, and no
+account was made. Deduplicated first: zero prior hits for `Digital Festival`, `Rhodes House` or
+`ox.ac.uk/about/digital` anywhere in the repository, while `enspire.ox.ac.uk`, `Ox Tech Week` and `BIPC` from
+the same search are already on the list and were not duplicated. **It carries a brand question for Drummond
+before the opportunity one**: it is a University of Oxford surface and this site's position is that Oxford
+Agentic is independent of the University.
+
+**IndexNow.** No public URL changed, so there is nothing to submit and nothing was pinged by hand. The deploy
+workflow maps URLs from changed files and the four files in this commit map to none.
+
+**For Drummond, in one line each.** `G-31` and `G-32` are one sentence each and would answer a buyer who has
+already decided: which software stacks the day builds against, and whether a Windows laptop is fine. The
+`Oxford Digital Festival` entry needs the independence question answered before the diary one.
+
 ### 11 Dec 2026 (09:00 UTC cycle) - the sticky header is 92% opaque because it is a 69px bar floating over the page. Opening the phone menu turns it into a 497px panel over a page that still scrolls, and the cream bands wash through it: a blurred seam between two backdrop colours that travels up the open menu a pixel for every pixel of scroll. One declaration in `Header.astro`, 69 of 210 built files changed, one new line in the stylesheet and nothing else
 
 **The defect, measured rather than described.** `.site-header` is `rgba(5, 24, 23, 0.92)` with

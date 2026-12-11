@@ -117,6 +117,7 @@ experience is genuinely differentiating and where no competitor writes from prac
 | G-17 | Do I need a paid Claude or ChatGPT subscription to build a business workflow? | none | What attendees are told to arrive with, and the real cost | NEEDS INPUT |
 | G-18 | My team all use ChatGPT their own way and nothing is standardised | none | What he recommends, and whether a cohort has fixed it | NEEDS INPUT |
 | G-19 | We paid for AI training and nothing changed six months later | `after-the-ai-executive-programme`, `is-your-ai-workflow-saving-time-or-just-effort` (check both) | What he has seen separate the people who kept going | NEEDS INPUT |
+| G-31 | We run on Google Workspace, not Microsoft 365. Can I build an agent on Gmail and Google Sheets without coding? | none - and the measurement is the point: across the 58 indexable pages the site names no business software at all (`Google Workspace`, `Gmail`, `Xero`, `QuickBooks`, `HubSpot`, `Outlook`, `Slack`, `Zapier` and `Excel` all return 0; `Microsoft`, `Copilot` and `n8n` appear only on noindex pages) | Which stacks the day actually builds against, and the honest limit. One sentence, and it is a claim about how the day runs rather than a research task | NEEDS INPUT |
 
 ### Cluster D - whether it is for someone like me
 
@@ -293,6 +294,25 @@ send an email to answer, and the engine's own advice was to ask the organiser in
 objection on this site is answered in public - the least technical person in the room, learning slowly,
 being in your fifties - and this one is not answered at all.
 
+### Booking objections, continued - one row added 11 December 2026 (14:00 cycle)
+
+`G-32` is the third practicalities row in three cycles, after `G-30` this morning and `G-29` last night, and
+it is the cheapest of the three to answer. Its field is hardware vendors and university laptop-requirement
+pages, so a guide of ours would be a kit list nobody searches for on our name; the home for the answer is the
+*"What should I bring?"* FAQ that already exists on every day's page. The measurement is what makes it worth a
+row: this site asks a buyer to bring a laptop on **22 of 68 built pages**, warns on the Agentic day that a
+locked-down work laptop needs sorting out beforehand, and then names **no operating system anywhere** -
+`macOS`, `Windows`, `Mac` and `operating system` all return 0. The engine could not fill that in either and
+told the buyer to go and read the organiser's prerequisites page.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-32 | Do I need a Mac, or will a Windows laptop do? | The Agentic day answers *"What should I bring?"* with *"A laptop, and one real task from your own work"*, and answers *"Can I install software on my work laptop?"* with the locked-down-device warning; neither names a machine | Which machines actually work on the day, and whether anything is needed beyond a browser and the accounts attendees already bring. One sentence in an existing FAQ answer | NEEDS INPUT |
+
+**Why it is worth a row rather than a shrug.** Every other pre-arrival question on this site is answered in
+public - what to bring, what to prepare, what to do if your employer's device is locked down - and the first
+one a buyer can actually check against the machine on their desk is the one left blank.
+
 ---
 
 ## Rows closed without writing
@@ -324,4 +344,6 @@ Keep declines here so no cycle re-pitches them.
 | What happens to a workflow my business depends on if Claude or ChatGPT has an outage? | `how-to-notice-when-an-ai-workflow-is-wrong` ("a workflow that fails well is one that stops rather than guesses") | Probed 9 Dec 2026 (02:00). Analyst houses and the IT trade press on enterprise business continuity - TechRadar Pro, Forrester, two Cloud Security Alliance research notes on AI provider concentration risk, BusinessCloud, QA.com, TechRound. The institutional wall, and the searcher wants a continuity plan and a second provider rather than a day in a room. **One arm is kept for a later cycle**: the engine's "keep a manual fallback for anything irreversible" is this site's published "fails well means stops rather than guesses", and an outage is the extreme case. A future question heading on an existing page, never a guide |
 | Can an AI agent handle customer emails in more than one language? | none | Probed 9 Dec 2026 (02:00). The platform-vendor wall at its purest: Zendesk, Klaviyo, Salesforce, Ada, Help Scout, DeepL, eesel, Robylon and myaifrontdesk all writing about their own email agents, and the only non-vendor results are two Fiverr gigs selling the build. The buyer is shopping for a tool or a contractor. Even with an input this page would be arguing with Zendesk on a query whose searcher wants Zendesk |
 | A client has told us not to use AI on their work. How should a UK consultancy handle it? | none | Probed 9 Dec 2026 (02:00). **Closed outright although the engine declared a blank** ("no single guide for this exact situation"), which is usually this loop's buy signal. The answer it assembled runs entirely through engagement letters, explicit client consent, contractual AI restrictions and termination rights, and the field is ACCA (ten regional copies), Linklaters, Beale & Co, RICS, the CLSB ethics hub, ICAEW and Mills & Reeve. Rule 7 applies to writing an unverifiable claim in the first place: this site is not a source on engagement-letter drafting. Same ground as the 8 Dec Equality Act and consumer-disclosure closures |
+| I work with several clients - how do I stop an AI agent mixing up one client's data with another? | none | Probed 11 Dec 2026 (14:00). **Closed outright, and no input would change it.** The honest answer runs through tenant identifiers on every record, per-client vector namespaces, least-privilege credentials, row-level security or a tool-call gateway, and per-client logs - multi-tenant architecture, taught by the cloud providers and database vendors who sell it (AWS twice, CockroachDB, Gravitee twice, JumpCloud twice). This site is not a source on it, which is the 9 Dec engagement-letter ground. The engine even marked its own UK GDPR paragraph *"not from the search, verify before relying on it"* |
+| My business software needs two-factor authentication - can an AI agent log in and do the task? | `getting-an-ai-workflow-past-it-and-legal` (adjacent: access and approval, never authentication) | Probed 11 Dec 2026 (14:00). **Closed outright, the fourth in this family after certification (11 Dec, 08:00), data residency (8 Dec) and employment law (11 Dec).** The engine declared the blank and the field is password-manager and identity vendors arguing their own products. The binding reason is its own caveat: *"Whether automated logins are allowed is a question for each vendor's terms, which I didn't find."* A page here would tell a reader how to get an agent past a second factor on somebody else's product under somebody else's terms |
 | I run the business on my own - who reviews the agent's work when there is nobody else? | `where-the-human-goes-in-an-agentic-workflow` | Probed 8 Dec 2026 (14:00) and **answered without a new guide**. A genuine blank in a field that is *not* the institutional wall (Fast Company, Zapier, DEV.to, Verizon, no single authority, and the engine said so), on this site's own core method: every workflow page here puts a human at a review step and none said what happens when only one person is available to be it. Both halves were already published - the dependency threshold in `scout-drafter-reviewer-pattern`, the written standard in the target page itself - so it shipped as one `h2` question there. Not a guide |

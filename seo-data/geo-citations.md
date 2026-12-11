@@ -22,8 +22,8 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **962 distinct question strings** (recounted 11 December 2026, 08:00 cycle, after that cycle's four
-rows were appended; it read 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
+That prints **966 distinct question strings** (recounted 11 December 2026, 14:00 cycle, after that cycle's four
+rows were appended; it read 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
 
@@ -47,8 +47,8 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **950 `No`, 27 `Yes` and 6 `YES`**, across
-**962 distinct question strings** (recounted 11 December 2026, 08:00 cycle). So the record is **950 probes
+match finds none of those six - the file now holds **954 `No`, 27 `Yes` and 6 `YES`**, across
+**966 distinct question strings** (recounted 11 December 2026, 14:00 cycle). So the record is **954 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -70,6 +70,49 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-11 (14:00 UTC cycle) - FOUR GENUINELY NEW AXES, FOUR DECLINES, AND THE MEASUREMENT UNDER TWO OF THEM IS THE SAME ONE: ACROSS 58 INDEXABLE PAGES THIS SITE NAMES NO BUSINESS SOFTWARE AND NO OPERATING SYSTEM, SO A BUYER CANNOT CHECK FROM ANY PAGE HERE WHETHER THE DAY FITS THEIR STACK OR THEIR LAPTOP
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Axis selection.** The index was rebuilt with the two-arm command from this file's header and read in full:
+**962 distinct question strings**, the figure the 08:00 cycle recorded, because the 09:00 design cycle appends
+no probes. Keyword checks before firing: `Google Workspace` 0, `Workspace` 0, `Gmail` 0, `Google Sheets` 0,
+`several clients` 0, `mixing` 0, `mix up` 0, `Mac` 0, `Windows` 0, `operating system` 0, `two factor` 0,
+`two-factor` 0, `2FA` 0, `log in` 0. The two non-zero neighbours were read rather than counted: `password` 1 is
+axis 359, giving an agent access to email and files *without sharing passwords*, which stops at the sharing and
+never reaches a second factor; `login` 1 is axis 292, whether an agent needs its own licence and who pays, which
+is procurement rather than authentication.
+
+| # | question | cited? | what ranks instead | verdict |
+|---|---|---|---|---|
+| 1 | we run on Google Workspace not Microsoft 365, can I build an AI agent on Gmail and Google Sheets without coding, hands-on training UK (incumbency frame - every incumbency axis in this log is Microsoft, Copilot, Zapier or Make, and not one asks about the other half of the UK small-business market) | **No** | `datacamp.com` (**sixteen of the seventeen results**, all the same `google-workspace-studio-tutorial` page in sixteen localisations), `udemy.com` (one no-code agent course, 4 ratings, and on n8n, Make and Zapier rather than the asked-about stack) | **DECLINED, and queued as `G-31` `NEEDS INPUT` rather than closed, because the gap is real and one fact closes it.** The engine did something worth recording: it narrowed a question about *our* stack into a question about *Google's product*, answered with Workspace Studio and admin enablement, and then said in its own words *"I didn't find UK-based, in-person or cohort training specific to Workspace Studio"*, sending the buyer to "a Google Workspace partner or reseller in the UK". So the supply side is a blank in a field held by one tutorial publisher. What stops it being written here is rule 7, and the measurement is flat: across the **68 built pages**, `Google Workspace`, `Gmail`, `Google Sheets`, `Xero`, `QuickBooks`, `HubSpot`, `Outlook`, `Slack`, `Zapier` and `Excel` all return **0**; `Microsoft`, `Copilot` and `n8n` appear **only on noindex pages** (`/ceo-roundtable/`, `/first-workflow-picker/`, `/second-brain-interest/`), plus `n8n` on `/privacy/` as a named processor; `Notion` appears once, in `second-brain-for-ai-vs-note-taking`. **So across the 58 indexable pages this site names no business stack at all**, and a sentence saying the day works on Google's is a new fact about how the day runs, not a restatement. |
+| 2 | I work with several clients, how do I stop an AI agent mixing up one client's data with another, UK consultant (multi-client hygiene - the consultant axes in this log are the client who objects to AI, disclosure, pricing after AI and professional indemnity, and none asks about keeping two clients' material apart inside one agent) | **No** | `aws.amazon.com` (two: the Bedrock multi-tenant blog and Prescriptive Guidance on enforcing tenant isolation), `jumpcloud.com` (two URLs), `gravitee.io` (two), `masterofcode.com` (two), `cockroachlabs.com`, `dev.to` | **CLOSED OUTRIGHT, not queued, and no input from Drummond would change it.** The honest answer the engine assembled runs through tenant identifiers on every record, per-client vector namespaces, least-privilege credentials per client, row-level security or a gateway that checks tenant IDs on every tool call, and per-client logs. That is multi-tenant architecture, taught by the cloud providers and database vendors who sell it, and this site is not a source on it - the same ground as the 9 Dec engagement-letter closure. The engine also flagged its own UK GDPR paragraph as *"Not from the search (verify before relying on it)"*, which is the shape of claim rule 7 exists to stop. Recorded so no cycle pitches it again. |
+| 3 | do I need a Mac or will a Windows laptop do for a hands-on AI agent workshop, what laptop do I need to build AI workflows (the kit axis asked about the machine itself; the laptop axes already worked are the locked-down corporate device (197, 586) and what to install (769), and not one asks which machines work) | **No** | `asus.com`, `hp.com` (two localisations), `cloud.google.com` (four localisations of one Build-with-Gemini laptop-setup page), `huggingface.co`, `mindstudio.ai`, `houtini.com`, `aisuccesslabjuliangoldie.com`, five university laptop-requirement pages (Carleton, Wichita State, ASU, Waterloo, BYU), and two other workshops' own prerequisites pages | **DECLINED as a guide on winnability - hardware vendors and universities publishing their own kit requirements, which is the institutional wall in its most literal form - and queued as `G-32` `NEEDS INPUT`, because the half a buyer actually wants is a fact about our own day.** The engine could not supply it and said so: *"I can't tell which workshop you're attending, so check its prerequisites page for the exact list"*, and *"Check whether the organizer provides API keys or a cloud environment."* Ours does not say. Measured across all **68 built pages**: `macOS` **0**, `Windows` **0**, `Mac` **0**, `operating system` **0**, while `laptop` appears on **22** - the Agentic day answers *"What should I bring?"* with *"A laptop, and one real task from your own work"* and answers *"Can I install software on my work laptop?"* with the locked-down-device warning. So the site asks you to bring a machine, warns that your employer's may be blocked, and never says which machines work. Its home is an event FAQ or the programme page's practical block, not a guide - the same placement note as `G-30`. |
+| 4 | the business software I use needs two-factor authentication, can an AI agent log in and do the task for me, small business UK (the concrete blocker under every "connect an agent to your systems" axis; 359 asks how to grant access without sharing passwords and 576 asks what to do when there is no API, and neither reaches the second factor) | **No** | `proton.me` (two), `blog.lastpass.com`, `sage.com` (three), `ibm.com`, `enterprisedna.co`, `employmenthero.com`, `docs.kore.ai`, `remote.com`, `dev.to`, `uschamber.com`, `accountingweb.co.uk`, a `york.ac.uk` PDF | **CLOSED OUTRIGHT, and it is the fourth closure in this family after certification (this morning), data residency (8 Dec) and employment law (11 Dec).** The engine declared the blank - *"I didn't find a source that directly says whether an AI agent can log in past 2FA for you"* - which is usually this loop's buy signal, and the reasons it fails are the ones that family keeps producing. The field is password-manager and identity vendors arguing their own products, with one of them claiming its MFA is what "unauthorised AI agents can't bypass". And the honest answer turns on something this site cannot read, verify or keep verified: *"Whether automated logins are allowed is a question for each vendor's terms, which I didn't find."* A page here would be telling a reader how to get an agent past a second factor on somebody else's product, under somebody else's terms, and that is not this business's to publish however plain the gap. |
+
+**Reading.**
+
+- **Two probes, one measurement, and it is the most concrete thing this cycle found.** Probe 1 asks whether the
+  day fits the buyer's software and probe 3 asks whether it fits their laptop. Both are pre-booking fit
+  questions from someone who has decided they want it, which is Cluster G's whole shape, and both are
+  unanswerable here for the same reason: **the site names no third-party business software and no operating
+  system on any of its 58 indexable pages.** That is a deliberate-looking silence rather than an oversight -
+  no page has ever named a stack - so it is Drummond's to break, not the loop's.
+- **Probes 2 and 4 are the same decline in two vocabularies**, and together they sharpen the rule the 08:00
+  cycle wrote. That cycle said: where the honest answer is read off somebody else's regulation, scope or audit,
+  this site should be silent. These two extend it to **somebody else's architecture and somebody else's product
+  terms**. Both engines declared a blank; neither blank is ours to fill.
+- **An engine narrowing the question is itself a finding.** Probe 1 was asked about building on a Google stack
+  and was answered about Google's own agent builder, sixteen times over from one publisher. On a query where
+  the asker names their incumbent software, the retrieved field is that software's product documentation. No
+  amount of writing here changes that, which is why the row is queued for the fit sentence and not for a guide.
+- **No new off-page target from these four fields.** Every source is a hardware vendor, a cloud provider, a
+  database or identity vendor, a tutorial publisher, a university or a government body; `accountingweb.co.uk`
+  and `qa.com` are already in `outreach/review-list.md` and were not duplicated. The one off-page find this
+  cycle came from a separate Oxfordshire listings search rather than from these probes, and is filed there.
 
 ## 2026-12-11 (08:00 UTC cycle) - FOUR GENUINELY NEW AXES, FOUR DECLINES, AND ONE OF THEM HANDED THIS SITE A GAP IN ITS OWN CORE SUBJECT: THE UNDO BUTTON IS PUBLISHED HERE FOUR TIMES AND EVERY ONE OF THEM IS ON A CODING PAGE
 

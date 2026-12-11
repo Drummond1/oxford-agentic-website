@@ -11,6 +11,34 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One Oxford institutional platform with a real speaking and partner route rather than a listing, and the
+  first one on this list with a published date far enough out to plan for: the `Oxford Digital Festival`, back
+  at Rhodes House, Oxford, in **November 2027**.** 11 Dec 2026 (14:00 UTC cycle), found in a search for
+  Oxfordshire business and tech event calendars that take submissions. **Nothing contacted, submitted,
+  claimed, signed up for or paid for, and no account was made.** `oxfordagentic.com` and most third-party
+  hosts are refused at CONNECT by this sandbox's egress proxy, so **nothing was read on the festival's own
+  site: this is what one search returned about it and no more, and both the date and the venue need
+  confirming before anything is planned around them.**
+  - **Why it surfaced.** It was the only Oxford-anchored result in the set that is a festival with an open
+    call rather than a ticketing platform or a university events feed. The search reported that the festival
+    has a year off in 2026, returns to Rhodes House in November 2027, and that the organisers ask people who
+    want to take part as a partner, sponsor or speaker to contact the Digital Festival team.
+  - **Why it is worth a look.** `Organization.sameAs` is still empty, which is backlog 2b's standing ask, and
+    a speaker or partner credit on an Oxford festival page is a third-party mention of the entity on a domain
+    no amount of on-page work can produce. It is also the kind of room this business already teaches in.
+  - **The caveat that needs his judgement, not the loop's.** It is a University of Oxford surface, and this
+    site's position is that Oxford Agentic is **independent of the University**. A listing or a speaking
+    credit there is a mention, not an affiliation, but it sits close enough to the line that it is his call
+    and the brand question should be asked before the opportunity one.
+  - **Checked before filing**: zero hits for `Digital Festival`, `Rhodes House` or `ox.ac.uk/about/digital`
+    anywhere in `outreach/`, `IMPROVEMENTS.md`, `STATE.md` or `seo-data/` before this entry. `enspire.ox.ac.uk`
+    (18 mentions), `Ox Tech Week` and `BIPC`, which the same search returned, are **already on this list** and
+    were not duplicated. `clocate.com` was not added: it is a generic conference aggregator and the search's
+    own read of it was that its Oxford 2027 entries look unverified.
+  - **Needs Drummond**: first whether an Oxford University platform is somewhere he wants this brand to
+    appear at all, and only then whether a November 2027 festival is worth holding a slot for.
+
+
 - **One UK membership body that publishes practitioner opinion, offered as a contributed-article route rather
   than a listing: `bcs.org`, BCS - The Chartered Institute for IT.** 10 Dec 2026 (08:00 UTC cycle), found in the
   sources of a GEO probe on what a UK small business can realistically get working in a quarter. **Nothing
