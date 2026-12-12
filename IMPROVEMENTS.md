@@ -5149,6 +5149,95 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 12 Dec 2026 (09:00 UTC cycle) - no site change. Seven measurement axes over all 68 built pages at 375, 768 and 1280px, every one new to this file, and the site is clean on all seven: the three readings that looked like findings each land on a decision already written into the code that produced them. One candidate was measured properly and declined. 0 of 210 built files changed, 0 public URLs
+
+**What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked the GEO and content
+side and shipped a section onto `is-your-ai-workflow-saving-time-or-just-effort`. This one worked the visual,
+responsive and accessibility side from scratch, against a local server of the built tree at the same SHA.
+
+**Controls first, 204 page-width loads over 68 pages at 375, 768 and 1280px.** Zero horizontal overflow,
+zero images without `alt`, zero form controls without a label, zero page errors. **One instrument artefact
+worth naming so nobody re-derives it as a defect:** a naive accessible-name check reports 52 unnamed links,
+all of them the desktop nav's "Bootcamps" dropdown children. They are `visibility: hidden` until the menu
+opens, which empties `innerText` while `textContent` still carries "The Oxford Agentic Bootcamp" and its two
+siblings. **Read `textContent`, not `innerText`, or invent 52 findings.**
+
+**The seven axes, none of which appears in the 5, 7, 8, 9 or 11 December sweeps:**
+
+1. **Adjacent target spacing at 375px** - the neighbour of WCAG 2.5.8 target size, which earlier sweeps
+   measured and this one did not repeat. Six pairs on four pages, every one a gap of 5.8px between in-prose
+   links on consecutive lines of the same paragraph. That is the inline-text exception, not a defect.
+2. **Heading typography fingerprints**, every visible `h1`-`h4` on 68 pages at both widths, grouped by
+   family, size, weight, transform, letter-spacing and style. Of the 363 `h2`s, **296 share one Newsreader
+   fingerprint and 64 more are the two Plex Mono label treatments** used once per guide, "Which bootcamp this
+   leads to" and "More guides". **That leaves three outliers**, the `.past__title` "Previous cohorts"
+   headings on the three `/bootcamps/` pages, rendered at the `h3` size; the three `.who .eyebrow` `h3`s on
+   the same pages are the only `h3` outliers. **Both carry a comment in `src/pages/bootcamps/[slug].astro`
+   saying why**, so both are decisions and neither was touched. 68 `h1`s, one per page.
+3. **Heading orphans** - a last line holding one short word - at both widths. The only hits are the guides'
+   `#` heading handles, the known exception class with `pointer-events: none` at zero opacity.
+4. **Band rhythm**, every gap between consecutive top-level sections: **0px on all 68 pages at both widths**,
+   because the spacing lives inside each band rather than between them. The one non-zero reading is the
+   Cohort 5 page's fixed booking bar, which is furniture and not a gap.
+5. **Text clipping** - every element with `overflow: hidden`, `text-overflow: ellipsis` or
+   `-webkit-line-clamp` whose content exceeds its box. Three classes, all deliberate: the breadcrumb's
+   current crumb against its 54ch cap (the measurement and the reasoning are in `Breadcrumbs.astro`, dated
+   8 November), the `.visually-hidden` headings, and the two honeypot traps on `/apply/` and
+   `/first-workflow-picker/`.
+6. **Render-blocking resources and document weight**, 1280px: **zero render-blocking scripts on every
+   page**, two stylesheets everywhere bar one, two module scripts, and the heaviest document is `/about/` at
+   164KB - its two Cohort 1 photographs, both responsive, lazy and dimensioned.
+7. **New-tab links sitewide: one.** `elevenlabs.io` on `/find-your-bootcamp/`, carrying `rel="noopener"`.
+
+**The one candidate, measured before it was judged, and declined.** Card grids whose neighbouring cards
+start their body copy at different heights: `/` and `/ceo-roundtable/` at 1280px, where "Something running,
+and the pattern" takes two lines against its neighbours' one and shifts that card's bullets **25px** down;
+and `/guides/` in 6 of 11 rows at 1280 and 4 rows at 768, spread **22-23px**, where titles run two or three
+lines. **Declined on the measurement rather than on taste:** the cards are equal height and the "Read" links
+already align on the bottom edge, so the only remaining fix is `subgrid`, which buys the alignment by
+inserting blank space under every shorter title. It is cosmetic, it is not an obstacle, and the site's own
+`global.css` already records the related decision - explicit column counts rather than `auto-fit`, so a lone
+card stays card-sized - which is the same family of judgement. **Named here so no cycle re-derives it.**
+
+**Three further checks with nothing to report.** With JavaScript off nothing is hidden: every rule that
+holds a `[data-reveal]` element at opacity 0 is gated behind `.js-motion`, a class only the script adds. The
+phone menu at 375px is clean a day after the 11 December opacity fix. All three of the homepage's primary
+calls to action resolve to `/events/oxford-agentic-bootcamp-cohort-5/`, the only Agentic day on sale.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 69 pages, **3,366 internal links resolve**, 69
+pages schema-valid, 21 Event nodes, 22 `FAQPage` nodes, 1,591 resolving graph references, 59 well-formed
+breadcrumb trails, titles and descriptions unique, all six date assertions pass. `npm run check:flags`
+passes on the all-on and all-off builds. `npm run check` (astro check) still asks for an interactive install
+and was not run, as recorded before. Screenshots at 375 and 1280px of `/`, `/guides/`, `/events/`,
+`/events/oxford-agentic-bootcamp-cohort-5/`, `/bootcamps/second-brain-bootcamp/`, `/testimonials/` and
+`/apply/` were read, not merely taken. Scrolled with `behavior: 'instant'`, per the 9 December method note.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap and no `llms` file changes. The only file in this commit is `IMPROVEMENTS.md`.
+
+**Board state before anything was touched.** HEAD arrived detached at `6578632` while the local `main` ref
+sat **three commits behind** at `25584e2`; a fetch confirmed `6578632` is `origin/main`'s tip and `main` was
+fast-forwarded onto it before anything was measured. This is the trap rule 0 exists for. Tree clean.
+`Deploy to GitHub Pages` and `CI` both `completed/success` for `6578632`, finished 08:10 UTC, **nothing
+queued and nothing in progress**, re-checked immediately before the push. **Production could not be read** -
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), as on every cycle since 12 October
+- so deployment state came from the Actions API and the inspection ran against a local preview of the same
+SHA. **No event fact was read or touched**: no date, venue, capacity, price or availability. **Eight open
+pull requests, none touched** - #1 and #3 the known-stale leftovers, #4, #5, #6, #7, #8 and #10 Drummond's
+branches.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds no `READY` row; `G-24` was
+demoted on 9 December. **A queue with no `READY` row means no guide ships.** Search Console is still
+unavailable from this checkout - `GSC_SERVICE_ACCOUNT_KEY` is unset, no `search-console-latest.*` exists,
+and the freshest reading in `seo-data/` is 4 December - so this cycle ran under rule 5.
+
+**Expected benefit.** None to the site, and saying otherwise would be dishonest about a commit that changes
+no page. The benefit is a dated, independent confirmation that the visual, responsive and accessibility
+surface is clean on 12 December, seven axes wider than any previous sweep, plus one named candidate the next
+cycle can skip. **For Drummond, unchanged:** STATE.md task 4 (the Search Console service account) is the one
+item that unblocks rule 4, and backlog 22 (outcomes for the five most recent cohorts) is still the biggest
+piece of proof the site is missing - the Cohort 5 page sells a January 2027 day on evidence from July 2026.
+
 ### 12 Dec 2026 (08:00 UTC cycle) - the page that has told a reader how to measure a workflow since October never said what to do when the measurement comes back small, which is the common result and the only one that needs help. One section, one new internal link, 5 of 210 built files changed
 
 **The cycle in one line.** Rule 4 had no fresh reading, so rule 5; the queue had no `READY` row, so no guide;
