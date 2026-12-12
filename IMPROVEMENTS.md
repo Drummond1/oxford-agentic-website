@@ -5124,7 +5124,162 @@ Status: `todo` · `blocked` (why) · `doing`
       a cycle willing to take it as its whole change, with the toggle double-fire measured at 375,
       768 and under `prefers-reduced-motion`, rather than as a line added to something else.
 
+197. `todo` (loop-actionable, **measured in the cycle that opened it and deliberately not taken in the
+    same commit**; found 12 Dec 2026 in the 08:00 UTC cycle) - **`escalat` counts 0 across all 58
+    indexable pages, and the page that should carry it is this site's own guide to where the human goes
+    in an agentic workflow.**
+    - **The measurement.** The probe *"what should an AI agent do when it does not know the answer or hits
+      a case it has not seen - should it guess or stop and ask"* returned this domain absent from 9
+      sources: The New Stack, VKTR ("AI Agents Need Escalation Contracts, Not Just Human Oversight"), four
+      arXiv papers, Terranoha, dataease and Florida Realtors. `escalat` and `unsure` both count 0 across
+      `src/` and across 974 worked GEO axes; `does not know` and `stop and ask` count 1 each, neither in
+      this sense.
+    - **Why it is a gap and not a restatement.** `where-the-human-goes-in-an-agentic-workflow` answers
+      where *you* put the checkpoints, sorted by reversibility, and since 12 December it also answers the
+      action approved once that happens twice. It does not answer what the *agent* does when it meets a
+      case it cannot handle: stop and hand over with what it already did and why it stopped, or carry on
+      and guess. That is the other half of the same design decision, and the field has a name for it now.
+    - **Why it was not taken on 12 December.** The standing brief allows one Q&A-style refresh per cycle,
+      the 08:00 cycle spent it on the measurement page, and the 02:00 cycle had added a section to that
+      same guide nine hours earlier. A third section on one page inside thirty hours is weighting by
+      availability rather than by value.
+    - **What would settle it**: a cycle taking it as its whole change, checking first that the three
+      sections now on that page are not already crowding it, and deciding whether the home is that guide
+      or `scout-drafter-reviewer-pattern`, whose reviewer step is the nearest existing mechanism.
+
 ## Shipped
+
+### 12 Dec 2026 (08:00 UTC cycle) - the page that has told a reader how to measure a workflow since October never said what to do when the measurement comes back small, which is the common result and the only one that needs help. One section, one new internal link, 5 of 210 built files changed
+
+**The cycle in one line.** Rule 4 had no fresh reading, so rule 5; the queue had no `READY` row, so no guide;
+four new GEO axes produced one change, three closures and one measurement good enough to open a backlog item
+rather than be spent today.
+
+**The gap, and it is this site's own argument stopping one step short.**
+`is-your-ai-workflow-saving-time-or-just-effort` is built on two preregistered 2026 studies and gives a reader
+four measurements: time the whole job by hand before you build, measure the third run rather than the first,
+count the checking, measure early before confidence sets. The third bullet gets within one sentence of the
+problem - *"If verifying the output needs the same expertise as producing it, be honest that the saving may be
+small"* - and then the page moves to where this gets practical. **It never says what to do when the honest
+answer is no.** A reader who follows the page exactly ends up holding a number they did not want and no next
+move, which is the most common result a first workflow produces.
+
+**The probe that found it.** *My AI agent gets it almost right and fixing the output takes as long as doing the
+job myself, is the automation worth keeping* came back with this site absent from 9 sources, and the field is
+nine AI-automation vendors' ROI posts: rework, datavessel, agentminds, associatesai, startupfortune, withtai,
+teyrex, aivanguard, yowox. Two of them do reach a stopping rule, so this is not an empty field, but none of
+them has a commercial reason to publish the case where the answer is to stop buying the thing they sell.
+**Nothing in the new section is sourced from them**: no threshold, percentage or stabilisation period is
+quoted, because those are vendor estimates and rule 7 bars them.
+
+**What the section actually says, and why the distinction is the useful part.** The next move does not turn on
+how wrong the output is. It turns on whether it is wrong in the same place every time. **The same correction
+every run is a specification problem** - what is missing is a written description of what a good output looks
+like, not a better model - and that is a thing a reader can fix in an afternoon. **A different correction every
+run is a judgement problem**, the work is carrying judgement nobody wrote down, tuning will not reach it, and
+the move is to narrow the workflow to the part that comes back right unsupervised and keep the rest. And
+stopping is a legitimate third answer, cheap if the baseline was taken first. That is the first thing published
+on this site that tells a reader to drop a workflow.
+
+**One new internal link, chosen rather than added.** The specification half points at
+[the checks that catch a quiet failure](/guides/how-to-notice-when-an-ai-workflow-is-wrong/), whose whole
+first check is writing that standard down, and that page was **not previously linked from this one**. The
+closing section already links `how-to-choose-your-first-agentic-task`, so the obvious second link was left out
+rather than duplicated two paragraphs above itself. **Internal links 3,365 to 3,366**, which is the control on
+"one link, not two".
+
+**Checked across `src/` before writing**, so this is not restating a page that already ranks: `almost right`,
+`nearly right`, `same mistake` and `escalat` count 0, `fixing` 1 and `80%` 2, none of them in this sense. The
+heading is declarative, "If the measurement comes back small", matching the page's other five; this guide does
+not set `faqFromHeadings`, so no heading here reaches `src/lib/faq.ts` either way, and **`FAQPage` node count
+is 22, unchanged**, which is the control.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 69 pages, **3,366 internal links resolve**, 69
+pages schema-valid, 21 Event nodes, 22 `FAQPage` nodes, 1,591 resolving graph references, 59 well-formed
+breadcrumb trails, titles and descriptions unique, and all six date assertions pass. The 28 January 2027
+forecast is unchanged at 9 windows on 9 pages, 10 source files typing that date. The 11 outbound warnings and
+0 of 11 third-party reachability are this sandbox's egress policy, not the links - two of the eleven are this
+page's own arXiv citations, unchanged by this commit.
+
+**Inspection, and the diff measured rather than asserted.** Headless Chromium served `dist` locally and loaded
+the page at **375px and 1280px**: HTTP 200 at both, `scrollWidth === innerWidth` at both, **zero elements in
+`<main>` overflowing the viewport** at both, the new `h2` present in the heading list in the intended position
+(fifth of six content sections, between "What to measure instead" and "Where this gets practical"), five
+paragraphs under it, and the new internal link resolving once. Screenshots read at both widths at
+`deviceScaleFactor: 2`: the heading wraps to two lines at 375 and sits on one at 1280, and the rendered text
+contains no straight apostrophe. The only console failures are `www.googletagmanager.com`, refused by the
+egress proxy. **The build was then run twice, once with this change stashed, and the two `dist` trees
+compared: 5 of 210 files differ** - the guide page, the guides hub, `llms-full.txt`, `sitemap-0.xml` and
+`sitemap-index.xml`. No other page's copy, schema or layout is in this commit.
+
+**GEO: four new axes, no citation on any, one acted on, three closed, one promoted to the backlog.** Index
+rebuilt with the two-arm command from the log's header and read in full - **974 distinct question strings
+before, 978 after**; 974 matched the 02:00 recount exactly, so the command is reproducing. Keyword checks
+before firing, over both the index and `src/`: `escalat` 0/0, `unsure` 0/0, `same mistake` 0/0, `nearly right`
+0/0, `almost right` 0/0, `today's date` 0/2, `wrong date` 0/1. Two non-zero neighbours were read rather than
+counted: `out of date` 5 is five axes about the *training* going out of date and never about the agent's data,
+and `good enough` 1 asks when a workflow is ready to start rather than when to stop. Rows and reasoning in
+`seo-data/geo-citations.md`; the three closures are in the pipeline's own table so nobody re-pitches them.
+
+1. **Almost right, and fixing costs what the job cost** - acted on, above.
+2. **What the agent does when it does not know** - **opened as backlog 197, not taken.** `escalat` counts 0
+   across all 58 indexable pages, which is the sharpest measurement this cycle produced on a site whose
+   subject includes where the human goes in a workflow. Not taken because the brief allows one Q&A-style
+   refresh per cycle, this one went to the measurement page, and the 02:00 cycle had already added a section
+   to the obvious home for this one nine hours earlier.
+3. **A correction that does not stick** - **half answered by this cycle's own section** ("the same correction
+   every run is a specification problem"), half declined: what remains is where that written rule physically
+   lives, and the field answers it in one product's file conventions and memory settings. This site names no
+   third-party business software on any indexable page, so the remainder cannot be written without becoming a
+   page about one vendor's configuration.
+4. **An agent working from out-of-date information** - **closed.** The honest answer is timestamping
+   retrievals, fetching live records before an outbound action and preferring live connections to batch jobs,
+   which is data architecture rather than what a one-day build teaches. The half that belongs to a business
+   reader - how you would notice - is already the known-answer check on
+   `how-to-notice-when-an-ai-workflow-is-wrong`.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at CONNECT
+by this sandbox's egress proxy (HTTP 403), as on every cycle since 12 October, so **`build.txt` was not polled
+and no live page was inspected**. The Actions API gave the state instead: `Deploy to GitHub Pages` for
+`1c6e6f8` (push) is `completed/success`, created 02:10 UTC, and is the latest run, with nothing queued and
+nothing in flight nearly six hours later. `git fetch` confirms `1c6e6f8` is both `origin/main`'s tip and this
+checkout's HEAD, so the step 0 check passed without a correction this time. `luma.com` is refused the same way,
+so **no event fact was read, verified or changed**; nothing in this diff needed one.
+
+**Search Console: unavailable from the cloud, and the blocker is unchanged.** `GSC_SERVICE_ACCOUNT_KEY` is
+still unset. `.github/workflows/search-console-export.yml` ran green at 22:17 UTC on 11 December and committed
+nothing; its own log says so in one line, *"No export was written - the GSC_SERVICE_ACCOUNT_KEY secret is not
+set up yet"*, which is the first time a cycle has read that from the run rather than inferring it from the
+absent file. `seo-data/` holds nothing newer than `2026-12-04-search-console.md`, so **no figure in this entry
+is a fresh Search Console number**. STATE.md task 4 stands.
+
+**No new guide. 0 of 3 for the week of 7-13 December.** No file in `src/content/guides/` carries a December
+`publishDate`; the newest is 20 October. `seo-data/guide-pipeline.md` was read: **35 `NEEDS INPUT` rows and not
+one `READY` row**, so no guide ships, which is that file's rule rather than a judgement about the queue. No row
+added this cycle - none of the four axes needed material only Drummond holds - and three closed.
+
+**Freshness checked before anything else, and nothing was stale.** Every mention of Cohort 4 across `src/` is
+already past tense after the 3 and 9 December sweeps, the date checker's 58-page assertion passes, and the only
+forward-dated claim on the site is Cohort 5 on 28 January 2027. The second known candidate in the standing
+brief (stale cohort sentences) therefore had nothing to act on, and the first (`src/lib/home.ts` mapped to the
+whole sitemap in `scripts/indexnow-ping.mjs`) was fixed before this cycle: line 126 maps it to `/` alone.
+
+**Off-page: one new route, filed and not contacted.** The list has never carried a **podcast** - the word
+counts zero across all of `outreach/` - and a guest appearance is the one third-party mention that needs
+neither a day on sale nor a day that has run, which matters while `Organization.sameAs` is still empty
+(backlog 2b). Three UK shows that looked least like vendor marketing are filed for Drummond to judge; the
+vendor-owned shows in the same search were left off. `Cambridge Network` and `Enterprise Nation` came back
+again and are **already on file**, so neither was duplicated. Nothing was contacted, pitched, submitted,
+signed up for or paid for, and no account was made.
+
+**IndexNow.** One public URL changed, so the deploy job will submit
+`/guides/is-your-ai-workflow-saving-time-or-just-effort/` and `/guides/` (the script pairs a guide with its
+hub). Nothing was pinged by hand, and submission is not indexing.
+
+**For Drummond, in one line.** Nothing here needs a decision from you; the open asks are unchanged - the Search
+Console export key (STATE.md task 4), the three one-sentence facts the guide queue waits on (`G-31` Google
+Workspace, `G-32` Mac or Windows, `G-33` wifi at the venue), and now whether being a guest on someone else's
+podcast is a route you want before Cohort 5.
 
 ### 12 Dec 2026 (02:00 UTC cycle) - two probes landed on the same page from opposite sides. The first asked a question `where-the-human-goes-in-an-agentic-workflow` answered three months before the trade press got to it, so it closed with nothing to write. The second found the one case that page's first rule does not reach: an action you approve once that happens twice, which no checkpoint can catch because the approval was correct. One section, no new internal link, 4 of 210 built files changed
 

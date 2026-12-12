@@ -12,7 +12,21 @@ capsule: >-
   that impressed you.
 author: drummond-gilbert
 publishDate: "2026-10-13T07:30:00+01:00"
-updatedDate: "2026-10-13T07:30:00+01:00"
+updatedDate: "2026-12-12T08:40:00+00:00"
+# Section added 12 December 2026 (08:00 cycle): "If the measurement comes back small".
+# This page tells a reader how to measure a workflow and never says what to do when the
+# answer is no, which is the common case and the one its own four measurements produce.
+# Evidence: the probe "my AI agent gets it almost right and fixing the output takes as
+# long as doing the job myself, is the automation worth keeping small business" returned
+# this domain absent from 9 sources, every one of them an AI-automation vendor's ROI post
+# (rework, datavessel, agentminds, associatesai, startupfortune, withtai, teyrex,
+# aivanguard, yowox). Two of them do reach a decision rule, so the field is not empty;
+# what it has no reason to publish is the case where the answer is to stop. Nothing in
+# this section is sourced from those posts: no threshold, percentage or stabilisation
+# period is quoted, because they are vendor estimates. The distinction it turns on - the
+# same correction every run against a different one every run - is reasoning, not a
+# finding. `almost right`, `nearly right`, `same mistake` and `escalat` all counted 0
+# across `src/` and across 974 worked GEO axes before it was written.
 relatedProgrammes:
   - oxford-agentic-bootcamp
 ---
@@ -51,6 +65,18 @@ Four things, none of which take long.
 - **Measure early, before it becomes habit.** This is the practical consequence of the carryover finding: confidence in a saving grows with use whether or not the saving is real.
 
 A workflow with a review step in it will usually look slower than a single clever prompt, and be worth considerably more. That is the point of [the scout, drafter, reviewer shape](/guides/scout-drafter-reviewer-pattern/) - and it is also why measuring only the drafting step flatters almost any build.
+
+## If the measurement comes back small
+
+Often it will, and the shape is almost always the same: the output is nearly right, and putting it right takes about as long as the job used to. That is not the measurement failing. That is the measurement working, and arriving a fortnight earlier than you would otherwise have found out.
+
+What decides the next move is not how wrong the output is. It is whether it is wrong in the same place every time.
+
+**The same correction every run is a specification problem.** If you fix the same thing on every pass - the tone, a field it keeps leaving out, a figure it keeps rounding - then what is missing is a written description of what a good output looks like, rather than a better model. Write that down, put it in the step, and measure again. Most of [the checks that catch a quiet failure](/guides/how-to-notice-when-an-ai-workflow-is-wrong/) are really about producing that one paragraph.
+
+**A different correction every run is a judgement problem.** If each pass goes wrong somewhere new, the work is carrying judgement that was never written down and probably cannot be. No amount of tuning reaches that. Narrow the workflow until it does only the part that comes back right unsupervised - the gathering, the sorting, the formulaic half of a draft - and keep the rest yourself. Ten minutes a week that you can defend is worth more than a whole-job workflow you have to read line by line.
+
+Stopping is a legitimate answer too, and a cheap one if you took the baseline first. A task that turns out to need you at every step has told you something about the shape of your own work, which is more than most pilots produce.
 
 ## Where this gets practical
 

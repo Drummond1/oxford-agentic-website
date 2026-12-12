@@ -11,6 +11,32 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **A route this list has never carried at all: UK business podcasts that book practitioner guests.
+  `podcast` counts zero across the whole of `outreach/`.** 12 Dec 2026 (08:00 UTC cycle), from one search for
+  UK newsletters and podcasts covering practical AI for small business owners. **Nothing contacted,
+  submitted, pitched, signed up for or paid for, and no account was made.** Most third-party hosts are
+  refused at CONNECT by this sandbox's egress proxy, so **nothing was read on any show's own page**: this is
+  what one search returned and no more, and every name below needs confirming before anything is planned.
+  - **Why the category is worth having on the list.** Every off-page item filed so far is a listing, a
+    directory or an editorial mention, and all of them need a day on sale or a day that has run.
+    A guest appearance needs neither, it is a third-party reference to the entity that `Organization.sameAs`
+    is still missing (backlog 2b), and it is the one route where the thing being asked for is Drummond's own
+    experience rather than a form.
+  - **The three that looked least like vendor marketing**, which is the filter that removed most of the
+    search: `UK Business IQ` (host Geoff Nicholson, runs practitioner guests on AI for SMEs), `What One
+    Thing?` (a weekly UK business show, has run an AI-for-SMEs episode with an outside guest), and the
+    `EpiCentre` podcast run by **Cambridge Network**, which has an AI-for-SMEs instalment with practitioners.
+    Several other results were a vendor's own show promoting its own services and are not worth a pitch.
+  - **One dedup note rather than a new name.** `Cambridge Network` and `Enterprise Nation` are **already on
+    file** in this list, so neither is filed again; what is new is that one of them runs a podcast, which is
+    a second route into an organisation already being considered. No UK newsletter dedicated to this niche
+    turned up, so none is claimed.
+  - **Checked before filing**: zero hits for `podcast`, `UK Business IQ`, `What One Thing`, `EpiCentre` or
+    `Cashflow` anywhere in `outreach/`, `IMPROVEMENTS.md` or `STATE.md`.
+  - **Needs Drummond**: whether being a guest on someone else's show is a route he wants at all before
+    Cohort 5, and if so whether the subject is the bootcamp or the thing he actually argues about - that
+    most AI workflows save effort rather than time, and how a business owner would tell the difference.
+
 - **One independent Oxfordshire business publication with a news route, and one correction to a target a
   future cycle would otherwise have chased: `B4 Business` (b4-business.com), and the fact that `Venturefest
   Oxford` has closed, with its brand and records passed to `The Oxford Trust`.** 12 Dec 2026 (02:00 UTC

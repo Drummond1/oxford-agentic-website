@@ -71,6 +71,69 @@ very nearly every row where the site won, and that is how "cited on one" came to
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
 
+## 2026-12-12 (08:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE ONE WORTH SHIPPING IS THE QUESTION THIS SITE'S OWN MEASUREMENT GUIDE RAISES AND NEVER ANSWERS: THE OUTPUT IS NEARLY RIGHT, FIXING IT COSTS WHAT THE JOB COST, AND THE PAGE THAT TOLD YOU TO MEASURE NEVER SAYS WHAT TO DO WHEN THE ANSWER IS NO
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Axis selection.** The index was rebuilt with the two-arm command from this file's header and read in full -
+**974 distinct question strings before this cycle, 978 after**; 974 is exactly the figure the 02:00 cycle
+recorded four hours earlier, so the command is still reproducing. Keyword checks fired before any search, over
+both the index and `src/`: `escalat` 0 and 0, `unsure` 0 and 0, `does not know` 0 and 1, `stop and ask` 0 and 1,
+`same mistake` 0 and 0, `correct it` 0 and 0, `nearly right` 0 and 0, `almost right` 0 and 0, `80%` 0 and 2,
+`today's date` 0 and 2, `wrong date` 0 and 1, `fixing` 0 and 1. Two non-zero neighbours were read rather than
+counted: `out of date` 5 in the index is five axes about the *training* being out of date in six months and
+never about the agent's own data, and `good enough` 1 is "when is an AI workflow good enough to start using it",
+which asks when to begin rather than when to stop.
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| my AI agent gets it almost right and fixing the output takes as long as doing the job myself, is the automation worth keeping small business (the kill question under every measurement axis; `almost right`, `nearly right` and `fixing` all count 0 in the index and in `src/`) | **No** (absent from 9) | rework.com, datavessel, agentminds, associatesai, startupfortune, withtai, teyrex, aivanguard, yowox - nine AI-automation vendors' ROI posts and not one other kind of source | **ACTED ON.** See below |
+| what should an AI agent do when it does not know the answer or hits a case it has not seen - should it guess or stop and ask, small business workflow (`escalat` counts 0 in the index and 0 across all 58 indexable pages) | **No** (absent from 9) | The New Stack, VKTR ("AI Agents Need Escalation Contracts, Not Just Human Oversight"), arXiv x4, Terranoha, dataease, Florida Realtors | **Real gap, not taken this cycle - backlog 197** |
+| my AI agent used out of date information in a report, how do I make sure an AI workflow is working from today's data small business | **No** (absent from 9) | IBM, Streamkap, dev.to, ysquaretechnology, sycurely, dataforb2b, makitsol, finwire, NVIDIA developer blog | **Closed - the half this site can answer is already published, and the rest is data architecture** |
+| I told my AI agent it was wrong and it made the same mistake again the next week, how do I make a correction stick small business no developer | **No** (absent from 9) | dev.to x3, two GitHub projects (Anamnema, Correction Layer), wpnews x2, sentx.ai, sellingfromthebeach, a copilot-cli issue | **Partly answered by this cycle's section; the remainder declined as tool-specific** |
+
+**Probe 1 is the change, and it is a hole in this site's own argument rather than a missing guide.**
+`is-your-ai-workflow-saving-time-or-just-effort` has told a reader how to measure a workflow since 13 October:
+time the whole job by hand first, measure the third run, count the checking, measure early. Its third bullet
+even gets within a sentence of the problem - *"If verifying the output needs the same expertise as producing
+it, be honest that the saving may be small"* - and then the page moves on to where this gets practical. **It
+never says what to do when the measurement comes back small**, which is the common result and the only one a
+reader needs help with. The field is nine vendor ROI posts, every one of them selling the automation whose
+value they are helping you calculate; two of them do reach a stopping rule, so the field is not empty, but
+there is no reason for any of them to publish the case where the answer is to stop. **Nothing in the shipped
+section is sourced from them.** No threshold, percentage or stabilisation period is quoted, because those are
+vendor estimates. The distinction the section turns on - the same correction every run against a different one
+every run - is reasoning, and it is the first thing on this site that tells a reader to narrow a workflow or
+drop it.
+
+**Probe 2 is a genuine gap and is deliberately not this cycle's change.** `escalat` counting 0 across 58
+indexable pages, on a site whose best-read guide is about where the human goes in an agentic workflow, is the
+sharpest single measurement this cycle produced. That page says where *you* put the checkpoints; it does not
+say what the agent does when it meets a case it cannot do, which is the other half of the same design
+decision and the thing the field now calls an escalation contract. It is not taken here because the standing
+brief allows one Q&A-style refresh per cycle, this cycle spent it on probe 1, and the 02:00 cycle had already
+added a section to that same page nine hours earlier - a third section on one page inside thirty hours is
+weighting by availability rather than by value. Recorded as **backlog 197** with the measurement attached so
+the next cycle does not have to re-derive it.
+
+**Probe 3 closes with the usual reason and an unusual qualifier: this cycle's own section answers half of it.**
+"The same correction every run is a specification problem" is the business reader's answer to a correction that
+does not stick - write down what a good output looks like, put it in the step, measure again - and it shipped
+today on the measurement page. What is left of the axis is where that written rule physically lives, and the
+field answers that in one product's file conventions and memory settings. This site names no third-party
+business software on any of its 58 indexable pages (measured 11 December, 14:00 cycle), so the remainder is
+declined rather than queued: it cannot be answered without becoming a page about one vendor's configuration.
+
+**Probe 4 is closed on its own merits.** The honest answer runs through timestamping every retrieval, fetching
+live records before an outbound action, and preferring live connections to batch jobs, which is data
+architecture and not what a one-day build teaches. The half that belongs to a business reader - how you would
+*notice* that an agent is working from something stale - is already published as the known-answer check on
+`how-to-notice-when-an-ai-workflow-is-wrong`, and that page's 11 December section already covers the case where
+nothing moved and the answer changed anyway. Nine vendor blogs, no institutional publisher, and nothing here to
+add.
+
 ## 2026-12-12 (02:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE TWO WORTH KEEPING POINT AT THE SAME PAGE FROM OPPOSITE SIDES: ONE IS A QUESTION `where-the-human-goes-in-an-agentic-workflow` ANSWERED THREE MONTHS BEFORE THE TRADE PRESS ASKED IT, AND THE OTHER IS THE ONE CASE ITS FIRST RULE DOES NOT COVER - THE ACTION YOU APPROVE ONCE THAT HAPPENS TWICE
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
