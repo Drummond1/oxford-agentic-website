@@ -256,6 +256,18 @@ Status: `todo` · `blocked` (why) · `doing`
     not actioned: deleting a person's page is his call, not the loop's, and the
     literal instruction was satisfied. If confirmed: delete
     `src/content/team/josh-lawman.md` and add a redirect for the old URL.
+    **Corrected 12 December 2026 (20:00 cycle): the first half of this item has been wrong since
+    17 August 2026 and no cycle had noticed.** Measured on the built tree: `/team/josh-lawman/` is a
+    `noindex` redirect to `/team/` (the pair `{ from: '/team/josh-lawman/', to: '/team/' }` in
+    `site.config.ts`), it is **out of the sitemap and out of `llms.txt`**, and `/team/` lists eight
+    people without him. So "still live, indexed and in the sitemap, and `/team/` still lists him" is
+    not the state of the site and has not been for four months. **The half that still stands** is
+    whether `src/content/team/josh-lawman.md` should be deleted outright, which is his call and not
+    the loop's. **One thing this cycle adds to it, and it is the only live consequence left:** the
+    20:00 GEO probe for *who teaches the Oxford Agentic Bootcamp* was answered off two passed Luma
+    listings, and the answer named *"Josh Lawman (Founder & AI Engineer, Adder)"*. `Adder` appears on
+    0 of 58 indexable pages. The removal happened here and never on the listing, so the listing is
+    the version an engine repeats; the fix is on Luma and it is filed in `outreach/review-list.md`.
 18. `answered, not published` 13 Sept 2026 — **Certificate: not yet confirmed, maybe in
     future** (Drummond). Say nothing on the site either way until he confirms. Do not write
     "no certificate", and do not imply one.
@@ -448,6 +460,20 @@ Status: `todo` · `blocked` (why) · `doing`
     cycle's new answer on the Agentic pages deliberately names him as "product consultant"
     only, which is what `src/content/team/` publishes and what `/team/` shows, so it adds no
     third version. One word from him fixes whichever of the two is wrong.
+    **Raised in urgency 12 December 2026 (20:00 cycle), on this item's first piece of outside
+    evidence.** The probe *"Drummond Gilbert Oxford agentic AI who teaches the Oxford Agentic
+    Bootcamp"* - the first in 987 worked axes to pair the brand with the founder's name - was
+    answered with no page of this site in the sources, and the answer it gave a buyer named
+    *"Jonathan Waddingham (CPO, ex-JustGiving)"* **verbatim**. Measured on the built tree the same
+    cycle: that exact string is published on **two of our own pages**, `/bootcamps/agentic-coding-bootcamp/`
+    and `/events/oxford-agentic-coding-bootcamp-cohort-1/`, and in `llms-full.txt`, while `Lightful`
+    appears on **his team profile and nowhere else on the site**. So the ambiguity is no longer
+    theoretical: it is in a generated answer to the question "who teaches this", about a named real
+    person, on the reading most people take from it. **Nothing changed, and the reason is unchanged** -
+    the safe form is already published on the Agentic pages and a cycle could make the Coding pages
+    match it without inventing anything, but choosing between two published claims about someone's
+    career unasked is the error class rule 7 exists to prevent. One word from him and the loop closes
+    it on both Coding pages in a line.
 
 31. `todo` **(needs Drummond, a consent-UI call)** - **the cookie banner's buttons are cut
     off at large text.** Measured 20 Oct with the browser default font at 24px: at a 320px
@@ -5148,6 +5174,124 @@ Status: `todo` · `blocked` (why) · `doing`
       or `scout-drafter-reviewer-pattern`, whose reviewer step is the nearest existing mechanism.
 
 ## Shipped
+
+### 12 Dec 2026 (20:00 UTC cycle) - NO SITE CHANGE. Four genuinely new axes, four absences, and the fourth is the first probe in this log to ask the brand and the founder's name together: no page of this site came back, and the answer a buyer got named the wrong Oxford college and a facilitator this site retired in August, off two passed Luma listings of our own. Nothing on this site is wrong and nothing here could have fixed it. 0 of 210 built files changed, 0 public URLs
+
+**Why nothing shipped, stated first because it is the decision.** Three of the four probes close on
+their merits, and the fourth found no on-page gap to close: the question is answered plainly on two
+of this site's own pages and was simply not retrieved. Separately, the known-candidate rule allows
+one Q&A or section refresh per cycle and **two per day**, and today's two were spent at 02:00
+(`where-the-human-goes-in-an-agentic-workflow`) and 08:00
+(`is-your-ai-workflow-saving-time-or-just-effort`), so the one axis that might otherwise have been
+written had no budget either. The guide queue carries **no `READY` row**: every candidate in
+`seo-data/guide-pipeline.md` is `NEEDS INPUT` or held, so rule 6 had nothing to publish from, and
+`G-35` - last cycle's strongest declared blank - is held for a cycle with a section budget, which
+this was not.
+
+**Search Console: unavailable from this cloud session**, as on every cycle since 4 December. No
+export newer than `seo-data/2026-12-04-search-console.md` exists in `seo-data/`. **Both rule-4
+candidates that reading named have already been worked** - `/guides/agentic-ai-for-finance-teams/`
+on 4 Dec at 16:30 and `/guides/scout-drafter-reviewer-pattern/` at 20:00 the same day - and
+`/events/` sits under a standing "leave it" at position 13.2. So there is no unworked evidence in
+the newest reading, which is worth saying plainly rather than leaving a future cycle to re-derive.
+Nothing was estimated.
+
+**The four axes, all four absent from the index of 983 distinct question strings** (counted with the
+file's own corrected two-arm command before the questions were chosen; 987 after this cycle's rows).
+Full tables, sources and the engine's own wording are in `seo-data/geo-citations.md`.
+
+1. **The supplier changed the layout of the document my workflow reads.** Closed on both gates. The
+   field is document-extraction vendors on their own parsers - landing.ai and llamaindex.ai twice
+   each - and the answer is competent and already public. Conversion fails: the searcher has a broken
+   workflow in front of them today. Recorded in the pipeline with the one note worth keeping - it is a
+   fourth *cause* of the fault `how-to-notice-when-an-ai-workflow-is-wrong` now enumerates three of,
+   and if a cycle ever takes it, it is **one clause inside that page's existing process-change
+   section**, not a fourth heading on a page that gained three in four days.
+2. **Arrival rather than a schedule as the trigger.** Closed. Not a blank; Make, n8n, Zapier Agents
+   and Lindy are named across the field with worked examples, and the engine flagged its own sources
+   as vendor material.
+3. **A hands-on day as staff development spend, and whether it keeps good people.** Closed outright.
+   GOV.UK's *Skills for AI* publication takes six of twenty slots, and the retention half is evidenced
+   by nobody: the only claim came from a recruiter and the engine said so - *"no robust study measuring
+   it for AI courses"*. What the evidence does support is the thesis of two pages here already.
+4. **Who teaches the Oxford Agentic Bootcamp.** The finding. Below.
+
+**Probe 4, and what it establishes.** It is the first row in 987 to pair the brand with the founder's
+name. The engine returned **no page of this site**, said so outright - *"I didn't find an official
+Oxford page for the bootcamp itself, so these come from event listings"* - and answered off
+`luma.com/oxfordagentic2` (Cohort 2, 16 September) and `luma.com/k7c2rm5s` (Cohort 1, 21 July), both
+passed, both already on `outreach/review-list.md`. Three things in the answer it gave a buyer:
+
+- **The wrong college.** *"One gives Worcester College, Oxford OX1 2JL, UK, and the other gives
+  St Anne's College, 56 Woodstock Rd, Oxford."* St Anne's held Cohort 1 in July. Nothing on sale has
+  ever been there, and the day on sale is at Jesus College.
+- **A facilitator this site retired, with a company this site has never published.** *"Josh Lawman
+  (Founder & AI Engineer, Adder)."* Measured on the built tree: `Adder` appears on **0 of 58
+  indexable pages**, `/team/josh-lawman/` is a `noindex` redirect to `/team/` and is in neither the
+  sitemap nor `llms.txt`. The removal was made here, in August, and never on the listing.
+- **The contested role, verbatim.** *"Jonathan Waddingham (CPO, ex-JustGiving)."* Measured on the
+  built tree: that exact string is published on **two of our own pages**, the Coding programme page
+  and the Coding Cohort 1 page, and in `llms-full.txt`, while `Lightful` - the employer his team
+  profile names - appears on **his profile and nowhere else**. This is backlog 29's first piece of
+  outside evidence, and it is recorded against that item as well.
+
+One role the engine named is ours and is right: Emine Gokce Phillips and the AI Centre for Business,
+which her profile publishes.
+
+**What was checked before concluding the gap is off-page, so no cycle re-opens this as a content
+task.** `/team/` groups all eight practitioners by bootcamp and says *"Each runs part of a day"*;
+`/team/drummond-gilbert/` says he *"teaches on AI at Saïd Business School"*, names the Practical AI
+meetup and says why he started the bootcamp. Both are indexable. A census run this cycle - new in
+shape to this file - compared the sitemap's URL set with `llms.txt`'s: **all 58 sitemap URLs are
+present in `llms.txt`**, with one extra entry, the pointer to `llms-full.txt`, and nothing in
+`llms.txt` that is not in the sitemap. So the answer is on the site, in the site's own feed for
+answer engines, and reachable. It was not retrieved. That is **backlog 2b** - no third-party
+`sameAs`, no external links, crawl budget - measured from a direction this log has not used before,
+and every remedy on it is Drummond's.
+
+**Why the loop did not rewrite the Jonathan Waddingham string, which is the one change this cycle
+could plausibly have made.** The safe form is already published elsewhere on this site - the Agentic
+pages name him as "product consultant" only, which is what `src/content/team/` and `/team/` show -
+so a cycle could have made the Coding pages match without inventing anything. It did not, for the
+reason backlog 29 already records and this cycle has not overturned: the loop cannot check either
+employment history from here, and the item's own remedy is one word from Drummond. Choosing between
+two published claims about a named real person's career is the error class rule 7 exists to prevent,
+and having one more piece of evidence that the ambiguity is being repeated is a reason to raise the
+item's urgency, not a reason to resolve it unasked. Backlog 29 now carries the evidence and the
+urgency.
+
+**A records defect in this ledger, found while checking the above and corrected in the same
+commit.** Backlog 16 has said since 10 August that *"`/team/josh-lawman/` is still live, indexed and
+in the sitemap, and `/team/` still lists him"*. None of that has been true since 17 August: the page
+is a `noindex` redirect to `/team/` via the pair in `site.config.ts`, it is out of the sitemap and
+out of `llms.txt`, and `/team/` lists eight people without him. The item is corrected in place with
+a dated note rather than deleted, because the half that still stands - whether the profile should be
+deleted outright - is still his call.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 69 pages, **3,366 internal links
+resolve**, 69 pages schema-valid, 21 Event nodes, 23 `FAQPage` nodes, 1,593 resolving graph
+references, 59 well-formed breadcrumb trails, titles and descriptions unique, all six date
+assertions pass - every figure identical to the 14:00 cycle's, which is the expected result for a
+commit that changes no file under `src/`. No browser inspection was run and none was required: no
+page changed. The outbound link checker reports 0/11 third-party links reachable, which is this
+sandbox's egress policy and a warning rather than a failure.
+
+**Luma could not be reached**, as on the last cycle: `luma.com` does not resolve from this session's
+network, so no event fact was re-verified against the live pages. Nothing in this commit touches a
+date, a venue, a price or an availability claim, so nothing depended on it. **`oxfordagentic.com`
+does not resolve from this session either**, which is new and is reported rather than worked around:
+the production check this cycle was made through the GitHub API instead (latest *Deploy to GitHub
+Pages* run, `d33b931`, **success** at 18:04 UTC), and `build.txt` could not be read.
+
+**Off-page.** No new host. The probe-4 finding is filed to `outreach/review-list.md` as a
+corroboration of the two Luma records already there, with the ask sharpened: those pages are not
+only outranking the bookable day, they are the source an engine uses for who stands at the front of
+the room. Nothing was contacted, submitted, claimed or paid for, and no account was made.
+
+**Expected benefit.** None directly, which is the honest answer for a cycle that changed no page.
+What it buys is three axes closed so they are not re-pitched, one measurement that moves the
+site's weakest GEO position from an argument to a quotation, and two items on Drummond's list that
+now carry evidence rather than inference.
 
 ### 12 Dec 2026 (14:00 UTC cycle) - the page this loop spent three of the last four cycles writing questions onto emits no `FAQPage` node. Three question `h2`s, nine `h2`s, zero structured Q&A, on a guide whose three headings were each written because an answer engine had no answer to them. One frontmatter flag, no visible word moved, 22 `FAQPage` nodes become 23. Separately, five new GEO axes, five absences, and the strongest declared blank since 8 December held rather than shipped, because today's Q&A budget was already spent
 

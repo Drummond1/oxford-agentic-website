@@ -22,7 +22,8 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **974 distinct question strings** (recounted 12 December 2026, 02:00 cycle, after that cycle's four
+That prints **987 distinct question strings** (recounted 12 December 2026, 20:00 cycle, after
+that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
@@ -47,8 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **962 `No`, 27 `Yes` and 6 `YES`**, across
-**974 distinct question strings** (recounted 12 December 2026, 02:00 cycle). So the record is **962 probes
+match finds none of those six - the file now holds **975 `No`, 27 `Yes` and 6 `YES`**, across
+**987 distinct question strings** (recounted 12 December 2026, 20:00 cycle; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **975 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -70,6 +72,100 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-12 (20:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE ONE THAT MATTERS IS NOT A CONTENT GAP: ASKED WHO TEACHES THIS BOOTCAMP, BY BRAND AND BY FOUNDER'S NAME, THE ENGINE ANSWERED OFF TWO PASSED LUMA LISTINGS, NAMED THE WRONG COLLEGE, AND NAMED A FACILITATOR THIS SITE STOPPED LISTING
+
+Engine: web search, this session's tool. Earlier entries in this file recorded "country GB";
+this tool reports US-only results, so that claim is not re-made here. Four axes, all four
+absent from the index of **983 distinct question strings**, counted with the corrected two-arm
+command in this file's header before the questions were chosen. None returns oxfordagentic.com.
+
+**Nothing shipped from these probes, and for two different reasons.** Three of the four close on
+their merits, below. The fourth is the cycle's finding and it is **not an on-page gap**: this
+site answers the question plainly on two of its own pages and was simply not retrieved, which
+is backlog 2b and not a missing section. The section budget was spent either way - the
+known-candidate rule allows one Q&A or section refresh per cycle and two per day, and the 02:00
+and 08:00 cycles took both.
+
+| Question | oxfordagentic.com cited? | What else ranks |
+|---|---|---|
+| the supplier changed the layout of the invoice my AI workflow reads and it stopped working how do I stop an AI agent breaking when the documents it reads change small business UK | **No** | landing.ai (x2), llamaindex.ai (x2), towardsai (x2), hackernoon, Fast Company, Spendflo, a USPTO patent |
+| can an AI agent start as soon as an email or order arrives instead of running on a schedule small business UK no coding | **No** | TechRadar Pro (x2), Sage, DEV.to (x2), Fiverr (x2), Upwork, landbot, Enterprise Nation, Referrizer, Elfsight, EnterpriseDNA, Quality Company Formations, clickpost, anicca.co.uk, lilachbullock |
+| is a one day hands-on AI training day a good use of a staff development budget will it help keep good people UK | **No** | GOV.UK (x6, Skills for AI), Skills England blog, CIPD, Michael Page, reed.co.uk (x2), UCL, JISC, ABE, Personnel Today, CPD Standards, Westminster Insight, BrainStation, whitehat-seo |
+| Drummond Gilbert Oxford agentic AI who teaches the Oxford Agentic Bootcamp | **No** | luma.com/oxfordagentic2 and luma.com/k7c2rm5s (ours, both passed), Saïd Business School, Oxford lifelong learning and conted tutor and course pages (x11), one LinkedIn profile |
+
+**Reading, probe by probe.**
+
+1. **The document the agent reads changes shape: answered, and answered by the people selling
+   document extraction.** The field is landing.ai and llamaindex.ai writing about their own
+   parsers, with towardsai, hackernoon and Fast Company behind them, which is the winnability
+   rule's excluded shape. The engine did say *"The search didn't return any UK-specific sources,
+   so this is general guidance that applies anywhere"* - a locale gap, not a content gap - and
+   then gave a competent answer: schema and total-reconciliation checks, flag rather than pass,
+   keep sample documents from each supplier and re-test before a change goes live. Conversion
+   fails too: the searcher has a broken workflow in front of them and wants it fixed today, not
+   a day in Oxford. **Closed on both gates.** Recorded for one reason only: it is a genuinely
+   fourth cause of the fault `how-to-notice-when-an-ai-workflow-is-wrong` now enumerates three
+   of, and if a later cycle ever wants it, it is one clause inside that page's existing
+   process-change section rather than a fourth heading on a page that has gained three in four
+   days.
+2. **Arrival instead of a schedule: not a blank, and the no-code vendors own it.** Make, n8n,
+   Zapier Agents and Lindy are named by several sources with worked examples - a new order
+   checked against stock, a shared inbox classified into lead, support and spam - and the engine
+   closed by warning that *"much of this material comes from vendors and consultants with
+   products to sell"*. This site's own scheduling answer is already published on
+   `how-to-run-an-ai-pilot-that-survives` and the task-choice guide, and the trigger question is
+   a build-scoping question rather than a buying one. **Closed.**
+3. **Staff development budget and keeping good people: the institutional wall, and the engine
+   said the retention half is not evidenced.** GOV.UK's *Skills for AI* publication takes six of
+   the twenty slots, with Skills England, CIPD and ABE behind it; the only retention claim came
+   from a recruiter, and the engine flagged it as such - *"a plausible claim from a recruiter,
+   but I found no robust study measuring it for AI courses"* - and then said what the evidence
+   does support, which is that *"training embedded into workflows is more likely to have
+   impact"*. That is the thesis of two pages this site already publishes. Arguing the UK
+   upskilling evidence base against GOV.UK is the shape rule 9(a) exists to refuse, and the
+   honest answer to the retention half is that nobody has the study. **Closed outright.**
+4. **Who teaches it. The one that matters, and the only probe in this file to date that asks
+   the brand and the founder's name together.** The engine returned **no page of this site**,
+   said so - *"I didn't find an official Oxford page for the bootcamp itself, so these come from
+   event listings"* - and answered off two Luma pages of ours that have both passed. What it
+   told a buyer:
+   - *"Hosted by Drummond Gilbert & 3 others"*, hedged with *"the search results don't say he
+     teaches every session"*.
+   - **The wrong college.** *"The two listings disagree on location. One gives Worcester College,
+     Oxford OX1 2JL, UK, and the other gives St Anne's College, 56 Woodstock Rd, Oxford."*
+     St Anne's held Cohort 1 on 21 July 2026. Nothing on sale has ever been there, and the day
+     that is on sale is at Jesus College.
+   - **A facilitator this site has deliberately stopped listing, with a company this site has
+     never published.** *"Josh Lawman (Founder & AI Engineer, Adder)"*. Checked on the built
+     tree: `Adder` appears on **0 of 58 indexable pages**, `/team/josh-lawman/` is a `noindex`
+     redirect to `/team/`, and he is in neither the sitemap nor `llms.txt`. The removal happened
+     on this site and not on the listing.
+   - **The contested role, verbatim.** *"Jonathan Waddingham (CPO, ex-JustGiving)"*. Checked on
+     the built tree: that exact string is published on **two of our own pages** - the Coding
+     programme page and the Coding Cohort 1 page - and in `llms-full.txt`, while `Lightful`, the
+     employer his team profile names, appears on **his profile and nowhere else**. This is
+     backlog 29 with its first piece of outside evidence: the ambiguity is no longer theoretical,
+     a generated answer about who teaches this bootcamp now repeats it.
+   - One role the engine named is ours and is correct: Emine Gokce Phillips and the AI Centre for
+     Business, which her profile publishes.
+
+   **What this is not.** It is not an on-page gap. `/team/` groups all eight practitioners by
+   bootcamp and says *"Each runs part of a day"*; `/team/drummond-gilbert/` says he *"teaches on
+   AI at Saïd Business School"* and why he started the bootcamp. Both are indexable, both are in
+   `llms.txt`, and a census this cycle found **all 58 sitemap URLs present in `llms.txt`**, so
+   nothing here is hidden from an engine that reads the site. It was not retrieved. That is
+   backlog 2b - no third-party `sameAs`, no external links, crawl budget - measured from a new
+   direction, and the remedies on it are Drummond's.
+
+**Off-page.** No new host. The finding corroborates the standing Luma ask already on
+`outreach/review-list.md` from a second direction, and sharpens it: the two passed listings are
+not merely outranking the bookable day, they are the source an engine uses for who stands at the
+front of the room. Filed there. Nothing was contacted, submitted, claimed or paid for, and no
+account was made.
+
+**Search Console: unavailable from this cloud session.** No export newer than
+`seo-data/2026-12-04-search-console.md` exists in `seo-data/`. Nothing was estimated.
 
 ## 2026-12-12 (14:00 UTC cycle) - FIVE NEW AXES, FIVE ABSENCES, AND THE ONE THE ENGINE REFUSED TO ANSWER IS THE ONE NOBODY IN THE FIELD WRITES: EVERY SOURCE EXPLAINS HOW TO MOVE A MANUAL PROCESS ONTO AN AGENT AND NOT ONE EXPLAINS HOW TO MOVE IT BACK
 

@@ -11,6 +11,35 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, and the standing Luma ask has a second, sharper reason behind it: asked who *teaches*
+  this bootcamp, an engine answered off the two passed Luma listings and named a facilitator this site
+  has deliberately stopped listing.** 12 Dec 2026 (20:00 UTC cycle), from the probe *"Drummond Gilbert
+  Oxford agentic AI who teaches the Oxford Agentic Bootcamp"* - the first probe in
+  `seo-data/geo-citations.md` to put the brand and the founder's name together. **Nothing contacted,
+  submitted, claimed, signed up for or paid for, and no account was made.** `oxfordagentic.com` and
+  `luma.com` are both refused at CONNECT by this sandbox's egress proxy, so nothing was read on either
+  page; everything below is what one search returned, plus checks run on this repository's own built tree.
+  - **The engine returned no page of this site** and said so: *"I didn't find an official Oxford page for
+    the bootcamp itself, so these come from event listings."* The two it used were
+    `luma.com/oxfordagentic2` (Cohort 2, 16 September 2026) and `luma.com/k7c2rm5s` (Cohort 1, 21 July
+    2026) - **the same two records already on this list**, which is why this is a corroboration and not a
+    new row.
+  - **What those records told a buyer, in the engine's words.** *"The two listings disagree on location.
+    One gives Worcester College, Oxford OX1 2JL, UK, and the other gives St Anne's College, 56 Woodstock
+    Rd, Oxford."* St Anne's held Cohort 1 in July. Nothing on sale has ever been there, and the day that
+    is on sale is at Jesus College.
+  - **And a facilitator the site no longer lists.** *"Josh Lawman (Founder & AI Engineer, Adder)."*
+    Checked on the built tree: `Adder` appears on **0 of 58 indexable pages**, `/team/josh-lawman/` is a
+    `noindex` redirect to `/team/`, and he is in neither the sitemap nor `llms.txt`. The removal was made
+    on this site and not on the listing, so the listing is now the version an engine repeats.
+  - **Why this changes the weight of the ask rather than adding to it.** The existing entry argued that
+    passed Luma pages outrank the bookable day. This probe shows they are also the source for **who
+    stands at the front of the room**, including a named real person's affiliation that this site has
+    retired. The ask is unchanged and still Drummond's: should the passed Luma cohort pages be pointed at
+    the cohort on sale, or at least have their facilitator lists corrected? One of them is also naming
+    the wrong college.
+  - **Needs Drummond**: nothing new, and nothing on this site. Both pages are his to edit.
+
 - **One new named host, and it belongs to a family this list has already assessed rather than opening a
   new one: `reed.co.uk`.** 12 Dec 2026 (14:00 UTC cycle), from the probe *"can I book and pay for places on
   a one day AI training course now and tell you who is attending later"*. **Nothing contacted, submitted,
