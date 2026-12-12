@@ -11,6 +11,35 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One independent Oxfordshire business publication with a news route, and one correction to a target a
+  future cycle would otherwise have chased: `B4 Business` (b4-business.com), and the fact that `Venturefest
+  Oxford` has closed, with its brand and records passed to `The Oxford Trust`.** 12 Dec 2026 (02:00 UTC
+  cycle), from a search for Oxfordshire business publications and event calendars that carry listings.
+  **Nothing contacted, submitted, claimed, signed up for or paid for, and no account was made.** Most
+  third-party hosts are refused at CONNECT by this sandbox's egress proxy, so **nothing was read on any of
+  these organisations' own pages**: this is what one search returned and no more, and every fact below needs
+  confirming before anything is planned around it.
+  - **Why `B4 Business` is the useful half.** It is an Oxfordshire business membership publication that runs
+    a news section covering local business events, and the search surfaced its own coverage of a Venturefest
+    edition. It is **not a University of Oxford surface**, so like the two networks filed yesterday it avoids
+    the independence question that the `Oxford Digital Festival` carries, and unlike a directory listing the
+    route is editorial - a piece about a day that happened, with named attendees, rather than a form.
+    `Organization.sameAs` is still empty (backlog 2b) and an editorial mention is a third-party reference to
+    the entity.
+  - **Why the Venturefest correction matters more than it looks.** `Venturefest Oxford` is the obvious
+    Oxford innovation showcase for a business like this one, and a future cycle searching for Oxford event
+    platforms would file it. It has ended: Advanced Oxford reports the annual conference closed after 23
+    years and Venturefest Oxford Ltd was wound up, with the legacy, brand and records passed to **The Oxford
+    Trust**. So the live route is The Oxford Trust rather than Venturefest, and nobody should spend time on
+    a submission form that no longer leads anywhere. Dates and status both need confirming.
+  - **Checked before filing**: zero hits for `B4 Business`, `b4-business`, `Oxford Trust`, `Advanced Oxford`
+    or `Venturefest` anywhere in `outreach/`, `IMPROVEMENTS.md` or `STATE.md`. `oxtechweek`, `Ox Tech Week`
+    and `Enterprise Oxfordshire` came back in the same search and are **already on file**, so they were not
+    duplicated.
+  - **Needs Drummond**: whether an Oxfordshire business publication is worth approaching at all before
+    Cohort 5, and if so whether the angle is a piece about a cohort that has run (Cohorts 1 to 4) rather than
+    a listing for one that has not.
+
 - **Two Oxford business and tech networks that are not University surfaces, found through Oxford City Council's
   own `local business networks` page: the `Oxford Technology and Media Network` and the Meetup group
   `Oxford Leaders in Tech (OxLiT)`.** 11 Dec 2026 (20:00 UTC cycle), from a search for UK and Oxford event

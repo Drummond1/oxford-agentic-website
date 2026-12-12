@@ -22,8 +22,8 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **970 distinct question strings** (recounted 11 December 2026, 20:00 cycle, after that cycle's four
-rows were appended; it read 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
+That prints **974 distinct question strings** (recounted 12 December 2026, 02:00 cycle, after that cycle's four
+rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
 13:00 cycle read the short list in full, correctly, and was still sent back over four worked axes.
 
@@ -47,8 +47,8 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **958 `No`, 27 `Yes` and 6 `YES`**, across
-**970 distinct question strings** (recounted 11 December 2026, 20:00 cycle). So the record is **958 probes
+match finds none of those six - the file now holds **962 `No`, 27 `Yes` and 6 `YES`**, across
+**974 distinct question strings** (recounted 12 December 2026, 02:00 cycle). So the record is **962 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -70,6 +70,81 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-12 (02:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE TWO WORTH KEEPING POINT AT THE SAME PAGE FROM OPPOSITE SIDES: ONE IS A QUESTION `where-the-human-goes-in-an-agentic-workflow` ANSWERED THREE MONTHS BEFORE THE TRADE PRESS ASKED IT, AND THE OTHER IS THE ONE CASE ITS FIRST RULE DOES NOT COVER - THE ACTION YOU APPROVE ONCE THAT HAPPENS TWICE
+
+**Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
+26 Oct caveat about reading positions off this instrument stands. Each count below is "absent from the N
+sources returned", not a position.
+
+**Axis selection.** The index was rebuilt with the two-arm command from this file's header and read in full -
+**970 distinct question strings before this cycle, 974 after**; 970 is the same figure the 11 December 20:00
+cycle recorded, so the command is reproducing. Keyword checks fired before any search: `rubber` 0,
+`bottleneck` 0, `approve everything` 0, `idempot` 0, `wifi` 0, `wi-fi` 0, `internet` 0, `care home` 0,
+`social care` 0, `nurser` 0, `queue` 0. The three non-zero neighbours were read rather than counted:
+`duplicate` 5 is this file's own annotation for a re-run axis and never a repeated *action*, `twice` 1 is
+"probed twice before" about cohort size, and `approval` 6 runs to spend limits, IT and legal sign-off, the
+training business case, security certification and the human-oversight guide's own subject, with none asking
+what happens when the approval step itself stops working.
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| I built an AI workflow with a human approval step and now I approve everything without reading it, how to keep review meaningful without being the bottleneck small business (approval decay from the builder's side; `rubber`, `bottleneck` and `approve everything` all count 0, and the six `approval` axes are about who signs off, never about the signature going blank) | **No** (absent from 10) | CIO x3, TechTarget x3 ("The human in the loop is falling asleep", "Human-in-the-loop shouldn't rubber-stamp decisions"), Towards Data Science, three LinkedIn profile pages | **Closed outright - a live page answers it, and answered it first** |
+| how do I stop an AI agent doing the same thing twice, sending a duplicate email or chasing the same invoice twice, small business UK (the repeated *action*, as against the differing *answer* probed on 11 December; `idempot` 0 in the index and 0 across `src/`) | **No** (absent from 20) | dev.to x9, AgentMail docs x3, Towards AI x2, Nango, DZone, c-sharpcorner, unite.ai, one personal GitHub Pages blog | **ACTED ON.** See below |
+| what happens if the wifi goes down at a hands-on AI workshop, do I need my own internet connection, one day training UK (the connectivity precondition under a day whose whole promise is building something in the room; `wifi`, `wi-fi` and `internet` all count 0 after 970 probes) | **No** (absent from 16) | University of Cambridge training listings x5, City Lit, LSBU, Global Knowledge, BrainStation, Loughborough, Cardiff, Azure Marketplace, Eventbrite, Meetup, Internshala | **Queued `G-33`, `NEEDS INPUT`** |
+| hands-on agentic AI training for a care home or social care provider UK one day in person build a workflow (an untouched sector family - `care home`, `social care` and `nurser` all count 0) | **No** (absent from 18) | The Access Group x7, AlayaCare x3, gov.uk "Using AI in adult social care", NHS England digital transformation, Yahoo News x2, digitalhealth.net, Technology Magazine, LBC, Planday | **Closed outright** |
+
+**Probe 1 is the one to write down, and the finding is that nothing needed writing.** The field has arrived at
+this question in the last few months and is arguing it hard: TechTarget has run both "The human in the loop is
+falling asleep" and "Human-in-the-loop shouldn't rubber-stamp decisions", and CIO has run "When AI's
+human-in-the-loop really isn't". Their conclusion is that reviewers rubber-stamp when the volume of approvals
+exceeds what anyone can read, that the fix is fewer gates sorted by reversibility rather than richer approval
+screens, and that more context on the screen makes the rubber stamp more comfortable rather than sharper.
+**`where-the-human-goes-in-an-agentic-workflow` has carried that argument since 11 September 2026**, under the
+heading "Approving everything is not the safe option": *"By the fortieth draft that was fine, you are clicking
+approve without reading, which gives you the look of oversight with none of the substance... Fewer
+checkpoints, placed where the risk actually is, get read properly."* The reversibility sort is the page's own
+first rule, and the solo case - where approval decay is worse rather than better, because nobody else notices
+you have stopped reading - is a section of its own. So the axis closes, and it closes as evidence that this
+page is ahead of the trade press on its own subject rather than behind it. The engine not citing it is a
+reach problem, not a content one, and reach is what STATE.md task 4 and the off-page list are for.
+
+**Probe 2 is the cycle's change, and it is the one case the same page's first rule does not reach.** That rule
+is *stop before anything irreversible or external*, and it assumes the risk is that the wrong thing goes out.
+The quieter case is the right thing going out twice: a step that gets no answer back from a tool tries itself
+again, which is the correct instinct for reading something and the wrong one for sending, paying or creating
+it. **A checkpoint cannot catch it**, because the approval was given once and was correct, and the repeat sits
+downstream of the thing the human was asked to agree to. It is not a monitoring problem either, which is the
+reason it did not belong on `how-to-notice-when-an-ai-workflow-is-wrong`: nothing failed, both runs did
+exactly what they were told, and the only evidence is in the customer's inbox.
+
+**Winnable, and the field shows why.** Twenty sources and not one is written for a person who runs a business:
+nine dev.to posts, a vendor's email-API documentation, Nango, DZone and c-sharpcorner, all of it in
+idempotency-key terms - predictable keys derived from business data, payload hashes, tool wrappers that return
+a structured duplicate result. Every one of those is a thing you do in code. The plain-English version is one
+sentence and nobody in that field says it: give the step something outside the agent to check before it acts,
+and decide what that is before you let the workflow do anything you cannot undo. Converting is the weaker
+half, as on every durability axis - the searcher already has an agent running - which is why it shipped as a
+section on an existing guide rather than as a guide of its own. Checked before writing, across `src/`:
+`idempot`, `retries` and `rerun` count 0, `retry` appears only in the microphone helper and the two voice
+pages, and the single `re-run` is last night's run-to-run variance section, which is about the answer
+differing rather than the action repeating.
+
+**Why probe 3 queued rather than closed.** The engine declared the blank in its own words - it could not find
+a wifi or connectivity policy for any of the sixteen courses it returned, and closed by telling the buyer to
+ask the provider whether they supply the connection and any fallback. City Lit was the only listing that
+commits to anything ("Computers and internet access will be provided"). This is the third member of the
+pre-booking fit family now sitting in the queue behind one sentence from Drummond, after `G-31` (Google
+Workspace rather than Microsoft 365) and `G-32` (Mac or Windows), and it is the sharpest of the three, because
+a day that asks you to bring a laptop and build something live has connectivity as a precondition rather than
+a preference. Rule 7 bars the loop from writing it: nobody here knows what Worcester or Jesus College supply.
+
+**Why probe 4 closed.** Vendor-owned end to end - The Access Group seven times on its own care-management
+product, AlayaCare three times on its own - with the institutional remainder being gov.uk's "Using AI in adult
+social care" and NHS England. The honest answer for a registered provider runs through CQC expectations and
+clinical governance, which this site has no standing on and no means of keeping verified: the same ground as
+the 8 December data-residency closure and the 11 December net-zero one. Recorded because the whole family was
+untouched after 970 probes, not because it was close.
 
 ## 2026-12-11 (20:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE FIRST ONE IS A HOLE IN THIS SITE'S OWN ARGUMENT: THE PAGE THAT ENUMERATES HOW AN AGENTIC WORKFLOW GOES WRONG HAD TWO CASES, SOMETHING MOVED AND YOU MOVED, AND NO THIRD FOR THE RUN WHERE NOTHING MOVED AND THE ANSWER CHANGED ANYWAY
 

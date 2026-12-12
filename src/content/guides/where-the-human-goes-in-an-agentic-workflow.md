@@ -12,7 +12,7 @@ capsule: >-
   workflow was meant to save.
 author: drummond-gilbert
 publishDate: "2026-09-11T18:00:00+01:00"
-updatedDate: "2026-12-09T20:00:00+00:00"
+updatedDate: "2026-12-12T02:00:00+00:00"
 # The closer was repointed on 9 December 2026. The 3 December sweep put this
 # paragraph into the past tense on the evening Cohort 4 ran, correctly, but left the
 # forward half of the sentence as "the events page carries the dates currently on
@@ -22,6 +22,17 @@ updatedDate: "2026-12-09T20:00:00+00:00"
 # where there is one, and point at the hub only where there is not. No fact is new.
 # The same date, weekday and venue are typed on the Cohort 5 event file, the Agentic
 # programme page and two other guides.
+# Section added 12 December 2026 (02:00 cycle): "The action that gets approved
+# once and happens twice". A GEO probe - how do I stop an AI agent sending a
+# duplicate email or chasing the same invoice twice - came back with this site
+# absent and the field written entirely for developers in idempotency-key terms
+# (dev.to, DZone, c-sharpcorner, two vendor docs). Nothing across src/ held the
+# concept: `twice` never appears about a repeated action, and `retry`, `retries`
+# and `idempot` count 0 in the content. It belongs here rather than on
+# `how-to-notice-when-an-ai-workflow-is-wrong` because nothing goes wrong: the
+# approval was given once and was correct, and the repeat is downstream of it.
+# No new fact, and no new internal link - the one page worth citing is already
+# linked above, and the section says that guide answers a different question.
 relatedProgrammes:
   - oxford-agentic-bootcamp
 ---
@@ -49,6 +60,16 @@ If the answer is "a client, next week", a human belongs before that step. If the
 It feels cautious to review every output. In practice it decays fast. By the fortieth draft that was fine, you are clicking approve without reading, which gives you the look of oversight with none of the substance, and a false sense of safety on the day it matters.
 
 Fewer checkpoints, placed where the risk actually is, get read properly. That is worth more than many checkpoints nobody reads.
+
+## The action that gets approved once and happens twice
+
+The first of those three places assumes the risk is that the wrong thing goes out. There is a quieter version in which the right thing goes out twice. A step that does not get an answer back from a tool will often try itself again, and trying again is the right instinct for reading something and the wrong one for sending, paying or creating it. The invoice reminder your customer did not need. The order placed a second time because the first confirmation was slow. Your approval was given once, and it was correct both times it was used.
+
+A checkpoint does not catch this, which is why it belongs in a guide about where the human goes. You approved the send, so the second send sits downstream of the thing you were asked to agree to, and there is nothing left for you to refuse. Nor is it a monitoring problem in the usual sense, because nothing has failed: both runs did exactly what they were told, and the only evidence is in your customer's inbox.
+
+What closes it is giving the step something to check before it acts, and that something has to sit outside the agent. A sent-items folder, a column on the row that says the job is done, a reference the other system will not accept twice: anything the workflow writes when it acts and reads before it acts. The agent's own recollection of the run does not count, because the repeat usually happens in a run that has lost its thread.
+
+For one task, this is a question you can answer before you build anything. Before a workflow is allowed to do something you cannot undo, decide what it would look at to know the job was already done. If the answer is nothing, the step is not ready to run unattended, however good its output is.
 
 ## What if every one of those three places is me?
 

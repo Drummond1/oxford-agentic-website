@@ -313,6 +313,26 @@ told the buyer to go and read the organiser's prerequisites page.
 public - what to bring, what to prepare, what to do if your employer's device is locked down - and the first
 one a buyer can actually check against the machine on their desk is the one left blank.
 
+### Booking objections, continued - one row added 12 December 2026 (02:00 cycle)
+
+`G-33` is the fourth practicalities row in five cycles, after `G-32` (Mac or Windows), `G-31` (Google
+Workspace rather than Microsoft 365) and `G-30`, and of the family it is the one with the hardest dependency
+under it. The other three are fit questions a buyer could live without an answer to; this one is a
+precondition for the product. A day whose promise is that you build a working workflow in the room needs the
+room to be online, and **`wifi`, `wi-fi` and `internet` all count 0 across 970 worked axes and across every
+built page**. The engine could not fill it in from the field either: sixteen UK course listings and only City
+Lit commits to anything, with *"Computers and internet access will be provided"*. It closed by telling the
+buyer to ask the provider whether they supply the connection and a fallback.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-33 | What happens if the wifi goes down? Do I need my own connection to build something on the day? | The Agentic day's *"What should I bring?"* answers *"A laptop, and one real task from your own work"*, and the locked-down-device answer covers the machine, never the connection | Whether the college supplies wifi to attendees, how they get on it, and what the fallback is if it fails. One sentence in an existing FAQ answer, and it is the same sentence for every venue | NEEDS INPUT |
+
+**Worth a row rather than a shrug, for the same reason as `G-32` and more so.** A buyer who tethers to a phone
+by habit can answer this for themselves; a buyer on a corporate laptop that will not join a guest network
+cannot, and that is the same person the Agentic day already warns about elsewhere. Three rows of this family
+now sit behind single sentences Drummond owns.
+
 ---
 
 ## Rows closed without writing
@@ -321,6 +341,9 @@ Keep declines here so no cycle re-pitches them.
 
 | Axis | Why closed |
 |---|---|
+| I approve everything the workflow produces without reading it. How do I keep the review meaningful? | Probed 12 Dec 2026 (02:00). **Closed because a live page already answers it, and published the answer before the field asked the question.** `where-the-human-goes-in-an-agentic-workflow` has carried "Approving everything is not the safe option" since 11 September 2026 - approval decays, fewer checkpoints placed where the risk is get read properly - plus the reversibility sort as its first rule and the solo case as a section. The field (TechTarget's "The human in the loop is falling asleep" and "Human-in-the-loop shouldn't rubber-stamp decisions", CIO's "When AI's human-in-the-loop really isn't", Towards Data Science) reaches the same conclusions months later. Not a guide, and not a refresh either: there is nothing to add |
+| How do I stop an agent sending a duplicate email or chasing the same invoice twice? | Probed 12 Dec 2026 (02:00). **Closed because the site now answers it**, shipped the same cycle as a section on `where-the-human-goes-in-an-agentic-workflow` - "The action that gets approved once and happens twice". It belongs there rather than on `how-to-notice-when-an-ai-workflow-is-wrong` because nothing fails: the approval was correct, and the repeat sits downstream of it. The field is twenty developer and vendor sources in idempotency-key terms (dev.to x9, AgentMail docs, Nango, DZone, c-sharpcorner, Towards AI), not one of them written for a person who runs a business. Do not re-pitch as a guide |
+| Hands-on agentic AI training for a care home or social care provider | Probed 12 Dec 2026 (02:00). **Closed outright.** Vendor-owned end to end - The Access Group seven times and AlayaCare three times, each on its own care-management product - with gov.uk's "Using AI in adult social care" and NHS England as the institutional remainder. It is also a sector page, barred since cycle 25, and the honest answer for a registered provider runs through CQC expectations and clinical governance, which this site has no standing on. Recorded because `care home`, `social care` and `nurser` had all counted 0 after 970 probes, not because it was close |
 | Why does my AI agent give a different answer each time on the same input? | Probed 11 Dec 2026 (20:00). **Closed because the site now answers it**, which is the only kind of closure this table was built for. `how-to-notice-when-an-ai-workflow-is-wrong` carried two cases - something underneath moved, you moved - and had no third for the run where nothing moved at all, so the axis was a hole in that page's own argument rather than a missing guide. Shipped the same cycle as a section, which also corrects the page's known-answer check: compare today's output word for word and ordinary run-to-run variance fails it every week. The field is four arXiv papers, two dev.to posts and a developer blog, none of it written for a business buyer. Do not re-pitch as a guide |
 | Can an AI agent cover a task while the person who does it is on holiday or off sick? | Probed 11 Dec 2026 (20:00). **Closed outright.** Vendor-owned end to end (Sage, Salesforce, Homebase, Employment Hero, BrightHR, ClickUp, Enterprise Nation, each on their own product), and the question underneath is shift cover and HR rather than building a workflow. Distinct from G-12, which asks what happens when the builder leaves for good; no input from Drummond would make this one ours |
 | Does building AI agents conflict with our net zero or ESG commitment? | Probed 11 Dec 2026 (20:00). **Closed outright, and the binding reason is rule 7 rather than winnability.** The field is institutional: the Royal Academy of Engineering's NEPC, BSI, a UK government report on data-centre water, CMS, techUK, ICAEW. The honest answer rests on national electricity and water figures that differ between those sources and move, and that this site has no standing on or means of keeping verified. Same ground as the 8 Dec data-residency closure |

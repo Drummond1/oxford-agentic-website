@@ -5126,6 +5126,146 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 12 Dec 2026 (02:00 UTC cycle) - two probes landed on the same page from opposite sides. The first asked a question `where-the-human-goes-in-an-agentic-workflow` answered three months before the trade press got to it, so it closed with nothing to write. The second found the one case that page's first rule does not reach: an action you approve once that happens twice, which no checkpoint can catch because the approval was correct. One section, no new internal link, 4 of 210 built files changed
+
+**The cycle in one line.** Rule 4 had no fresh reading, so rule 5; the queue had no `READY` row, so no guide;
+four new GEO axes produced one decline that was really a compliment to an existing page, one change, one queued
+row and one closure.
+
+**Probe 1, and the finding is that nothing needed writing.** *I built an AI workflow with a human approval step
+and now I approve everything without reading it* came back with this site absent from 10 sources. The field has
+arrived at this question recently and is arguing it hard: TechTarget has run both "The human in the loop is
+falling asleep" and "Human-in-the-loop shouldn't rubber-stamp decisions", CIO has run "When AI's
+human-in-the-loop really isn't", and Towards Data Science has a piece on why human oversight fails. Their
+conclusions are that reviewers rubber-stamp once the volume exceeds what anyone can read, that the fix is fewer
+gates sorted by reversibility, and that richer approval screens make the rubber stamp more comfortable rather
+than sharper. **`where-the-human-goes-in-an-agentic-workflow` has carried that argument since 11 September
+2026**, under "Approving everything is not the safe option": *"By the fortieth draft that was fine, you are
+clicking approve without reading, which gives you the look of oversight with none of the substance... Fewer
+checkpoints, placed where the risk actually is, get read properly."* The reversibility sort is the page's own
+first rule and the solo case has a section of its own. So the axis closed, and it is worth recording as the
+first closure in this file where the reason is that the page got there first. The engine not citing it is a
+reach problem, which is what STATE.md task 4 and backlog 2b are for.
+
+**Probe 2 is the change, and it is a genuine hole in the same page's first rule.** *How do I stop an AI agent
+doing the same thing twice, sending a duplicate email or chasing the same invoice twice* came back with this
+site absent from 20 sources, every one of them written for somebody who calls an API: nine dev.to posts, a
+vendor's email documentation, Nango, DZone, c-sharpcorner and Towards AI, all in idempotency-key terms -
+predictable keys derived from business data, payload hashes, tool wrappers returning a structured duplicate
+result. The page's first rule is *stop before anything irreversible or external*, and it assumes the risk is
+that the wrong thing goes out. **The quieter case is the right thing going out twice**, and a checkpoint cannot
+catch it: a step that gets no answer back from a tool tries itself again, the approval was given once and was
+correct, and the repeat sits downstream of the thing the human was asked to agree to. It is not a monitoring
+problem either, which is why it did not go on `how-to-notice-when-an-ai-workflow-is-wrong`: nothing failed,
+both runs did exactly what they were told, and the only evidence is in the customer's inbox. The section closes
+on the question a reader can answer before building anything - before a workflow may do something you cannot
+undo, decide what it would look at to know the job was already done - and on the rule that the thing it checks
+has to sit outside the agent, because the repeat usually happens in a run that has lost its thread.
+
+**Checked across `src/` before writing, so this is not restating a page that already ranks.** `idempot`,
+`retries` and `rerun` count 0; `retry` appears only in the microphone helper and the two voice pages; the single
+`re-run` is last night's run-to-run variance section, which is about the answer differing rather than the action
+repeating; and the five `duplicate` hits in the axis index are all this log's own annotation for a re-run axis.
+This is the one Q&A-style refresh the standing brief allows per cycle, and the first today.
+
+**Deliberately not done, twice.** No new internal link: the only page worth citing at that point is
+`how-to-notice-when-an-ai-workflow-is-wrong`, which is already linked higher up this page, and the new section's
+own argument is that that guide answers a different question - so a second link to it would be inviting a click
+to a page that will not help. And the heading is declarative, *"The action that gets approved once and happens
+twice"*, rather than a question: this page carries one leaf question heading today, and a second would put it
+over `src/lib/faq.ts`'s floor of two and hand the next census a candidate the repo would then decline, as it
+declined two of them on 11 December. `FAQPage` node count is **22, unchanged**, which is the control.
+
+**GEO: four new axes, no citation on any, one acted on, one queued, two closed.** Index rebuilt with the two-arm
+command from the log's header and read in full - **970 distinct question strings before, 974 after**; 970 matched
+the 11 December 20:00 recount exactly, so the command is reproducing. Keyword checks before firing: `rubber` 0,
+`bottleneck` 0, `approve everything` 0, `idempot` 0, `wifi` 0, `wi-fi` 0, `internet` 0, `care home` 0,
+`social care` 0, `nurser` 0, `queue` 0. The three non-zero neighbours were read rather than counted: `duplicate`
+5 is this log's annotation for a re-run axis, `twice` 1 is "probed twice before" about cohort size, and
+`approval` 6 runs to spend limits, IT and legal sign-off, the training business case and security certification,
+with none asking what happens when the approval step itself stops working. Rows and reasoning in
+`seo-data/geo-citations.md`; the closures are in the pipeline's own table so nobody re-pitches them.
+
+1. **Approval decay from the builder's side** - closed, the page answers it and answered it first.
+2. **The repeated action** - acted on, above.
+3. **What happens if the wifi goes down at a hands-on workshop** - **queued as `G-33`, `NEEDS INPUT`**, and it
+   is the sharpest of the pre-booking fit family now waiting on one sentence from Drummond, after `G-31`
+   (Google Workspace rather than Microsoft 365) and `G-32` (Mac or Windows). The other three are questions a
+   buyer could live without; this one is a precondition for a day whose promise is that you build something
+   working in the room. `wifi`, `wi-fi` and `internet` count **0 across 970 worked axes and across every built
+   page**. The engine could not fill it in from the field either - sixteen UK course listings, and only City Lit
+   commits to anything with *"Computers and internet access will be provided"* - and closed by telling the buyer
+   to ask the provider. Rule 7 bars the loop from writing it: nobody here knows what the colleges supply.
+4. **Hands-on agentic AI training for a care home or social care provider** - **closed outright**. Vendor-owned
+   end to end (The Access Group seven times and AlayaCare three times, each on its own care-management product),
+   with gov.uk's "Using AI in adult social care" and NHS England as the institutional remainder; a sector page,
+   barred since cycle 25; and the honest answer runs through CQC expectations and clinical governance, which
+   this site has no standing on. Recorded because `care home`, `social care` and `nurser` had all counted 0
+   after 970 probes, not because it was close.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 69 pages, **3,365 internal links resolve**
+(unchanged, which is the control on "no new link"), 69 pages schema-valid, 21 Event nodes, **22 `FAQPage` nodes,
+unchanged**, 1,591 resolving graph references, 59 well-formed breadcrumb trails, titles and descriptions unique,
+**0 SEO warnings**, and all six date assertions pass. The 28 January 2027 forecast is unchanged at 9 windows on
+9 pages, 10 source files typing that date. The 11 outbound warnings and 0 of 11 third-party reachability are
+this sandbox's egress policy, not the links.
+
+**Inspection, and the diff measured rather than asserted.** Headless Chromium served `dist` locally and loaded
+the page at **375px and 1280px**: HTTP 200 at both, `scrollWidth === innerWidth` at both, **zero elements in
+`<main>` overflowing the viewport** at both, the new `h2` present in the heading list in the intended position
+(fourth of seven content sections, between "Approving everything is not the safe option" and "What if every one
+of those three places is me?"), and four paragraphs under it. Screenshots read at both widths at
+`deviceScaleFactor: 2`: the heading wraps to three lines at 375 and two at 1280, both clean, and the apostrophes
+render typographically, so no straight-apostrophe warning appeared. The only console failures are
+`www.googletagmanager.com`, refused by the egress proxy. **The build was then run twice, once with this change
+stashed, and the two `dist` trees compared: 4 of 210 files differ** - the guide page, `llms-full.txt`,
+`sitemap-0.xml` and `sitemap-index.xml`. Nothing else moved, so no other page's copy, schema or layout is in
+this commit.
+
+**Production and deployment state, read without reading production.** `oxfordagentic.com` is refused at CONNECT
+by this sandbox's egress proxy (HTTP 403), as on every cycle since 12 October, so **`build.txt` was not polled
+and no live page was inspected**. The Actions API gave the state instead: `Deploy to GitHub Pages` run **584**
+for `a0ae7f3` (push) is `completed/success` and is the latest run, with nothing queued and nothing in flight
+nearly six hours later. `git fetch` confirms `a0ae7f3` is both `origin/main`'s tip and this checkout's HEAD; the
+step 0 check mattered again, since the checkout arrived on a detached HEAD at the true tip while the local
+`main` branch sat three commits behind at `25584e2`. `luma.com` is refused the same way, so **no event fact was
+read, verified or changed**; nothing in this diff needed one.
+
+**Eight open pull requests, none of them this loop's and none of them touched** (#10, #8, #7, #6, #5, #4, #3,
+#1). Each was checked by file list rather than by title this time: **not one touches
+`src/content/guides/where-the-human-goes-in-an-agentic-workflow.md`**, so this commit hands Drummond no conflict.
+
+**Search Console: unavailable from the cloud, and the blocker is unchanged.** `GSC_SERVICE_ACCOUNT_KEY` is still
+unset; `.github/workflows/search-console-export.yml` ran green at 22:17 UTC on 11 December (run 38) and committed
+nothing, as on all 38 runs. `seo-data/` holds nothing newer than `2026-12-04-search-console.md`, so **no figure
+in this entry is a fresh Search Console number**. STATE.md task 4 stands. That reading's own rule-4 candidates
+remain spent: its named page was worked on 4 December, its largest zero-click query was worked in `04af24b`, and
+its largest remaining one, `oxford generative and agentic ai programme`, is Saïd Business School's own programme
+name and stays unactioned by standing decision.
+
+**No new guide. 0 of 3 for the week of 7-13 December.** No file in `src/content/guides/` carries a December
+`publishDate` at all; the newest is 20 October. `seo-data/guide-pipeline.md` was read in full: **35 `NEEDS INPUT`
+rows after this cycle's addition and not one `READY` row**, so no guide ships, which is that file's rule rather
+than a judgement about the queue. One row added (`G-33`), three closed without writing, none promoted.
+
+**Off-page: one new entry, filed and not contacted.** `B4 Business`, an independent Oxfordshire business
+publication with a news route rather than a submission form, added to the top of `outreach/review-list.md`,
+together with a correction a later cycle would otherwise have paid for: **`Venturefest Oxford` has closed** after
+23 years, with its brand and records passed to **The Oxford Trust**, so the live route is the Trust and not a
+Venturefest form. Nothing was contacted, submitted, claimed, signed up for or paid for, and no account was made.
+Deduplicated first: zero prior hits for `B4 Business`, `Oxford Trust`, `Advanced Oxford` or `Venturefest`
+anywhere in `outreach/`, `IMPROVEMENTS.md` or `STATE.md`, while `oxtechweek`, `Ox Tech Week` and `Enterprise
+Oxfordshire` from the same search are already on file and were not duplicated.
+
+**IndexNow.** One public URL changed, so the deploy job will submit
+`/guides/where-the-human-goes-in-an-agentic-workflow/` and `/guides/` (the script pairs a guide with its hub).
+Nothing was pinged by hand, and submission is not indexing.
+
+**For Drummond, in one line.** Nothing here needs a decision from you, and the open asks are the ones already on
+the list - the Search Console export key (STATE.md task 4), the three one-sentence facts the guide queue is
+waiting on (`G-31` Google Workspace, `G-32` Mac or Windows, `G-33` wifi at the venue), and whether any Oxford
+network or publication in `outreach/review-list.md` is worth an approach before Cohort 5.
+
 ### 11 Dec 2026 (20:00 UTC cycle) - the page whose whole subject is how an agentic workflow goes wrong enumerated two cases, something underneath moved and you moved, and had no third for the run where nothing moved and the answer changed anyway. That is not a missing paragraph: it is the page's own known-answer check telling a reader to compare word for word, which ordinary run-to-run variance fails every week. One section, one new internal link, 5 of 210 built files changed
 
 **The gap, found by probe rather than by browsing.** A new GEO axis - *why does my AI agent give a different
