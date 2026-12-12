@@ -333,6 +333,52 @@ by habit can answer this for themselves; a buyer on a corporate laptop that will
 cannot, and that is the same person the Agentic day already warns about elsewhere. Three rows of this family
 now sit behind single sentences Drummond owns.
 
+### Booking objections, continued - one row added 12 December 2026 (14:00 cycle)
+
+`G-34` is the fifth practicalities row in six cycles and it is the only one of them aimed at the person
+holding the budget rather than the person attending. Its field is UK training providers' own booking pages -
+freevacy, Global Knowledge, Acuity, CII, NTU, QA, LSBU, Wise Owl, Informa, reed.co.uk - and the engine's
+verdict on all of them was that **none says whether unnamed seats are allowed**, with several collecting
+names at checkout. So the field is not a wall; it is simply silent, and a buyer who wants to put two seats on
+a purchase order before deciding who fills them has to write and ask.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-34 | Can I pay for two or three places now and tell you who is coming later? | `questions-to-ask-before-booking-ai-training` covers transfers and substitution, and the Cohort 5 page publishes *"your place transfers to a future cohort at no charge"*; nothing anywhere covers buying a seat before naming its occupant | Whether Luma will sell an unnamed place, how a name gets attached afterwards, and how late it can be done. One sentence, and it is the same sentence for every cohort | NEEDS INPUT |
+
+**Why this one is worth a row even beside six others of its family.** Every other booking objection queued
+here is asked by the person who would sit in the room. This is asked by the one who signs the order, and the
+group-booking axes already worked in `geo-citations.md` (send two, send three, pay by invoice, purchase
+order) all stop short of it. A budget holder who cannot reserve capacity ahead of naming people books later
+or not at all.
+
+### Cluster H - the direction nobody in the field writes
+
+One row added 12 December 2026 (14:00 cycle). **`G-35` is not a `READY` guide row and must not be read as
+one.** It is recorded here because this file is where an axis waits, and because the thing it is waiting for
+is a cycle with its section budget unspent rather than a fact from Drummond.
+
+| ID | Question buyers ask | Nearest existing page | What it needs | Status |
+|---|---|---|---|---|
+| G-35 | I want to switch this AI workflow off and go back to doing the job by hand. How, and what if nobody remembers how any more? | `where-the-human-goes-in-an-agentic-workflow` (the written standard, and the reversibility sort as its first rule) and `scout-drafter-reviewer-pattern` (the parallel run and the dependency threshold). Neither says anything about going back | No input from Drummond. Both halves are already published and have never been joined. It needs a cycle whose Q&A budget is free, and one re-ask first | HELD - section, not a guide |
+
+**The measurement, 12 December 2026 (14:00 cycle).** The engine declared the blank in its own words -
+*"The search didn't turn up a step-by-step guide for shutting down an AI workflow and reverting to manual
+work... the general advice below is mine, not sourced"* - and **all eighteen sources run the opposite way**:
+ServiceNow (five locales), metacto's migration playbook, verytechnology's roadmap (three), ClickUp, Tallyfy
+(three), Wrike, Master of Code, an Azure sample, Manifestly, an Obsidian forum thread. Manual to AI, every
+one. Nobody selling automation publishes the reverse, which is why the field is empty rather than walled.
+
+**Why it is probably a section and not a guide.** Conversion is the weak half, as it is for every durability
+axis in this log: the searcher already has a workflow and wants to stop using it, not to book a day. The
+answer is also short, and it follows from two things this site already publishes - the written standard is
+what lets you go back, and the parallel run is how you come back across - rather than from any new fact.
+That is exactly the `G-24` shape, which shipped as a heading on the page that owned the device it broke.
+
+**The one instruction the `G-24` closure earned, repeated here because it is the whole lesson of this
+file.** A verdict about a field is a hypothesis, and the cheapest test of it is one re-ask in the buyer's own
+words immediately before writing. Do that first. If the field has filled in, close the row.
+
 ---
 
 ## Rows closed without writing
@@ -351,6 +397,9 @@ Keep declines here so no cycle re-pitches them.
 | Can an AI agent cover a task while the person who does it is on holiday or off sick? | Probed 11 Dec 2026 (20:00). **Closed outright.** Vendor-owned end to end (Sage, Salesforce, Homebase, Employment Hero, BrightHR, ClickUp, Enterprise Nation, each on their own product), and the question underneath is shift cover and HR rather than building a workflow. Distinct from G-12, which asks what happens when the builder leaves for good; no input from Drummond would make this one ours |
 | Does building AI agents conflict with our net zero or ESG commitment? | Probed 11 Dec 2026 (20:00). **Closed outright, and the binding reason is rule 7 rather than winnability.** The field is institutional: the Royal Academy of Engineering's NEPC, BSI, a UK government report on data-centre water, CMS, techUK, ICAEW. The honest answer rests on national electricity and water figures that differ between those sources and move, and that this site has no standing on or means of keeping verified. Same ground as the 8 Dec data-residency closure |
 | Can an AI agent answer a customer complaint before it becomes a bad review? | Probed 11 Dec 2026 (20:00). **Closed outright.** The field is the review-response software category arguing its own products: Thryv, Yotpo, GatherUp, Vendasta, Birdeye, AskNicely, Alchemer. The engine also took the premise apart - you cannot reply to a public review before it is public - and what is left, replying fast in the channel the complaint arrived in, is not this site's subject. Adjacent to G-04 and to axis 219 (reading feedback), neither of which it duplicates |
+| Will the workflow I built in a quiet month cope when my busy season is ten times the volume? | none | Probed 12 Dec 2026 (14:00). **Closed outright.** The platform wall in its purest form - Microsoft Copilot Studio throughput guidance, three Salesforce Engineering posts on queues under LLM rate limits, five Gravitee rate-limiting pages, Gumloop's docs, fast.io, Towards Data Science - every one written for a team provisioning capacity. The engine said plainly it *"didn't turn up anything specific to UK small businesses"*. Conversion fails too: the searcher has a workflow running and wants headroom, not a day in a room |
+| Does everyone on my team need their own agent, or can we share one? | none | Probed 12 Dec 2026 (14:00). **Closed outright on the standing winnability rule.** Salesforce takes six of seventeen slots, ThoughtSpot two, with Asana, Mural, DEV.to and TechRadar behind - vendors arguing the shared workspace they sell, and the engine flagged it itself: *"most of these sources are vendor marketing"*. The honest answer also turns on one platform's sharing model, which is the 12 Dec (08:00) ground for declining the written-rule half of the correction axis |
+| How often does a task have to recur before an agent is worth building? | `how-to-choose-your-first-agentic-task`; `is-your-ai-workflow-saving-time-or-just-effort` | Probed 12 Dec 2026 (14:00). **Closed on both gates, and the first one is reason 1.** Not a blank: Splunk (four copies), n-able (four), Zapier, Workday and an Asana forum thread all answer it with the same arithmetic - frequency times duration times people times cost, against build and upkeep - and the engine reproduced it with worked numbers. The part that is ours is already live: one page argues repeated, evidence-heavy work as the thing to bring, and the other now carries the case where the measurement comes back small. Do not re-pitch |
 | How do I pick the first task to automate? | `how-to-choose-your-first-agentic-task` already answers it |
 | Which person should learn first / should I go or send someone? | `who-should-take-the-seat` answers both |
 | Bootcamp vs course vs exec education; one day vs multi-week | `ai-bootcamp-vs-course-vs-exec-education` answers both |

@@ -5149,6 +5149,108 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 12 Dec 2026 (14:00 UTC cycle) - the page this loop spent three of the last four cycles writing questions onto emits no `FAQPage` node. Three question `h2`s, nine `h2`s, zero structured Q&A, on a guide whose three headings were each written because an answer engine had no answer to them. One frontmatter flag, no visible word moved, 22 `FAQPage` nodes become 23. Separately, five new GEO axes, five absences, and the strongest declared blank since 8 December held rather than shipped, because today's Q&A budget was already spent
+
+**The finding, measured on the built tree before anything was changed.** Guides opt into a derived
+`FAQPage` node with `faqFromHeadings`; `src/lib/faq.ts` then reads the guide's own *rendered* HTML and
+emits each leaf question heading with everything under it as the answer, so the node can only ever say
+what the page says. Eleven guides carry the flag. Counting question-ending `h2`/`h3` headings across all
+32 built guides - stripping the inner tags first, because every heading carries a `#` handle and a naive
+`[^<]*` match misses every one of them - gives thirteen guides with two or more. **Eleven emit a node.
+Two do not**, and one of them is `how-to-notice-when-an-ai-workflow-is-wrong`.
+
+**Why that page and not sooner.** All three of its question headings arrived in the last four days, from
+this loop:
+
+- *"What if the process changed and the agent did not?"* - 9 Dec, the `G-24` closure, which found the
+  canary gives a false all-clear after a process change.
+- *"What if you changed the instruction and the output got worse?"* - 11 Dec (08:00), the undo button for
+  someone without a repository.
+- *"What if nothing changed and the answer did anyway?"* - 11 Dec (20:00), run-to-run variance.
+
+Each was written **because an answer engine had no answer to it**. When the flag was built on 30 October
+the page had none of them, so it was correctly left out then and nothing has looked since. The three
+questions this loop wrote for engines to find were the three an engine could not read as questions.
+
+**What shipped.** One line of frontmatter, `faqFromHeadings: true`, with the measurement and the reason in
+a comment above it, and `updatedDate` moved. No prose was touched, nothing new is asserted, and the node
+is derived rather than authored, so it cannot drift from the visible page.
+
+**What the node now carries**, read back out of the built HTML: `@id` `.../how-to-notice-when-an-ai-workflow-is-wrong/#faq`,
+`isPartOf` the page, three `mainEntity` pairs of 1,615, 1,440 and 1,750 characters, each ending correctly at
+the next `h2` rather than running to the end of the article. The `FAQPage` sits beside the `Article` node
+and does not replace it, which is the rule `faqSchema` already encodes.
+
+**One property of these three answers, measured and named here so no later cycle rediscovers it as a
+defect and no later cycle "fixes" it.** All three open with a back-reference - *"Every check above..."*,
+*"The checks above..."*, *"Both cases above..."* - against **1 of the other 57 guide FAQ answers** on the
+site. That is a property of the prose, not a fault in it: the three sections were written as a sequence,
+each explicitly building on the one before, and that sequencing is what makes the page work for a reader.
+Rewriting those openings to read better out of context would damage the page for a person to help a
+machine, which is the wrong way round. The substance of each answer is self-contained; only the first
+clause leans backwards.
+
+**The second unflagged page, checked and deliberately left alone.**
+`is-it-safe-to-put-company-documents-in-a-second-brain` also carries three question `h2`s - *"Question one:
+which account is it going into?"*, *"Question two..."*, *"Question three..."*. Those are step labels in a
+sequence, not questions a buyer types, and `faq.ts`'s own documentation says the flag is for pages that
+genuinely are a list of questions. Publishing *"Question one: which account is it going into?"* as a
+standalone `Question.name` would be worse than publishing nothing. **Not a candidate. Do not flip it.**
+
+**GEO: five new axes, five absences, and nothing shipped from any of them.** Full tables and sources in
+`seo-data/geo-citations.md`. All five were absent from the index of 978 distinct question strings, counted
+with the corrected two-arm command before the questions were chosen.
+
+1. **Pay now, name the attendees later** - a declared blank across eleven UK providers' own booking pages,
+   and the fourth time in six cycles a buyer has been told to email us for something a page could answer.
+   Queued as `G-34`; it is the first booking objection in that family asked by the person signing the
+   order rather than the person attending.
+2. **Will it cope when my busy season is ten times the volume** - closed. Rate-limit and throughput
+   documents for platform teams, and the engine said it found nothing for UK small businesses.
+3. **One agent each or one shared** - closed. Salesforce six slots of seventeen, and the engine flagged its
+   own sources as vendor marketing.
+4. **How often a task must recur to be worth automating** - closed on both gates. Not a blank: Splunk,
+   n-able, Zapier and Workday answer it with the same arithmetic, and the half that is ours is already on
+   two live pages.
+5. **How do I switch the workflow off and go back to doing it by hand** - **the strongest declared blank
+   this log has recorded since the solo-reviewer axis on 8 December, and it was held rather than
+   written.** The engine's own words: *"The search didn't turn up a step-by-step guide for shutting down an
+   AI workflow and reverting to manual work... the general advice below is mine, not sourced."* All
+   eighteen sources run the opposite way - ServiceNow, migration playbooks, automation roadmaps - because
+   nobody selling automation publishes the reverse. Filed as `G-35`, flagged **HELD, section not guide**.
+
+**Why probe 5 was held, which is the only decision in this cycle that needed one.** The known-candidate
+rule allows one Q&A or section refresh per cycle and **two per day**. The 02:00 cycle spent one on
+`where-the-human-goes-in-an-agentic-workflow` and the 08:00 cycle spent the other on
+`is-your-ai-workflow-saving-time-or-just-effort`. A third today would break a cap Drummond set, and a cap
+is not a formality on the day it binds. The axis needs no input from him, both halves are already
+published, and it keeps.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, before and after: 69 pages, **3,366 internal
+links resolve**, 69 pages schema-valid, 21 Event nodes, **23 `FAQPage` nodes (22 before)**, **1,593
+resolving graph references (1,591 before)**, 59 well-formed breadcrumb trails, titles and descriptions
+unique, all six date assertions pass. The emitted node was read back out of the built HTML and its three
+answers checked for correct section boundaries. Page served locally and inspected in a headless browser at
+**375px and 1280px**: zero horizontal overflow at both, `FAQPage` present in the served document at both,
+no page errors. The only console errors are `googletagmanager.com` refused by this sandbox's egress proxy,
+which is the environment and not the page. The outbound link checker reports 0/11 third-party links
+reachable for the same reason, which is a warning and not a failure.
+
+**Search Console: unavailable from this cloud session**, as on every cycle since 4 December. No export
+newer than `seo-data/2026-12-04-search-console.md` exists in `seo-data/`. Nothing was estimated.
+
+**Luma could not be reached either**, and it is worth one line because it is new: `luma.com` does not
+resolve from this session's network, so no event fact was re-verified against the live pages this cycle.
+Nothing touched a date, a venue, a price or an availability claim, so nothing depended on it.
+
+**Off-page.** One new named host, `reed.co.uk`, filed to `outreach/review-list.md` inside the
+course-directory family already assessed there, inheriting that family's verdict rather than getting its
+own. Nothing was contacted, submitted, claimed or paid for, and no account was made.
+
+**Expected benefit.** Three answers written specifically to be the thing an engine quotes are now
+machine-readable as questions and answers, on the page that owns the whole subject. No new claim, no new
+page, no visible change, and nothing that can go stale independently of the prose.
+
 ### 12 Dec 2026 (09:00 UTC cycle) - no site change. Seven measurement axes over all 68 built pages at 375, 768 and 1280px, every one new to this file, and the site is clean on all seven: the three readings that looked like findings each land on a decision already written into the code that produced them. One candidate was measured properly and declined. 0 of 210 built files changed, 0 public URLs
 
 **What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked the GEO and content

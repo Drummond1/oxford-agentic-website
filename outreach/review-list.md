@@ -11,6 +11,23 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new named host, and it belongs to a family this list has already assessed rather than opening a
+  new one: `reed.co.uk`.** 12 Dec 2026 (14:00 UTC cycle), from the probe *"can I book and pay for places on
+  a one day AI training course now and tell you who is attending later"*. **Nothing contacted, submitted,
+  claimed, signed up for or paid for, and no account was made.** Third-party hosts are refused at CONNECT by
+  this sandbox's egress proxy, so nothing was read on the site itself; this is what one search returned.
+  - **What it is, and why it is filed.** `reed.co.uk` carries course listings with provider pages, which is
+    the same shape as `findcourses.co.uk`, `emagister.co.uk` and `coursecheck.com` already on this list. It
+    is the largest UK name of that family and it had never been written down here - `reed` counts zero
+    across the whole of `outreach/`, `IMPROVEMENTS.md` and `STATE.md`, checked before filing.
+  - **It inherits the verdict that family already has, and does not need its own.** The reasoning recorded
+    against `findcourses.co.uk` applies unchanged: the audience is corporate L&D buyers rather than the
+    leader who books a seat, these are paid advertising placements, and our days are one-off cohorts rather
+    than a repeatable catalogue course, which is what a directory listing is built to carry. It sits below
+    CourseCheck for the same reason.
+  - **Needs Drummond**: nothing new. If he says yes to the course-directory family at all, this is one more
+    name in it; if he says no, this row closes with the others.
+
 - **A route this list has never carried at all: UK business podcasts that book practitioner guests.
   `podcast` counts zero across the whole of `outreach/`.** 12 Dec 2026 (08:00 UTC cycle), from one search for
   UK newsletters and podcasts covering practical AI for small business owners. **Nothing contacted,

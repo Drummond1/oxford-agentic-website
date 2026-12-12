@@ -13,7 +13,17 @@ capsule: >-
   rewrite it.
 author: drummond-gilbert
 publishDate: "2026-08-17T09:00:00+01:00"
-updatedDate: "2026-12-11T20:10:00+00:00"
+updatedDate: "2026-12-12T14:10:00+00:00"
+# 12 Dec 2026: set, not authored. This page carried three question `h2`s and no
+# `FAQPage` node. All three arrived in the last four days - the changed process
+# (9 Dec), the instruction you edited yourself (11 Dec, 08:00) and the run where
+# nothing moved (11 Dec, 20:00) - and each was written because an answer engine
+# had no answer to it. Eleven guides already emit the derived node; this one was
+# never opted in because when the flag was built on 30 October it had none.
+# Measured on the built tree first: 3 question headings, 9 `h2`s, 0 `FAQPage`.
+# Nothing visible changes and no sentence is restated - `faqsFromQuestionHeadings` reads
+# the rendered page, so the node can only say what the page already says.
+faqFromHeadings: true
 relatedProgrammes:
   - oxford-agentic-bootcamp
 ---

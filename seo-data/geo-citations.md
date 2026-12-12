@@ -71,6 +71,71 @@ very nearly every row where the site won, and that is how "cited on one" came to
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
 
+## 2026-12-12 (14:00 UTC cycle) - FIVE NEW AXES, FIVE ABSENCES, AND THE ONE THE ENGINE REFUSED TO ANSWER IS THE ONE NOBODY IN THE FIELD WRITES: EVERY SOURCE EXPLAINS HOW TO MOVE A MANUAL PROCESS ONTO AN AGENT AND NOT ONE EXPLAINS HOW TO MOVE IT BACK
+
+Engine: web search, country GB. Five axes, all five absent from the index of 978 distinct
+question strings, counted with the corrected two-arm command in this file's header before
+the questions were chosen. None returns oxfordagentic.com.
+
+**No change shipped from these probes, and the reason is a standing cap rather than a
+verdict.** The known-candidate rule allows one Q&A or section refresh per cycle and **two per
+day**; the 02:00 cycle spent one on `where-the-human-goes-in-an-agentic-workflow` and the
+08:00 cycle spent the other on `is-your-ai-workflow-saving-time-or-just-effort`. Probe 5 below
+is the shape this loop normally ships on sight, and it is held for the next cycle rather than
+written today. The cycle's change is structured-data instead, and it is in `IMPROVEMENTS.md`.
+
+| Question | oxfordagentic.com cited? | What else ranks |
+|---|---|---|
+| can I book and pay for places on a one day AI training course now and tell you who is attending later UK corporate booking unnamed seats | **No** | freevacy, Global Knowledge (x3), Acuity Training, CII, NTU online store (x2), QA (x4), LSBU short courses, Wise Owl (x3), Informa Connect, reed.co.uk |
+| my business has a busy season will the AI agent workflow I built in a quiet month cope when the volume goes up ten times small business UK | **No** | Microsoft Copilot Studio docs, Salesforce Engineering (x3), ZenML, Gravitee (x5), Towards Data Science, Reworked, Gumloop docs (x2), fast.io (x2), Upstash, Celigo |
+| does everyone on my team need their own AI agent or can we all share the same agentic workflow small business | **No** | Salesforce (x6), TechRadar Pro (x3), ThoughtSpot (x2), Mural, DEV.to, Asana, muddyrivernews |
+| is it worth building an AI agent for a task I only do once a month or once a quarter how often does a task need to happen to be worth automating | **No** | Splunk (x4), n-able (x4), Workday, Medium, Zapier (x2), Asana forum |
+| how do I switch off an AI workflow and go back to doing the task by hand if nobody on the team remembers how any more | **No** | ServiceNow (x5), metacto, verytechnology (x3), ClickUp, Tallyfy (x3), Manifestly, Obsidian forum, Master of Code, Azure samples, Wrike |
+
+**Reading, probe by probe.**
+
+1. **Unnamed seats is a declared blank in a field of booking pages, and it is Drummond's
+   sentence, not ours.** The engine's own verdict: *"The search results don't directly answer
+   whether you can pay now and name attendees later. None of the pages I found says unnamed
+   seats are allowed, and a few suggest names are collected at booking."* Its closing advice
+   was to email the provider and ask - the fourth time in six cycles a buyer has been sent to
+   write us an email for something a page could answer. The honest answer turns on what Luma
+   will actually let a buyer do, which is rule 7's territory. Queued as `G-34`, with
+   `G-27`, `G-28`, `G-29`, `G-30`, `G-32` and `G-33` in the same family.
+2. **Busy season at ten times the volume: the platform wall, and conversion fails as well.**
+   Every source is a rate-limit or throughput document written for a platform team - per-minute
+   caps, concurrency, persistent queues, autoscaling, plan tiers - and the engine said plainly
+   that it *"didn't turn up anything specific to UK small businesses"*. A page of ours would be
+   arguing load testing with Microsoft and Salesforce on a query whose searcher already has a
+   workflow running. Closed.
+3. **One agent each or one shared: answered confidently, and by the people selling the
+   workspace.** Salesforce takes six of seventeen slots, ThoughtSpot two, with Asana, Mural
+   and TechRadar behind them, and the engine flagged it itself: *"most of these sources are
+   vendor marketing... they promote their own products."* The standing winnability rule
+   excludes exactly this shape. Closed.
+4. **How often a task must recur to be worth automating: not a blank, and arithmetic this
+   site does not own.** Splunk, n-able, Zapier and an Asana forum thread all answer it with the
+   same formula - frequency times duration times people times cost, against build and upkeep -
+   and the engine reproduced it with worked numbers. The part that is ours is already published:
+   `how-to-choose-your-first-agentic-task` argues repeated, evidence-heavy work, and
+   `is-your-ai-workflow-saving-time-or-just-effort` now carries the case where the measurement
+   comes back small. Closed on both gates.
+5. **The one worth keeping, and it is the strongest declared blank this log has recorded
+   since the solo-reviewer axis on 8 December.** The engine's words: *"The search didn't turn up
+   a step-by-step guide for shutting down an AI workflow and reverting to manual work. The
+   results are mostly vendor pitches for building AI workflows, so the general advice below is
+   mine, not sourced."* Eighteen sources and **every one of them runs the other way** - manual
+   to AI, migration playbooks, process-automation roadmaps - because nobody whose business is
+   selling automation has a reason to publish the reverse. The field is not the institutional
+   wall and it is not a competitor's subject. **Held, not shipped, and held for a reason given
+   above.** It is filed as `G-35` with the one instruction the `G-24` closure earned: re-ask it
+   in a buyer's words immediately before writing, because a `READY` verdict is a hypothesis
+   about a field and this one is four days of vendor publishing away from being retested.
+
+**Off-page.** One new named host, `reed.co.uk`, from probe 1, filed to
+`outreach/review-list.md` in the course-directory family already assessed there. Nothing was
+contacted, submitted, claimed or paid for, and no account was made.
+
 ## 2026-12-12 (08:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE ONE WORTH SHIPPING IS THE QUESTION THIS SITE'S OWN MEASUREMENT GUIDE RAISES AND NEVER ANSWERS: THE OUTPUT IS NEARLY RIGHT, FIXING IT COSTS WHAT THE JOB COST, AND THE PAGE THAT TOLD YOU TO MEASURE NEVER SAYS WHAT TO DO WHEN THE ANSWER IS NO
 
 **Engine: web search, not Perplexity** (no Perplexity route from the sandbox since 12 Oct), US-resident, so the
