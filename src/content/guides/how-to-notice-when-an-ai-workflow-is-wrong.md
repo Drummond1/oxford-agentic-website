@@ -13,7 +13,17 @@ capsule: >-
   rewrite it.
 author: drummond-gilbert
 publishDate: "2026-08-17T09:00:00+01:00"
-updatedDate: "2026-12-12T14:10:00+00:00"
+updatedDate: "2026-12-13T08:30:00+00:00"
+# 13 Dec 2026: one section added, "Who notices while you are on holiday?". An
+# answer-engine probe for who watches automated workflows during two weeks of
+# annual leave came back with the engine declaring no single answer, over a field
+# of automation vendors and listicles with no institutional publisher in it. The
+# gap is real and narrow: every check on this page assumes somebody is present to
+# run it, and `annual leave`, `holiday`, `pause` and `usage limit` all counted 0
+# across the 32 guides. It is not a fourth cause of failure - it is the one
+# context in which the absent failure is a workflow that stops rather than one
+# that lies. Nothing here needed a fact the site does not hold: the unattended
+# test and the named second person are both already published and linked.
 # 12 Dec 2026: set, not authored. This page carried three question `h2`s and no
 # `FAQPage` node. All three arrived in the last four days - the changed process
 # (9 Dec), the instruction you edited yourself (11 Dec, 08:00) and the run where
@@ -77,6 +87,18 @@ That one is not a fault, and it is worth separating from the others before you g
 It matters because it changes what the known answer can tell you. Compare today's output with the one you kept word for word and it will fail every week for reasons that have nothing to do with whether the work is right, and a check that cries wolf is a check you stop running. What the comparison has to hold fixed is the decision rather than the wording: which reconciliation breaks reached the top of the list, which figure got quoted, which clause got flagged, whether anything was promised to a customer that you would not promise yourself. The words are allowed to differ. The decision is not.
 
 So before you trust a new workflow, put the same input through it several times and read the set rather than the one. If the wording moves and the decision holds, you have something you can rely on. If the decision moves, you have found the step where the judgement has been left to the model, and judgement is the thing to take back: a fixed rule, a calculation done outside the model, or a person. That is far easier in [narrow steps you can test one at a time](/guides/scout-drafter-reviewer-pattern/) than in one long prompt, which is the other reason to build it that way.
+
+## Who notices while you are on holiday?
+
+Every check above assumes somebody is there to run it. The spot-check, the known answer, the question about which step produced the wrong sentence: each of those is something a person does on a Tuesday morning, and a fortnight away is a fortnight in which none of them happens. That is worth sorting out before you go rather than on the Monday you get back.
+
+Sort the workflows first, into the ones that may run while nobody is watching and the ones that should stop. The test is the same one the rest of this guide turns on, and it is not about how good the workflow is: it is whether anything leaves the business without a person reading it. A workflow that drafts into your own folder can run all fortnight and be read on your return. One that sends, files, pays or replies to a customer cannot, and for two weeks the honest answer is usually to switch that step off and let the work queue up behind it.
+
+Then name the person who can switch the rest off, and tell them where the switch is. Naming [a second person who could run it, or at least stop it](/guides/getting-an-ai-workflow-past-it-and-legal/) is the reassurance to give IT and legal when a workflow is approved. A holiday is the fortnight when it stops being a formality and gets used.
+
+And expect the failure you are absent for to look different from the three above. Those are all a workflow that carries on producing something, confidently and wrongly. What tends to happen while nobody is there is the opposite: it produces nothing at all, because a connection needed re-authorising, an allowance ran out, or a source moved. No output is wrong, because there is no output, and nobody downstream is waiting for it loudly enough to tell you. A short daily note saying what ran, sent somewhere a colleague also reads, catches that where no amount of checking the output can.
+
+When you are back, do not treat the quiet fortnight as a verified one. Spot-check the period you were away before you act on anything that came out of it.
 
 ## What good failure looks like
 

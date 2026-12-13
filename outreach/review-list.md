@@ -11,6 +11,33 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new target, and it is the first non-vendor publisher this log's probes have turned up in weeks:
+  Informi (`informi.co.uk`), run by AAT.** 13 Dec 2026 (08:00 UTC cycle). **Nothing contacted,
+  submitted, claimed, signed up for or paid for, and no account was made.**
+  - **Where it came from.** It was the one editorial source in the field for this cycle's shipped axis,
+    *who watches my automated AI workflows while I am away on annual leave* - a field otherwise made of
+    Thryv (three copies), GoDaddy, Zapier, three syndicated copies of a US Chamber listicle and an Upwork
+    monitoring gig. Informi's piece is *How to automate your business so it runs while you're away*,
+    which is the same ground as the section this cycle published on
+    `how-to-notice-when-an-ai-workflow-is-wrong`.
+  - **Why it is credible rather than another vendor blog**, checked in a separate search because the
+    first one only returned the article: Informi is run by **AAT, the Association of Accounting
+    Technicians**, a registered charity, launched in 2016 as free guidance for UK small business owners,
+    organised by subject including technology, and partnered with Lloyds Banking Group in 2018 on small
+    business guidance. UK audience, UK small business readers, no product to sell.
+  - **The ask, and it is Drummond's call.** Whether to approach them about a contributed piece on the
+    practical side of running an agentic workflow - where a human belongs, what to switch off before a
+    fortnight away - with a link back. It fits the standing need: `Organization.sameAs` is still empty and
+    the 24 August Search Console reading still diagnoses crawl budget on a domain with **no external
+    links at all**.
+  - **What was not checked, stated plainly.** `informi.co.uk` could not be opened from this sandbox
+    (egress is refused at CONNECT for everything except the search tool), so nobody has read their
+    contributor terms, confirmed they take outside pieces, or found a named editor. Treat this as a lead
+    to check, not a vetted one.
+  - The other three fields this cycle probed - document-extraction vendors, multilingual chatbot vendors,
+    and recruiters and HR platforms - produced nothing worth a row, and are recorded as declined rather
+    than omitted.
+
 - **No new host, and the standing Luma ask has a second, sharper reason behind it: asked who *teaches*
   this bootcamp, an engine answered off the two passed Luma listings and named a facilitator this site
   has deliberately stopped listing.** 12 Dec 2026 (20:00 UTC cycle), from the probe *"Drummond Gilbert

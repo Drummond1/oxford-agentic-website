@@ -381,12 +381,42 @@ words immediately before writing. Do that first. If the field has filled in, clo
 
 ---
 
+### Cluster I - the hire or the workflow
+
+One row added 13 December 2026 (08:00 cycle). **`G-36` is the first row in this file where the buyer is
+not choosing between training providers or between tools, but between a workflow and a person on the
+payroll.** It is `NEEDS INPUT` for a reason the 02:00 cycle had already found this morning, from the
+other direction.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-36 | Should I hire a junior administrator or build an AI workflow instead? | `is-your-ai-workflow-saving-time-or-just-effort` (measures a workflow against the manual job, never against a salary) and `how-to-choose-your-first-agentic-task` (which task, never whether to hire instead) | The same upkeep figure `G-13` asks for. The engine's own closing advice is *"price both options over 12 months, including setup, subscriptions, maintenance and employer on-costs"*, and this site holds no honest number for the maintenance line | NEEDS INPUT |
+
+**Why it is queued and not written.** The gates split, which is unusual here. **Conversion is the
+strongest of any row in this file**: the searcher is deciding where real money goes this quarter, and one
+of the two options is a day that teaches the other. **Winnability is good too** - the field is not an
+institutional wall but sellers on both sides, Employment Hero across six pages, Michael Page, Upwork and
+onlinejobs.ph arguing for the hire, one UK automation agency arguing against it with a £41,000
+first-year cost the engine itself flagged as a sales pitch. What fails is rule 7. The question is
+arithmetic, the arithmetic needs a maintenance figure, and inventing one to beat a field that invented
+theirs is the thing this loop does not do.
+
+**It shares its input with `G-13`, and that is the finding.** `G-13` was sharpened at 02:00 today to ask
+the portfolio ceiling - how many workflows one person can carry - because a buyer asked it from the
+inside. This row asks the same unknown from the outside, before anything is built. **One figure from
+Drummond unblocks two rows**, which makes it the highest-value input named anywhere in this file.
+
+---
+
 ## Rows closed without writing
 
 Keep declines here so no cycle re-pitches them.
 
 | Axis | Why closed |
 |---|---|
+| Who watches my automated workflows while I am away on annual leave? | Probed 13 Dec 2026 (08:00). **Closed because the site now answers it**, shipped the same cycle as a section on `how-to-notice-when-an-ai-workflow-is-wrong` - "Who notices while you are on holiday?". The engine declared the blank itself (*"The search didn't turn up a single standard answer"*) over a field of automation vendors, two GoDaddy skills pages, three syndicated copies of one US Chamber listicle and a freelance monitoring gig: winnable, and the searcher is a buyer who has found the objection that stops them trusting a workflow. It shipped rather than queued because nothing in the honest answer is a fact the site does not hold - the unattended test and the named second person who can stop it are both already published, on that page and on `getting-an-ai-workflow-past-it-and-legal`. **The part that was new is why it is not a fourth cause of failure:** the three causes the page enumerates are all a workflow that keeps producing something wrong, and the failure you are absent for is a workflow that produces nothing at all, which the known-answer check cannot catch because the run never happened. Measurement kept: `annual leave`, `holiday`, `pause`, `usage limit`, `expired` and `reconnect` all counted **0** across the 32 guides. Do not re-pitch |
+| Can an agent read handwritten notes and scanned paper forms into a spreadsheet? | Probed 13 Dec 2026 (08:00). **Closed on both gates, and no input would change it.** Every one of the top ten sells document extraction - lido.app and imagetotable twice each, parseur, docparser, pen-to-print, HandwritingToExcel.com, extrapol8, ScanPilot - with two DEV.to listicles behind them. The 02:00 method rule does not rescue it: the question contains no product noun to strip, and the field is a vendor wall anyway. The modality is genuinely new vocabulary (`handwritten` 0, `scan` 2 across the index) and the searcher is buying a converter, not booking a build day |
+| Can I build an agent that works in two languages, for a business trading in English and French? | Probed 13 Dec 2026 (08:00). **Closed on both gates.** Eighteen results, eighteen vendors, several of them the same vendor served in three locales - IBM watsonx, Crisp, MindStudio, CustomGPT, Jotform, Wonderchat, WotNot, Ada, Twilio, Dante AI, Microsoft Copilot Studio. That is what a field looks like when the question is really a product-selection question. Recorded chiefly so the vocabulary is on file: `translat` and `bilingual` both counted 0 across 992 axes, and the gap is real and worth nothing |
 | If I stop paying for Claude or ChatGPT, what happens to everything the agent learned about my business? | Probed 13 Dec 2026 (02:00). **Closed on both gates, and no input would change it.** New vocabulary - `stop paying`, `cancel my` and `retention` all counted 0 across 987 axes - and an empty result. Not one of the nine sources is a vendor page: they are third-party explainers reading consumer terms, and the engine flagged the conflict itself - *"These sources conflict, so check Anthropic's current help pages."* The answer turns on one vendor's current tier terms, which differ between sources and move month to month, which is the 8 December data-residency ground exactly. Conversion fails as well: this searcher is leaving a tool, not booking a build day |
 | What do you do with the step in the process an agent cannot do - the phone call, the signature, the thing done in the real world? | Probed 13 Dec 2026 (02:00), **twice, and the double probe is the point of the row.** Named with *phone call* in it, the query recruits the voice-agent category (retellai, voiceflow, codiant, jubala, rtcleague, agentmax, turbocall, deepagent - nine of nine selling voice agents) and the engine answers how to automate calls instead. Re-probed with the physical step named neutrally, the field becomes the human-in-the-loop design literature and answers competently: gate at the last irreversible step, hand the person a prepared decision with its source alongside, stop rather than guess, and *"if approval takes as long as doing the task manually, the gate is in the wrong place."* **All four are already published here** - the first three on `where-the-human-goes-in-an-agentic-workflow` since 11 September, the fourth as this loop's 12 December section on `is-your-ai-workflow-saving-time-or-just-effort`. One measurement kept: the offline-step vocabulary counts **0 across all 32 guides**, and it is still one clause inside that page's existing "The test for any step", never a section. **Method note for every later cycle: a probe that names a tool category names the field.** The same question returned a vendor wall or a design literature depending on one noun |
 | Two of us cannot both leave the office on the same day - can one attend this cohort and one the next? | Probed 13 Dec 2026 (02:00). **Closed because a live page already answers it, and it is the first axis in the log whose published answer runs *against* the field's.** `who-should-take-the-seat` has carried "Two of you, and what to do when there is only one seat" since 19 October. The field says stagger; that section says the opposite in terms - two together is *"a better answer than sending one person this year and another next"* - and for the one-seat case it gives the remedy, the task owner goes and you book an hour that week to be shown the thing running. The cover constraint differs from the budget constraint the section was written for; the remedy does not. The field itself is not thin but irrelevant (RCN statutory nursing training, HSE duties, a 2021 university blog, a 2010 council brochure), and the engine declared the blank and told the buyer to *"ask the provider about repeat dates"* - which this site publishes. Do not re-pitch |

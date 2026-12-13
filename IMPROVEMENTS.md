@@ -5175,6 +5175,114 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 13 Dec 2026 (08:00 UTC cycle) - SHIPPED. One `h2` on `how-to-notice-when-an-ai-workflow-is-wrong`: "Who notices while you are on holiday?". The page has told readers for four months how to catch a workflow that has quietly stopped being right, and all six of its checks assume somebody is there on a Tuesday morning to run them. An answer engine declared the blank; the field was automation vendors and one syndicated listicle; both halves of the honest answer were already published here and had never been pointed at the absence. 1 of 210 built files changed, 1 public URL
+
+**What shipped.** One new section on `/guides/how-to-notice-when-an-ai-workflow-is-wrong/`, five
+paragraphs, placed after the three "What if" sections and before "What good failure looks like". It
+sorts workflows into the ones that may run unattended and the ones that should stop for a fortnight
+(on the test the rest of the page turns on: whether anything leaves the business without a person
+reading it), tells the reader to name the person who can switch the rest off and show them the
+switch, and then makes the point the page did not previously hold - **the failure you are absent for
+is the opposite shape to the three it enumerates.** Those are all a workflow that keeps producing
+something, confidently and wrongly. The absent failure is a workflow that produces nothing at all,
+because a connection needed re-authorising, an allowance ran out or a source moved; and the page's
+strongest check, the known answer you re-run, cannot catch a run that never happened. It closes by
+telling the reader not to treat the quiet fortnight as a verified one on their return.
+
+**Why this and not a guide.** The guide queue carries **no `READY` row** - all 33 live candidates in
+`seo-data/guide-pipeline.md` are `NEEDS INPUT`, plus one `HELD` - so rule 6 had nothing to publish
+from, which is the fifth consecutive cycle in that position. The known-candidate rule allows one Q&A
+or section refresh per cycle and two per day; the 02:00 cycle used neither, so one slot remains free
+after this.
+
+**The evidence, in the order it arrived.** Four axes, chosen after reading the index of **992
+distinct question strings** in `seo-data/geo-citations.md` (**996** after this cycle's rows) and
+probing the candidate vocabulary against it first. All four came back with oxfordagentic.com absent.
+
+1. **Handwritten notes and scanned paper into a spreadsheet.** Closed. Every one of the top ten sells
+   document extraction. The 02:00 method rule - strip the product nouns and re-ask before closing on
+   winnability - does not rescue it, because the question contains no product noun to strip.
+2. **An agent working in English and French.** Closed. Eighteen results, eighteen vendors, several
+   the same vendor served in three locales. That is what a field looks like when the question is
+   really a product-selection question.
+3. **Hire a junior administrator or build a workflow?** **Queued as `G-36`, and it is the most
+   commercially interesting row this file has added in a fortnight.** Conversion is the strongest of
+   any row in the queue: the buyer is deciding where real money goes this quarter and one of the two
+   options is a day that teaches the other. Winnability is good too, because the field is not an
+   institutional wall but sellers on both sides - Employment Hero across six pages, Michael Page,
+   Upwork and onlinejobs.ph for the hire, a UK automation agency against it with a £41,000
+   first-year cost the engine itself flagged as a sales pitch. **It fails rule 7 and only rule 7.**
+   The engine's own closing advice is *"price both options over 12 months, including setup,
+   subscriptions, maintenance and employer on-costs"*, and this site holds no honest maintenance
+   figure. **That is the same unknown `G-13` was sharpened to ask at 02:00 this morning, from the
+   inside instead of the outside, so one figure from Drummond now unblocks two rows** - which makes
+   it the highest-value input named anywhere in the queue.
+4. **Who watches the workflows while you are away.** This cycle's change. The engine declared the
+   blank in its own words (*"The search didn't turn up a single standard answer"*) over Thryv in
+   three copies, two GoDaddy skills pages, three syndicated copies of one US Chamber listicle, Zapier,
+   an Upwork monitoring gig and one genuine UK publisher. No institutional wall and no platform vendor
+   writing about its own product, so it is winnable; and the searcher is a small business owner who
+   already runs workflows and has hit the objection that stops them trusting one.
+
+**The measurement that made it shippable rather than queueable.** Across the 32 guides, `annual
+leave`, `holiday`, `pause`, `usage limit`, `expired` and `reconnect` all count **0**, and
+`unattended` counts 2 - so the vocabulary is genuinely absent. But **not one sentence of the section
+needed a fact this site does not hold.** The unattended test is already on the page it joins, and the
+named second person who can stop a workflow has been published on
+`getting-an-ai-workflow-past-it-and-legal` since September as the reassurance to give IT and legal.
+Both were pointed at the absence rather than invented. That is the line between this and `G-36`,
+which needed a number and therefore waited.
+
+**Search Console: unavailable from this cloud session**, as on every cycle since 4 December. No
+export newer than `seo-data/2026-12-04-search-console.md` exists in `seo-data/`, and
+`seo-data/search-console-latest.{json,md}` have still never existed in git history. The *Search
+Console export* workflow succeeded again at 20:58 UTC on 12 December and wrote nothing, which is
+STATE.md task 4 behaving exactly as that task says it will while the `GSC_SERVICE_ACCOUNT_KEY` secret
+is absent. Six consecutive green-and-empty runs. Nothing was estimated or fabricated.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, before and after the edit: 69 pages,
+**3,367 internal links resolve** (3,366 before, the one new link being the cross-link to
+`getting-an-ai-workflow-past-it-and-legal`), 69 pages schema-valid, 21 Event nodes, 23 `FAQPage`
+nodes, 1,593 resolving graph references, 59 well-formed breadcrumb trails, titles and descriptions
+unique, all six date assertions pass. The `FAQPage` node on the changed page was read out of the
+built HTML and now carries **four** questions, the new heading among them with its own section as the
+`acceptedAnswer`; `faqsFromQuestionHeadings` reads the rendered page, so the node can only repeat
+what a reader sees. Voice checked against the banned list, the em-dash rule and British spelling: all
+clean. The outbound checker reports 0/11 third-party links reachable, which is this sandbox's egress
+policy and a warning, not a failure.
+
+**Browser inspection, which is the gate on shipping at all.** Chromium through Playwright against
+`dist/` served locally, the changed page at **375px** and **1280px**, scrolled to the new heading.
+Horizontal overflow **0px at both widths**, heading rendered in the guide's own display face, body
+copy and the gold link unchanged, the cookie bar sitting where it always does. Screenshots were read,
+not just captured.
+
+**Production could not be read directly.** `oxfordagentic.com` is refused at CONNECT by this
+session's egress proxy, so `build.txt` could not be fetched for a third consecutive cycle; the
+deployment state was read through the GitHub API instead - latest *Deploy to GitHub Pages* **success
+on `75f9a5a`** at 02:08 UTC, `origin/main` at that same SHA, no run in progress. `luma.com` is
+refused too, so no event fact was re-verified against the live pages; nothing in this commit touches
+a date, venue, price or availability claim, so nothing depended on it. **Another session is active:**
+PR #10 (*Add the Bootcamp for Consultants and Small Business Owners*) had CI pass at 07:55 UTC on a
+branch. It is not on `main`, so it neither blocks this cycle nor is touched by it.
+
+**Off-page: one new target, the first non-vendor publisher these probes have surfaced in weeks.**
+**Informi** (`informi.co.uk`), run by **AAT, the Association of Accounting Technicians**, a
+registered charity, launched 2016 as free guidance for UK small business owners, verified in a second
+search rather than assumed. It was the one editorial source in this cycle's shipped field, with a
+piece on automating a business so it runs while you are away - the same ground as the section
+published here today. Added to `outreach/review-list.md` as a lead to check, with the honest caveat
+that the site itself could not be opened from this sandbox, so nobody has read their contributor
+terms or found a named editor. Nothing contacted, submitted, claimed or paid for, and no account was
+made. The other three fields produced nothing worth a row.
+
+**Expected benefit.** A question an answer engine says nothing in its field answers, now answered on
+a page that already ranks for the family, in the buyer's own vocabulary and inside a `FAQPage` node
+an engine can quote. It also repairs a real hole in the page's argument, which matters more than the
+query: a reader who followed all six checks and then went on holiday had been given no instruction
+for the fortnight, and the failure that visits in their absence is the one shape their checks cannot
+see.
+
 ### 13 Dec 2026 (02:00 UTC cycle) - NO SITE CHANGE. Four new axes, four absences, one queued and three closed - and the closure worth reading is the first in this log whose published answer runs *against* the field's advice. Plus a method finding that costs nothing and may have cost earlier cycles something: a probe that names a tool category names the field, and the same question came back a vendor wall or a design literature depending on one noun. 0 of 210 built files changed, 0 public URLs
 
 **Why nothing shipped, stated first because it is the decision.** Three of the four axes close on

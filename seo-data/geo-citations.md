@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **992 distinct question strings** (recounted 13 December 2026, 02:00 cycle, after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **996 distinct question strings** (recounted 13 December 2026, 08:00 cycle, after that cycle's four rows; it read 992 immediately before them, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **980 `No`, 27 `Yes` and 6 `YES`**, across
-**992 distinct question strings** (recounted 13 December 2026, 02:00 cycle; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **980 probes
+match finds none of those six - the file now holds **984 `No`, 27 `Yes` and 6 `YES`**, across
+**996 distinct question strings** (recounted 13 December 2026, 08:00 cycle; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **984 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,74 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-13 (08:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE ONE THAT SHIPPED IS A HOLE UNDER EVERY CHECK THIS SITE PUBLISHES: THE PAGE THAT TELLS YOU HOW TO NOTICE A WORKFLOW GOING WRONG ASSUMED, IN ALL SIX OF ITS CHECKS, THAT SOMEBODY WAS THERE TO RUN THEM
+
+Engine: web search, this session's tool, standard mode on all four. The tool reports US-only
+results, so no country claim is made here. Four axes, all four absent from the index of
+**992 distinct question strings**, counted with the corrected two-arm command in this file's
+header before the questions were chosen (**996** after this cycle's rows). None returns
+oxfordagentic.com.
+
+**One shipped.** Axis 4 is this cycle's change: one `h2` on
+`how-to-notice-when-an-ai-workflow-is-wrong`, "Who notices while you are on holiday?". Axes
+1 and 3 close on winnability, axis 2 is queued. Budget: this is the second cycle of 13
+December, the 02:00 cycle used neither of the day's two Q&A slots, so one of the two remains
+free after this change.
+
+| Question | oxfordagentic.com cited? | What else ranks |
+|---|---|---|
+| can an AI agent read handwritten notes and scanned paper forms and put them into a spreadsheet small business UK no coding | **No** (not in top 10) | lido.app (twice), parseur, docparser, imagetotable (twice), pen-to-print, HandwritingToExcel.com, extrapol8, ScanPilot on Capterra, two DEV.to listicles, a Microsoft Excel forum thread, Digital Trends - document-extraction vendors selling the answer, every one |
+| build an AI agent that works in two languages for a business that trades in English and French no coding | **No** (not in top 10) | IBM watsonx (two locales), Crisp (three locales), MindStudio, CustomGPT (twice), Jotform, Wonderchat, WotNot, Ada, Twilio, Dante AI, growwstacks, Hostinger, useinvent, Microsoft Copilot Studio - eighteen results, eighteen vendors |
+| should I hire a junior administrator or build an AI workflow instead small business UK | **No** (not in top 10) | Employment Hero (six pages), Michael Page, Upwork (twice), onlinejobs.ph, itjobswatch, Sage, Clutch, lilachbullock (twice), rockingtech.co.uk - recruiters and HR platforms on one side, an automation agency on the other, both selling the option they argue for |
+| who watches my automated AI workflows while I am away on annual leave small business two weeks | **No** (not in top 10) | Thryv (three copies), GoDaddy (twice), US Chamber of Commerce (three copies), Zapier, an Upwork monitoring gig, informi.co.uk, sagnikbhattacharya.com, Vendasta, gotchamobi, a pages.dev blog |
+
+**Reading, axis by axis.**
+
+1. **Handwriting and scanned paper into a spreadsheet.** Closed on winnability, and the field
+   is as clean an example as this file holds: every one of the top ten sells document
+   extraction. The method rule added at 02:00 - strip the product nouns and re-ask before
+   closing on winnability alone - does not rescue it, because the question contains no product
+   noun to strip. `handwritten` counted 0 in the index and `scan` 2, so the modality is new;
+   the field is not contestable and the searcher is buying a converter, not a build day.
+2. **Two languages.** Closed on both gates, and recorded mainly so the vocabulary is on file:
+   `translat` and `bilingual` both counted 0. Eighteen results and eighteen vendors, several
+   of them the same vendor served in three locales, which is what a field looks like when the
+   question is really a product-selection question. Nothing here converts to a day in Oxford.
+3. **A junior hire or a workflow.** The most interesting decline. The vocabulary is new
+   (`junior` 0) and the buyer is weighing real money, so it converts; and the field is not an
+   institutional wall but sellers on both sides - recruiters and an HR platform arguing for the
+   hire, an automation agency arguing against it, with a £41,000 first-year cost figure the
+   engine itself flagged as a sales pitch. **It is queued, not written**, because the engine's
+   own closing advice is the reason: *"price both options over 12 months, including setup,
+   subscriptions, maintenance and employer on-costs."* The honest version of that runs through
+   an upkeep figure this site does not hold, which is the second half of `G-13`'s input,
+   sharpened at 02:00 this morning for exactly this reason. Filed as `G-36`.
+4. **Who watches it while you are away. This cycle's change.** The engine declared the blank
+   itself - *"The search didn't turn up a single standard answer"* - over a field of automation
+   vendors, two GoDaddy skills pages, three syndicated copies of a US Chamber listicle and one
+   freelance monitoring gig. No institutional publisher, no platform vendor writing about its
+   own product, so it is winnable; and the searcher is a small business owner who already runs
+   workflows and has found the objection that stops them trusting one, which is the booking
+   conversation.
+
+   **What made it shippable rather than queueable is that nothing in the honest answer is a
+   fact this site does not hold.** The measurement: across the 32 guides, `annual leave`,
+   `holiday`, `pause`, `usage limit`, `expired` and `reconnect` all count **0**, and
+   `unattended` counts 2. So the vocabulary is absent. But both halves of the answer are
+   already published and only had to be pointed at the absence - the unattended test
+   (*"whether anything leaves the business without a person reading it"*) and the named second
+   person who can stop it, which `getting-an-ai-workflow-past-it-and-legal` has carried as the
+   reassurance to give IT and legal.
+
+   **The part that is new, and the reason the section is not a restatement:** the failure you
+   are absent for is the opposite shape to the three this page already enumerates. All three of
+   those are a workflow that keeps producing something, confidently and wrongly. The absent
+   failure is a workflow that produces nothing at all - a connection that needed
+   re-authorising, an allowance that ran out, a source that moved - and the page's own
+   strongest check, the known answer you re-run, cannot catch a run that never happened. That
+   is a hole under the whole page, not a fourth cause, which is why the heading is not a fourth
+   *"What if"*.
 
 ## 2026-12-13 (02:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND ONE OF THEM IS THE FIRST AXIS IN THIS FILE THAT A LIVE PAGE ANSWERS *AGAINST* THE FIELD: ASKED WHETHER TWO PEOPLE WHO CANNOT BOTH LEAVE THE OFFICE SHOULD STAGGER ACROSS COHORTS, THE FIELD SAYS STAGGER AND `who-should-take-the-seat` HAS SAID THE OPPOSITE SINCE 19 OCTOBER
 
