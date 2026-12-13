@@ -5175,6 +5175,112 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 13 Dec 2026 (09:00 UTC cycle) - NO SITE CHANGE. Ten measurement axes over all 69 built pages at 375, 768 and 1280px, every one new to this file, and the site is clean on all ten. The three axes that returned findings in bulk - 900, 6,340 and 68 readings - are each one instrument artefact, named here with the correction so no cycle re-derives them as defects. 0 of 210 built files changed, 0 public URLs
+
+**What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked the GEO and content
+side and shipped an `h2` onto `how-to-notice-when-an-ai-workflow-is-wrong`. This one worked the structural,
+interaction and metadata side from scratch, against a local server of the built tree at the same SHA.
+
+**Controls first, 207 page-width loads over 69 pages at 375, 768 and 1280px.** Zero horizontal overflow,
+zero images without `alt`, zero form controls without a label, zero page errors. The only non-200 is
+`/404`, which is a 404 by construction.
+
+**The ten axes, none of which appears in the 1, 5, 7, 8, 9, 10, 11 or 12 December sweeps:**
+
+1. **Duplicate `id` attributes**, every element carrying one, 69 pages x 3 widths: **zero**. Worth having
+   because a duplicate `id` silently breaks `aria-labelledby`, `label[for]` and every in-page fragment link
+   at once, and nothing in the build gate would catch it.
+2. **Dangling idref attributes** - `for`, `aria-labelledby`, `aria-describedby`, `aria-controls`,
+   `aria-owns`, `aria-details`, `aria-errormessage`, `list` and `form`, every token resolved against the
+   live DOM: **zero**. The phone menu's `aria-controls="mobile-nav"` resolves on all 69.
+3. **Label in name (WCAG 2.5.3)**, every `a`, `button`, `[role=button]` and `summary` carrying an
+   `aria-label` or `aria-labelledby`: **900 readings, zero defects.** 204 are the back-to-top control,
+   whose visible content is the glyph `↑` against the name "Back to top"; the remaining 696 are the
+   guides' `#` heading handles against "Link to section: ...". **2.5.3 binds the visible *text* label, and
+   a lone glyph is not one** - a naive check that normalises the glyph to a word reports 900 findings and
+   every one is correct markup.
+4. **Phone-menu keyboard behaviour at 375px**, the disclosure opened and closed four ways. `aria-expanded`
+   tracks the state; Escape closes it from the toggle and from inside; **focus returns to the toggle on
+   Escape from the first and the third menu link**, which is the half that usually goes missing; an outside
+   click closes it; the page behind still scrolls, which is the 11 December decision and is why no focus
+   trap is owed here. Nothing to fix.
+5. **Desktop nav keyboard order at 1280px.** The three "Bootcamps" dropdown children are
+   `visibility: hidden` until the menu opens and are correctly **skipped** by Tab rather than being
+   focusable-but-invisible. The parent "Bootcamps" is itself a link to `/bootcamps/`, so the keyboard route
+   to all three pages exists. This is the other side of the 12 December `innerText` artefact and it holds.
+6. **Smallest rendered font size**, every visible text node on 69 pages at three widths: **6,340 readings
+   under 14px and not one is body copy.** Every reading is 13px, the design system's label token, in 30
+   classes - eyebrows, footer labels, button labels, `quote__cite`, `quote__role`, `agenda__time`,
+   bylines - plus one 11.2px decorative `quote__monogram`. The 136 bare `<p>` hits are the footer's
+   copyright and strapline row, twice per page. **No paragraph of reading copy renders below 16px.**
+7. **Fixed-element occlusion at the foot of the page, 375px**, every page scrolled to its end: 68 readings
+   of a full-width fixed bar, all of them **the consent banner**, and **zero of them cover content inside
+   `<main>`**. The Cohort 5 booking bar is the other fixed element and it clears the copy, as recorded on
+   12 December.
+8. **Table semantics:** there is **no `<table>` anywhere in the built site**, so no unscoped `<th>` and no
+   uncaptioned data table. Recorded so the axis is not re-run.
+9. **Metadata completeness over all 69 built pages.** Canonical on 69 of 69; `og:image`, `twitter:card`
+   and `meta description` on 67 of 67 real pages - the two misses are `/team/josh-lawman/` and
+   `/home-original/`, which are Astro **redirect stubs** carrying `noindex` and a canonical to their
+   target, exactly as they should. **57 distinct `og:image` values**, one per page, no shared fallback.
+   `og:title` differs from `<title>` on zero pages. **Zero meta descriptions over 160 characters.** Three
+   titles over 60 - `/first-workflow-picker/` (85), `/second-brain-interest/` (73) and
+   `/first-workflow-picker/thanks/` (61) - and **all three are `noindex, follow`**, which is why
+   `check-schema.mjs` is right not to flag them.
+10. **Redirect and trailing-slash hygiene.** The build holds exactly two redirect stubs, and **no page
+    links either one**; and **no internal link omits the trailing slash** on a directory page, so no
+    internal click spends a 301. The build's link check resolves files, not HTTP status, so neither of
+    these was previously covered.
+
+**One further check with nothing to report.** The four forms (`/apply/`, `/second-brain-interest/`,
+`/first-workflow-picker/`, `/ceo-roundtable/`) were read field by field: every control labelled,
+`autocomplete` on every personal field, `inputmode` where it earns its place, an `alert` and a `status`
+live region on `/apply/`, and the `_gotcha` honeypot already carrying both `tabindex="-1"` and
+`autocomplete="off"` on all four. Nothing here is the loop's to change in any case - form changes are
+Drummond's - and nothing here needs changing.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 69 pages, **3,367 internal links resolve**, 69
+pages schema-valid, 21 Event nodes, 23 `FAQPage` nodes, 1,593 resolving graph references, 59 well-formed
+breadcrumb trails, titles and descriptions unique, all six date assertions pass. `npm run check:flags`
+passes on the all-on and all-off builds. `npm run check` (astro check) still asks for an interactive
+install and was not run, as recorded before. Screenshots at 375 and 1280px of `/`, `/events/`,
+`/events/oxford-agentic-bootcamp-cohort-5/`, `/guides/`, `/bootcamps/oxford-agentic-bootcamp/`, `/team/`
+and `/testimonials/` were read, not merely taken, with the consent banner accepted first and every page
+scrolled end to end so the reveals had run.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap and no `llms` file changes. The only file in this commit is `IMPROVEMENTS.md`.
+
+**Board state before anything was touched.** HEAD arrived detached at `1d4d1e7` while the local `main` ref
+sat **one commit behind** at `75f9a5a`; a fetch confirmed `1d4d1e7` is `origin/main`'s tip and `main` was
+fast-forwarded onto it before anything was measured. This is the trap rule 0 exists for, and it has now
+caught the loop on consecutive days. Tree clean. `Deploy to GitHub Pages` and `CI` both `completed/success`
+for `1d4d1e7`, finished 08:10 UTC, **nothing queued and nothing in progress**, re-checked immediately
+before the push. **Production could not be read** - `oxfordagentic.com`, `www.oxfordagentic.com` and
+`drummond1.github.io` are all refused at CONNECT by the egress proxy (HTTP 403), as on every cycle since
+12 October - so deployment state came from the Actions API and the inspection ran against a local preview
+of the same SHA. **No event fact was read or touched**: no date, venue, capacity, price or availability.
+**Eight open pull requests, none touched** - #1 and #3 the known-stale leftovers, #4, #5, #6, #7, #8 and
+#10 Drummond's branches.
+
+**Nothing was shipped, and the reason is not that nothing was looked at.** Ten axes came back clean, and
+the two content candidates that surfaced while reading the screenshots are both already closed in this
+file: the Cohort 5 page carrying Cohort 1's proof band is **backlog 22**, and "See what happened" on cards
+for cohorts with no `outcomes` is **backlog 93**, which reserved both remedies for Drummond. Neither was
+re-opened.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds no `READY` row. **A queue with
+no `READY` row means no guide ships.** Search Console is still unavailable from this checkout -
+`GSC_SERVICE_ACCOUNT_KEY` is unset, no `search-console-latest.*` exists - so this cycle ran under rule 5.
+
+**Expected benefit.** None to the site, and saying otherwise would be dishonest about a commit that changes
+no page. The benefit is a dated confirmation that the structural, interaction and metadata surface is clean
+on 13 December, ten axes wider than any previous sweep, plus three named instrument artefacts that would
+otherwise cost a future cycle its measurements. **For Drummond, unchanged:** STATE.md task 4 (the Search
+Console service account) is the one item that unblocks rule 4, and backlog 22 (outcomes for the five most
+recent cohorts) is still the biggest piece of proof the site is missing - the Cohort 5 page sells a
+January 2027 day on evidence from July 2026.
+
 ### 13 Dec 2026 (08:00 UTC cycle) - SHIPPED. One `h2` on `how-to-notice-when-an-ai-workflow-is-wrong`: "Who notices while you are on holiday?". The page has told readers for four months how to catch a workflow that has quietly stopped being right, and all six of its checks assume somebody is there on a Tuesday morning to run them. An answer engine declared the blank; the field was automation vendors and one syndicated listicle; both halves of the honest answer were already published here and had never been pointed at the absence. 1 of 210 built files changed, 1 public URL
 
 **What shipped.** One new section on `/guides/how-to-notice-when-an-ai-workflow-is-wrong/`, five
