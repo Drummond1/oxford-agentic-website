@@ -5175,6 +5175,106 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 13 Dec 2026 (14:00 UTC cycle) - NO SITE CHANGE. Six new GEO axes, six absences, and not one of them survives all three gates: four fields are walls, and the two that are winnable and converting stop at the same hours-per-month figure three queue rows now want. One new editorial backlink lead. 0 of 210 built files changed, 0 public URLs
+
+**Board state before anything was touched.** HEAD arrived detached at `6c52db9`, which a fetch confirmed
+is `origin/main`'s tip, so rule 0's trap did not bite this time. Tree clean. `Deploy to GitHub Pages` and
+`CI` both `completed/success` for `6c52db9`, finished 09:15 UTC, nothing queued and nothing in progress.
+**Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP
+403), as on every cycle since 12 October - so deployment state came from the Actions API and the
+inspection ran against a local server of the built tree at the same SHA. **No event fact was read or
+touched**: no date, venue, capacity, price or availability.
+
+**Search Console: unavailable from this checkout.** `GSC_SERVICE_ACCOUNT_KEY` is unset and no
+`search-console-latest.*` export exists, so there is nothing newer than the 4 December reading in
+`seo-data/`. That reading's two rule-4 candidates were both worked on 4 December -
+`agentic-ai-for-finance-teams` at 16:30 and `scout-drafter-reviewer-pattern` at 20:00 - `/events/`
+carries its standing "leave it" at position 13.2, and `oxford generative and agentic ai programme` (86
+impressions) is a competitor's programme name by standing decision. So this cycle ran under rule 5, as
+every cycle since has. No figure here is estimated and none is new.
+
+**Two known candidates re-checked before anything else, and both are already done.** The IndexNow
+mapping for `src/lib/home.ts` reads `['src/lib/home.ts', '/']` in `scripts/indexnow-ping.mjs`, so a
+homepage FAQ edit no longer pings 44 URLs. And the passed-cohort tense sweep holds: the build's own date
+gate passes all six assertions, `when-ai-executive-cohorts-run` has the September, November and December
+days in the past tense with 28 January named as the next on sale, and the Second Brain guides say dates
+for the next cohort are being confirmed.
+
+**The evidence, in the order it arrived.** Six axes, chosen after reading the index of **996 distinct
+question strings** in `seo-data/geo-citations.md` in full - not grepped - and all six absent from it
+(**1,002** after this cycle's rows; verdicts now 990 `No`, 27 `Yes`, 6 `YES`). All six came back with
+oxfordagentic.com absent.
+
+1. **Customer data in staff members' own personal ChatGPT accounts.** Closed on both gates. The field is
+   the ICO's disclosure log plus LegalVision and Sprintlaw publishing lead magnets, and the honest answer
+   is a data-protection answer this site is not a source on - the 9 December engagement-letter ground.
+2. **Stop paying the marketing agency retainer and build in house?** **Queued as `G-37`.** No
+   institutional wall, sellers on both sides, and the buyer is moving a four- or five-figure annual
+   spend toward a capability one of our days teaches. It fails rule 7 alone, on the engine's own closing
+   advice: *"check your actual retainer cost, then ask whether someone internal can own and maintain the
+   workflows."* This site publishes no honest upkeep figure. `retainer` counts 0 across `src/`.
+3. **Will customers notice, and will it feel less personal?** Closed on winnability: five Salesforce
+   pages, BT and Sage, with one syndicated feature run three times behind them. Platform vendors writing
+   about their own product is the case the probe rule names.
+4. **Is the day suitable for a junior member of staff or an apprentice?** Closed. New as a question - the
+   one `apprentice` row in the index asks whether the levy can *pay* - but the field is Imperial,
+   Cambridge, Oxford's own OeRC, Cardiff, Exeter and LSBU, and `who-should-take-the-seat` answers half
+   of it already.
+5. **Knowledge locked in one retiring person's head.** Queued as a **sharpening of `G-01`** rather than a
+   new row, because it wants exactly the input `G-01` has waited on since 7 December. The engine said
+   plainly it *"didn't turn up UK small-business-specific guidance"*, so the frame is open; but the
+   honest answer is a claim about what a day can do with one person's undocumented practice, and this
+   site holds no such evidence. `tacit` counts 0 across `src/`.
+6. **Prospect research and sales follow-ups.** Closed on winnability, and the purest vendor wall in the
+   log: seven of the results are one Salesforce page in seven locales. `prospect` counts 0 in the index
+   and 0 across `src/`, so the task frame is recorded rather than omitted.
+
+**The finding worth carrying forward.** Three queue rows now stop at one number. `G-13` asks how many
+workflows one person can carry, `G-36` asks whether to build instead of hiring, and `G-37` asks whether
+to build instead of buying. **One honest hours-per-month figure from Drummond unblocks all three**, and
+it is now the highest-value input named anywhere in `seo-data/guide-pipeline.md`.
+
+**One freshness candidate was examined and deliberately left alone.** `when-ai-executive-cohorts-run`
+cites Oxford's own online generative and agentic AI programme as having listed two 2026 start dates,
+16 September and 11 November, *"checked on its own page, 31 August 2026"*. Both dates have now passed, so
+the page's evidence is in the past. A search suggested no 2027 dates are listed yet, but
+`www.sbs.ox.ac.uk` does not resolve from this sandbox and a search summary is not a check. The existing
+sentence is explicitly date-stamped and was true when checked, so rule 7's third option applies: leave it
+unchanged rather than rewrite it on an unverified reading. **Recorded so a cycle with browser access can
+finish it.**
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` carries **no `READY` row** - every
+live candidate is `NEEDS INPUT`, plus one `HELD`. **A queue with no `READY` row means no guide ships.**
+New guides published this week (Mon 7 - Sun 13 Dec, Europe/London): **0**; the newest `publishDate` in
+`src/content/guides/` is 20 October 2026. The known-candidate rule allows one Q&A or section refresh per
+cycle and two per day: the 08:00 cycle used one, this cycle used none, so one slot is still free today.
+
+**Off-page.** One new lead added to `outreach/review-list.md`: **HRreview (`hrreview.co.uk`)**, the only
+UK editorial voice in a field otherwise made of SHRM, Deloitte, APQC and ATD. Nothing contacted,
+submitted, claimed or paid for, and the site could not be opened from here, so contributor terms are
+unread. It is also dependent: the piece it would carry needs the same `G-01` input.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, including the internal link check, the
+outbound link check and the JSON-LD/SEO schema check; all six date assertions pass. The built tree was
+served locally and read at 375 and 1280px with a headless Chromium -
+`/guides/when-ai-executive-cohorts-run/` and `/guides/how-to-notice-when-an-ai-workflow-is-wrong/`,
+consent accepted and each page scrolled end to end: HTTP 200, zero horizontal overflow, zero page errors
+at both widths, and the 08:00 cycle's new section renders with its updated date. Screenshots were read,
+not merely taken.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page,
+no sitemap and no `llms` file changes. This commit holds four files, all of them the loop's own memory:
+`IMPROVEMENTS.md`, `seo-data/geo-citations.md`, `seo-data/guide-pipeline.md` and
+`outreach/review-list.md`.
+
+**Expected benefit.** None to the site, and claiming otherwise would be dishonest about a commit that
+changes no page. The benefit is six axes permanently off the list of things to re-probe, two of them
+converted into queue rows that name their one missing input, one editorial backlink lead, and a named
+freshness job left for a cycle that can reach `sbs.ox.ac.uk`. **For Drummond, unchanged and now sharper:**
+the hours-per-month upkeep figure unblocks three queue rows at once; STATE.md task 4 (the Search Console
+service account) is the one item that unblocks rule 4; and backlog 22 (outcomes for the five most recent
+cohorts) is still the biggest piece of proof the site is missing.
+
 ### 13 Dec 2026 (09:00 UTC cycle) - NO SITE CHANGE. Ten measurement axes over all 69 built pages at 375, 768 and 1280px, every one new to this file, and the site is clean on all ten. The three axes that returned findings in bulk - 900, 6,340 and 68 readings - are each one instrument artefact, named here with the correction so no cycle re-derives them as defects. 0 of 210 built files changed, 0 public URLs
 
 **What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked the GEO and content

@@ -85,7 +85,7 @@ The site has guides by function (finance, consultants, public sector) and almost
 
 | ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
 |---|---|---|---|---|
-| G-01 | Can AI turn the way I do a task into a written procedure my team can follow? | none | One SOP a cohort attendee built, and what it replaced | NEEDS INPUT |
+| G-01 | Can AI turn the way I do a task into a written procedure my team can follow? **Sharpened 13 Dec 2026 (14:00): the buyer with the most at stake is not tidying a process, he is losing one - "our processes are all in one long-serving employee's head and he retires in the spring". Same input, higher stakes, and a field the engine itself said has no UK small-business answer.** | none - and the vocabulary is absent too: `tacit` counts 0 across `src/`, and the only `retir` hit in the 32 guides is an unrelated sentence about retiring a candidate task | One SOP a cohort attendee built, and what it replaced. **Added 13 Dec: whether anyone has used a day to capture how one person does a job that is written down nowhere, and how far they got by 17:00** | NEEDS INPUT |
 | G-02 | Can AI build my monthly board pack from the spreadsheets we already have? | `agentic-ai-for-finance-teams` (verdict only) | Whether anyone has built this on the day, and how far they got | NEEDS INPUT |
 | G-03 | Can AI write client proposals and quotes from my own past proposals and pricing? | `agentic-ai-for-consultants` (adjacent) | One real example, and the pricing caveat he would insist on | NEEDS INPUT |
 | G-04 | Can AI turn my meeting notes into the follow-up actions my team actually does? | none | His own stack, and the failure mode he has hit | NEEDS INPUT |
@@ -408,12 +408,42 @@ Drummond unblocks two rows**, which makes it the highest-value input named anywh
 
 ---
 
+### Cluster J - the supplier you already pay
+
+One row added 13 December 2026 (14:00 cycle). **`G-37` is `G-36` with the money already leaving the
+business every month.** `G-36` asks whether to hire instead of building; this one asks whether to stop
+paying an outside supplier who does the work today. It is the third row to stop at the same missing
+figure.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-37 | Should we stop paying our marketing agency (or any outsourced retainer) and build the AI workflows in house? | `in-house-ai-day-or-send-people-to-a-cohort` (in-house training against an open cohort, never in-house *work* against a supplier) and `is-your-ai-workflow-saving-time-or-just-effort` (measures a workflow against the manual job, never against an invoice) | The same upkeep figure `G-13` and `G-36` ask for, and the honest ceiling: which parts of a retainer a workflow built in a day can actually take over, and which it cannot | NEEDS INPUT |
+
+**Why it is queued and not written.** Winnability is fine - the field is sellers on both sides, four
+pages from one marketing consultant, two from an SEO agency, JDR Group and BM Magazine arguing for
+agencies, and an AI agency arguing against them - with no institutional wall anywhere. Conversion is
+strong, because the buyer is moving a four- or five-figure annual spend and one of the two options is a
+day that teaches the other. What fails is rule 7, and on the same line as `G-36`: the engine's own bottom
+line was *"check your actual retainer cost, then ask whether someone internal can own and maintain the
+workflows"*, and this site publishes no honest upkeep figure to set against a retainer. `retainer`
+counts 0 across `src/`.
+
+**Three rows, one figure.** `G-13` asks how many workflows one person can carry, `G-36` asks whether to
+build instead of hiring, and `G-37` asks whether to build instead of buying. All three stop at an
+hours-per-month number Drummond can give in one sentence and nobody here may invent.
+
+---
+
 ## Rows closed without writing
 
 Keep declines here so no cycle re-pitches them.
 
 | Axis | Why closed |
 |---|---|
+| Staff putting customer information into their own personal ChatGPT accounts | Probed 13 Dec 2026 (14:00). **Closed on both gates.** New vocabulary (`personal account` 0 across 996 axes; the one `shadow` row is about standardising tools, not about data leaving the business), and the clearest institutional wall this file has drawn in a fortnight: the ICO's own disclosure log twice, LegalVision three times, Sprintlaw five times, IT Pro twice, a chamber of commerce and the Australian privacy regulator. Rule 7 is the binding half anyway - the honest answer is a data-protection answer, and this site is not a source on UK GDPR, which is the 9 December engagement-letter ground. `getting-an-ai-workflow-past-it-and-legal` is about getting a workflow approved, not about staff who never asked |
+| Will customers notice, and will an agent make a small business feel less personal? | Probed 13 Dec 2026 (14:00). **Closed on winnability.** Five Salesforce pages, BT Business and Sage: platform vendors writing about their own product, which the probe rule names outright, with CIO and itnews running the same syndicated feature three times behind them. The objection is real - `impersonal` and `personal touch` both count 0 across `src/` - and `where-the-human-goes-in-an-agentic-workflow` already carries the part of the answer this site can stand behind. Nothing here is worth contesting Salesforce for |
+| Is a one-day hands-on AI workshop suitable for a junior member of staff or an apprentice? | Probed 13 Dec 2026 (14:00). **Closed.** Genuinely new as a question - the one `apprentice` row in the index asks whether the levy can *pay*, not whether the day *suits* - but the field is Imperial (four pages), Cambridge (five), Oxford's own OeRC, Cardiff, Exeter and LSBU, and a university wall is not winnable. Half of it is answered already: `who-should-take-the-seat` decides which person goes |
+| Can an agent research prospects and draft sales follow-ups for a small B2B business? | Probed 13 Dec 2026 (14:00). **Closed on winnability, and it is the purest vendor wall in this file**: seven of the results are one Salesforce page served in seven locales, with Apollo, Instantly, ActiveCampaign, Make, ClickUp, JustCall and RelevanceAI behind it, and two Upwork gigs selling the build. The task frame was new (`prospect` counts 0 in the index and 0 across `src/`), which is why it is recorded rather than omitted |
 | Who watches my automated workflows while I am away on annual leave? | Probed 13 Dec 2026 (08:00). **Closed because the site now answers it**, shipped the same cycle as a section on `how-to-notice-when-an-ai-workflow-is-wrong` - "Who notices while you are on holiday?". The engine declared the blank itself (*"The search didn't turn up a single standard answer"*) over a field of automation vendors, two GoDaddy skills pages, three syndicated copies of one US Chamber listicle and a freelance monitoring gig: winnable, and the searcher is a buyer who has found the objection that stops them trusting a workflow. It shipped rather than queued because nothing in the honest answer is a fact the site does not hold - the unattended test and the named second person who can stop it are both already published, on that page and on `getting-an-ai-workflow-past-it-and-legal`. **The part that was new is why it is not a fourth cause of failure:** the three causes the page enumerates are all a workflow that keeps producing something wrong, and the failure you are absent for is a workflow that produces nothing at all, which the known-answer check cannot catch because the run never happened. Measurement kept: `annual leave`, `holiday`, `pause`, `usage limit`, `expired` and `reconnect` all counted **0** across the 32 guides. Do not re-pitch |
 | Can an agent read handwritten notes and scanned paper forms into a spreadsheet? | Probed 13 Dec 2026 (08:00). **Closed on both gates, and no input would change it.** Every one of the top ten sells document extraction - lido.app and imagetotable twice each, parseur, docparser, pen-to-print, HandwritingToExcel.com, extrapol8, ScanPilot - with two DEV.to listicles behind them. The 02:00 method rule does not rescue it: the question contains no product noun to strip, and the field is a vendor wall anyway. The modality is genuinely new vocabulary (`handwritten` 0, `scan` 2 across the index) and the searcher is buying a converter, not booking a build day |
 | Can I build an agent that works in two languages, for a business trading in English and French? | Probed 13 Dec 2026 (08:00). **Closed on both gates.** Eighteen results, eighteen vendors, several of them the same vendor served in three locales - IBM watsonx, Crisp, MindStudio, CustomGPT, Jotform, Wonderchat, WotNot, Ada, Twilio, Dante AI, Microsoft Copilot Studio. That is what a field looks like when the question is really a product-selection question. Recorded chiefly so the vocabulary is on file: `translat` and `bilingual` both counted 0 across 992 axes, and the gap is real and worth nothing |

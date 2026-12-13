@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **996 distinct question strings** (recounted 13 December 2026, 08:00 cycle, after that cycle's four rows; it read 992 immediately before them, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,002 distinct question strings** (recounted 13 December 2026, 14:00 cycle, after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **984 `No`, 27 `Yes` and 6 `YES`**, across
-**996 distinct question strings** (recounted 13 December 2026, 08:00 cycle; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **984 probes
+match finds none of those six - the file now holds **990 `No`, 27 `Yes` and 6 `YES`**, across
+**1,002 distinct question strings** (recounted 13 December 2026, 14:00 cycle, after that cycle's six rows; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **990 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,71 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-13 (14:00 UTC cycle) - SIX NEW AXES, SIX ABSENCES, AND NOTHING SHIPPABLE IN ANY OF THEM: FOUR FIELDS ARE WALLS, TWO ARE SHOPPING LISTS, AND BOTH SHOPPING LISTS WANT THE SAME FIGURE DRUMMOND ALREADY OWES
+
+Engine: web search, this session's tool, standard mode on all six. The tool reports US-only
+results, so no country claim is made here. Six axes, all six absent from the index of **996
+distinct question strings**, counted with the corrected two-arm command in this file's header
+and then read in full before the questions were chosen (**1,002** after this cycle's rows).
+None returns oxfordagentic.com.
+
+**Nothing shipped, and no axis here was close.** Four close on winnability, and two fail rule 7
+alone and go to `seo-data/guide-pipeline.md`. Budget note: this is the third cycle of 13
+December; the 08:00 cycle used one of the day's two Q&A or section slots and this one uses
+neither, so one slot is still free today.
+
+| Question | oxfordagentic.com cited? | What else ranks |
+|---|---|---|
+| my staff are putting customer information into their own personal ChatGPT accounts what should a small business do about it UK | **No** (not in top 10) | ICO (two disclosure-log PDFs), LegalVision (three pages), Sprintlaw (five pages), IT Pro (twice), the Australian OAIC, Aberdeen and Grampian Chamber of Commerce, learnsignal, lilachbullock, cybersecuritynews - the regulator and the law firms who sell the answer |
+| should we stop paying our marketing agency retainer and build AI workflows in house instead small business UK | **No** (not in top 10) | lilachbullock (four pages), whitehat-seo (twice), JDR Group, BM Magazine, profiletree (twice), pomegranate.marketing, mecanik.dev, rework.com, 3l3c.ai, expertsure, techround - agencies arguing for agencies and AI agencies arguing against them |
+| will our customers notice if an AI agent handles their enquiries will it make our small business feel less personal | **No** (not in top 10) | Salesforce (five pages), BT Business, Sage, CIO and itnews (the same syndicated feature three times), Entrepreneur, Royal Mail, the Open University, University of Auckland, ispreview, programminginsider |
+| is a one day hands-on AI workshop suitable for a junior member of staff or apprentice or only for managers UK | **No** (not in top 10) | Imperial (four pages), Cambridge (five pages), Oxford OeRC, Cardiff, Exeter, LSBU, BrainStation, gov.uk, Curtin, industry.gov.au - a wall of universities and two governments |
+| our processes are all in one long-serving employee's head can AI capture what they know before they retire small business UK | **No** (not in top 10) | SHRM (three pages), Deloitte (three), APQC (four), ATD, HRreview (four copies of one bylined piece), Glean, ScreenSteps, University of Vermont, a LinkedIn profile |
+| can an AI agent research prospects and draft sales follow-ups for a small B2B business build the workflow yourself UK | **No** (not in top 10) | Salesforce (seven locales of one page), Apollo, Instantly, ActiveCampaign, Make, ClickUp, JustCall, RelevanceAI, Upwork (twice), fueler, dev.to, tech-insider, lilachbullock |
+
+**Reading, axis by axis.**
+
+1. **Personal ChatGPT accounts holding customer data.** New vocabulary (`personal account` 0 in
+   the index, `shadow` 1 and that row is about standardising tools, not about data leaving the
+   business). Closed on both gates. The field is the ICO itself plus law firms publishing lead
+   magnets, which is the clearest institutional wall this log has drawn in a fortnight; and the
+   honest answer is a data-protection answer, which rule 7 forbids this site from writing. The
+   site's nearest live page, `getting-an-ai-workflow-past-it-and-legal`, is about getting a
+   workflow approved, not about staff who have not asked.
+2. **The agency retainer.** Queued as **`G-37`**. Winnability is fine: no institutional wall,
+   just sellers on both sides, which is the same shape as `G-36`. Conversion is strong, because
+   the buyer is moving a four- or five-figure annual spend and one of the two options is a day
+   that teaches the other. **It fails rule 7 and only rule 7**, and on the same missing number:
+   the engine's own bottom line was *"check your actual retainer cost, then ask whether someone
+   internal can own and maintain the workflows"*, and this site holds no honest upkeep figure to
+   put against a retainer. `retainer` counts 0 across `src/`. That figure is now wanted by
+   `G-13`, `G-36` and `G-37`.
+3. **Customers noticing.** Closed on winnability. Five Salesforce pages, BT and Sage: platform
+   vendors writing about their own product, which the probe rule names explicitly. Worth
+   recording that the vocabulary is absent here too (`impersonal` and `personal touch` both 0
+   across `src/`), because the objection is real even though the field is not contestable.
+4. **A junior member of staff or an apprentice.** Closed. New as a question - the one
+   `apprentice` row in the index asks whether the levy can *pay*, not whether the day *suits* -
+   but the field is Imperial, Cambridge, Oxford's own OeRC, Cardiff, Exeter and LSBU, and a
+   university wall is not winnable. Half of it is also already answered:
+   `who-should-take-the-seat` decides which person goes.
+5. **Knowledge in one retiring person's head.** Queued, as a sharpening of **`G-01`** rather
+   than a new row, because it needs exactly the input `G-01` has been waiting on since 7
+   December. The field is enterprise knowledge management - SHRM, Deloitte, APQC, ATD - and the
+   engine said plainly that it *"didn't turn up UK small-business-specific guidance"*, so the
+   small-business frame is open. But the honest answer is a claim about what a day can do with
+   one person's undocumented practice, and the site holds no such evidence: `tacit` counts 0
+   across `src/` and the only `retir` hit in the guides is an unrelated sentence about retiring
+   a candidate task.
+6. **Prospect research and sales follow-ups.** Closed on winnability, and it is the purest
+   example in this cycle: seven of the results are the same Salesforce page served in seven
+   locales. The task frame was genuinely new - `prospect` counts 0 both in the index and across
+   `src/` - and is recorded so no later cycle spends a probe on it.
+
+**What this cycle did not find, said plainly.** No axis that is winnable, converting and
+answerable from material the site already holds. The two that pass the first two gates both
+stop at the same place: an upkeep figure nobody here can invent.
 
 ## 2026-12-13 (08:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE ONE THAT SHIPPED IS A HOLE UNDER EVERY CHECK THIS SITE PUBLISHES: THE PAGE THAT TELLS YOU HOW TO NOTICE A WORKFLOW GOING WRONG ASSUMED, IN ALL SIX OF ITS CHECKS, THAT SOMEBODY WAS THERE TO RUN THEM
 

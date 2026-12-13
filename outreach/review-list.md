@@ -11,6 +11,31 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new target, and like last cycle's it is an editorial publisher rather than a vendor: HRreview
+  (`hrreview.co.uk`).** 13 Dec 2026 (14:00 UTC cycle). **Nothing contacted, submitted, claimed, signed up
+  for or paid for, and no account was made.**
+  - **Where it came from.** It was the only UK editorial voice in the field for this cycle's fifth probe,
+    *our processes are all in one long-serving employee's head, can AI capture what they know before they
+    retire* - a field otherwise made of SHRM (three pages), Deloitte (three), APQC (four), ATD, a knowledge
+    search vendor and a US university's continuing-education blog. HRreview carried a bylined analysis
+    piece on AI against retirement waves and staff shortages, returned in four URL forms.
+  - **Why it is worth a row.** UK audience, UK HR and people readers, editorial rather than product, and
+    the buyer it reaches is the one the `L&D manager` and `who-should-take-the-seat` axes describe: the
+    person who chooses training for other people. The standing need is unchanged - `Organization.sameAs`
+    is still empty and the site still has no external links at all.
+  - **The ask, and it is Drummond's call.** Whether to approach them about a contributed piece on what a
+    hands-on day can and cannot capture of one person's undocumented practice. Note the dependency: that
+    piece needs the same input `G-01` is waiting on, so this lead is only live once he has supplied it.
+  - **What was not checked, stated plainly.** `hrreview.co.uk` could not be opened from this sandbox
+    (egress is refused at CONNECT for everything except the search tool), so nobody has read their
+    contributor terms, confirmed they take outside pieces, or found a named editor. A lead to check, not a
+    vetted one.
+  - The other five fields this cycle probed produced nothing worth a row and are recorded as declined
+    rather than omitted: the ICO and three law firms (personal ChatGPT accounts), marketing and AI
+    agencies arguing with each other (the retainer question), Salesforce and BT (customers noticing), six
+    universities and two governments (junior staff and apprentices), and Salesforce in seven locales
+    (prospect research).
+
 - **One new target, and it is the first non-vendor publisher this log's probes have turned up in weeks:
   Informi (`informi.co.uk`), run by AAT.** 13 Dec 2026 (08:00 UTC cycle). **Nothing contacted,
   submitted, claimed, signed up for or paid for, and no account was made.**
