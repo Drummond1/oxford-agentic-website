@@ -11,6 +11,27 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle, and the two credible names in the fields were already here - recorded so a later
+  cycle does not spend a find on either.** 13 Dec 2026 (20:00 UTC cycle). **Nothing contacted, submitted,
+  claimed, signed up for or paid for, and no account was made.**
+  - **The dedup.** This cycle's deskilling probe (*if an AI agent does the job for a year will my team forget
+    how to do it themselves*) returned `techuk.org`, carrying a guest insight on the skills needed to scale
+    agentic AI, and `enterprisenation.com`. **Both are already on this list** - techUK as the "Speak at an
+    event" entry found 15 Oct 2026, and Enterprise Nation recorded and corroborated on 28 Nov in two
+    unrelated fields. A guest-insight slot at techUK is a different shape from the speaking route already
+    filed there, which is worth a sentence rather than a new entry: the existing row is where to note it when
+    Drummond takes either up.
+  - **Why nothing else from this cycle's four fields is a route.** `accelate.ai`, `sim.ai`, `mindstudio.ai`,
+    `eesel.ai`, `myaskai`, `pango.ai`, `mokudigital`, `gominimal` and `askyura` are AI vendors writing about
+    their own products; `aiworkforce.co.uk`, `digitalroyalty.co.uk` and `lavine.dev` are UK AI agencies, so
+    competitors; `smbtech.au`, `teamscs.com`, `ziplyne`, `iyaralabs` and `urxmedia` are outside the UK or are
+    Substack-shaped; `growthnation.ai`, `theaieducator` and two `jdsupra` topic pages are legal-adjacent
+    aggregation; Hacker News and a Taptu forum thread are forums; and the remaining two are an einpresswire
+    release and a Government of Canada PDF.
+  - **Unchanged and still Drummond's call**, from earlier cycles: the Eventbrite listing and the LinkedIn
+    Company Page need only his yes, and the copy for both is drafted in `outreach/submission-drafts.md`.
+    `Organization.sameAs` is still empty and the site still carries no external links at all.
+
 - **One new target, and like last cycle's it is an editorial publisher rather than a vendor: HRreview
   (`hrreview.co.uk`).** 13 Dec 2026 (14:00 UTC cycle). **Nothing contacted, submitted, claimed, signed up
   for or paid for, and no account was made.**

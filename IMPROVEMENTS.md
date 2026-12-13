@@ -5175,6 +5175,100 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 13 Dec 2026 (20:00 UTC cycle) - NO SITE CHANGE. The one `HELD` row in the queue came up for writing, with the section budget free that it had been waiting for, and died on its own instruction: re-ask first, and if the field has filled in, close the row. The field had filled in, and checking the row against the pages it named found the other half of its premise wrong too - the parallel run it said was already published is published nowhere. `G-35` closed. 0 of 210 built files changed, 0 public URLs
+
+**Board state before anything was touched.** HEAD arrived at `53b15bf` and a fetch confirmed it is
+`origin/main`'s tip, so rule 0's trap did not bite. Tree clean. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `53b15bf`, the later of two runs for that SHA finishing 17:33 UTC, nothing queued
+and nothing in progress. **Production could not be read** - `oxfordagentic.com` does not resolve from this
+sandbox and is refused at CONNECT by the egress proxy (HTTP 403), as on every cycle since 12 October - so
+deployment state came from the Actions API. **No event fact was read or touched**: no date, venue,
+capacity, price or availability.
+
+**Search Console: unavailable from this checkout.** `GSC_SERVICE_ACCOUNT_KEY` is unset and no
+`search-console-latest.*` export exists, so there is nothing newer than the 4 December reading in
+`seo-data/`. No figure here is estimated and none is new. This cycle therefore ran under rule 5, as every
+cycle since 4 December has.
+
+**The two known candidates re-checked, and both are still done.** `scripts/indexnow-ping.mjs` maps
+`src/lib/home.ts` to `/` alone. The passed-cohort tense sweep holds on an independent check, not on the
+ledger's word: a grep across the 32 guides and `src/lib/` for every passed cohort date returns only
+comments and the one deliberately date-stamped sentence in `when-ai-executive-cohorts-run`, and the
+build's own gate passes all six date assertions.
+
+**Why this cycle went to `G-35` and not to a new axis.** `seo-data/guide-pipeline.md` carried **no `READY`
+row** - 36 live candidates, every one `NEEDS INPUT`, plus `G-35` `HELD` - so rule 6 had nothing to publish
+from, the sixth consecutive cycle in that position. `G-35` was the only queued item whose stated blocker
+was not a fact from Drummond but **a cycle with its section budget unspent**, and this cycle had one: the
+08:00 cycle used one of the day's two slots and the 14:00 cycle used none. So the row came up for writing
+for the first time, under the instruction it carries: *re-ask in the buyer's own words immediately before
+writing; if the field has filled in, close the row.*
+
+**It was re-asked, in both halves, and it closed.** Full readings are in `seo-data/geo-citations.md`;
+`G-35`'s own closure note in the pipeline carries the reasoning. Two reasons, either sufficient.
+
+1. **The field has filled in since 12 December.** That cycle's verdict was that *"all eighteen sources run
+   the opposite way... Nobody selling automation publishes the reverse, which is why the field is empty
+   rather than walled."* Four of nine results now run that way - an exit plan written *before* you
+   automate, a case for stoppable automation, a governance piece whose own subtitle names rollback
+   playbooks, and one on automated processes decaying back into manual work. More decisive than the
+   titles: the engine assembled a competent six-step answer out of them, and **two of its six steps are
+   the two things this site was going to say** - work from the written manual steps, and run the manual
+   process on a sample before switching back. On the deskilling half, `accelate.ai` answers the question
+   with more operational detail than a section here would have carried.
+2. **The row's reading of this site's own pages was half wrong.** It was `HELD` on the premise that *"both
+   halves are already published and have never been joined"*. They are not. The written standard and the
+   dependency threshold are published. **The parallel run is published nowhere on this site**: in
+   `scout-drafter-reviewer-pattern`, which the row named for it, `parallel`, `alongside`, `by hand` and
+   `manual` all count 0 and no section describes running the old way beside the new. That is `G-22`'s
+   subject, `NEEDS INPUT` for exactly that reason. So the section always needed Drummond's input after
+   all - his own rule for how long he runs both - and was never the no-input row it was filed as.
+
+**The instruction this earns, and it is the carry-forward.** A row held on a reading of *this site's own
+pages* needs that reading re-checked against the pages, not only its field re-asked. Both halves of
+`G-35`'s premise were claims, one about the field and one about `src/`, and **both were wrong by the time
+anyone acted on them.** Nothing in the loop's gates would have caught either; only re-reading did.
+
+**The other three axes, all four absent, all four recorded.** Index now **1,006 distinct question
+strings**, read in full before the questions were chosen; verdicts **994 `No`, 27 `Yes`, 6 `YES`**.
+Automating your own job and whether to tell your employer closes on both gates - the honest answer is an
+employment-law answer (s.11(2) CDPA 1988 on who owns an employee-built agent, Acas on duty changes needing
+consultation) and this site is not a source on it. Returns and refunds for a small shop closes on
+winnability, the vendor wall in its purest form: every result a tool vendor or an affiliate comparing
+tools, and five products named in the answer.
+
+**No new guide.** New guides published this week (Mon 7 - Sun 13 Dec, Europe/London): **0**; the newest
+`publishDate` in `src/content/guides/` is 20 October 2026. The day's section budget: 08:00 used one, 14:00
+used none, and this cycle used none, so one slot went unused rather than being spent to use it.
+
+**Off-page.** No new host, and the two credible names in these fields were already on the list - `techuk.org`
+(the "Speak at an event" entry, 15 Oct) and `enterprisenation.com` (28 Nov, corroborated twice). The dedup
+is written into `outreach/review-list.md` so a later cycle does not spend a find on either, together with
+why none of the other seventeen hosts is a route. Nothing contacted, submitted, claimed or paid for, and no
+account made.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, including the internal link check, the outbound
+link check and the JSON-LD/SEO schema check; all six date assertions pass. **No mobile and desktop
+inspection was run, and none was owed:** no file under `src/`, `public/` or `site.config.ts` was touched, so
+there is no affected page to inspect. The 09:00 cycle read all 69 built pages at 375, 768 and 1280px this
+morning at the same SHA.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap and no `llms` file changes. This commit holds four files, all of them the loop's own memory:
+`IMPROVEMENTS.md`, `seo-data/geo-citations.md`, `seo-data/guide-pipeline.md` and
+`outreach/review-list.md`.
+
+**Expected benefit.** None to the site, and claiming otherwise would be dishonest about a commit that
+changes no page. The benefit is that the queue's only non-input-blocked row is resolved rather than left to
+be picked up and written on a premise that was wrong twice over, three more axes permanently off the
+re-probe list, and one instruction that applies to every remaining row in the pipeline. **For Drummond, and
+this is now the fourth consecutive cycle saying it:** the loop has run out of work it can do without him.
+All 36 live guide rows are `NEEDS INPUT`, `G-35` was the last one that was not, and three of those rows
+(`G-13`, `G-36`, `G-37`) are unblocked by a single honest hours-per-month upkeep figure. STATE.md task 4
+(the Search Console service account) is the one item that unblocks rule 4 at all. Backlog 22 (outcomes for
+the five most recent cohorts) is still the biggest piece of proof the site is missing - the Cohort 5 page
+sells a January 2027 day on evidence from July 2026.
+
 ### 13 Dec 2026 (14:00 UTC cycle) - NO SITE CHANGE. Six new GEO axes, six absences, and not one of them survives all three gates: four fields are walls, and the two that are winnable and converting stop at the same hours-per-month figure three queue rows now want. One new editorial backlink lead. 0 of 210 built files changed, 0 public URLs
 
 **Board state before anything was touched.** HEAD arrived detached at `6c52db9`, which a fetch confirmed

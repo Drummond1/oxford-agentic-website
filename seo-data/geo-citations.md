@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **1,002 distinct question strings** (recounted 13 December 2026, 14:00 cycle, after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,006 distinct question strings** (recounted 13 December 2026, 20:00 cycle, after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **990 `No`, 27 `Yes` and 6 `YES`**, across
-**1,002 distinct question strings** (recounted 13 December 2026, 14:00 cycle, after that cycle's six rows; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **990 probes
+match finds none of those six - the file now holds **994 `No`, 27 `Yes` and 6 `YES`**, across
+**1,006 distinct question strings** (recounted 13 December 2026, 20:00 cycle, after that cycle's four rows; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **994 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,76 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-13 (20:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE ONE THAT MATTERS TAKES A HELD ROW OFF THE QUEUE: `G-35`'S FIELD HAS FILLED IN SINCE 12 DECEMBER, AND ITS CLAIM ABOUT THIS SITE'S OWN PAGES WAS HALF WRONG
+
+Engine: web search, this session's tool, extended mode on all four. The tool reports US-only
+results, so no country claim is made here. Four axes, all four absent from the index of **1,002
+distinct question strings**, counted with the corrected two-arm command in this file's header and
+then read in full before the questions were chosen (**1,006** after this cycle's rows). None
+returns oxfordagentic.com.
+
+**Two of the four are deliberately in the same family, and that is the point of this cycle.**
+`G-35` has sat `HELD` in `seo-data/guide-pipeline.md` since 12 December waiting for a cycle with
+its section budget unspent, and that row carries its own instruction: re-ask in the buyer's words
+immediately before writing, and **if the field has filled in, close the row**. This cycle had the
+budget and did the re-ask. Probes 1 and 2 are the two halves of `G-35` - switching the thing off,
+and nobody remembering how - asked separately so the verdict rests on two readings rather than one.
+
+| Question | oxfordagentic.com cited? | What else ranks |
+|---|---|---|
+| we want to stop using an AI agent and go back to doing the job by hand - how do you unwind an automation safely small business UK | **No** (not in top 10) | smbtech.au ("Write the Exit Plan Before You Automate The Workflow"), intelligentbeast ("the case for stoppable automation"), maidufy (governance, human-in-loop checkpoints and **rollback playbooks**), teamscs ("Why Automated Processes Slowly Become Manual Again"), urxmedia, itechguides, ziplyne, iyaralabs, techpri.me |
+| if an AI agent does the job for a year will my team forget how to do it themselves, small business UK | **No** (not in top 10) | accelate.ai ("Preventing Employee Skill Atrophy From AI Agent Over-Reliance"), techUK guest insight, Enterprise Nation, sim.ai, aiworkforce.co.uk, digitalroyalty.co.uk, lavine.dev, mattdarm.com, an einpresswire release |
+| I have automated most of my own job with an AI agent - should I tell my employer UK | **No** (not in top 10) | Hacker News, a Taptu forum thread, growthnation.ai (on s.11(2) CDPA 1988 and who owns an employee-built agent), theaieducator, mindstudio, two jdsupra topic pages, a Businesswire survey release, a Government of Canada horizons PDF |
+| can an AI agent handle returns and refunds for a small online shop UK build the workflow yourself no coding | **No** (not in top 10) | eesel.ai, myaskai, pango.ai, mokudigital, ki-agentur, gominimal, askyura, an Alibaba product-insights page, mindstudio - and the tools they sell: Gorgias, Yuma, Siena, Loop Returns, Tidio |
+
+**Reading, axis by axis.**
+
+1. **Unwinding an automation and going back to hand.** **The verdict recorded on 12 December no
+   longer holds.** That cycle found eighteen sources and wrote that *"all eighteen sources run the
+   opposite way... Nobody selling automation publishes the reverse, which is why the field is empty
+   rather than walled."* Today, four of the nine results run in the direction it said nobody
+   published: an exit plan written before you automate, a case for stoppable automation, a
+   governance piece whose own subtitle says rollback playbooks, and a piece on automated processes
+   decaying back into manual ones. More telling than the titles, the engine assembled a competent
+   six-step answer out of them - stop it first, work from the written manual steps, check what it
+   changed, run the manual process on a sample before switching back, keep the audit trail, disable
+   the credentials and triggers - and **steps 2 and 4 of that answer are the two things this site
+   was going to say.** The field is no longer empty. It is still not a wall, so the row does not
+   close on winnability; it closes because the absence it was held on has gone.
+2. **Deskilling over a year.** The other half of `G-35`, and the same result: `accelate.ai` answers
+   it directly and with more operational detail than a section here would have carried, including
+   the observation that atrophy does not show up in performance metrics because the person is still
+   succeeding, just with more help - and two safeguards, a rotation of staff who handle cases end to
+   end without the agent, and treating an outage as a skills test. Vendor-adjacent, but substantive
+   and on the question. The engine was straight about the evidence: *"I didn't find research that
+   directly measures whether a team forgets how to do a task after a year."* So the research gap is
+   real and the **advice** gap is not, and this site holds no research.
+3. **Automating your own job and whether to tell your employer.** Closed on both gates, and it is a
+   clean example of reason 1. The honest answer is an employment-law and contract answer - s.11(2)
+   of the Copyright, Designs and Patents Act 1988 on who owns what an employee builds, and Acas on
+   whether a duty change needs consultation - and this site is not a source on either. New
+   vocabulary, recorded so the frame is not re-pitched: `employer` and `contract of employment`
+   count 0 across `src/`, and the only adjacent axes in this index (422, 423, 490) ask about telling
+   your *team* or your *clients*, never your employer.
+4. **Returns and refunds for a small shop.** Closed on winnability, and it is the vendor wall the
+   probe rule names in its purest form: every result is a tool vendor or an affiliate comparing
+   tools, and the engine's answer named five products. `return` and `refund` as a task count 0 in
+   this index and 0 across `src/`, so the task frame is recorded rather than omitted.
+
+**The finding worth carrying forward, and it is not about the field.** Checking `G-35` against the
+pages it names turned up an error in the row itself. It was held on the premise that *"both halves
+are already published and have never been joined"*, naming
+`where-the-human-goes-in-an-agentic-workflow` for the written standard and
+`scout-drafter-reviewer-pattern` for *"the parallel run and the dependency threshold"*. The
+dependency threshold is there, twice. **The parallel run is not published anywhere on this site.**
+`parallel`, `alongside`, `by hand` and `manual` all count 0 in that guide, and no section of it
+describes running the old way next to the new one. That is `G-22`'s subject, which is `NEEDS INPUT`
+for exactly this reason and whose own note says `how-to-run-an-ai-pilot-that-survives` *"never says
+to run both"*. So the section could not have been written from published material in any case: half
+of it needed Drummond's own rule for how long he runs both, which is `G-22`'s missing input. **A row
+held on a reading of this site's own pages is worth re-reading against the pages, not only
+re-asking against the field.**
 
 ## 2026-12-13 (14:00 UTC cycle) - SIX NEW AXES, SIX ABSENCES, AND NOTHING SHIPPABLE IN ANY OF THEM: FOUR FIELDS ARE WALLS, TWO ARE SHOPPING LISTS, AND BOTH SHOPPING LISTS WANT THE SAME FIGURE DRUMMOND ALREADY OWES
 

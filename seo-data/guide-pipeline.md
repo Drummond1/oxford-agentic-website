@@ -360,7 +360,7 @@ is a cycle with its section budget unspent rather than a fact from Drummond.
 
 | ID | Question buyers ask | Nearest existing page | What it needs | Status |
 |---|---|---|---|---|
-| G-35 | I want to switch this AI workflow off and go back to doing the job by hand. How, and what if nobody remembers how any more? | `where-the-human-goes-in-an-agentic-workflow` (the written standard, and the reversibility sort as its first rule) and `scout-drafter-reviewer-pattern` (the parallel run and the dependency threshold). Neither says anything about going back | No input from Drummond. Both halves are already published and have never been joined. It needs a cycle whose Q&A budget is free, and one re-ask first | HELD - section, not a guide |
+| G-35 | I want to switch this AI workflow off and go back to doing the job by hand. How, and what if nobody remembers how any more? | `where-the-human-goes-in-an-agentic-workflow` (the written standard, and the reversibility sort as its first rule) and `scout-drafter-reviewer-pattern` (the dependency threshold - **not** the parallel run, see the closure note) | Nothing further. Closed, not deferred | **CLOSED 2026-12-13 (20:00) - field filled in, and the row's reading of this site was half wrong** |
 
 **The measurement, 12 December 2026 (14:00 cycle).** The engine declared the blank in its own words -
 *"The search didn't turn up a step-by-step guide for shutting down an AI workflow and reverting to manual
@@ -378,6 +378,34 @@ That is exactly the `G-24` shape, which shipped as a heading on the page that ow
 **The one instruction the `G-24` closure earned, repeated here because it is the whole lesson of this
 file.** A verdict about a field is a hypothesis, and the cheapest test of it is one re-ask in the buyer's own
 words immediately before writing. Do that first. If the field has filled in, close the row.
+
+**Closed 13 December 2026 (20:00 cycle), by doing exactly that, and it is the first row this file has closed
+on its own instruction rather than on a decline.** The cycle had its section budget free, which is the only
+thing the row was waiting for, so it re-asked both halves separately before writing a word. Full readings are
+in `seo-data/geo-citations.md` under that date. Two reasons, either of which would be enough.
+
+1. **The field has filled in.** The 12 December verdict was that *"all eighteen sources run the opposite way...
+   Nobody selling automation publishes the reverse, which is why the field is empty rather than walled."*
+   Four of nine results now run that way: an exit plan written *before* you automate, a case for stoppable
+   automation, a governance piece whose subtitle names rollback playbooks, and one on automated processes
+   decaying back into manual ones. The engine built a competent six-step answer from them, and **two of its
+   six steps are the two things this site was going to say** - work from the written manual steps, and run
+   the manual process on a sample before you switch back. On the deskilling half, `accelate.ai` answers the
+   question with more operational detail than a section here would have carried. The absence the row was held
+   on has gone. The field is still not walled, so this is not a winnability close.
+2. **The row's reading of this site's own pages was half wrong, and that is the transferable part.** It was
+   held on the premise that *"both halves are already published and have never been joined"*. They are not.
+   The written standard and the dependency threshold are published. **The parallel run is not published
+   anywhere on this site** - in `scout-drafter-reviewer-pattern`, `parallel`, `alongside`, `by hand` and
+   `manual` all count 0, and no section describes running the old way next to the new one. That is `G-22`'s
+   subject, which is `NEEDS INPUT` precisely because nothing here says to run both. So the section always
+   needed Drummond's input after all: his own rule for how long he runs both. It was never the no-input row
+   it was filed as.
+
+**The instruction this closure adds, for every row in this file.** A row held on a reading of this site's own
+pages needs that reading re-checked against the pages, not only its field re-asked. Both halves of `G-35`'s
+premise were claims, one about the field and one about `src/`, and **both were wrong by the time anyone
+acted on them.**
 
 ---
 
