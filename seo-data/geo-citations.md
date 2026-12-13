@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **987 distinct question strings** (recounted 12 December 2026, 20:00 cycle, after
+That prints **992 distinct question strings** (recounted 13 December 2026, 02:00 cycle, after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **975 `No`, 27 `Yes` and 6 `YES`**, across
-**987 distinct question strings** (recounted 12 December 2026, 20:00 cycle; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **975 probes
+match finds none of those six - the file now holds **980 `No`, 27 `Yes` and 6 `YES`**, across
+**992 distinct question strings** (recounted 13 December 2026, 02:00 cycle; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **980 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,83 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-13 (02:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND ONE OF THEM IS THE FIRST AXIS IN THIS FILE THAT A LIVE PAGE ANSWERS *AGAINST* THE FIELD: ASKED WHETHER TWO PEOPLE WHO CANNOT BOTH LEAVE THE OFFICE SHOULD STAGGER ACROSS COHORTS, THE FIELD SAYS STAGGER AND `who-should-take-the-seat` HAS SAID THE OPPOSITE SINCE 19 OCTOBER
+
+Engine: web search, this session's tool, extended mode on all four. The tool reports US-only
+results, so no country claim is made here. Four axes, all four absent from the index of
+**987 distinct question strings**, counted with the corrected two-arm command in this file's
+header before the questions were chosen (**992** after this cycle's rows, which is five and
+not four, because axis 3 is recorded under both of the phrasings it was probed with). None returns
+oxfordagentic.com.
+
+**Nothing shipped from these probes.** One is queued, three close, and the reasons are below
+rather than summarised, because two of them are new shapes for this file. No budget was
+spent: this is the first cycle of 13 December, so both of the day's Q&A slots were free and
+neither was used - the axes did not earn them.
+
+| Question | oxfordagentic.com cited? | What else ranks |
+|---|---|---|
+| if I stop paying for Claude or ChatGPT what happens to everything the AI agent learned about my business, data deletion when you cancel, UK small business | **No** (not in top 9) | storyboard18, jazz.security, thecontinuitylayer, docognito, whizi.io, gate.com, aionx, TechRadar, mexc - third-party explainers reading vendor terms, no vendor page and no UK source |
+| I now maintain five AI agent workflows and checking them takes a whole morning each week, how many automations can one person realistically look after small business | **No** (not in top 9) | taskade, mypinpal, takeaicourse (two dated copies), juxtaposedtides, thewolfofai, newhubai, solounicorn, ivconsulting - SEO content sites, no institutional publisher and no platform vendor |
+| half of my process is a phone call and a signature, what do you do with the steps an AI agent cannot do, automating part of a task small business | **No** (not in top 9) | retellai, voiceflow, codiant, jubala, rtcleague, agentmax, turbocall, deepagent, aiagentsblog - voice-agent vendors on their own products, every one |
+| part of the process I want to automate happens off the computer and an agent cannot do it, how to build an AI workflow around a step that has to be done by a person in the real world | **No** (not in top 10) | teamdecoder, samvaratech, fortivsolutions, neuroloop, getprompting, theapoyoai, markage360, mobilions, progressiverobot, Oracle Integration docs |
+| we are a two person business and cannot both be out of the office on the same day, can one of us attend a one day training course now and the other attend a later date UK | **No** (not in top 10) | tinytax, business.tutsplus, respondandrescue, startbuddi, RCN, timetrex, Staffordshire University blog (2021), labourlaws.co.uk, EELGA, a 2010 Kensington and Chelsea PDF |
+
+**Reading, axis by axis.**
+
+1. **Leaving the subscription.** New vocabulary - `stop paying`, `cancel my` and `retention`
+   all counted 0 across 987 axes - and a decline on both gates. The engine's own verdict is the
+   binding one: *"These sources conflict, so check Anthropic's current help pages."* Not one
+   result is a vendor page; they are explainers reading consumer terms that differ between them
+   and move month to month, which is exactly the 8 December data-residency ground. Conversion
+   fails too: this searcher is leaving a tool, not booking a build day. Closed, not queued -
+   no input from Drummond would make a vendor's current terms ours to publish.
+
+2. **How many workflows one person can carry.** **The one worth keeping, and the only declared
+   blank of the four.** The engine said it outright: *"I found no source that gives a firm cap on
+   how many agent workflows one person can maintain. The closest concrete benchmark is from a
+   single blog."* That benchmark - 2 to 4 hours a week per production workflow, which against five
+   workflows is 10 to 20 hours - is one content site's planning figure, and the engine flagged it
+   as such. The field passes winnability cleanly: nine SEO content sites, no institutional
+   publisher, no platform vendor arguing its own product. It is queued as `G-36` rather than
+   written, for the reason rule 7 exists: the honest answer is a number, this site has no
+   evidence for one, and the only person who holds it is Drummond.
+
+3. **The step an agent cannot do - probed twice, and the first phrasing is why.** Asked with
+   *phone call* in it, the query recruits the voice-agent category and the engine answers a
+   different question: how to automate calls. Nine of nine results sell voice agents. Re-probed
+   with the physical step named neutrally, the field changes completely to the human-in-the-loop
+   design literature and answers it competently - gate at the last irreversible step, hand the
+   person a prepared decision with its source material alongside, stop rather than guess, and
+   *"if approval takes as long as doing the task manually, the gate is in the wrong place or the
+   output is not good enough yet"*. **Every one of those is already published here**: the first
+   three on `where-the-human-goes-in-an-agentic-workflow` since 11 September, and the fourth is
+   the section this loop shipped on `is-your-ai-workflow-saving-time-or-just-effort` on
+   12 December. Closed. One measurement is kept for whoever reaches this axis again: the
+   offline-step vocabulary (`offline`, `physical`, `signature`, `cannot be automated`, `away from
+   a desk`) counts **0 across all 32 guides**, and it is still not a section - it is one clause
+   inside that page's existing "The test for any step".
+   **Method note worth more than the axis: a probe that names a tool category names the field.**
+   The same underlying question returned a vendor wall and a design literature depending on one
+   noun. Two cycles in this log have closed axes on a vendor wall that a neutral re-phrasing might
+   have opened.
+
+4. **Two of you, one day, and nobody left to mind the shop.** The booking objection behind it -
+   both owners out of a two-person business on the same date - is new: `both of us`,
+   `two person business` and `close the shop` all counted 0. The field is empty and not merely
+   thin; it is about something else entirely, running from RCN statutory nursing training through
+   HSE duties to a 2010 council brochure, and the engine declared the blank and then told the
+   buyer to *"ask the provider about repeat dates"* and *"check whether the course runs on more
+   than one date"*. **Closed, because a live page already answers it, and this is the first axis
+   in this file whose published answer runs against the field's.** `who-should-take-the-seat`
+   has carried "Two of you, and what to do when there is only one seat" since 19 October: where
+   the field says stagger, that section says the opposite in terms - sending two together is
+   *"a better answer than sending one person this year and another next: two people who have built
+   the same thing can keep it working between them"* - and for the case where only one can go it
+   gives the remedy, the task owner goes and you book an hour that week to be shown the thing
+   running. The constraint differs from the budget case the section was written for. The remedy
+   does not, and it is already on the page. Nothing to add, and nothing to re-pitch.
 
 ## 2026-12-12 (20:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE ONE THAT MATTERS IS NOT A CONTENT GAP: ASKED WHO TEACHES THIS BOOTCAMP, BY BRAND AND BY FOUNDER'S NAME, THE ENGINE ANSWERED OFF TWO PASSED LUMA LISTINGS, NAMED THE WRONG COLLEGE, AND NAMED A FACILITATOR THIS SITE STOPPED LISTING
 

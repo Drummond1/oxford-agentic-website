@@ -5175,6 +5175,150 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 13 Dec 2026 (02:00 UTC cycle) - NO SITE CHANGE. Four new axes, four absences, one queued and three closed - and the closure worth reading is the first in this log whose published answer runs *against* the field's advice. Plus a method finding that costs nothing and may have cost earlier cycles something: a probe that names a tool category names the field, and the same question came back a vendor wall or a design literature depending on one noun. 0 of 210 built files changed, 0 public URLs
+
+**Why nothing shipped, stated first because it is the decision.** Three of the four axes close on
+their merits and the fourth is queued rather than written, because its honest answer is a number
+this site has no evidence for. **Budget was not the constraint this time, which is worth saying
+because it was on each of the last three cycles**: this is the first cycle of 13 December, so both
+of the day's Q&A slots were free and neither was used. The axes did not earn them. The guide queue
+carries **no `READY` row** - every candidate in `seo-data/guide-pipeline.md` is `NEEDS INPUT` or
+held - so rule 6 had nothing to publish from either.
+
+**Search Console: unavailable from this cloud session**, as on every cycle since 4 December. No
+export newer than `seo-data/2026-12-04-search-console.md` exists in `seo-data/`. Nothing was
+estimated. **One measurement on that, new to this file and worth having because it makes the cost
+of backlog 2 concrete rather than rhetorical:** the *Search Console export* workflow
+(`.github/workflows/search-console-export.yml`) has run and **succeeded every day** - 8, 9, 10, 11
+and 12 December, the last at 20:58 UTC on `b4adf4f` - and `git log` on
+`seo-data/search-console-latest.{json,md}` returns **nothing, ever**. The job is doing exactly what
+it was built to do while the secret is absent: exiting green having written no file. So the
+mechanism that was supposed to end fourteen consecutive "unavailable" cycles is installed,
+scheduled, passing, and producing nothing, and has been for at least six days. This is already
+STATE.md task 4, verbatim including *"Until then the job runs green and exports nothing"*. It is not
+a new finding and nothing in the repo is broken. It is the same one-time ten-minute credential task,
+with five green-and-empty runs now attached to it.
+
+**The four axes, all four absent from the index of 987 distinct question strings** (counted with the
+file's own corrected two-arm command before the questions were chosen; **992** after this cycle's
+rows, which is five and not four because axis 3 is recorded under both phrasings it was probed
+with). Full tables, sources and the engine's own wording are in `seo-data/geo-citations.md`.
+
+1. **If I stop paying, what happens to everything the agent learned about my business?** Closed on
+   both gates. New vocabulary - `stop paying`, `cancel my` and `retention` all counted 0 - and not one
+   of the nine sources is a vendor page; they are third-party explainers reading consumer terms, and
+   the engine flagged the conflict itself: *"These sources conflict, so check Anthropic's current help
+   pages."* The answer turns on one vendor's current tier terms, which differ between sources and move,
+   which is the 8 December data-residency ground exactly. Conversion fails too: this searcher is
+   leaving a tool, not booking a build day.
+2. **How many workflows can one person carry before upkeep eats the saving?** **The only declared
+   blank of the four, and the one kept.** The engine: *"I found no source that gives a firm cap on how
+   many agent workflows one person can maintain. The closest concrete benchmark is from a single
+   blog."* That benchmark - 2 to 4 hours a week per production workflow, so 10 to 20 hours against five
+   - is one content site's planning figure and the engine said so. Winnability passes cleanly: nine SEO
+   content sites, no institutional publisher, no platform vendor. **Recorded by sharpening `G-13`
+   rather than opening a `G-36`**, because `G-13` has asked "who maintains it and how much work is it"
+   since the queue was built and the only thing wrong with it was that it asked for hours per workflow
+   when buyers ask for a ceiling across a portfolio. Both halves of the input are now named on that
+   row. Writing it without them would be inventing the number, which is what rule 7 is for.
+3. **The step an agent cannot do - probed twice, and the second probe is the finding.** Below.
+4. **Two of us and nobody to mind the shop.** The closure. Below.
+
+**Axis 3, and the method finding that generalises past it.** Asked with *phone call* in the question,
+the query recruits the voice-agent category - retellai, voiceflow, codiant, jubala, rtcleague,
+agentmax, turbocall, deepagent, nine of nine selling voice agents - and the engine answers a question
+that was not asked: how to automate calls. Re-probed with the physical step named neutrally and the
+field changes completely, to the human-in-the-loop design literature plus Oracle's own user-task docs,
+which answer it competently: gate at the last irreversible step, hand the person a prepared decision
+with its source material alongside, stop rather than guess, and *"if approval takes as long as doing
+the task manually, the gate is in the wrong place or the output is not good enough yet."* **All four
+of those are already published here** - the first three on `where-the-human-goes-in-an-agentic-workflow`
+since 11 September 2026, and the fourth is this loop's own 12 December section on
+`is-your-ai-workflow-saving-time-or-just-effort`, "If the measurement comes back small". So the axis
+closes, and one measurement is kept so nobody re-derives it: the offline-step vocabulary (`offline`,
+`physical`, `signature`, `cannot be automated`, `away from a desk`) counts **0 across all 32 guides**,
+and it is still **one clause inside that page's existing "The test for any step"**, never a section.
+
+The generalisation is the part worth keeping. **A probe that names a tool category names the field.**
+One noun moved the same underlying question between a vendor wall and a design literature, and this
+log has closed axes on vendor walls that a neutral re-phrasing might have opened. That is not a claim
+that earlier closures were wrong - most of them failed conversion as well, independently - but it is a
+cheap check that no cycle has been running: **before closing an axis on winnability alone, re-ask it
+once with every product noun stripped out.** It cost one extra search here and changed the verdict's
+basis.
+
+**Axis 4, the closure worth reading.** The booking objection is genuinely new - `both of us`,
+`two person business` and `close the shop` all counted 0 across 987 axes - and the field is not thin
+but about something else entirely: RCN statutory nursing training, HSE duties, a 2021 Staffordshire
+University blog, a 2010 Kensington and Chelsea brochure. The engine declared the blank and then told
+the buyer to *"ask the provider about repeat dates"* and *"check whether the course runs on more than
+one date"*, both of which this site publishes. **It closes because a live page already answers it, and
+it is the first axis in this log whose published answer runs against the field's.** The field's advice
+is to stagger. `who-should-take-the-seat` has carried "Two of you, and what to do when there is only
+one seat" since 19 October and says the opposite in terms: two together is *"a better answer than
+sending one person this year and another next: two people who have built the same thing can keep it
+working between them."* And for the case where only one can go it already gives the remedy - the owner
+of the task goes, and you book an hour that week to be *shown the thing running*. The constraint
+differs from the budget case the section was written for. The remedy does not, and it is on the page.
+Nothing to add.
+
+**What else was measured this cycle, none of it a finding, all of it recorded so it is not re-run.**
+Four checks in directions this file has not swept, every one clean:
+
+- **Sitemap `lastmod` against each guide's own `updatedDate`**, all 32 guides compared to the second:
+  **0 mismatched, 0 missing from the sitemap**. Crawl-priority signalling is honest.
+- **A full `@type` census over the built tree**, 69 files: 219 `ListItem`, 160 `Question`/`Answer`
+  pairs, 130 `Person`, 64 `Article`, 59 `BreadcrumbList`, 53 `Event`, 51 `Course`, 23 `FAQPage`,
+  21 `EducationEvent`, 21 `Offer`, 10 `EventSeries`, 2 `CourseInstance`.
+- **`Course` and `CourseInstance`, read node by node on all three programme pages**, because 51 of the
+  first and 2 of the second looks like a defect and is not. Only `/bootcamps/oxford-agentic-bootcamp/`
+  and `/` carry a `CourseInstance`, and they are the only pages that can: Cohort 5 on 28 January 2027
+  is the sole day on sale, and the Second Brain and Coding lines have no upcoming cohort to instance.
+  The Agentic node is complete - `startDate`, `endDate`, `courseMode`, `courseWorkload PT8H`, four
+  named `instructor` Person references and the Jesus College `Place` with its full postal address.
+  **Do not read the 51/2 ratio as a gap.**
+- **`/team/`, checked against last cycle's finding** that an engine answered *who teaches this
+  bootcamp* off two passed Luma listings. Its `CollectionPage` carries a `mainEntity` `ItemList` of all
+  **eight** practitioners by name with their profile URLs. Combined with last cycle's census (all 58
+  sitemap URLs present in `llms.txt`), the site's answer to that question is published, structured,
+  fed to answer engines and reachable. It was not retrieved. That remains **backlog 2b**, and this
+  cycle adds the structured-data half of the proof that there is nothing on-page left to fix.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 69 pages, **3,366 internal links
+resolve**, 69 pages schema-valid, 21 Event nodes, 23 `FAQPage` nodes, 1,593 resolving graph
+references, 59 well-formed breadcrumb trails, titles and descriptions unique, and all six date
+assertions pass - including *"58 indexable pages carry no passed cohort date written as upcoming"*,
+which is the automated answer to known candidate 2 and the reason no freshness sweep was needed on a
+day when three of the prompt's own listed cohorts have passed. Every figure is identical to the three
+preceding cycles', which is the expected result for a commit that changes no file under `src/`. No
+browser inspection was run and none was required: no page changed. The outbound link checker reports
+0/11 third-party links reachable, which is this sandbox's egress policy and a warning, not a failure.
+
+**Known candidate 1 was verified and is already fixed** - `scripts/indexnow-ping.mjs` line 126 maps
+`src/lib/home.ts` to `/` alone. Recorded because the prompt still lists it as a live candidate.
+
+**Production could not be read directly, and neither could Luma.** `oxfordagentic.com` does not
+resolve from this session's network, through `curl` or the fetch tool, so `build.txt` could not be
+read for a second consecutive cycle; the deployment check was made through the GitHub API instead -
+latest *Deploy to GitHub Pages* run **success** on `b4adf4f` at 20:11 UTC on 12 December, no run in
+progress, and `origin/main` at that same SHA. `luma.com` does not resolve either, so no event fact was
+re-verified against the live pages. Nothing in this commit touches a date, venue, price or
+availability claim, so nothing depended on it.
+
+**Off-page.** No new host, and that is a decision rather than an omission: the five fields probed were
+nine SEO content sites, nine voice-agent vendors, ten human-in-the-loop blogs, nine subscription
+explainers and one genuinely irrelevant training-compliance field. Not one is a credible backlink,
+directory or partnership target, and adding any of them to `outreach/review-list.md` would dilute a
+list whose value is that Drummond can read it. Nothing was contacted, submitted, claimed or paid for,
+and no account was made.
+
+**Expected benefit.** None directly, which is the honest answer for a cycle that changed no page. What
+it buys: three axes closed so they are never re-pitched, one queue row sharpened from the wrong
+question to the right one, four structural measurements recorded as clean so they are not re-swept,
+the 51/2 `Course` ratio documented as correct before a later cycle reads it as a defect, and one
+cheap method change - strip the product nouns and re-ask before closing on winnability - that applies
+to every cycle after this one.
+
 ### 12 Dec 2026 (20:00 UTC cycle) - NO SITE CHANGE. Four genuinely new axes, four absences, and the fourth is the first probe in this log to ask the brand and the founder's name together: no page of this site came back, and the answer a buyer got named the wrong Oxford college and a facilitator this site retired in August, off two passed Luma listings of our own. Nothing on this site is wrong and nothing here could have fixed it. 0 of 210 built files changed, 0 public URLs
 
 **Why nothing shipped, stated first because it is the decision.** Three of the four probes close on
