@@ -17,7 +17,9 @@ venue:
   postcode: OX2 8GD
   # Oxford North reception emailed "Booking for 20 Jan" on 10 Dec 2026 10:47 GMT
   # ("This has been booked for you"). The email names no room, so none is named
-  # here. Luma names The Red Hall; do not copy that until Oxford North confirms it.
+  # here. The Red Hall is part of Oxford North's own address (its hire page, read
+  # 13 Dec 2026), so Luma's "Oxford North, The Red Hall" is the building, not a
+  # wrong room. Which room is booked inside it is still not named.
   confirmed: true
 lumaEventId: evt-kF6Ty6DrQkdKiAJ
 lumaUrl: https://luma.com/oxfordagenticconsultants
