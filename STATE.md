@@ -50,7 +50,8 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
 - **Cohort 5's venue is `confirmed: true` since 8 Dec 2026** (commit `1f5f00d`, issue #9): Drummond asked
   for the "Room booking being finalised" sign to come off, so Jesus College is treated as booked and the
   page prints the venue plainly. It read `false` from 15 Nov 2026 until then. Cohort 4 has now run
-  (3 Dec 2026), so **Cohort 5 is the only Agentic day on sale.**
+  (3 Dec 2026), so Cohort 5 is the only day of the Oxford Agentic Bootcamp line on sale. (Other lines: see
+  *Facts worth not re-deriving*.)
 - **Not yet updated:** /find-your-bootcamp/ still offers Cohort 3 in its `choices`, and its agent prompt
   and finder brief still list the older dates (see that section below). Changing the agent is a live
   change, so it needs Drummond's yes.
@@ -469,6 +470,18 @@ length and the positioning is the same edit, done once, in three places.
 
 ## Facts worth not re-deriving
 
+- **Coding Cohort 2:** Thu 4 Mar 2027, 09:00–17:00, Oxford North, Thomas White Street,
+  OX2 8GD, `luma.com/agenticcoding2` (`evt-QqnAh8xUozP67kW`, public 14 Dec 2026). Oxford
+  North reception confirmed the booking by email on 14 Dec 2026. Page:
+  `/events/oxford-agentic-coding-bootcamp-cohort-2/`. There are now **four** programmes;
+  the homepage FAQ, footer line, llms files and `/bootcamps/` description all say so.
+- **Consultants day:** Wed 20 Jan 2027, 09:00–17:00, Oxford North, Thomas White Street,
+  OX2 8GD. Oxford North reception confirmed the booking by email on 10 Dec 2026 ("Booking
+  for 20 Jan"), so `venue.confirmed` is true. The Red Hall is part of Oxford North's own
+  address (its hire page, read 13 Dec 2026), so Luma's "Oxford North, The Red Hall" is the
+  building, not a wrong room; the booked room inside it is still not named (the email names
+  none). Pages: `/bootcamps/agentic-bootcamp-for-consultants/` and
+  `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` (PR #10).
 - **Cohort 1:** Tue 21 Jul 2026, St Anne's College, **16 attendees** (confirmed by
   Drummond 25 Jul 2026; the vault's per-person attendance record is incomplete, but the
   headline figure is right), three build cycles.

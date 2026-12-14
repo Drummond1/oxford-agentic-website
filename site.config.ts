@@ -301,11 +301,12 @@ const config: SiteConfig = {
      * describing the old product.
      */
     longDescription:
-      `${BRAND_NAME} runs in-person, hands-on AI training in Oxford for business leaders, across three ` +
+      `${BRAND_NAME} runs in-person, hands-on AI training in Oxford for business leaders, across four ` +
       'one-day bootcamps, each in a small cohort. Build and run a working agentic AI workflow on a real ' +
       'task from your own work, so the routine runs itself and the hours go back into the work only you ' +
-      'can do. Build a second brain: the structured store of your own context that AI tools draw on. Or ' +
-      'ship a live website and a working prototype, with Claude Code and Codex doing the typing. No day ' +
+      'can do. Build a second brain: the structured store of your own context that AI tools draw on. ' +
+      'Build a website in guided sessions. Or, if you run your own practice or a small business, build the ' +
+      'AI skills and workflows that run your week for you. No day ' +
       'assumes you arrive able to code, and nothing is hand-waved.',
     /*
      * Why this field exists, from measurement rather than theory.

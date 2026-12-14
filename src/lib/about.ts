@@ -32,7 +32,7 @@ import config from '../../site.config';
  * field changes nothing a reader sees, and the `team` and `testimonials`
  * precedents both recorded the prior content-change date.
  */
-export const aboutCopyLastmod = '2026-11-24T08:10:36Z';
+export const aboutCopyLastmod = '2026-12-14T16:30:00Z';
 
 /**
  * The About page's prose, held here so the page and `llms-full.txt` share one
@@ -94,4 +94,4 @@ export const aboutIndependence =
 
 /** The setting, which the venue band carries above its photographs. */
 export const aboutSetting =
-  'The events run in Oxford colleges. The setting is part of the point - it is a working day, but a working day somewhere worth travelling to.';
+  'Most of the events run in Oxford colleges. The setting is part of the point - it is a working day, but a working day somewhere worth travelling to.';

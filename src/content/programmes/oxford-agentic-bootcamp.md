@@ -3,7 +3,7 @@ name: The Oxford Agentic Bootcamp
 slug: oxford-agentic-bootcamp
 accent: gold
 order: 1
-updatedDate: "2026-12-11T02:00:00+00:00"
+updatedDate: "2026-12-14T16:30:00+00:00"
 shortPitch: A one-day AI bootcamp in Oxford. You leave having built and run a working agentic AI workflow on a real task from your own work.
 # `shortPitch` above runs on the hero, the programme cards and in llms.txt, where
 # the next cohort's date is printed directly above it. This page's meta description
@@ -102,14 +102,16 @@ faqs:
       runs against one and without it you get a demonstration instead of an outcome.
       Anyone expecting a vendor or platform pitch, because no tool is being sold. And
       anyone whose work laptop blocks new sign-ups, which is worth checking first.
-  - q: Which of the three bootcamps should I do first?
+  - q: Which of the bootcamps should I do first?
     a: >-
       Start from the ceiling you have hit. If a task you already do by hand eats a
       morning every week, this is the day: you leave with a workflow running against
       it. If your AI answers come back generic because the tools know nothing about
       your business, the Oxford Second Brain Bootcamp builds that context from your own
-      material. If it is an idea you want to see running rather than described, the
-      Oxford Agentic Coding Bootcamp ships a website and a working prototype you own.
+      material. If you want to understand how software gets built by building some of it yourself, the
+      Oxford Agentic Coding Bootcamp is the day where you build a website in guided sessions. And if you run your own practice
+      or a small business, the Oxford Agentic Bootcamp for Consultants and Small Business Owners
+      is built around that week: proposals, clients, pipeline and invoices.
       They compound, because a workflow gets better the moment it can read your second
       brain, so pick the one that matches the problem in front of you now.
   - q: What does “agentic” actually mean here?

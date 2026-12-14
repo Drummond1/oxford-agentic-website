@@ -13,8 +13,9 @@ capsule: >-
   next one.
 author: drummond-gilbert
 publishDate: "2026-07-28T09:00:00+01:00"
-updatedDate: "2026-11-18T09:30:00+00:00"
+updatedDate: "2026-12-13T08:00:00+00:00"
 relatedProgrammes:
+  - agentic-bootcamp-for-consultants
   - oxford-agentic-bootcamp
 ---
 
@@ -41,4 +42,4 @@ A consultancy sells time, which means every efficiency either becomes margin or 
 
 ## Where this gets practical
 
-The hard part is not agreeing with any of this. It is building the first workflow against a real engagement rather than a demo. That is what a day at the [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) is for: bring one real task - a synthesis, a proposal, a review step - build a working pipeline against it in a room where someone walks over when you get stuck, and leave with it running. No coding required, and nothing hand-waved.
+None of that exists until you build the first workflow, on real work rather than a demo. If you run your own practice or a small team and already use AI day to day, bring your real business to the [Oxford Agentic Bootcamp for Consultants](/bootcamps/agentic-bootcamp-for-consultants/), one day in Oxford. You build a proposal template and a meeting-prep skill, then workflows of your choice - client onboarding, say, or invoice reminders - running in your own accounts by the time you leave. If you work inside an organisation, bring one real task to the [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/).

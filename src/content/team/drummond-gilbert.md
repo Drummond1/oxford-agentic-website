@@ -1,12 +1,12 @@
 ---
 name: Drummond Gilbert
 slug: drummond-gilbert
-updatedDate: "2026-11-15T09:10:41+00:00"
+updatedDate: "2026-12-08T12:00:00+00:00"
 role: Founder and host
 company: Oxford Agentic
 isHost: true
 order: 1
-programmes: ['oxford-agentic-bootcamp', 'second-brain-bootcamp', 'agentic-coding-bootcamp']
+programmes: ['oxford-agentic-bootcamp', 'second-brain-bootcamp', 'agentic-coding-bootcamp', 'agentic-bootcamp-for-consultants']
 photo: ./photos/drummond-gilbert.jpg
 photoAlt: Portrait of Drummond Gilbert
 links:
