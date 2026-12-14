@@ -35,7 +35,7 @@ import config from '../../site.config';
  * constant out of the config, and a homepage-copy commit hints at `/` and
  * nothing else.
  */
-export const homepageCopyLastmod = '2026-12-11T03:43:00Z';
+export const homepageCopyLastmod = '2026-12-14T16:30:00Z';
 
 /**
  * The homepage headline, set verbatim by the message house of 13 August 2026.
@@ -86,11 +86,11 @@ export const homeFaqs = [
      * commit.
      */
     q: `What is ${config.brand.name}?`,
-    a: `${config.brand.name} runs in-person, hands-on AI training in Oxford for business leaders, across three one-day bootcamps. The Oxford Agentic Bootcamp is where you build and run a working agentic AI workflow on a real task from your own work. The Oxford Second Brain Bootcamp is where you build the structured store of your own context that AI tools draw on. The Oxford Agentic Coding Bootcamp is a practical, hands-on day where you build a website with coding agents in guided sessions, and come away with a real understanding of how software gets built. All three are hands-on, and none of them expects you to arrive able to code. Nothing is hand-waved either.`,
+    a: `${config.brand.name} runs in-person, hands-on AI training in Oxford for business leaders, across four one-day bootcamps. The Oxford Agentic Bootcamp is where you build and run a working agentic AI workflow on a real task from your own work. The Oxford Second Brain Bootcamp is where you build the structured store of your own context that AI tools draw on. The Oxford Agentic Coding Bootcamp is a practical, hands-on day where you build a website with coding agents in guided sessions, and come away with a real understanding of how software gets built. The Oxford Agentic Bootcamp for Consultants and Small Business Owners is where people who run their own practice or a small team build the AI skills and workflows that take regular work off their plate. All four are hands-on, and none of them expects you to arrive able to code. Nothing is hand-waved either.`,
   },
   {
     q: 'Who are the bootcamps for?',
-    a: 'Senior people who already use AI daily and have hit the ceiling: good output from a chat window, and still doing the work by hand tomorrow. Founders, directors and C-suite in Oxford and London; senior NHS, university and public-sector staff; consultants and independent operators; product and operations leaders. Engineers and people who build AI for a living are welcome too, and several came to the first cohort. The Oxford Agentic Bootcamp is for building working AI workflows; the Oxford Second Brain Bootcamp is for building the store of your own context those tools draw on; the Oxford Agentic Coding Bootcamp is for shipping software without waiting on a developer.',
+    a: 'Senior people who already use AI daily and have hit the ceiling: good output from a chat window, and still doing the work by hand tomorrow. Founders, directors and C-suite in Oxford and London; senior NHS, university and public-sector staff; consultants and independent operators; product and operations leaders. Engineers and people who build AI for a living are welcome too, and several came to the first cohort. The Oxford Agentic Bootcamp is for building working AI workflows; the Oxford Second Brain Bootcamp is for building the store of your own context those tools draw on; the Oxford Agentic Coding Bootcamp is for shipping software without waiting on a developer; the Oxford Agentic Bootcamp for Consultants and Small Business Owners is for people who run their own practice or a small team.',
   },
   {
     /*
@@ -137,7 +137,7 @@ export const homeFaqs = [
      * venue, capacity, name or new commercial term.
      */
     q: 'What do I need to bring, and do I need to prepare?',
-    a: 'A laptop, and the raw material the day builds on: at the Oxford Agentic Bootcamp one real task from your own work that currently costs you meaningful time; at the Oxford Second Brain Bootcamp your own documents, notes and examples; at the Oxford Agentic Coding Bootcamp an idea you want to see running. Bringing something genuine matters more than any preparation, and everything is facilitated in the room. The one thing worth checking before you book is whether you can install software on your laptop, since corporate and government devices often block new tool sign-ups. At the Agentic Bootcamp you will get the most from the day with a paid plan such as ChatGPT Plus or Claude Pro, but it is not essential.',
+    a: 'A laptop, and the raw material the day builds on: at the Oxford Agentic Bootcamp one real task from your own work that currently costs you meaningful time; at the Oxford Second Brain Bootcamp your own documents, notes and examples; at the Oxford Agentic Coding Bootcamp an idea you want to see running; at the bootcamp for consultants and small business owners, your real business. Bringing something genuine matters more than any preparation, and everything is facilitated in the room. The one thing worth checking before you book is whether you can install software on your laptop, since corporate and government devices often block new tool sign-ups. At the Agentic Bootcamp you will get the most from the day with a paid plan such as ChatGPT Plus or Claude Pro, but it is not essential.',
   },
   {
     /*
@@ -150,7 +150,7 @@ export const homeFaqs = [
      * verb, so the sentence survives the morning after each day runs.
      */
     q: 'Where in Oxford are the events held?',
-    a: "In Oxford colleges and museums. Cohort 1 of the Oxford Agentic Bootcamp ran at St Anne’s College on 21 July 2026, in a seminar room laid out cabaret-style for small-group work. The Agentic Bootcamp’s Cohorts 2, 3 and 4 and the Coding Bootcamp’s first cohort are at Worcester College on Walton Street, in central Oxford; Cohort 5 moves to Jesus College on Turl Street for 28 January 2027; the Second Brain Bootcamp’s first cohort was at the Pitt Rivers Museum on South Parks Road. Each event page confirms its own venue and date.",
+    a: "In Oxford colleges and museums, and at Oxford North on Thomas White Street. Cohort 1 of the Oxford Agentic Bootcamp ran at St Anne’s College on 21 July 2026, in a seminar room laid out cabaret-style for small-group work. The Agentic Bootcamp’s Cohorts 2, 3 and 4 and the Coding Bootcamp’s first cohort are at Worcester College on Walton Street, in central Oxford; Cohort 5 moves to Jesus College on Turl Street for 28 January 2027. Oxford North has the bootcamp for consultants and small business owners on 20 January 2027 and the Coding Bootcamp’s second cohort on 4 March 2027; the Second Brain Bootcamp’s first cohort was at the Pitt Rivers Museum on South Parks Road. Each event page confirms its own venue and date.",
   },
   {
     q: 'Which organisations is Oxford Agentic affiliated to?',
@@ -158,7 +158,7 @@ export const homeFaqs = [
   },
   {
     q: 'What will I actually leave with?',
-    a: 'Something running, built during the day from your own material. At the Oxford Agentic Bootcamp that is a working agentic AI workflow against a real task from your own work, plus the pattern behind it - scout, drafter, reviewer - so you can build the next one yourself. At the Oxford Second Brain Bootcamp it is a populated second brain your AI tools can draw on, with the architecture and maintenance routine to keep it useful. At the Oxford Agentic Coding Bootcamp it is a website you build in guided sessions, and a real understanding of how software gets built.',
+    a: 'Something running, built during the day from your own material. At the Oxford Agentic Bootcamp that is a working agentic AI workflow against a real task from your own work, plus the pattern behind it - scout, drafter, reviewer - so you can build the next one yourself. At the Oxford Second Brain Bootcamp it is a populated second brain your AI tools can draw on, with the architecture and maintenance routine to keep it useful. At the Oxford Agentic Coding Bootcamp it is a website you build in guided sessions, and a real understanding of how software gets built. At the bootcamp for consultants and small business owners it is a connected stack, six working skills and two workflows, set up in your own accounts.',
   },
   {
     /*

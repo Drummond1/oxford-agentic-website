@@ -211,7 +211,7 @@ export async function renderLlmsTxt(): Promise<string> {
     // homepage and About pages, which is rendered in components rather than
     // held as content. Claiming "every page" was a promise the file did not keep.
     `- [llms-full.txt](${absoluteUrl('/llms-full.txt')}): the full text of the FAQ, ` +
-      `all three bootcamps, every cohort, the people who run them, and all guides.`,
+      `all four bootcamps, every cohort, the people who run them, and all guides.`,
     '',
   );
 

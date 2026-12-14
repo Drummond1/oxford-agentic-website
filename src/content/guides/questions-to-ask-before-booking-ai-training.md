@@ -11,7 +11,7 @@ capsule: >-
   worth the day. Vagueness on the first two is the warning sign.
 author: drummond-gilbert
 publishDate: "2026-07-26T09:00:00+01:00"
-updatedDate: "2026-12-11T03:43:00+00:00"
+updatedDate: "2026-12-14T16:30:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - second-brain-bootcamp
@@ -106,7 +106,7 @@ A provider who says the day ends on the day has given you a fair answer, and an 
 
 You do not need perfect answers to all ten. You need answers that are consistent with each other: a room capped small enough for the help promised, a build ratio consistent with the result claimed, a scope narrow enough to be delivered in the time. Most mismatches show up when you put two answers side by side.
 
-For the record, here are ours. We run three one-day bootcamps in Oxford, and several of the ten answers differ between them.
+For the record, here are ours. We run four one-day bootcamps in Oxford, and several of the ten answers differ between them. The newest, for [consultants and small business owners](/bootcamps/agentic-bootcamp-for-consultants/), answers them on its own page. These are the other three.
 
 The [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) is one day in Oxford, capped at a small room, built around build cycles rather than talks, with no block longer than twenty-five minutes of anyone talking at you. You bring one real task from your own work and a laptop, and you leave with a working agentic workflow running against that task, plus the pattern behind it. No coding is required. A paid AI plan helps but is not essential. The day is not recorded, because the value is in the room. If you cannot make the date, your place transfers to a future cohort at no charge: let us know and we will move you. After the day you keep the workflow and a written recipe for rebuilding and extending it, and you leave with the group: everyone in the room has built the same thing, you go away with their contact details, and you hear first when the next one is on.
 

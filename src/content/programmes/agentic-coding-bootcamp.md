@@ -3,7 +3,7 @@ name: The Oxford Agentic Coding Bootcamp
 slug: agentic-coding-bootcamp
 accent: gold
 order: 3
-updatedDate: "2026-12-11T03:43:00+00:00"
+updatedDate: "2026-12-14T16:30:00+00:00"
 # Every claim below comes from Drummond's own Luma page (luma.com/agenticcoding,
 # evt-zaLSsbdEhtA1THK), re-read 22 Nov 2026. Its "You'll leave with" is, in full:
 # "A real understanding of how software gets built, and a website you built."
@@ -181,8 +181,9 @@ faqs:
       hello@oxfordagentic.com before you book and we will work out what you need.
   - q: Where in Oxford is it held?
     a: >-
-      At Worcester College on Walton Street, in central Oxford, which is also where the
-      Oxford Agentic Bootcamp runs. Cohort 1 was there on Thursday 26 November 2026. Each
+      Cohort 2 is at Oxford North on Thomas White Street, OX2 8GD, on Thursday 4 March
+      2027. Cohort 1 was at Worcester College on Walton Street on Thursday 26 November
+      2026, so an older listing may still show that address. Each
       event page confirms its own venue and date, and that is the page to go by.
   # See the note on the same answer on the Agentic programme page: the hours are
   # on every event page and were on no programme page.

@@ -8,7 +8,7 @@ status: past
 # 26 November is GMT, hence +00:00.
 startDate: "2026-11-26T09:00:00+00:00"
 endDate: "2026-11-26T17:00:00+00:00"
-updatedDate: "2026-11-28T20:00:00+00:00"
+updatedDate: "2026-12-14T16:30:00+00:00"
 venue:
   name: Worcester College
   street: Walton Street
@@ -87,7 +87,7 @@ faqs:
   - q: When and where was it?
     a: >-
       Thursday 26 November 2026, 09:00 to 17:00, at Worcester College on Walton Street
-      in central Oxford. Dates for the next cohort are being confirmed.
+      in central Oxford. Cohort 2 is on Thursday 4 March 2027, at Oxford North.
   - q: Do I need to be able to code?
     a: >-
       No, and that is not the whole answer. The agents do the typing, so the day does

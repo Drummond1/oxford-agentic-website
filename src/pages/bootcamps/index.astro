@@ -32,8 +32,8 @@ const rows = await Promise.all(
  * concluded there was none.
  *
  * `formatsLine` is the one hand-written part, so it is guarded by the programme
- * count: a fourth line falls back to the generic sentence rather than silently
- * describing three of four. The dates are capped at the next two and dropped one
+ * count: a fifth line falls back to the generic sentence rather than silently
+ * describing four of five. The dates are capped at the next two and dropped one
  * at a time if the pair would pass the 160 characters a description gets.
  */
 const nextDates = rows
@@ -43,8 +43,8 @@ const nextDates = rows
   .map((event) => formatShortDate(event.data.startDate));
 
 const formatsLine =
-  programmes.length === 3
-    ? 'Three one-day bootcamps in Oxford, hands-on and in person: build an agentic workflow, a second brain, or ship software.'
+  programmes.length === 4
+    ? 'Four one-day, in-person bootcamps in Oxford: an agentic workflow, a second brain, a website, or AI for small firms.'
     : `Every one-day bootcamp ${config.brand.name} runs in Oxford, hands-on and in person, with what each day covers.`;
 
 let description = formatsLine;
