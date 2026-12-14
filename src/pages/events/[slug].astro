@@ -289,6 +289,7 @@ const registrationOpen = Boolean(data.lumaEventId);
 // makes no scarcity claim. The Coding day has no Luma line about group size, so its band says only what Luma says;
 // Cohorts 4 and 5 both open "In a small group" on Luma.
 const codingBand = data.programme.id === 'agentic-coding-bootcamp';
+const consultantsBand = data.programme.id === 'agentic-bootcamp-for-consultants';
 const smallGroupBand = ['oxford-agentic-bootcamp-cohort-4', 'oxford-agentic-bootcamp-cohort-5'].includes(data.slug);
 
 /*
@@ -868,7 +869,7 @@ const metaDescription = (() => {
         <div class="wrap final-cta__inner">
           <div>
             <h2 class="final-cta__title">
-              {codingBand
+              {codingBand || consultantsBand
                 ? 'A practical, hands-on day.'
                 : smallGroupBand
                   ? 'A small group.'
@@ -879,7 +880,9 @@ const metaDescription = (() => {
             <p class="final-cta__copy">
               {data.capacity
                 ? `Capped at ${data.capacity} so the day stays facilitated rather than lectured.`
-                : codingBand
+                : consultantsBand
+                  ? 'You build skills and workflows in your own accounts, running by the time you leave.'
+                  : codingBand
                   ? 'You build a website in guided sessions, with no coding or technical background needed.'
                   : smallGroupBand
                     ? 'The day stays facilitated rather than lectured.'

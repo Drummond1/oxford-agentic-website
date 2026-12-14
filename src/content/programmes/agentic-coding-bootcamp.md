@@ -48,7 +48,7 @@ outcomes:
   - A real understanding of how software gets built
 whoFor:
   - People who understand the concepts but have not yet built and shipped something of their own
-  - Founders and operators who want to prototype an idea without waiting on a developer
+  - Founders and operators with no coding or technical background who want to understand how software gets built
   - Anyone who has watched a coding agent work and wants to know what to do around it
 # Schema only, for `Course.coursePrerequisites` - no template renders it.
 # Both sentences restate this page's own FAQ answers, "Do I need to be able to
@@ -212,8 +212,8 @@ faqs:
       is needed. Pricing sits on each event’s booking page, so the numbers are easy to attach.
   - q: Can I bring my team, or book for several people?
     a: >-
-      Yes. Bringing a colleague means two of you go back able to build rather than one,
-      and it helps if you arrive with the same idea in mind. Email
+      Yes. Bringing a colleague means two of you go back understanding how software gets
+      built rather than one. Email
       hello@oxfordagentic.com and we will arrange it.
   # The procurement answer. Published on this bootcamp's event page, on the
   # Second Brain programme page and on the homepage FAQ, and on neither of the
@@ -236,7 +236,7 @@ faqs:
   - q: Who runs it?
     a: >-
       Drummond Gilbert, who tutors in AI in Management at Saïd Business School and runs
-      Oxford’s Practical AI meetup, with Jonathan Waddingham (CPO, ex-JustGiving) and
+      Oxford’s Practical AI meetup, with Jonathan Waddingham (Product & AI Leader) and
       Mike Bailey (Coppice Labs). Every session is show, then do, with facilitators in
       the room.
 ---
