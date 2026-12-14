@@ -5173,7 +5173,141 @@ Status: `todo` · `blocked` (why) · `doing`
       sections now on that page are not already crowding it, and deciding whether the home is that guide
       or `scout-drafter-reviewer-pattern`, whose reviewer step is the nearest existing mechanism.
 
+198. `todo` (**needs Drummond** - a conversion decision, not a cleanup; raised 14 Dec 2026 in the 09:00
+    UTC cycle while fixing the header's `aria-current` tokens) - **on the page selling the only day on
+    sale, the header's primary button offers you the page you are already reading.**
+    - **The measurement.** After this cycle's fix, every header link that points at the current page
+      carries `aria-current="page"` except two, and they are the same button twice: the desktop
+      `.site-header__cta` and its counterpart in the phone drawer, both `href="/events/oxford-agentic-bootcamp-cohort-5/"`,
+      on `/events/oxford-agentic-bootcamp-cohort-5/` itself. It is the only self-link in the header left
+      unmarked and the only one a cycle should not mark on its own judgement.
+    - **Why the loop did not decide it.** There are three defensible answers and they are not the same
+      change: mark it `aria-current="page"` and leave it where it is; omit the button on the page it
+      points at, as `Header.astro` already omits it when nothing is upcoming; or leave it exactly as it
+      is, on the argument that a visitor scrolled halfway down a long event page still wants a one-tap
+      route back to the booking embed. The third is a real argument and it may well be the right one.
+    - **Why it is his.** It is the header booking button, it carries `next_event_cta_click`, and both
+      the second and third options change what that number counts. Changes to a primary call to action
+      and to tracking are his by the loop's own rules.
+    - **What would settle it**: Drummond saying which of the three he wants. The first is a one-line
+      change, the second is a one-condition change, and the third is closing this item.
+
 ## Shipped
+
+### 14 Dec 2026 (09:00 UTC cycle) - SHIPPED. The header told a screen reader the wrong page was the current one on 18 of 69 pages, and the breadcrumb an inch below it named the right one. `aria-current="page"` was asserted on 36 header links that navigate somewhere else, while the three links that ARE the current page - the Bootcamps menu's own children - carried no mark at all. One helper and three selectors in `Header.astro`; 69 of 210 built files changed, one visible pixel moved on three pages
+
+**The defect, and it is one line of reasoning rather than a lint rule.** `getNav` gives the Bootcamps
+item a `section` of `/bootcamps/` while its `href` goes to the flagship programme, so the "you are here"
+mark follows the section rather than the single page the item points at. That decision is right and was
+not touched. The **token** it was emitted with was the fault: ARIA has two, and they make different
+claims. `page` says *this link is the page you are on*; `true` says only *this is the item of the set you
+are inside*. Because the mark follows the section, every page below a section got `page` on a link that
+goes somewhere else.
+
+**The measurement, taken over the built tree before anything was edited.** 46 header links carried
+`aria-current="page"`. **10 were correct and 36 were not**, across **18 pages**: seven cohort pages
+marking `/events/`, eight team profiles marking `/team/`, and `/bootcamps/`, `/bootcamps/second-brain-bootcamp/`
+and `/bootcamps/agentic-coding-bootcamp/` all marking `/bootcamps/oxford-agentic-bootcamp/` - a *different
+bootcamp*. 36 is 18 pages times two, because the desktop nav and the phone drawer render the same item.
+
+**The half that is a visible obstacle, not only an announced one.** On `/bootcamps/second-brain-bootcamp/`
+and `/bootcamps/agentic-coding-bootcamp/` the header does contain a link to the page you are reading - the
+Bootcamps menu's own child - and it carried nothing. So the phone drawer showed "BOOTCAMPS" in gold,
+pointing at the Agentic bootcamp, with "The Oxford Second Brain Bootcamp" in muted grey directly beneath
+it, **while the breadcrumb two inches below rendered that same title in gold as the current page**. The
+site's own component system already says gold means you are here; the nav was the one place contradicting
+the breadcrumb it sits above. Both screenshots are in this cycle's evidence and the contradiction is
+plain in them.
+
+**What shipped.** `isActive` becomes `currentMark`: `page` on an exact match of the item's own `href`,
+`true` where only the section matches, nothing otherwise. The Bootcamps menu's children get
+`aria-current="page"` when they are the page, in the desktop dropdown and in the phone drawer, which is
+the mark they never had. The three stylesheet selectors that drove the gold move from
+`[aria-current='page']` to `[aria-current]`, so the section mark keeps the exact colour and underline it
+had.
+
+**After, measured the same way: `aria-current="page"` appears 16 times in the header and all 16 are the
+page.** 36 marks are now `true`. Re-run across all 69 pages at 375, 768 and 1280px (207 loads): **54
+`page` marks, 0 of them on a link that is not the current page, 108 `true`.**
+
+**The whole-site rendered diff is this and nothing else**, checked by rebuilding the tree at `74b5f8c`
+and diffing all 210 built files: 36 `page` becoming `true` (16 Team, 14 Events, 6 Bootcamps), 6 new
+`page` marks on the menu children, three CSS selectors, and the hashed stylesheet URL on 67 pages. No
+word of copy, no link destination, no analytics attribute and no schema node moved.
+
+**One thing deliberately left, and it goes to Drummond as backlog 198.** On
+`/events/oxford-agentic-bootcamp-cohort-5/` the header's "Next Bootcamp" button links to the page you are
+already on, in both the desktop header and the drawer. It is the only self-link left unmarked, and
+marking it is not the question - whether a primary call to action should point at the current page is a
+conversion decision and belongs to him.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 69 pages, 3,367 internal links resolve, 69
+pages schema-valid, 21 Event nodes, 23 `FAQPage` nodes, 1,593 resolving graph references, 59 well-formed
+breadcrumb trails, titles and descriptions unique, all six date assertions pass. `npm run check:flags`
+passes on the all-on and all-off builds. `npm run check` (astro check) still asks for an interactive
+dependency install and was not run, as recorded on every recent cycle. **Controls re-run over all 69
+pages at 375, 768 and 1280px after the change: zero horizontal overflow, zero images without `alt`, zero
+unlabelled form controls, zero links or buttons without an accessible name, zero dangling idrefs, zero
+page errors.** **Keyboard:** tab order through the header is unchanged (skip link, wordmark, five nav
+items, the booking button), the dropdown children are still correctly skipped by Tab while the menu is
+closed - adding `aria-current` did not make them focusable-but-invisible - and the phone drawer still
+closes on Escape with focus handed back to the toggle. **Screenshots at 375 and 1280px** of
+`/bootcamps/second-brain-bootcamp/`, `/bootcamps/agentic-coding-bootcamp/`, `/team/`, `/team/adam-martin/`
+and `/events/oxford-agentic-bootcamp-cohort-5/`, header and open drawer, before and after: **six of seven
+are byte-identical and the seventh is the intended change.**
+
+**Four other axes were measured this cycle and all four are clean. Named so no cycle re-derives them.**
+
+1. **Skip link, all 69 pages: present on 69 of 69.** The first focusable element in DOM order on every
+   page is `<a href="#main">Skip to content</a>`, and it is visible when focused. Recorded because no
+   earlier sweep in this file checked it.
+2. **Positive `tabindex`, all 69 pages at three widths: zero.** No element takes itself out of document
+   order.
+3. **Prose line length**, every `main p` and `main li` over 180 characters at 375 and 1280px: **no
+   reading line exceeds ~94 characters**, the bulk sit at 77ch on desktop and 37ch at 375px, and the
+   minimum is 25ch. Inside the readability band at both ends.
+4. **`title` attributes conveying information: none.** The only `title` attributes on the site are two
+   `<link>` elements per page (`llms.txt` and the RSS feed, where `title` is the correct attribute) and
+   the Luma iframe's `title`. No hover-only text.
+
+**Two instrument artefacts, with the correction, so neither is refiled as a defect.**
+
+- **Image aspect "distortion" on `/home-photos/` and `/home-original/`.** Six readings where the rendered
+  ratio differs from the natural one by up to 1.11. All of them are `object-fit: cover`, which is the
+  declaration that makes the difference correct rather than a stretch. **Read `object-fit` before
+  comparing `naturalWidth/naturalHeight` against the box, or invent six findings on two noindex pages.**
+- **Above-the-fold `loading="lazy"`.** 20 readings, every one a `/team/` grid headshot at 768 or 1280px,
+  each about 33KB. It is a real deferral of first-viewport images and it is **not** a defect worth a
+  cycle: `/team/` carries eight of them, only the first row is above the fold at any width, and
+  un-lazying the row would need a per-index rule rather than a token change. Left alone and named.
+
+**Board state before anything was touched.** HEAD arrived detached at `74b5f8c` and `git ls-remote`
+confirmed it is `origin/main`'s tip, so rule 0's trap did not bite. Tree clean. `Deploy to GitHub Pages`
+and `CI` are both `completed/success` for `74b5f8c`, the deploy finishing 08:07 UTC, **nothing queued and
+nothing in progress**, re-checked immediately before the push. **Production could not be read** -
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), as on every cycle since 12
+October - so deployment state came from the Actions API and the inspection ran against a local preview of
+the same SHA. **No event fact was read or touched**: no date, venue, capacity, price or availability.
+**Eight open pull requests, none blocking and none touched** - #1 and #3 the known-stale leftovers, #4,
+#5, #6, #7, #8 and #10 Drummond's branches. **PR #1 is `fix/breadcrumb-mobile-overflow` and this cycle
+did not go near `Breadcrumbs.astro`**, though the breadcrumb is what proved the defect.
+
+**Search Console: unavailable from this checkout.** `GSC_SERVICE_ACCOUNT_KEY` is still unset, the
+`Search Console export` workflow is green and writes nothing, and the newest reading in `seo-data/` is
+still 4 December. This cycle ran under rule 5.
+
+**No new guide.** `seo-data/guide-pipeline.md` carries no `READY` row; every live candidate is
+`NEEDS INPUT`. A queue with no `READY` row means no guide ships.
+
+**Expected benefit.** On 18 of 69 pages a screen-reader or voice user is no longer told that a link is
+the page they are on when it goes somewhere else, and on the two programme pages where the header does
+link the current page they are now told which one it is. On a phone the Bootcamps drawer finally agrees
+with the breadcrumb underneath it about which bootcamp you are reading. Nothing else on the site moved.
+**For Drummond, unchanged:** STATE.md task 4 (the `GSC_SERVICE_ACCOUNT_KEY` secret) is the one item that
+unblocks rule 4 at all, backlog 22 (outcomes for the five most recent cohorts) is still the biggest piece
+of proof the site is missing, and the passed Luma listings raised by the 08:00 cycle are still the most
+commercially urgent thing on the board with Cohort 5 45 days out.
+
 
 ### 14 Dec 2026 (08:00 UTC cycle) - NO SITE CHANGE. Three new axes closed on walls this log already has names for, and the fourth was a re-probe run on purpose because the board changed underneath it: with Cohort 5 the only day on sale, the engine answered the January commercial question off a **passed** Luma listing, named the wrong college, and quoted that cohort's seat count as live availability. 0 of 210 built files changed, 0 public URLs
 

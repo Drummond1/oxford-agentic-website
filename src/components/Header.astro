@@ -10,10 +10,26 @@ const current = Astro.url.pathname;
  * Which nav item is the one you are standing in. An item's `section` wins over
  * its `href` where the two differ, so the mark follows the section rather than
  * the single page the item happens to point at.
+ *
+ * Which token it gets is a second question, and ARIA has two answers. `page`
+ * claims "this link is the page you are on"; `true` claims only "this is the
+ * item of the set you are inside". Because the mark follows the section, on 18
+ * pages the marked item points somewhere other than the page you are reading -
+ * `/events/` from a cohort page, `/team/` from a profile, the flagship
+ * programme from the other two - and 36 links said `page` about a destination
+ * they do not go to. A screen reader announced "Bootcamps, current page" on
+ * the Second Brain page, while the breadcrumb an inch below named the real one.
+ * So: `page` only on an exact match, `true` for the section, and the children
+ * of the Bootcamps menu - the only header links that ARE the current page on
+ * two of the three programme pages - get the mark they never carried.
+ *
+ * The visible gold is unchanged, because the stylesheet below now matches any
+ * `aria-current` rather than the token.
  */
-const isActive = (item: { href: string; section?: string }) => {
-  const href = item.section ?? item.href;
-  return current === href || (href !== '/' && current.startsWith(href));
+const currentMark = (item: { href: string; section?: string }) => {
+  if (current === item.href) return 'page';
+  const section = item.section ?? item.href;
+  return section !== '/' && current.startsWith(section) ? 'true' : undefined;
 };
 ---
 
@@ -35,14 +51,16 @@ const isActive = (item: { href: string; section?: string }) => {
         {
           nav.map((item) => (
             <li class:list={['site-nav__item', item.children && 'site-nav__item--has-menu']}>
-              <a href={item.href} aria-current={isActive(item) ? 'page' : undefined}>
+              <a href={item.href} aria-current={currentMark(item)}>
                 {item.label}
               </a>
               {item.children && (
                 <ul class="site-nav__menu">
                   {item.children.map((child) => (
                     <li>
-                      <a href={child.href}>{child.label}</a>
+                      <a href={child.href} aria-current={current === child.href ? 'page' : undefined}>
+                        {child.label}
+                      </a>
                     </li>
                   ))}
                 </ul>
@@ -82,13 +100,15 @@ const isActive = (item: { href: string; section?: string }) => {
       {
         nav.flatMap((item) => [
           <li>
-            <a href={item.href} aria-current={isActive(item) ? 'page' : undefined}>
+            <a href={item.href} aria-current={currentMark(item)}>
               {item.label}
             </a>
           </li>,
           ...(item.children ?? []).map((child) => (
             <li class="mobile-nav__child">
-              <a href={child.href}>{child.label}</a>
+              <a href={child.href} aria-current={current === child.href ? 'page' : undefined}>
+                {child.label}
+              </a>
             </li>
           )),
         ])
@@ -235,12 +255,12 @@ const isActive = (item: { href: string; section?: string }) => {
   }
 
   .site-nav__list > li > a:hover,
-  .site-nav__list > li > a[aria-current='page'] {
+  .site-nav__list > li > a[aria-current] {
     background-size: 100% 1px;
   }
 
   .site-nav a:hover,
-  .site-nav a[aria-current='page'] {
+  .site-nav a[aria-current] {
     color: var(--gold);
   }
 
@@ -432,7 +452,7 @@ const isActive = (item: { href: string; section?: string }) => {
 
   /* The same acknowledgement the desktop nav gives, in the same colour. The
      menu is the only nav a phone has, and it marked nothing on any page. */
-  .mobile-nav__list > li > a[aria-current='page'] {
+  .mobile-nav__list > li > a[aria-current] {
     color: var(--gold);
   }
 
