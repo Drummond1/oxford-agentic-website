@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **1,010 distinct question strings** (recounted 14 December 2026, 02:00 cycle, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,014 distinct question strings** (recounted 14 December 2026, 08:00 cycle, after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **998 `No`, 27 `Yes` and 6 `YES`**, across
-**1,010 distinct question strings** (recounted 14 December 2026, 02:00 cycle, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **998 probes
+match finds none of those six - the file now holds **1,002 `No`, 27 `Yes` and 6 `YES`**, across
+**1,014 distinct question strings** (recounted 14 December 2026, 08:00 cycle, after that cycle's four rows; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,002 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,75 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-14 (08:00 UTC cycle) - THREE NEW AXES AND ONE DELIBERATE RE-MEASUREMENT. THE THREE NEW ONES CLOSE ON WALLS THE LOG ALREADY HAS NAMES FOR. THE RE-MEASUREMENT IS THE FINDING: ASKED THE JANUARY COMMERCIAL QUESTION WITH COHORT 5 THE ONLY DAY ON SALE, THE ENGINE ANSWERED OFF A PASSED LUMA LISTING AND QUOTED ITS SEAT COUNT AS LIVE
+
+Engine: WebSearch (the tool available to this checkout), ranked sources. Index read in full before the
+questions were chosen - 1,010 distinct question strings, not grepped. Three of these four are absent from it.
+The fourth is a **re-probe on purpose**, stated as one, because the board changed underneath the rows that
+already cover it: Cohort 4 ran on 3 December, so **Cohort 5 (28 January 2027, Jesus College) is now the only
+day on sale on the whole site**, and every January row in the index was taken while Cohort 4 was still
+bookable.
+
+| Question | oxfordagentic.com cited? | What else ranks |
+|---|---|---|
+| is it worth building AI agent workflows into my business if I might sell it in a few years, does automation add or reduce value to a buyer UK small business | **No** (not in top 10) | kpmg.com, tax.thomsonreuters.com, pricebailey.co.uk, clutch.co, entrepreneur.com, smallbusinesscommissioner.gov.uk (twice), finance.yahoo.com, a Stevens Bolton buy-and-build report, a LinkedIn adviser profile |
+| I am the finance director and my team wants to build AI agents for our processes, what should I insist on before I approve it, checklist UK | **No** (not in top 10) | fca.org.uk (two), deloitte.com (two), pwc.co.uk, kpmg.com, ropesgray.com, accountingweb.co.uk, cloudsecurityalliance (two), intheblack.cpaaustralia.com, techtarget, techradar, emburse, tipalti, channelinsider |
+| can an AI agent produce the annual paperwork an insurer or certification body asks a small business for each year, build the workflow yourself no coding UK | **No** (not in top 10) | sage.com (three, incl. its own MTD agent launch), xero.com, sleek.com (three), anna.money (two), employmenthero.com, oneadvanced.com, happycapy.ai, getapp.co.uk, qualitycompanyformations (two), accountingweb.co.uk, whitehat-seo.co.uk |
+| **re-probe, stated:** one day hands-on agentic AI bootcamp Oxford January 2027 bring your own work task book a place | **No** (not in top 10; no page of this domain in the answer) | `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s` - **both passed cohorts** - then lifelong-learning.ox.ac.uk (five), conted.ox.ac.uk (two), sbs.ox.ac.uk, jbs.cam.ac.uk, business-school.ed.ac.uk, oerc.ox.ac.uk (two), eventbrite.co.uk (a competing London Claude workshop) |
+
+**Reading, axis by axis.**
+
+1. **Whether automation adds value when you sell the business.** **Closed on both gates.** The field is
+   corporate-finance advisers on their own subject - KPMG, Thomson Reuters, Price Bailey, a law firm's
+   buy-and-build report - and the honest answer is a valuation answer, about how a buyer treats AI spend in
+   the accounts and whether they accept the add-backs. This site is not a source on that, so rule 7 forbids
+   the half that the question actually turns on. Worth one note even so: the engine declared its own blank
+   on **owner-dependence** - *"Buyers may also discount a business if the agents only work because of you.
+   Sources here don't address this directly"* - and that half is the one this site has a claim to. It is
+   `G-22`'s subject (what happens to a workflow when the person who built it leaves), already `NEEDS INPUT`,
+   and this probe is a second independent reason to want it. It does not make the exit axis writable: an
+   exit-planning guide that cannot speak to valuation would be a guide about the wrong half.
+2. **The approver's own checklist, from the finance director's seat.** **Closed on both gates, and the wall
+   is the stiffest kind this log records - a regulator plus the Big Four on their own subject.** The FCA's
+   November 2026 guidance on AI agents anchors the whole field, with Deloitte, PwC, KPMG, Ropes & Gray and
+   the Cloud Security Alliance reading it back. The frame was new - every prior approval row in the index
+   (*"how do I get an AI agent approved by IT and legal"*, *"how do I explain agentic AI to my board"*) sits
+   in the requester's seat, and this one sits in the approver's - but a new seat does not make a new field.
+   Recorded as intelligence: **the FCA published agentic-AI guidance in November 2026 and said it does not
+   plan extra AI-specific rules**, which is the clearest signpost yet that governance questions on this
+   subject will keep being answered by regulators and their readers, not by training providers.
+3. **Producing the annual compliance paperwork.** **Closed on winnability, and it is the fourth consecutive
+   confirmation of the rule the 02:00 cycle wrote down.** Every result is a filing or compliance product -
+   Sage (announcing its own MTD agent), Xero, Sleek, ANNA, Employment Hero, OneAdvanced, a browser-agent
+   vendor - which is precisely *"a task that an off-the-shelf product category already exists for is not a
+   winnable axis for this site"*. The engine declared a blank here too (*"Insurance and certification
+   specifics were not covered"*) and it is again the wrong blank: the insurer half is an insurer's answer and
+   the certification half is a certification body's, and the filing half runs through which recognised
+   software to buy. Three declared blanks in two cycles have now all been the wrong blank, which is itself
+   worth knowing - **an engine admitting a gap is not evidence the gap is ours.**
+4. **The re-measurement, and the only finding of this cycle that is about the business rather than about the
+   queue.** The buyer asking the January question in his own words gets **no page of this site at all**, and
+   the two records the engine answers from are `luma.com/oxfordagentic2` (Cohort 2, ran 16 September 2026) and
+   `luma.com/k7c2rm5s` (almost certainly Cohort 1, 21 July 2026). That much reproduces what the log has found
+   repeatedly since 12 December. **Two details are new and both are worse than a bare absence.**
+   - It reported **Worcester College** as the venue. Cohort 5 is at **Jesus College**. A buyer asking about a
+     January Oxford day is being told the wrong college.
+   - It reported **"5 Spots Remaining"** as live availability. That figure belongs to a cohort that has
+     already run. The engine is not merely missing the bookable day, it is **quoting a passed cohort's seat
+     count as though you could still take one of them**, while saying in the same answer that it could not
+     find the date, the price or a booking link.
+   - It named **Cambridge Judge's 20-22 January 2027 programme at £5,500 + VAT** as the January alternative
+     it could price. So on the one query that matters most in the next six weeks, the competing option is
+     fully specified and ours is a stale listing.
+
+   **This is not a copy problem and no edit to this repository fixes it.** The build's own date gate passes
+   all six assertions, the Cohort 5 page carries 28 January 2027 and Jesus College in its visible copy, its
+   `EducationEvent` node and its `sameAs` to `luma.com/oxfordagentic5`, and ten source files type that date.
+   The gap is reach, which is backlog 2B, and the specific remedy is the one already on
+   `outreach/review-list.md` as Drummond's: **the passed Luma cohort pages outrank the bookable one and
+   should be pointed at it, closed, or retired.** This reading raises its urgency from untidy to actively
+   misleading, with 45 days to go.
 
 ## 2026-12-14 (02:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND ALL FOUR CLOSE WITHOUT A ROW: THREE WHOLE TASK FAMILIES THIS LOG HAD NEVER TOUCHED TURN OUT TO BE VENDOR WALLS, AND THE ONE GENUINE BLANK IS A CONTRACT-LAW QUESTION THIS SITE IS NOT A SOURCE ON
 

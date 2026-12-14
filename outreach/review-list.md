@@ -11,6 +11,46 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, and the standing Luma ask is now actively misleading rather than merely untidy: asked the
+  January commercial question with Cohort 5 the only day on sale, an engine answered off a passed listing,
+  named the wrong college, and quoted that cohort's seat count as live availability.** 14 Dec 2026 (08:00
+  UTC cycle), from the deliberate re-probe *"one day hands-on agentic AI bootcamp Oxford January 2027 bring
+  your own work task book a place"* in `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed,
+  signed up for or paid for, and no account was made.** `oxfordagentic.com` and `luma.com` are both refused
+  at CONNECT by this sandbox's egress proxy and `oxfordagentic.com` does not resolve for the fetch tool
+  either, so nothing was read on either page; everything below is what one search returned, plus checks run
+  on this repository's own built tree.
+  - **Why it was re-probed on purpose.** Cohort 4 ran on 3 December, so **Cohort 5 (28 January 2027, Jesus
+    College) is now the only day on sale on the whole site**, and every January row in the 1,010-string
+    index was taken while Cohort 4 was still bookable. The question is the same; the board underneath it is
+    not.
+  - **No page of this domain appeared.** The two records the engine answered from are
+    `luma.com/oxfordagentic2` (Cohort 2, ran 16 September 2026) and `luma.com/k7c2rm5s` (almost certainly
+    Cohort 1, 21 July 2026) - **the same two already on this list**, which is why this is a corroboration
+    and not a new row.
+  - **Two details are new, and both are worse than a bare absence.** It reported **Worcester College** as
+    the venue, where the day on sale is at **Jesus College**. And it reported **"5 Spots Remaining"** as
+    live availability - a figure belonging to a cohort that has already run - while saying in the same
+    answer that it could not find the date, the price or a booking link. A buyer is being shown bookable
+    seats at the wrong college for a day that is over.
+  - **The competing January option was fully specified and ours was not.** The engine priced **Cambridge
+    Judge's 20-22 January 2027 programme at £5,500 + VAT** and could not price or date ours.
+  - **No edit to this repository fixes it, and that was checked rather than assumed.** The build's date
+    gate passes all six assertions; the Cohort 5 page carries 28 January 2027 and Jesus College in its
+    visible copy, its `EducationEvent` node and its `sameAs` to `luma.com/oxfordagentic5`; ten source files
+    type that date; and all six passed event pages link the day on sale. The gap is reach, which is backlog
+    2B.
+  - **Needs Drummond**: nothing new, and nothing on this site. The ask is the one already on this list -
+    point the passed Luma cohort pages at the cohort on sale, close them, or retire them - and the only
+    thing that has changed is its urgency, with 45 days to the day it affects.
+  - **Two hosts from this cycle's other three fields were considered and declined, recorded so a later
+    cycle does not spend a find on either.** `pricebailey.co.uk` is a UK accountancy practice publishing
+    business-owner content, but on company valuation rather than on anything this site teaches, so a piece
+    there would have to be about a subject the site does not speak to. `entrepreneur.com` is already on
+    this list. The regulators and Big Four firms that dominated the finance-director field (FCA, Deloitte,
+    PwC, KPMG, Ropes & Gray) are not contributor routes for a training provider and are recorded as
+    declined rather than omitted.
+
 - **One new target, an editorial publisher whose reader is exactly this site's buyer: Small Business
   (`smallbusiness.co.uk`).** 14 Dec 2026 (02:00 UTC cycle). **Nothing contacted, submitted, claimed, signed
   up for or paid for, and no account was made.**

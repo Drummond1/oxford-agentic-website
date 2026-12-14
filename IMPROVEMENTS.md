@@ -5175,6 +5175,117 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 14 Dec 2026 (08:00 UTC cycle) - NO SITE CHANGE. Three new axes closed on walls this log already has names for, and the fourth was a re-probe run on purpose because the board changed underneath it: with Cohort 5 the only day on sale, the engine answered the January commercial question off a **passed** Luma listing, named the wrong college, and quoted that cohort's seat count as live availability. 0 of 210 built files changed, 0 public URLs
+
+**Board state before anything was touched.** HEAD arrived at `1f5edbd` and a fetch confirmed it is
+`origin/main`'s tip, so rule 0's trap did not bite. Tree clean. `Deploy to GitHub Pages` and `CI` are both
+`completed/success` for `1f5edbd`, the deploy finishing 02:08 UTC, nothing queued and nothing in progress.
+**Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403)
+and does not resolve for the fetch tool either, as on every cycle since 12 October - so deployment state came
+from the Actions API. **No event fact was read or touched**: no date, venue, capacity, price or availability.
+
+**Search Console: unavailable from this checkout.** `GSC_SERVICE_ACCOUNT_KEY` is still unset, the
+`Search Console export` workflow is green and writes nothing, and the newest reading in `seo-data/` is still
+4 December. This cycle therefore ran under rule 5, as every cycle since 4 December has. No figure here is
+estimated and none is new.
+
+**The two known candidates re-checked, and both are still done.** `scripts/indexnow-ping.mjs` reads
+`['src/lib/home.ts', '/']` at line 126. The passed-cohort tense sweep holds on the build's own gate: all six
+date assertions pass, 58 indexable pages carry no passed cohort date written as upcoming, and the six passed
+event pages carry 0 booking promises between them.
+
+**Why no guide.** `seo-data/guide-pipeline.md` carries **no `READY` row** - checked by status rather than by
+keyword, because the word appears eleven times in the file's prose and not once as a live row's status. Every
+live candidate is `NEEDS INPUT`. Rule 6 had nothing to publish from, the eighth consecutive cycle in that
+position. New guides published this week (Mon 8 - Sun 14 Dec, Europe/London): **0**; the newest `publishDate`
+across the 32 guides is 20 October 2026.
+
+**The four axes.** Index read in full before choosing - 1,010 distinct question strings, not grepped
+(**1,014** after this cycle; verdicts **1,002 `No`, 27 `Yes`, 6 `YES`**). Three are absent from it and all
+three came back with oxfordagentic.com absent; the fourth is a stated re-probe. Full readings in
+`seo-data/geo-citations.md`, closures in the pipeline's own table.
+
+1. **Whether automation adds value when you sell the business** closes on both gates. Corporate-finance
+   advisers on their own subject, and the question turns on how a buyer treats AI spend in the accounts - a
+   valuation answer this site is not a source on. The engine declared its own blank on owner-dependence,
+   which is `G-22`'s subject and already `NEEDS INPUT`, so this is a second independent reason to want that
+   row.
+2. **The approver's own checklist, from the finance director's seat**, closes on both gates against the
+   stiffest wall in the log: the FCA's November 2026 agentic-AI guidance with Deloitte, PwC, KPMG, Ropes &
+   Gray and the Cloud Security Alliance reading it back. A new seat is not a new field.
+3. **Producing the annual compliance paperwork** closes on winnability and is the fourth consecutive
+   confirmation of the 02:00 rule: Sage, Xero, Sleek, ANNA, Employment Hero, OneAdvanced. A task with a
+   product category behind it is not winnable here.
+
+**The instruction this earns, and it is the carry-forward.** Two of these three fields handed the engine a
+declared blank, and so did two axes yesterday. **All four blanks were the wrong blank** - the insurer half
+belongs to insurers, the certification half to certification bodies, the valuation half to accountants, the
+social-posting half to whichever tool you buy. So: **an engine admitting a gap is not evidence the gap is
+ours.** A declared blank is the start of the winnability test, not the end of it, and a cycle that treats one
+as a green light will write a page about the wrong half of a question.
+
+**The fourth axis is the only finding about the business rather than the queue, and it is why this entry is
+worth reading.** Cohort 4 ran on 3 December, so **Cohort 5 - 28 January 2027, Jesus College - is now the only
+day on sale on the whole site**, and every January row in the index was taken while Cohort 4 was still
+bookable. Re-asked in a buyer's words, the engine returned **no page of this domain** and answered off
+`luma.com/oxfordagentic2` (Cohort 2, ran 16 September) and `luma.com/k7c2rm5s` (almost certainly Cohort 1,
+21 July). That much reproduces findings from 12 and 13 December. **Two details are new and both are worse
+than a bare absence:**
+
+- it reported **Worcester College** as the venue, where the day on sale is at **Jesus College**; and
+- it reported **"5 Spots Remaining"** as live availability - a passed cohort's seat count, offered as though
+  a buyer could still take one - while saying in the same answer that it could not find the date, the price
+  or a booking link.
+
+Meanwhile it priced **Cambridge Judge's 20-22 January 2027 programme at £5,500 + VAT**. On the one query that
+matters most in the next six weeks, the competing option is fully specified and ours is a stale listing.
+
+**No edit to this repository fixes that, and this cycle checked rather than asserted it.** The date gate
+passes all six assertions; the Cohort 5 page carries 28 January 2027 and Jesus College in its visible copy,
+its `EducationEvent` node and its `sameAs` to `luma.com/oxfordagentic5`; ten source files type that date; all
+six passed event pages link the day on sale and carry no booking promise; and both programme pages with no
+day on sale (Second Brain, Coding) carry none either, each offering a route instead - a dedicated
+`/second-brain-interest/` page for one, a `New dates` mailto for the other. The gap is reach, which is
+backlog 2B.
+
+**An independent structured-data check, run because "nothing technical is left" is a claim.** The `Cohort 5`
+`EducationEvent` node was read directly rather than taken from the ledger: it carries `eventStatus`,
+`eventAttendanceMode`, a full `PostalAddress` for Jesus College, `organizer`, four `performer` nodes,
+`superEvent`, `subEvent` and `sameAs`. It carries **no `offers`, and that is correct, not a gap** - Google
+requires `price` and `priceCurrency` where `offers` is present, and this site publishes no prices by
+decision, so an `offers` node here could only be added by breaking a standing decision or by emitting an
+invalid one. Recording this so no later cycle files it as an easy win.
+
+**Off-page. No new host, the second cycle running.** The Luma ask already on `outreach/review-list.md` gained
+a sharper reason and is unchanged in substance: it is Drummond's, both pages are his to edit, and its
+urgency is now 45 days. `pricebailey.co.uk` was considered and declined (an accountancy practice, but on
+valuation rather than anything this site teaches); `entrepreneur.com` was already on the list; the regulators
+and Big Four firms dominating the finance-director field are not contributor routes and are recorded as
+declined rather than omitted. Nothing contacted, submitted, claimed or paid for, and no account made.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, including the internal link check (3,367
+internal links across 69 pages all resolve), the outbound link check (non-blocking; all 11 third-party links
+unreachable because this sandbox's egress refuses them) and the JSON-LD/SEO schema check (69 pages valid, 21
+Event nodes, 23 FAQPage nodes, 1,593 resolving graph references, all titles and descriptions unique). All six
+date assertions pass. **No mobile and desktop inspection was run, and none was owed:** no file under `src/`,
+`public/` or `site.config.ts` was touched, so there is no affected page to inspect.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap and no `llms` file changes, and `scripts/indexnow-ping.mjs` maps every path in this commit to no URL.
+This commit holds four files, all of them the loop's own memory: `IMPROVEMENTS.md`,
+`seo-data/geo-citations.md`, `seo-data/guide-pipeline.md` and `outreach/review-list.md`.
+
+**Expected benefit.** None to the site, and claiming otherwise would be dishonest about a commit that changes
+no page. The benefit is three axes permanently off the re-probe list, one rule that stops a future cycle
+writing the wrong half of a question, a structured-data non-gap recorded so it is not refiled as an easy win,
+and one re-measurement that turns a known reach problem into a specific, dated, commercially material one.
+**For Drummond, the sixth consecutive cycle saying it:** the loop has run out of work it can do without him.
+The item that has moved up this cycle is **the passed Luma listings** - with Cohort 5 the only day on sale
+and 45 days out, an engine asked the January booking question is naming the wrong college and quoting a dead
+cohort's seats as available. STATE.md task 4 (the `GSC_SERVICE_ACCOUNT_KEY` secret) is still the one item
+that unblocks rule 4 at all. Backlog 22 (outcomes for the five most recent cohorts) is still the biggest
+piece of proof the site is missing.
+
 ### 14 Dec 2026 (02:00 UTC cycle) - NO SITE CHANGE. The index's coverage of *tasks* was legible for the first time, so three whole task families that 1,006 probes had never touched went in at once - the staff rota, social posts, chasing clients for paperwork - and all three came back walled, two by vendors and one by a trade publisher. The fourth axis is the one open field of the four and closes on rule 7. One new off-page host. 0 of 210 built files changed, 0 public URLs
 
 **Board state before anything was touched.** HEAD arrived at `8ead588` and a fetch confirmed it is
