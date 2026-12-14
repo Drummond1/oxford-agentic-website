@@ -46,6 +46,24 @@ const programme = programmes.find((p) => p.id === data.programme.id)!;
 const successor = isPast ? await getSuccessorEvent(event) : undefined;
 
 /*
+ * Does the next cohort sit in a different building from the one this page is
+ * about? Measured rather than assumed, because the answer changes per cohort
+ * and the sentence below is the only place a reader of a PAST page is told.
+ *
+ * Why it is named at all: the "This event has run" copy states THIS cohort's
+ * venue, and the button under it states the successor's cohort number and
+ * date. Until now nothing stated the successor's VENUE, so on a passed page
+ * whose own venue differs from the next cohort's, the only college named in the
+ * whole band was the one the day has already left, sitting beside the only date
+ * offered. A reader, or an engine summarising the page, had the wrong college as
+ * the nearest one to that date. (Deliberately no literal date in this comment:
+ * the build's date gate lists every source file that types one, and a comment
+ * has no business turning up on that list.)
+ * Name it only when it differs, so a same-venue run keeps the shorter sentence.
+ */
+const successorMovesVenue = Boolean(successor) && successor!.data.venue.name !== data.venue.name;
+
+/*
  * The programme's other days that are still on sale, for the facts card below.
  *
  * No date is typed in this note, for the reason `getPredecessorEvent` records
@@ -503,7 +521,9 @@ const metaDescription = (() => {
             <p class="ran__copy">
               {data.title} took place on {formatDate(data.startDate)} at {venueLine(data.venue)}.
               {successor
-                ? ' The next cohort runs the same format - details below.'
+                ? successorMovesVenue
+                  ? ` The next cohort runs the same format, at ${successor.data.venue.name} - details below.`
+                  : ' The next cohort runs the same format - details below.'
                 : ' Dates for the next cohort are being confirmed.'}
             </p>
             {successor ? (

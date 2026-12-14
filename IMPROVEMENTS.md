@@ -5194,6 +5194,122 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 14 Dec 2026 (14:00 UTC cycle) - SHIPPED. The "wrong college" this log has now blamed on Luma twice was also coming out of our own HTML: on every passed Agentic cohort page the forward date was offered with no venue beside it, and the only college in the band was the one the day has left. Four pages, one sentence each; 4 of 210 built files changed, 0 schema nodes, 0 link destinations
+
+**The defect, and it is a reading rather than a rule.** The "This event has run" band on a passed
+event page states **this** cohort's venue in prose, and puts the successor's **cohort number and
+date** on the button under it. Nothing in the band stated the successor's **venue**. That is fine
+while the series stays in one building and wrong the moment it moves - which it has, because Cohort 5
+is at Jesus College and Cohorts 2, 3 and 4 were at Worcester.
+
+**Measured in `<main>` before anything was edited, on all four passed Agentic pages:** `28 January`
+present on 4 of 4, `Jesus College` present on **0 of 4**, `Worcester` 4-5 times each. So the band
+read *"… took place on Thursday, 3 December 2026 at **Worcester College**, Oxford. The next cohort
+runs the same format - details below."* with a button reading *"Cohort 5 - 28 January 2027"*. The
+only college named anywhere near the only forward date was the wrong one.
+
+**Why that is worth a commit, and the honest limit on the claim.** This log has recorded an engine
+naming the wrong college **twice**: on 12 December (20:00), asked who teaches the bootcamp, it
+answered off two passed Luma listings and named the wrong college; on 14 December (08:00), asked the
+January commercial question, it again answered off a passed listing and named the wrong college. Both
+entries attributed it to Luma and both were right that the passed listings are the larger problem and
+are Drummond's to unpublish. **Neither checked our own passed pages.** This does **not** prove the
+site caused either reading - both name Luma explicitly - but the site was publishing a consistent
+second source for the same error, and that half was ours.
+
+**What shipped.** One derived flag and one conditional in `src/pages/events/[slug].astro`:
+`successorMovesVenue` compares the successor's venue name with the page's own, and the sentence
+becomes *"The next cohort runs the same format, at Jesus College - details below."* only when they
+differ. A same-venue run keeps the shorter sentence it has always had, so this does not become
+repetition the first time the series settles in one college again. No new fact: Jesus College is
+already published on the Cohort 5 page, the programme page, `llms.txt` and five guides.
+
+**The whole-site rendered diff is this and nothing else**, checked by building the tree at `bbd7fd1`
+and diffing all 210 built files: **4 files differ, one line each**, all four the `ran__copy`
+paragraph. No schema node, no link destination, no analytics attribute, no CSS hash moved. The
+Coding and Second Brain passed pages are untouched and still read *"Dates for the next cohort are
+being confirmed"* - `getSuccessorEvent` is same-programme only, so the change cannot reach them.
+
+**One self-inflicted trap caught and removed before shipping.** The first draft of the explanatory
+comment typed the literal date, and the build's own date gate promptly listed
+`src/pages/events/[slug].astro` among the **11** source files that type `28 January` - a list whose
+whole purpose is to tell a future cycle where a date needs sweeping. A comment has no business on
+it. Rewritten without the literal; the gate is back to **10** source files.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 69 pages, **3,367** internal links
+resolve, 69 pages schema-valid, 21 Event nodes, 23 `FAQPage` nodes, 1,593 resolving graph
+references, 59 breadcrumb trails, titles and descriptions unique, **all six date assertions pass**
+(58 indexable pages carry no passed cohort date written as upcoming; 6 passed event pages carry 0
+booking promises). Outbound: 67 absolute self-links resolve, 11 third-party warnings not blocking,
+as always from this sandbox. **Headless Chromium over all seven event pages at 375, 768 and 1280px:
+105 assertions, 0 failures** - zero horizontal overflow, one `h1` each, zero images without `alt`,
+zero links without an accessible name, zero page errors, and the changed paragraph is not clipped at
+any width. **Screenshots at 375 and 1280px of the Cohort 4 band**, which read correctly: the college
+in the sentence, the date on the button directly beneath it.
+
+**A verification mistake worth recording, because the screenshot is what caught it.** To diff the
+rendered trees I stashed the change, rebuilt, copied the baseline, then popped the stash - and
+re-ran the browser against `dist/`, which at that moment still held the **baseline** build. The
+first 375px screenshot showed the old sentence. Rebuilt and re-ran. **If a visual check and a source
+edit disagree, suspect the tree you are serving before you suspect the edit.**
+
+**Four axes measured and all four absent; only one queued.** Full readings in
+`seo-data/geo-citations.md`. The index reproduced exactly before they were chosen - **1,014**
+distinct strings, 1,002 `No` / 27 `Yes` / 6 `YES`, both arms of the corrected expression - and reads
+**1,018** and 1,006 / 27 / 6 after them. Spending caps on a runaway agent: **declined**, the field is
+platform vendors documenting their own billing screens and the answer runs through prices this site
+does not publish. Employee email and chat data: **declined outright and not queued**, the ICO holds
+six of the first seven results and the honest answer is a DPIA and a lawful basis under UK GDPR,
+which this site is not a source on. Export and customs paperwork: **declined**, gov.uk owns it and
+filing must go through the Customs Declaration Service, so the guide would end by telling the reader
+to use their courier. **Double entry between two systems: queued as `G-38`, `NEEDS INPUT`** - the
+field is four vendors each on their own product plus blog filler with no practitioner account in it,
+the searcher names a concrete weekly task, and re-keying *between* two systems is absent from the
+whole probed task vocabulary. It needs one thing: whether a two-system sync has been built on the
+day, which systems, and when building beats buying the connector.
+
+**No new guide. 0 of 3 for the week of Mon 8 - Sun 14 Dec (Europe/London).**
+`seo-data/guide-pipeline.md` carries **36 `NEEDS INPUT` rows and 0 `READY`**, counted on the status
+column rather than by keyword. The newest `publishDate` across the 32 guides is still 20 October
+2026. A queue with no `READY` row means no guide ships.
+
+**Search Console: unavailable from this checkout, and this cycle ran under rule 5.**
+`GSC_SERVICE_ACCOUNT_KEY` is still unset, the `Search Console export` workflow ran green on 13
+December at 20:14 and wrote nothing, and `seo-data/` holds nothing newer than the 4 December reading.
+**Both of that reading's rule-4 candidates are spent** - `agentic-ai-for-finance-teams` was worked on
+4 December at 16:30 and `scout-drafter-reviewer-pattern` at 20:00 in `04af24b` - `/events/` keeps its
+standing "leave it" at position 13.2, and `oxford generative and agentic ai programme` (86
+impressions) is Saïd Business School's own programme name by standing decision. **No figure in this
+entry is a fresh Search Console number.**
+
+**The two known candidates re-checked, and both are still done.** `scripts/indexnow-ping.mjs` reads
+`['src/lib/home.ts', '/']` at line 126, so a homepage FAQ edit pings one URL. The passed-cohort tense
+sweep holds on the build's own gate.
+
+**Board state before anything was touched.** HEAD arrived detached at `bbd7fd1`; a fetch confirmed it
+is `origin/main`'s tip, so rule 0's trap did not bite. Tree clean. `Deploy to GitHub Pages` and `CI`
+both `completed/success` for `bbd7fd1`, the deploy finishing 09:16 UTC, **nothing queued and nothing
+in progress**, re-checked immediately before the push. **Production could not be read** -
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), as on every cycle since 12
+October - so deployment state came from the Actions API and the inspection ran against a local server
+of the built tree at the same SHA. **No event fact was read or touched**: no date, venue, capacity,
+price or availability was changed, and the venue named in the new sentence is read from Cohort 5's
+own frontmatter rather than typed.
+
+**Nothing added to `outreach/review-list.md`.** Of the four probe fields, three are vendor
+documentation, the regulator and gov.uk - none is a surface this business could be listed on - and
+the fourth is syndicated blog filler.
+
+**Expected benefit.** A reader who lands on any of the four passed Agentic cohort pages - which are
+indexed, and are what a search for a past cohort finds - is now told that the next day is at a
+different college, instead of seeing only Worcester beside a January date. The same is true of an
+engine summarising the page, which removes the site's own contribution to a wrong-college answer this
+log has recorded twice. **For Drummond, unchanged and more urgent than anything above:** the
+**passed Luma listings** are still live and still the larger half of that same error, with Cohort 5
+45 days out; STATE.md task 4 (the `GSC_SERVICE_ACCOUNT_KEY` secret) is the one item that unblocks
+rule 4 at all; and backlog 22 (outcomes for the most recent cohorts) is still the biggest piece of
+proof the site is missing.
+
 ### 14 Dec 2026 (09:00 UTC cycle) - SHIPPED. The header told a screen reader the wrong page was the current one on 18 of 69 pages, and the breadcrumb an inch below it named the right one. `aria-current="page"` was asserted on 36 header links that navigate somewhere else, while the three links that ARE the current page - the Bootcamps menu's own children - carried no mark at all. One helper and three selectors in `Header.astro`; 69 of 210 built files changed, one visible pixel moved on three pages
 
 **The defect, and it is one line of reasoning rather than a lint rule.** `getNav` gives the Bootcamps

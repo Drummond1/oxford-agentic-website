@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **1,014 distinct question strings** (recounted 14 December 2026, 08:00 cycle, after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,018 distinct question strings** (recounted 14 December 2026, 14:00 cycle, after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **1,002 `No`, 27 `Yes` and 6 `YES`**, across
-**1,014 distinct question strings** (recounted 14 December 2026, 08:00 cycle, after that cycle's four rows; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,002 probes
+match finds none of those six - the file now holds **1,006 `No`, 27 `Yes` and 6 `YES`**, across
+**1,018 distinct question strings** (recounted 14 December 2026, 14:00 cycle, after that cycle's four new axes, all four uncited; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,006 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,50 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-14 (14:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND NONE OF THEM IS THIS CYCLE'S FINDING: THE CHANGE THAT SHIPPED CAME FROM THE *WRONG-COLLEGE* READING THIS LOG HAS NOW RECORDED TWICE, AND IT TURNS OUT THIS SITE WAS FEEDING IT
+
+Engine: web search (ranked sources), run 14 December 2026. Four axes, none of them in the
+1,014-string index, which reproduced exactly before they were chosen (1,002 `No` / 27 `Yes` /
+6 `YES`, both arms of the corrected expression).
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| my AI agent ran in a loop overnight and ran up a large bill - how do I put a spending cap on an AI workflow, small business UK no developer | **No** (absent) | Cloudflare AI Gateway docs, OpenAI spend-limits guide, Aiven, Vercel, Firebase, Google Gemini billing blog, Pydantic Logfire, edenai, an Upwork gig | DECLINED - **platform vendors documenting their own billing screens**, which is the exact half of the winnable test that excludes a field. The honest answer is also a per-provider walkthrough of console settings that change without notice, and it runs through prices this site does not publish. Not a guide. Not a pipeline row either: the material is vendor documentation, not something only Drummond holds |
+| can an AI agent read my staff's emails and chat messages - what is a UK small business allowed to do with employee data when building an AI workflow | **No** (absent) | ICO (six of the first seven results, including its monitoring-workers guidance and its own small-organisation blog), Grant Thornton, BCLP, SHRM, Norton Rose, natlawreview, sprintlaw | DECLINED, and it should never be re-pitched as a guide. **The regulator itself owns the field**, which is the institutional-publisher half of the test. More decisively, the honest answer turns on a DPIA, a lawful basis and special-category data under UK GDPR - legal advice this site is not a source on, and rule 7 forbids claiming it. Closed outright, not queued |
+| I re-type the same information into two different systems every week - can an AI agent stop the double entry, small business UK no coding | **No** (absent) | Zapier/Zoho/ClickUp/Activepieces (each on its own product), Sage, TechRadar, Enterprise Nation, dev.to, a pages.dev content farm | **The only one of the four with a real gap under it.** The field is vendor-on-own-product plus syndicated blog filler - no practitioner account anywhere in it - and the searcher is a lean owner-operator naming a concrete weekly task, so it converts. **Queued as `G-36`, `NEEDS INPUT`.** Re-keying between two systems is absent from this log's whole task vocabulary: the probed tasks run to inbox, invoices, contracts, CRM, meeting notes and prep, SOPs, proposals, board packs, phone, bookings, tender, onboarding, diary, the weekly report, supplier payment, stock, competitor watching, feedback, expenses, rota, returns, complaints, newsletter, social, CVs, handwritten notes and prospects, and never the copying *between* two of them |
+| can an AI agent fill in the export and customs paperwork for a small UK business that ships abroad, build the workflow yourself no coding | **No** (absent) | gov.uk (HMRC's CDS software-developer list, export-declaration guidance, its own small-trader research), SGS, Declarix, SourceForge, G2, export.org.uk | DECLINED. gov.uk owns it, and the answer has a hard structural stop: filing must go through the Customs Declaration Service, so an agent can prepare fields and cannot file. HMRC's own research says small shippers find self-declaration duplicative and use couriers instead. A guide here would end by telling the reader to use their courier. No row |
+
+**Reading, and the part that produced this cycle's commit.**
+
+- **All four absent, none shippable, and only one queued.** Two vendor/regulator walls, one
+  structural stop, one genuine blank. That is the ordinary shape of a probe set in this log and
+  it is not the finding.
+- **The finding is a re-reading of something this log already recorded twice and treated as
+  entirely off-site.** On 12 December (20:00) the engine, asked who teaches this bootcamp,
+  "answered off two passed Luma listings, **named the wrong college**, and named a facilitator
+  this site stopped listing". On 14 December (08:00) the engine, asked the January commercial
+  question, again answered off a **passed** Luma listing and **named the wrong college**. Both
+  entries attribute the wrong college to Luma, and both are right that the passed listings are
+  Drummond's to unpublish. **Neither checked what our own passed pages say**, and they say
+  something that points the same way.
+- **What the passed pages said, measured before anything was edited.** On every passed Agentic
+  cohort page the "This event has run" band read: *"… took place on `<date>` at `<venue>`,
+  Oxford. The next cohort runs the same format - details below."*, with a button under it
+  labelled with the successor's cohort number and date. The successor's **venue appeared
+  nowhere in the band**. On Cohorts 2, 3 and 4 the only college named anywhere in that band was
+  **Worcester** - the college the day has left - sitting directly beside the only forward date
+  offered, which is at **Jesus**. Counted in `<main>`: `28 January` present on all four, `Jesus
+  College` present on none, `Worcester` 4-5 times each.
+- **So an engine summarising a passed cohort page had the wrong college as the nearest one to
+  the January date, from our own HTML.** That does not prove it is where either reading came
+  from - both name Luma explicitly, and the Luma listings remain the larger problem and remain
+  Drummond's. It does mean the site was supplying a consistent second source for the same
+  error, and that half was ours to fix. Fixed this cycle: the band now names the successor's
+  venue whenever it differs from the page's own. Four pages, one sentence each, no new fact.
+- **Nothing was added to `outreach/review-list.md`.** Of the four fields, three are vendor
+  documentation, the regulator and gov.uk - none is a surface we could be listed on - and the
+  fourth is syndicated blog filler. The list's own rule is not to add for the sake of adding.
 
 ## 2026-12-14 (08:00 UTC cycle) - THREE NEW AXES AND ONE DELIBERATE RE-MEASUREMENT. THE THREE NEW ONES CLOSE ON WALLS THE LOG ALREADY HAS NAMES FOR. THE RE-MEASUREMENT IS THE FINDING: ASKED THE JANUARY COMMERCIAL QUESTION WITH COHORT 5 THE ONLY DAY ON SALE, THE ENGINE ANSWERED OFF A PASSED LUMA LISTING AND QUOTED ITS SEAT COUNT AS LIVE
 
