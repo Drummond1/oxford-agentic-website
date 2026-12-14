@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **1,006 distinct question strings** (recounted 13 December 2026, 20:00 cycle, after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,010 distinct question strings** (recounted 14 December 2026, 02:00 cycle, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **994 `No`, 27 `Yes` and 6 `YES`**, across
-**1,006 distinct question strings** (recounted 13 December 2026, 20:00 cycle, after that cycle's four rows; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **994 probes
+match finds none of those six - the file now holds **998 `No`, 27 `Yes` and 6 `YES`**, across
+**1,010 distinct question strings** (recounted 14 December 2026, 02:00 cycle, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **998 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,92 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-14 (02:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND ALL FOUR CLOSE WITHOUT A ROW: THREE WHOLE TASK FAMILIES THIS LOG HAD NEVER TOUCHED TURN OUT TO BE VENDOR WALLS, AND THE ONE GENUINE BLANK IS A CONTRACT-LAW QUESTION THIS SITE IS NOT A SOURCE ON
+
+Engine: web search, this session's tool, standard mode on all four. The tool reports US-only
+results, so no country claim is made here. Four axes, all four absent from the index of **1,006
+distinct question strings**, counted with the corrected two-arm command in this file's header and
+then read in full before the questions were chosen (**1,010** after this cycle's rows). None
+returns oxfordagentic.com.
+
+**Why these four, and what was being tested.** Three of them are *task* families, chosen after
+reading the index end to end and listing what the probed tasks actually are: inbox, invoices and
+credit control, contracts and renewals, CRM, meeting notes, meeting prep, SOPs, proposals, board
+packs, phone, bookings, tender, onboarding, diary, the weekly report, supplier orders and payment,
+stock, competitor watching, feedback, expenses, complaints, newsletter, CV screening, scanned
+paper, WhatsApp enquiries, returns and refunds. Three families were missing from that list
+entirely - **the staff rota, social posts, and chasing other people for documents** - and the first
+two are among the most common recurring jobs in a small business. `rota`, `shift`, `schedule a
+post`, `paperwork`, `legally` and `binding` all count **0** across the index; `rota` and `social
+media` also count **0** across `src/` (the single `rota` hit in the repository is the logo rule in
+`src/lib/marks.ts`, "never rotated"). The fourth axis is the *inbound* half of the commitment
+question: probe 227 asks whether an agent may spend money on suppliers, and nothing in 1,006 rows
+asks whether an agent may commit the business to a customer.
+
+| Question | oxfordagentic.com cited? | What else ranks |
+|---|---|---|
+| can an AI agent build the weekly staff rota or shift schedule for a small business UK, build the workflow yourself no coding | **No** (not in top 10) | workforce.com (product page, buyers guide and three help-centre articles for its "Rota Agent"), deputy.com (four pages), RotaCloud and Planday via lilachbullock.com, softwareadvice.co.uk (RotaBot), emergent.sh, upwork, techradar (twice), vendasta, employmenthero, qualitycompanyformations |
+| can an AI agent write and schedule our social media posts for a small business UK, build the workflow yourself without coding | **No** (not in top 10) | salesforce.com (twice), ionos (three locales), socialpilot, contentstudio (twice), vendasta, taskade (twice), autonoly, activecampaign, Fast Company and smallbiztrends on the same product launch, a dev.to listicle |
+| can an AI agent chase clients for the paperwork and information I need every month, small business UK, build the workflow yourself | **No** (not in top 10) | accountingweb.co.uk (seven pages), sage.com (three), dext, enterprisedna (four guides), aiagencyplus, softomatesolutions, peerlist, Adfin's "AI autopilot credit controller" via AccountingWEB |
+| can an AI agent agree a price or send a quote that legally commits my business, UK small business contract formation | **No** (not in top 10) | lewissilkin.com (three), pinsentmasons Out-Law (three), cms.law, brownejacobson.com, cripps.co.uk, gtlaw.com.au, scl.org, smallbusinesscommissioner.gov.uk, sprintlaw.co.uk (twice), smallbusiness.co.uk, dev.to, recordoflaw.in |
+
+**Reading, axis by axis.**
+
+1. **The staff rota.** **Closed on winnability, and it is the cleanest vendor wall in the file since
+   the handwriting probe.** The field is not merely vendors, it is one vendor's own documentation:
+   five of the twenty results are workforce.com pages about a product literally called Rota Agent,
+   four more are Deputy. The engine's own framing is the decisive part - it answered that *"the
+   realistic route in the UK is a rota platform with a built-in AI agent rather than building one
+   from scratch"*, and that a custom build is worth it *"only if your rules are unusual and a rota
+   app can't handle them"*. That is a correct answer, and it is an answer that sends the searcher to
+   a £5-a-head scheduling app rather than to a build day. The task family being new is worth
+   recording; the field is worth nothing.
+2. **Social posts.** **Closed on winnability.** Salesforce, IONOS served in three locales,
+   SocialPilot, ContentStudio, Vendasta and Taskade: platform vendors writing about their own
+   product, which the probe rule names outright. One detail is worth keeping even so, because it is
+   the second time in a fortnight an engine has said it: it closed with *"I didn't find a detailed
+   UK-specific, step-by-step guide in these results"*. The blank is real. It is also the wrong
+   blank for this site to fill, because the honest answer runs through which scheduling tool to buy,
+   and this site names no business software at all on any of its 58 indexable pages (the `G-31`
+   measurement, still true).
+3. **Chasing clients for paperwork.** **Closed on winnability, and this one is an institutional
+   wall rather than a vendor wall**: AccountingWEB holds seven of the results on its own subject,
+   with Sage, Dext and four Enterprise DNA guides behind it. Recorded with one note, because it is
+   the most interesting near-miss of the four: the engine's substantive advice was *process*, not
+   software - *"map one recurring information request from beginning to end before adding AI"*, and
+   *"buying an AI tool without defining the underlying process simply automates inconsistency"* -
+   which is this site's own thesis in someone else's words. It is already published here, on
+   `how-to-choose-which-of-your-tasks-to-automate-first` and in the written-down-process material,
+   so the axis is covered as well as walled. Distinct from the two credit-control rows in the index
+   (216, 217): those chase *money*, this chases *documents*, and the vocabulary is new.
+4. **Whether an agent's quote binds the business.** **The only genuine blank of the four, and it
+   closes on rule 7 rather than on winnability.** The field is six UK law firms (Lewis Silkin,
+   Pinsent Masons, CMS, Browne Jacobson, Cripps, Sprintlaw), the Society for Computers and Law, the
+   Small Business Commissioner and an Australian firm, and the engine was candid that there is no
+   settled answer: *"I found no definitive UK ruling on AI agents binding a business, so treat this
+   as unsettled"*, with the analysis running through agency, authority, mistake and misrepresentation
+   under English law. A business-facing version of that question would be genuinely useful and this
+   site must not write it: the honest answer is a contract-law answer, which is the 9 December
+   engagement-letter ground and the 13 December employment-law ground for the third time. Worth
+   saying plainly because the three closures above are about fields being held, and this one is not:
+   the field is open and the subject is simply not ours. **What is ours, and is already published:**
+   `where-the-human-goes-in-an-agentic-workflow` carries the approval step, and the practical half
+   of the engine's own advice - limit the agent's authority, set a threshold above which a person
+   signs, keep the log - is that page's subject. No change is warranted there; `legally` and
+   `binding` counting 0 across `src/` is the right number for a site that does not give legal advice.
+
+**The carry-forward.** Three task families went in at once because the index's coverage of *tasks*
+was legible for the first time, having been read end to end rather than grepped - and all three came
+back walled, by vendors in two cases and by a trade publisher in the third. **That is now the
+pattern for task-shaped axes and it is worth stating as a rule rather than rediscovering it a fourth
+time: a task that an off-the-shelf product category already exists for is not a winnable axis for
+this site, whatever the task is, because the field will be that product category writing about
+itself.** The task axes that have ever been worth anything here are the ones with no product
+category behind them - choosing *which* task, noticing when the thing is wrong, what happens after
+the person who built it leaves. Prefer those. Of the task families still untouched, every one this
+cycle could name (expenses chasing, marketplace listings, grant applications) has a product category
+behind it too.
 
 ## 2026-12-13 (20:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE ONE THAT MATTERS TAKES A HELD ROW OFF THE QUEUE: `G-35`'S FIELD HAS FILLED IN SINCE 12 DECEMBER, AND ITS CLAIM ABOUT THIS SITE'S OWN PAGES WAS HALF WRONG
 

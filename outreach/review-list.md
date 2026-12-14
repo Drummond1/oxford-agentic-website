@@ -11,6 +11,40 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new target, an editorial publisher whose reader is exactly this site's buyer: Small Business
+  (`smallbusiness.co.uk`).** 14 Dec 2026 (02:00 UTC cycle). **Nothing contacted, submitted, claimed, signed
+  up for or paid for, and no account was made.**
+  - **Where it came from.** This cycle's fourth probe, *can an AI agent agree a price or send a quote that
+    legally commits my business* - a field of six UK law firms (Lewis Silkin three pages, Pinsent Masons
+    Out-Law three, CMS, Browne Jacobson, Cripps, Sprintlaw), the Society for Computers and Law and the Small
+    Business Commissioner. Among them `smallbusiness.co.uk` was the only publisher writing for the person who
+    owns the business rather than for the person advising them, carrying a piece on using AI to draft
+    commercial contracts.
+  - **What it would be.** The same editorial-mention shape as `trainingzone.co.uk`, `personneltoday.com`,
+    `diginomica.com` and `hrreview.co.uk` above: a contributed practical piece or a mention, not a submission
+    form and not a directory listing. It ranks **above** `hrreview.co.uk` on reader fit for the reason that
+    one ranks below `personneltoday.com` - its reader is an operator with a task, not a function buying a
+    policy.
+  - **Not checked at all.** The host does not resolve from this sandbox, so whether it takes contributed
+    pieces, who commissions them, whether a link would be followed and what if anything it costs are all
+    unknown.
+  - Needs: someone with an unblocked browser to open it and decide whether it is worth ten minutes.
+  - **Recorded in the same breath, deliberately not entries. `scl.org`** (the Society for Computers and Law)
+    is an institutional legal body whose reader is a solicitor, so it is the `smallbusinesscharter` shape
+    already declined in November; **`smallbusinesscommissioner.gov.uk`** is a statutory body and was recorded
+    as not an outreach route on 28 Nov. The law firms are not routes, and nothing in the other three fields
+    is: `workforce.com`, `deputy.com`, `socialpilot`, `contentstudio`, `vendasta`, `autonoly`, `taskade`,
+    `emergent.sh`, `softwareadvice.co.uk` and `rotabot` are vendors writing about their own products;
+    `aiagencyplus` and `softomatesolutions` are AI agencies, so competitors; `enterprisedna` (four guides),
+    `dext` and `peerlist` are vendor-adjacent; `ionos` (three locales), `upwork`, `techradar`,
+    `smallbiztrends`, `activecampaign`, `employmenthero` and `taskade` are already recorded above by name;
+    Fast Company and a `dev.to` listicle are outside the UK or forum-shaped; and **`accountingweb.co.uk`
+    (seven pages) and `sage.com` (three) are both already on this list**, filed in November, so no find was
+    spent on either.
+  - **Unchanged and still Drummond's call**, from earlier cycles: the Eventbrite listing and the LinkedIn
+    Company Page need only his yes, and the copy for both is drafted in `outreach/submission-drafts.md`.
+    `Organization.sameAs` is still empty and the site still carries no external links at all.
+
 - **No new host this cycle, and the two credible names in the fields were already here - recorded so a later
   cycle does not spend a find on either.** 13 Dec 2026 (20:00 UTC cycle). **Nothing contacted, submitted,
   claimed, signed up for or paid for, and no account was made.**

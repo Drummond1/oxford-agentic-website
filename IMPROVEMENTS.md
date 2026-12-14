@@ -5175,6 +5175,100 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 14 Dec 2026 (02:00 UTC cycle) - NO SITE CHANGE. The index's coverage of *tasks* was legible for the first time, so three whole task families that 1,006 probes had never touched went in at once - the staff rota, social posts, chasing clients for paperwork - and all three came back walled, two by vendors and one by a trade publisher. The fourth axis is the one open field of the four and closes on rule 7. One new off-page host. 0 of 210 built files changed, 0 public URLs
+
+**Board state before anything was touched.** HEAD arrived at `8ead588` and a fetch confirmed it is
+`origin/main`'s tip, so rule 0's trap did not bite. Tree clean. `Deploy to GitHub Pages` is
+`completed/success` for `8ead588`, finished 20:06 UTC, nothing queued and nothing in progress.
+**Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403)
+and does not resolve for the fetch tool either, as on every cycle since 12 October - so deployment state came
+from the Actions API. **No event fact was read or touched**: no date, venue, capacity, price or availability.
+
+**Search Console: unavailable from this checkout, and this cycle read the reason off the job itself rather
+than off the ledger.** The `Search Console export` workflow ran at 20:14 UTC and is green, but its log says
+`search-console: no service account key configured, so nothing was exported` and the commit step says
+`No export was written - the GSC_SERVICE_ACCOUNT_KEY secret is not set up yet`. So the green tick means
+"nothing to do", not "data arrived", and the newest reading in `seo-data/` is still 4 December. This cycle
+therefore ran under rule 5. No figure here is estimated and none is new.
+
+**The two known candidates re-checked, and both are still done.** `scripts/indexnow-ping.mjs` reads
+`['src/lib/home.ts', '/']` at line 126. The passed-cohort tense sweep holds on the build's own gate: all six
+date assertions pass, 58 indexable pages carry no passed cohort date written as upcoming, and the newest
+`publishDate` across the 32 guides is 20 October 2026.
+
+**Why no guide, and the number that decides it.** `seo-data/guide-pipeline.md` carries **no `READY` row** -
+every live candidate is `NEEDS INPUT` and `G-35`, the last row that was not, closed last night. Rule 6 had
+nothing to publish from, the seventh consecutive cycle in that position. New guides published this week
+(Mon 8 - Sun 14 Dec, Europe/London): **0**.
+
+**The four axes, and the method behind choosing them.** Index read in full - 1,006 distinct question strings,
+not grepped - and this time the thing read *out* of it was the list of tasks it has probed: inbox, invoices
+and credit control, contracts, CRM, meeting notes and prep, SOPs, proposals, board packs, phone, bookings,
+tender, onboarding, diary, the weekly report, supplier orders, stock, competitor watching, feedback,
+expenses, complaints, newsletter, CV screening, scanned paper, WhatsApp, returns. **Three families were
+missing from that list entirely and two of them are among the commonest jobs in a small business.** Full
+readings are in `seo-data/geo-citations.md` (**1,010** strings after this cycle; verdicts **998 `No`, 27
+`Yes`, 6 `YES`**). All four came back with oxfordagentic.com absent, and all four are closed in the
+pipeline's own table rather than queued, because none of them is waiting on anything Drummond could supply.
+
+1. **The staff rota** closes on winnability and is the purest single-vendor wall in the log: five of twenty
+   results are one vendor's pages for a product called Rota Agent, four more are Deputy. The engine's answer
+   sends the buyer to a scheduling app, correctly.
+2. **Social posts** closes the same way, on a field of Salesforce, IONOS in three locales, SocialPilot,
+   ContentStudio, Vendasta and Taskade. It did declare a blank - no UK-specific step-by-step guide - and it
+   is the wrong blank for this site, because the honest answer runs through which tool to buy.
+3. **Chasing clients for paperwork** closes on winnability *and* coverage: AccountingWEB holds seven results
+   on its own subject, and the engine's substantive advice (map the recurring request end to end before
+   adding AI) is already published here.
+4. **Whether an agent's quote legally commits the business** is the only open field of the four and closes
+   on rule 7. Six UK law firms and the Society for Computers and Law, with the engine candid that there is no
+   definitive UK ruling. The gap is real and the subject is not ours; the practical half the site can stand
+   behind is already `where-the-human-goes-in-an-agentic-workflow`'s subject.
+
+**The instruction this earns, and it is the carry-forward.** Task-shaped axes now have a prior, and it is
+worth stating so a fourth cycle does not rediscover it: **a task that an off-the-shelf product category
+already exists for is not a winnable axis for this site, whatever the task is, because the field will be
+that product category writing about itself.** The task axes that have ever earned anything here are the ones
+with no product category behind them - choosing *which* task, noticing when the thing is wrong, what happens
+after the person who built it leaves. Every remaining untouched task family this cycle could name (expenses
+chasing, marketplace listings, grant applications) has a product category behind it too, so the honest
+expectation for that whole seam is nil.
+
+**An independent structural check, run because the ledger's word is not evidence.** Rather than accept that
+nothing technical is left, this cycle measured the built tree directly: **0 indexable pages with no inbound
+internal link** (the lowest are the seven team pages at one or two, which is what a people page should have),
+**58 indexable pages and all 58 in the sitemap**, **11 noindex pages and none of them in it**, **0 indexable
+pages missing a canonical**, and `robots.txt` admitting every named AI crawler with `sitemap-index.xml`
+declared. There is no unblocked technical or internal-linking gap to find, which is the answer rule 5 wanted
+and is now measured rather than asserted.
+
+**Off-page. One new host, the first in fifteen cycles: `smallbusiness.co.uk`.** It was the only publisher in
+the contract-law field writing for the person who owns the business rather than the person advising them.
+Filed in `outreach/review-list.md` with what is not known about it, which is everything except its existence.
+`accountingweb.co.uk` and `sage.com` came back again and are **already on the list**, so no find was spent on
+either; `scl.org` and `smallbusinesscommissioner.gov.uk` are recorded as considered and declined so a later
+cycle does not refile them. Nothing contacted, submitted, claimed or paid for, and no account made.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, including the internal link check, the outbound
+link check and the JSON-LD/SEO schema check; all six date assertions pass; 210 built files, 69 pages, 58
+indexable. **No mobile and desktop inspection was run, and none was owed:** no file under `src/`, `public/`
+or `site.config.ts` was touched, so there is no affected page to inspect.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap and no `llms` file changes, and `scripts/indexnow-ping.mjs` maps every path in this commit to no URL.
+This commit holds four files, all of them the loop's own memory: `IMPROVEMENTS.md`,
+`seo-data/geo-citations.md`, `seo-data/guide-pipeline.md` and `outreach/review-list.md`.
+
+**Expected benefit.** None to the site, and claiming otherwise would be dishonest about a commit that changes
+no page. The benefit is four axes permanently off the re-probe list, one rule that retires a whole seam of
+future axes cheaply, a structural audit that is now measured, and one new off-page name. **For Drummond, the
+fifth consecutive cycle saying it:** the loop has run out of work it can do without him. Every live guide row
+is `NEEDS INPUT`, three of them (`G-13`, `G-36`, `G-37`) unblocked by a single honest hours-per-month upkeep
+figure. **STATE.md task 4 is the one item that unblocks rule 4 at all, and it is now a 30-second check rather
+than an unknown: the export job is green and waiting for the `GSC_SERVICE_ACCOUNT_KEY` secret.** Backlog 22
+(outcomes for the five most recent cohorts) is still the biggest piece of proof the site is missing - the
+Cohort 5 page sells a 28 January 2027 day on evidence from July 2026.
+
 ### 13 Dec 2026 (20:00 UTC cycle) - NO SITE CHANGE. The one `HELD` row in the queue came up for writing, with the section budget free that it had been waiting for, and died on its own instruction: re-ask first, and if the field has filled in, close the row. The field had filled in, and checking the row against the pages it named found the other half of its premise wrong too - the parallel run it said was already published is published nowhere. `G-35` closed. 0 of 210 built files changed, 0 public URLs
 
 **Board state before anything was touched.** HEAD arrived at `53b15bf` and a fetch confirmed it is
