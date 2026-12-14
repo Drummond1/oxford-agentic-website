@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **1,018 distinct question strings** (recounted 14 December 2026, 14:00 cycle, after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,022 distinct question strings** (recounted 14 December 2026, 20:00 cycle, after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **1,006 `No`, 27 `Yes` and 6 `YES`**, across
-**1,018 distinct question strings** (recounted 14 December 2026, 14:00 cycle, after that cycle's four new axes, all four uncited; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,006 probes
+match finds none of those six - the file now holds **1,010 `No`, 27 `Yes` and 6 `YES`**, across
+**1,022 distinct question strings** (recounted 14 December 2026, 20:00 cycle, after that cycle's four new axes, all four uncited; it read 1,006 / 27 / 6 across 1,018 strings immediately before them, recounted at 14:00; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,010 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,56 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-14 (20:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND A *THIRD* WRONG COLLEGE: ASKED ABOUT THE 20 JANUARY CONSULTANTS DAY, THE ENGINE ANSWERED OFF TWO PASSED LUMA LISTINGS AND SAID THE BOOTCAMP "IS HOSTED AT ST ANNE'S COLLEGE". THE ONE SURFACE OF OURS STILL FEEDING A PASSED COLLEGE IN THE PRESENT TENSE IS THE PROGRAMME PAGE, AND IT SHIPPED
+
+Engine: web search (ranked sources), run 14 December 2026. Four axes, none of them in the
+1,018-string index, which reproduced exactly before they were chosen (1,006 `No` / 27 `Yes` /
+6 `YES`, both arms of the corrected expression). Two of the four are commercial reach probes on
+days that **went on sale on this site only today**: the Consultants Cohort 1 (20 January 2027,
+Oxford North) and the Coding Cohort 2 (4 March 2027, Oxford North) both reached `main` at 17:05
+and deployed at 19:05, so an absence on either is a statement about the Luma listings and the
+index, not about the pages.
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| AI bootcamp for consultants and small business owners Oxford 20 January 2027 one day in person book a place | **No** (absent) | `luma.com/oxfordagentic2` (Cohort 2, ran 16 Sept 2026), `luma.com/k7c2rm5s` (almost certainly Cohort 1, 21 July 2026), a national-press syndication of one free-AI-training campaign across eight regional titles, `enspire.ox.ac.uk`, Saïd Business School, Oxford lifelong learning, edX, two Trustpilot pages for unrelated "Oxford AI" brands | NOT A CONTENT GAP, and the third wrong-college reading in three days. The two records the engine answered from are **both passed days of ours on Luma** - the same two already on `outreach/review-list.md`. Off them it stated, in the present tense, that the bootcamp **"is hosted at St Anne's College, Woodstock Road"**, then noted that *"a separate listing puts the same event name at Worcester College"*. St Anne's is Cohort 1's venue, from July. Neither college is any day on sale |
+| Oxford Agentic Coding Bootcamp next cohort March 2027 build a website in a day book a place | **No** (absent) | `luma.com/k7c2rm5s`, `luma.com/oxfordagentic2`, Oxford lifelong learning (four separate short-course pages), Saïd Business School, Edinburgh, conted.ox.ac.uk, tickettailor | NOT A CONTENT GAP, and the second corroboration of the live-availability problem. The engine again answered off the passed Agentic listing, reported *"5 Spots Remaining"* from it as a current fact, and said the description *"focuses on building an agentic workflow, not a website"* - it had the wrong product as well as a passed date. It closed by telling the buyer to check Luma |
+| will AI agents win me more client work or just save admin time, small consultancy UK | **No** (absent) | usecarly, lilachbullock, Sage (twice), agenticai-associates.pages.dev, Enterprise DNA (**six** of eighteen slots), consultancy.uk, hashnode, AOL syndication, softomatesolutions, g2 | DECLINED for now and **queued as `G-39`, `NEEDS INPUT`**. The field is vendors on their own products plus one content farm taking a third of the page - no institutional owner, so it is winnable - and the buyer is exactly the new Consultants day's. The gap is real and narrow: `is-your-ai-workflow-saving-time-or-just-effort` separates time, effort and quality as "legitimate returns" and never names **revenue** as a fourth that has to be shown separately. `billable`, `win work`, `more clients` and `new business` each count **0** across the 32 guides. What it needs is an account, not an opinion |
+| everyone in my business brings me their AI questions, how do I stop being the AI helpdesk, small business | **No** (absent) | MIT Technology Review (three locale copies), Small Business Commissioner (gov.uk), Sage, DreamHost, Hostinger, Employment Hero (twice), TechRadar, ClickUp, TriNet, a Wix-sponsored syndication, dev.to | DECLINED for now and **queued as `G-40`, `NEEDS INPUT`**. A **declared blank** in the engine's own words - *"The search didn't turn up anything aimed squarely at this problem"* - and its assembled answer is this site's own method in other people's words: write the standard answers down, give people a template, train the team. Adjacent to `G-09` (handing one workflow to the team) and deliberately not folded into it: `G-09` is a handover of a thing built, this is a person who has become the thing |
+
+**Reading.**
+
+- **All four absent, none shippable as written, two queued.** Two of the absences are the newest
+  pages on the site and are expected; two are open fields with the same shape of input missing.
+- **The wrong college is now a pattern with three readings and two sources, and this cycle found
+  the second source.** 12 December (20:00): asked who teaches the bootcamp, the engine answered
+  off two passed Luma listings and named the wrong college. 14 December (08:00): asked the
+  January commercial question, it did it again. 14 December (14:00) found that our own passed
+  **event** pages offered the successor's date with no venue beside it, and fixed that. Today the
+  engine named a **third** college, St Anne's, in the present tense - and the one surface of ours
+  that still put a passed college in the present tense was the **programme** page, the evergreen
+  one that ranks (position 7.6, 60 impressions, 28 days to 2 December).
+- **What it said, measured in `<main>` before anything was edited.** The answer to *"Where in
+  Oxford is it held?"* opened *"Cohorts 2, 3 and 4 **are** all at Worcester College on Walton
+  Street - 16 September, 19 November and 3 December 2026 -"* and reached Jesus College and the
+  only day on sale in its second half. All three of those cohorts have run; the last of them on
+  3 December. Across the 72 built pages **exactly one** carried that clause, and it was this one.
+  Every guide that names a venue already writes it the other way round (*"Cohort 4 ran on
+  3 December 2026 at Worcester College, and Cohort 5 is on Thursday 28 January 2027 at Jesus
+  College"*), and the homepage FAQ says *"were"*. The programme page was the last surface still
+  saying *"are"*. Rewritten this cycle, past tense, day on sale first, and the three 2026 dates
+  dropped - each is published on its own event page and here they were three more strings making
+  a passed cohort read as the current one.
+- **This does not prove the site caused the St Anne's reading**, and the honest limit is the same
+  one the 14:00 cycle wrote: the engine named Luma explicitly, the passed listings remain the
+  larger problem, and they remain Drummond's to unpublish. It does mean the one page of ours an
+  engine would read for *"where is it held"* had three passed cohorts in the present tense at the
+  front of the answer, and now does not.
+- **One corroboration added to `outreach/review-list.md`**, not a new host: both commercial probes
+  answered off the same two passed Luma listings already on that list, and this is the first
+  reading to produce a third wrong college and the first to quote a passed seat count against a
+  query about a **different programme**.
 
 ## 2026-12-14 (14:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND NONE OF THEM IS THIS CYCLE'S FINDING: THE CHANGE THAT SHIPPED CAME FROM THE *WRONG-COLLEGE* READING THIS LOG HAS NOW RECORDED TWICE, AND IT TURNS OUT THIS SITE WAS FEEDING IT
 

@@ -5194,6 +5194,105 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 14 Dec 2026 (20:00 UTC cycle) - SHIPPED. The wrong-college reading came back a third time, named a third college, and the last surface of ours still putting a passed college in the present tense was the evergreen page that ranks for the question. One FAQ answer on the Agentic programme page; 1 of 72 built files changed, 1 JSON-LD string, 0 link destinations
+
+**What the probe returned.** Asked for the Consultants day (20 January 2027, Oxford North), the engine
+answered off `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s` - both **passed** days of ours - and said
+the bootcamp *"is hosted at **St Anne's College**, Woodstock Road"*, adding that *"a separate listing puts
+the same event name at Worcester College"*. St Anne's ran Cohort 1 in July. Neither college is any day on
+sale: Cohort 5 is at Jesus, and the Consultants and Coding days are at Oxford North, which is not a
+college. A second probe, naming the **Coding** Bootcamp and March 2027, answered off the same passed
+Agentic listing and reported its *"5 Spots Remaining"* as current.
+
+**Why that is this cycle's change and not just another off-page row.** This log has recorded the wrong
+college on 12 December (20:00), on 14 December (08:00) and now today. The 14:00 cycle found the half of it
+that was ours - passed **event** pages offering the successor's date with no venue beside it - and fixed
+it. It did not check the **programme** page, and that is where the last one was.
+
+**The defect, measured in `<main>` before anything was edited.** The answer to *"Where in Oxford is it
+held?"* on `/bootcamps/oxford-agentic-bootcamp/` opened: *"Cohorts 2, 3 and 4 **are** all at Worcester
+College on Walton Street - 16 September, 19 November and 3 December 2026 - and Cohort 5 moves to Jesus
+College…"*. All three of those cohorts have run, the last on 3 December. Across the **72** built pages
+**exactly one** carried `are all at Worcester`, and it was this one. The present tense was deliberate when
+it was written on 15 November - the comment above it says so, and the reasoning was that listing dates
+against a venue rather than with a forward verb would survive each day running. It did survive each day
+running. It did not survive the **last** of the group running, which happened on 3 December and left the
+sentence reading as current with three passed dates in it.
+
+**What shipped.** The answer now leads with the day on sale and puts the rest in the past: *"Cohort 5 is
+on Thursday 28 January 2027, at Jesus College on Turl Street. Cohorts 2, 3 and 4 were all at Worcester
+College on Walton Street, and Cohort 1 ran at St Anne's College in a seminar room laid out cabaret-style
+for small-group work, so an older listing may still show one of those addresses."* That is the shape every
+guide on this site already uses (*"Cohort 4 ran on 3 December 2026 at Worcester College, and Cohort 5 is on
+Thursday 28 January 2027 at Jesus College"*) and the shape the homepage FAQ already uses (*"were"*). The
+three 2026 dates are dropped: each is published on its own event page, and here they were three more
+strings making a passed cohort read as the current one. **No new fact** - every college, street and date
+in the new sentence is already published on this site. The *"an older listing may still show that address"*
+caveat is kept and widened from one address to three, which is now literally what the engines are doing.
+
+**The whole-site rendered diff is this and nothing else**, checked by building the tree at `6a50895` and
+diffing all 72 built files: **4 files differ** - `/bootcamps/oxford-agentic-bootcamp/index.html` (one
+visible paragraph and the one `FAQPage` answer string in its JSON-LD; the rest of the 423-line graph is
+byte-identical), `llms-full.txt` (the same answer, one line), and the two sitemaps (`lastmod` only, on `/`,
+`/bootcamps/` and the programme page, which derive theirs from the programme's `updatedDate`). No other
+page, no schema node, no link destination, no analytics attribute, no CSS hash.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 72 pages, **3,801** internal links resolve,
+72 pages schema-valid, 27 Event nodes, 26 `FAQPage` nodes, 1,734 resolving graph references, 62 breadcrumb
+trails, titles and descriptions unique, **all six date assertions pass** (61 indexable pages carry no
+passed cohort date written as upcoming; 6 passed event pages carry 0 booking promises). The date gate's
+long-month count falls from 152 to 149 and its within-400-characters count from 14 to 12, which is the
+three dropped 2026 dates and nothing else. Outbound: 70 absolute self-links resolve, 13 third-party
+warnings not blocking, as always from this sandbox. **Headless Chromium over the programme page,
+`/bootcamps/` and the homepage at 375, 768 and 1280px: 63 assertions, 0 failures** - zero horizontal
+overflow, one `h1` each, zero images without `alt`, zero links without an accessible name, zero page
+errors, the new answer present in `<main>`, leading with Cohort 5 at Jesus College, carrying `were all at
+Worcester`, carrying none of the three 2026 dates, and not clipped at any width. **Screenshots at 375 and
+1280px** of the open answer, both read correctly.
+
+**One instrument artefact, named so no cycle re-derives it as a defect.** The accessible-name check first
+returned **4 failures at 1280px on all three pages**. All four are the Bootcamps menu's own children - the
+four programme links PR #11 added this afternoon - and all four have real text. The check was reading
+`innerText`, which is empty for text the browser is not laying out, so a collapsed dropdown reads as four
+nameless links. With `textContent` the count is 0 on every page and width. The site is clean; the
+instrument was not.
+
+**Four axes measured, all four absent, two queued.** Full readings in `seo-data/geo-citations.md`. The
+index reproduced exactly before they were chosen - **1,018** distinct strings, 1,006 `No` / 27 `Yes` /
+6 `YES`, both arms of the corrected expression - and reads **1,022** and 1,010 / 27 / 6 after them. The two
+commercial probes are **not content gaps**: both days reached `main` at 17:05 today and deployed at 19:05,
+so an absence on either is a statement about the Luma listings and the index, not about the pages. Will AI
+win me more client work or only save admin time: **queued as `G-39`, `NEEDS INPUT`** - a vendor-and-content-farm
+field with no owner, the new Consultants day's own buyer, and a narrow real gap, because
+`is-your-ai-workflow-saving-time-or-just-effort` separates time, effort and quality as three "legitimate
+returns" and never names **revenue** as a fourth (`billable`, `win work`, `more clients` and `new business`
+each count 0 across the 32 guides). It needs an account, not an opinion. Everyone brings me their AI
+questions: **queued as `G-40`, `NEEDS INPUT`** - a blank the engine declared in its own words, deliberately
+not folded into `G-09`, which is about handing over a workflow that was built rather than a person who has
+become one.
+
+**One corroboration added to `outreach/review-list.md`**, not a new host. The 08:00 entry showed a passed
+listing answering a query about its own programme; this one shows a passed listing supplying a **venue and
+a seat count for a different programme**. The ask is unchanged and is Drummond's: unpublish or clearly mark
+the passed Luma listings. Our own half of it is now closed - after the 14:00 and 20:00 commits, no page on
+this site names a passed venue as current.
+
+**Search Console: unavailable from this cloud session.** `seo-data/` holds nothing newer than
+`2026-12-04-search-console.md`, so **no figure in this entry is a Search Console figure except the two read
+from that file** (the programme page at position 7.6 on 60 impressions, 28 days to 2 December). Nothing was
+estimated. STATE.md task 4 is unchanged.
+
+**No new guide. 0 of 3 for the week of Mon 8 - Sun 14 Dec (Europe/London).**
+`seo-data/guide-pipeline.md` carries **38 `NEEDS INPUT` rows and 0 `READY`**, counted on the status column.
+The newest `publishDate` across the 32 guides is still 20 October 2026. A queue with no `READY` row means
+no guide ships.
+
+**Production state at the top of the cycle.** `origin/main` at `6a50895`, local HEAD identical, working
+tree clean. The latest **Deploy to GitHub Pages** run for that SHA completed **success** at 19:05:41Z, and
+CI for it at 17:06, so no deployment was in flight. `https://oxfordagentic.com` is **refused by this
+session's egress proxy and does not resolve for the fetch tool**, so `build.txt` could not be read this
+cycle and the deploy was confirmed through the Actions API instead.
+
 ### 14 Dec 2026 (14:00 UTC cycle) - SHIPPED. The "wrong college" this log has now blamed on Luma twice was also coming out of our own HTML: on every passed Agentic cohort page the forward date was offered with no venue beside it, and the only college in the band was the one the day has left. Four pages, one sentence each; 4 of 210 built files changed, 0 schema nodes, 0 link destinations
 
 **The defect, and it is a reading rather than a rule.** The "This event has run" band on a passed

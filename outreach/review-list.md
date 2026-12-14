@@ -11,6 +11,36 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host. Third corroboration of the standing Luma ask in three days, and the first to produce a
+  *third* wrong college and to quote a passed day's seat count against a query about a different
+  programme.** 14 Dec 2026 (20:00 UTC cycle), from two commercial reach probes in
+  `seo-data/geo-citations.md` on the two days that reached `main` today. **Nothing contacted, submitted,
+  claimed, signed up for or paid for, and no account was made.** `oxfordagentic.com` and `luma.com` are
+  both refused by this sandbox's egress proxy and `oxfordagentic.com` does not resolve for the fetch tool
+  either, so nothing was read on either page; everything below is what two searches returned.
+  - **Probe 1, the Consultants day (20 January 2027, Oxford North).** No page of this domain appeared.
+    The engine answered off `luma.com/oxfordagentic2` (Cohort 2, ran 16 September 2026) and
+    `luma.com/k7c2rm5s` (almost certainly Cohort 1, 21 July 2026) - **the same two already on this list** -
+    and stated in the present tense that the bootcamp *"is hosted at **St Anne's College**, Woodstock
+    Road"*, then added that *"a separate listing puts the same event name at Worcester College, so check
+    the venue on the booking page"*. St Anne's is Cohort 1's venue, from July. **Neither college is any day
+    on sale**: Cohort 5 is at Jesus College and the Consultants and Coding days are at Oxford North.
+  - **Probe 2, the Coding Cohort 2 (4 March 2027, Oxford North).** No page of this domain appeared. The
+    engine again answered off the passed Agentic listing, reported ***"5 Spots Remaining"* from it as a
+    current fact**, and noted its description *"focuses on building an agentic workflow, not a website"* -
+    so it had the wrong product as well as a passed date, on a query naming the Coding Bootcamp by name.
+  - **Why this strengthens the ask rather than repeating it.** The 08:00 entry below showed a passed
+    listing answering a query about **its own programme**. This shows a passed listing answering a query
+    about a **different programme**, and supplying a seat count and a venue for it. Two of the three days
+    now on sale are at Oxford North, which is not a college at all, and every passed listing on Luma points
+    at a college.
+  - **What is being asked for, unchanged:** unpublish or clearly mark the passed Luma listings, Cohort 1
+    and Cohort 2 first. Drummond's to do; nothing here can reach them.
+  - **Our own half of it is now closed.** The 14:00 cycle fixed the passed **event** pages, which offered
+    the successor's date with no venue beside it. This cycle fixed the **programme** page, which was the
+    last surface on the site putting a passed college in the present tense. No page here now names a passed
+    venue as current.
+
 - **No new host, and the standing Luma ask is now actively misleading rather than merely untidy: asked the
   January commercial question with Cohort 5 the only day on sale, an engine answered off a passed listing,
   named the wrong college, and quoted that cohort's seat count as live availability.** 14 Dec 2026 (08:00

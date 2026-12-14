@@ -3,7 +3,7 @@ name: The Oxford Agentic Bootcamp
 slug: oxford-agentic-bootcamp
 accent: gold
 order: 1
-updatedDate: "2026-12-14T16:30:00+00:00"
+updatedDate: "2026-12-14T20:30:00+00:00"
 shortPitch: A one-day AI bootcamp in Oxford. You leave having built and run a working agentic AI workflow on a real task from your own work.
 # `shortPitch` above runs on the hero, the programme cards and in llms.txt, where
 # the next cohort's date is printed directly above it. This page's meta description
@@ -227,20 +227,30 @@ faqs:
   # College, not Worcester, while every surface that answered this question still
   # opened "At Worcester College" - a buyer booking the January day and planning
   # travel to Walton Street was being told the wrong street by the page that ranks.
-  # The dates are deliberately listed against the venue rather than with a forward
-  # verb ("Cohorts 2, 3 and 4 are all at Worcester", not "Cohort 3 is there on"),
-  # so the sentence stays true the morning after each day runs instead of needing a
-  # tense sweep. Cohort 5's room was provisional until 8 Dec 2026, when Drummond
-  # had the "being finalised" qualifier removed; it is now stated plainly.
+  # Cohort 5's room was provisional until 8 Dec 2026, when Drummond had the
+  # "being finalised" qualifier removed; it is now stated plainly.
+  #
+  # Reordered and put in the past tense on 14 Dec 2026. The 15 Nov version listed
+  # the dates against the venue rather than with a forward verb ("Cohorts 2, 3 and 4
+  # are all at Worcester") so the sentence would survive each day running. That held
+  # while those three were a live group; it stopped holding on 3 Dec, when the last
+  # of them ran, and left the only answer to this question on any programme page
+  # opening with three passed cohorts in the present tense and their 2026 dates,
+  # with the one day on sale in the second half of the sentence. Every guide that
+  # names a venue already writes it the other way round ("Cohort 4 ran on 3 December
+  # 2026 at Worcester College, and Cohort 5 is on Thursday 28 January 2027 at Jesus
+  # College"), and so does the homepage FAQ, which says "were". This page was the
+  # last surface still saying "are". The three 2026 dates go with it: each is
+  # published on its own event page, and here they were three more strings making a
+  # passed cohort read as the current one.
   - q: Where in Oxford is it held?
     a: >-
-      In central Oxford, and which college depends on the cohort. Cohorts 2, 3 and 4 are
-      all at Worcester College on Walton Street - 16 September, 19 November and
-      3 December 2026 - and Cohort 5 moves to Jesus College on Turl Street for Thursday
-      28 January 2027. Cohort 1 ran at
-      St Anne’s College in July 2026, in a seminar room laid out cabaret-style for
-      small-group work, so an older listing may still show that address. Each event page
-      confirms its own venue and date, and that is the page to go by.
+      In central Oxford, and which college depends on the cohort. Cohort 5 is on
+      Thursday 28 January 2027, at Jesus College on Turl Street. Cohorts 2, 3 and 4 were
+      all at Worcester College on Walton Street, and Cohort 1 ran at St Anne’s College
+      in a seminar room laid out cabaret-style for small-group work, so an older listing
+      may still show one of those addresses. Each event page confirms its own venue and
+      date, and that is the page to go by.
   # Where and when belong together. The three upcoming event pages each print
   # "9:00-17:00" in their key facts card and the Second Brain one says it in an
   # answer, but no programme page said it anywhere, and the programme pages are
