@@ -25,7 +25,7 @@ capsule: >-
   The Oxford Agentic Bootcamp is a one-day, in-person bootcamp in Oxford for business
   leaders. You bring one real task from your own work and build an agentic AI
   workflow that runs on it. You automate the routine work, get hours back and spend
-  them on the work only you can do. Small cohorts, hands-on, not lecture-led.
+  them on the work only you can do. Small groups, hands-on, not lecture-led.
 description: >-
   A full day, in a small room of senior people, spent building rather than
   listening. You arrive with one real task from your own work - the thing that
@@ -152,12 +152,12 @@ faqs:
   # passed cohort read as the current one.
   - q: Where and when is it held?
     a: >-
-      Cohort 5 is at Jesus College on Turl Street, on Thursday 28 January 2027, from
-      09:00 to 17:00. Earlier cohorts were at Worcester College and St Anne’s College, so
+      The next date is at Jesus College on Turl Street, on Thursday 28 January 2027, from
+      09:00 to 17:00. Earlier dates were at Worcester College and St Anne’s College, so
       older listings may show those. Each event page confirms its own venue and times.
   - q: How many people are in the room?
     a: >-
-      Not many, and it is capped - the day is facilitated, not lectured. Cohort 1 ran
+      Not many, and it is capped - the day is facilitated, not lectured. The first bootcamp ran
       with sixteen.
   - q: How do I justify this to my manager?
     a: >-
@@ -170,7 +170,7 @@ faqs:
       hello@oxfordagentic.com and we will arrange it.
   - q: What if I book but cannot make the date?
     a: >-
-      Tickets are not refundable, but your place moves to a future cohort at no charge -
+      Tickets are not refundable, but your place moves to a future date at no charge -
       just let us know.
   - q: Is lunch included?
     a: >-

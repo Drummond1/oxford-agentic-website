@@ -112,7 +112,7 @@ faqs:
   # OPEN: research pack s10 Q1 (may the Coding Bootcamp say "small group"?) is with Drummond on DRU-13. Restored to main's wording until he answers; do not reword.
   - q: How many people are in the room?
     a: >-
-      A small cohort, so the day stays facilitated rather than lectured. Every session is
+      A small group, so the day stays facilitated rather than lectured. Every session is
       show, then do: a facilitator builds each step in front of the room, then you build
       it on your own laptop, with facilitators moving between tables so nobody spends the
       day stuck on setup. A large room would stop that working.
@@ -124,7 +124,7 @@ faqs:
       you book.
   - q: Where and when is it held?
     a: >-
-      Cohort 2 is at Oxford North on Thomas White Street, OX2 8GD, on Thursday 4 March
+      The next date is at Oxford North on Thomas White Street, OX2 8GD, on Thursday 4 March
       2027, from 09:00 to 17:00. Each event page confirms its own venue and times.
   # The approval answer, and the asymmetry is this line's own. The Agentic line
   # answers "how do I justify this to my manager?" on its programme page and on all
@@ -150,7 +150,7 @@ faqs:
       one. Email hello@oxfordagentic.com and we will arrange it.
   - q: What if I book but cannot make the date?
     a: >-
-      Tickets are not refundable, but your place moves to a future cohort at no charge -
+      Tickets are not refundable, but your place moves to a future date at no charge -
       just let us know.
   - q: Who runs it?
     a: >-

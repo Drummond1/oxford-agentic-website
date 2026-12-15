@@ -65,7 +65,7 @@ faqs:
       in a second brain.
   - q: Where and when is it held?
     a: >-
-      In central Oxford, from 09:00 to 17:00. Cohort 1 was at the Pitt Rivers Museum on
+      In central Oxford, from 09:00 to 17:00. The 21 October 2026 bootcamp was at the Pitt Rivers Museum on
       South Parks Road. Each event page confirms its own venue and date.
   # Same correction as the two passed event pages in this commit, and this is the
   # surface where it had stood longest: this line has had no cohort on sale since
@@ -82,7 +82,7 @@ faqs:
       Yes to both. Email hello@oxfordagentic.com and we will arrange it.
   - q: What if I book but cannot make the date?
     a: >-
-      Tickets are not refundable, but your place moves to a future cohort at no charge -
+      Tickets are not refundable, but your place moves to a future date at no charge -
       just let us know.
   # The credibility answer, and this was the last of the three product lines whose
   # pages named nobody who runs the day in visible copy: "Drummond Gilbert" reached

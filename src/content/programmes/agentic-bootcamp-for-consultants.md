@@ -60,8 +60,8 @@ faqs:
       What you build is what you use the following week.
   - q: Where and when is it held?
     a: >-
-      Cohort 1 is at Oxford North on Thomas White Street, OX2 8GD, from 09:00 to 17:00.
-      The event page confirms the date, and that is the page to go by.
+      The 20 January 2027 date is at Oxford North on Thomas White Street, OX2 8GD, from 09:00 to 17:00.
+      The event page confirms it.
   - q: Can my organisation pay by invoice?
     a: >-
       Yes. Email hello@oxfordagentic.com and we will arrange it.
