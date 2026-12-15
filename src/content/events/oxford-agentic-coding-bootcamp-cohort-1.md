@@ -1,8 +1,7 @@
 ---
-title: The Oxford Agentic Coding Bootcamp - Cohort 1
+title: The Oxford Agentic Coding Bootcamp - 26 November 2026
 slug: oxford-agentic-coding-bootcamp-cohort-1
 programme: agentic-coding-bootcamp
-cohort: Cohort 1
 status: past
 # All facts from the live Luma page, read 25 Sept 2026 (evt-zaLSsbdEhtA1THK).
 # 26 November is GMT, hence +00:00.
@@ -22,7 +21,7 @@ lumaUrl: https://luma.com/agenticcoding
 summary: Build a website in guided sessions, with no coding or technical background needed.
 promise: Build a website in guided sessions, with no coding or technical background needed.
 capsule: >-
-  Cohort 1 of the Oxford Agentic Coding Bootcamp ran on Thursday 26 November 2026 at
+  The Oxford Agentic Coding Bootcamp ran on Thursday 26 November 2026 at
   Worcester College, Oxford. It was a practical, hands-on day showing how to build
   effectively with AI, built around making a website in guided sessions.
 # Capacity deliberately unset, as on every other event: Luma is the source of
@@ -33,7 +32,7 @@ capsule: >-
 # lunch, because whether food is laid on for this day is not published anywhere
 # and this field may not be the place it first appears.
 assurances:
-  - If 26 November stops working, your place transfers to a future cohort at no charge.
+  - If 26 November stops working, your place transfers to a future date at no charge.
   - A laptop you can install software on is essential, so it is worth checking yours before you book.
   - Bringing a colleague or two? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
@@ -87,7 +86,7 @@ faqs:
   - q: When and where was it?
     a: >-
       Thursday 26 November 2026, 09:00 to 17:00, at Worcester College on Walton Street
-      in central Oxford. Cohort 2 is on Thursday 4 March 2027, at Oxford North.
+      in central Oxford. The next date is Thursday 4 March 2027, at Oxford North.
   - q: Do I need to be able to code?
     a: >-
       No, and that is not the whole answer. The agents do the typing, so the day does
@@ -155,7 +154,7 @@ faqs:
       hello@oxfordagentic.com and we will arrange it.
   - q: What if I cannot make the date?
     a: >-
-      Tickets are not refundable, but your place transfers to a future cohort at no
+      Tickets are not refundable, but your place transfers to a future date at no
       charge. A date that no longer works should not mean a lost seat - just let us
       know and we will move you.
   # The procurement question, and the only published answer to it was on the

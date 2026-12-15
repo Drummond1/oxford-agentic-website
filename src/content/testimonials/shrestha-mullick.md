@@ -27,7 +27,6 @@ name: Shrestha Mullick
 role: Founder
 company: The Brand Mirror
 programme: oxford-agentic-bootcamp
-cohort: Cohort 1
 date: "2026-07-23T09:29:00+01:00"
 featured: false
 consentGiven: true

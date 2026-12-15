@@ -51,4 +51,4 @@ That does not need a weekly review ritual. It needs an update at the moment some
 
 ## Where this gets practical
 
-The [Oxford Second Brain Bootcamp](/bootcamps/second-brain-bootcamp/) is that day. You build your second brain from your own material, organise it so it stays findable as it grows, connect it to your tools, and finish with the routine that keeps it current. [Cohort 1 ran on 21 October 2026 at the Pitt Rivers Museum](/events/oxford-second-brain-bootcamp-cohort-1/), and dates for the next cohort are being confirmed. No coding required, and no months of capture first.
+The [Oxford Second Brain Bootcamp](/bootcamps/second-brain-bootcamp/) is that day. You build your second brain from your own material, organise it so it stays findable as it grows, connect it to your tools, and finish with the routine that keeps it current. [The first one ran on 21 October 2026 at the Pitt Rivers Museum](/events/oxford-second-brain-bootcamp-cohort-1/), and the next date is being confirmed. No coding required, and no months of capture first.

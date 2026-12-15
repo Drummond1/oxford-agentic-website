@@ -30,7 +30,7 @@ Write to those three and the request gets shorter, not longer.
 
 "I would like to go on an AI course" is a request about a subject. "I would like to spend Thursday turning the weekly report into something that runs itself" is a request about a task, and it is the version that survives being forwarded.
 
-The task is the one part nobody can supply for you. The published condition is that it has to be real: one task from your own work that currently costs you meaningful time, because the whole day runs against it. The programme's own "Who is it not for?" answer is blunt about the alternative - without a real task you get a demonstration instead of an outcome. In [Cohort 1](/events/oxford-agentic-bootcamp-cohort-1/) the tasks that surfaced in the room were lead generation, internal reporting and marketing content, one each, brought from sixteen people's own work. [Choosing yours](/guides/how-to-choose-your-first-agentic-task/) is worth ten minutes before you write anything, because the rest of the request rests on it.
+The task is the one part nobody can supply for you. The published condition is that it has to be real: one task from your own work that currently costs you meaningful time, because the whole day runs against it. The programme's own "Who is it not for?" answer is blunt about the alternative - without a real task you get a demonstration instead of an outcome. At [the first bootcamp](/events/oxford-agentic-bootcamp-cohort-1/) the tasks that surfaced in the room were lead generation, internal reporting and marketing content, one each, brought from sixteen people's own work. [Choosing yours](/guides/how-to-choose-your-first-agentic-task/) is worth ten minutes before you write anything, because the rest of the request rests on it.
 
 ## Promise the thing running, and no more than that
 
@@ -52,7 +52,7 @@ Nor should the request promise more than a day produces. One day produces one wo
 
 **"Is this a pitch for some tool?"** No tool is being sold. The published "not for" list says so directly: anyone expecting a vendor or platform pitch should not come, and part of the day goes on where these workflows break and what you constrain so a bad run cannot do damage.
 
-**"What if the date stops working?"** Places are not refundable, but a place transfers to a future cohort at no charge. A diary clash is not a lost fee, which is usually the risk inside the question.
+**"What if the date stops working?"** Places are not refundable, but a place transfers to a future date at no charge. A diary clash is not a lost fee, which is usually the risk inside the question.
 
 **"Can we pay properly rather than on a card?"** An organisation can pay by invoice - email hello@oxfordagentic.com and it is arranged. That matters more than it sounds, because a request that needs a personal card and an expense claim is a request with a second approval hidden in it.
 
@@ -64,4 +64,4 @@ Then the question is not approval but who goes, and [the seat belongs to whoever
 
 Four sentences, in this order: the task, the deliverable, the date, and the offer to demonstrate it. If the request runs longer than that, something in it is about the subject rather than about the task.
 
-Cohort 5 is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/), 09:00 to 17:00, and its booking page carries the figure to attach.
+The next date is [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/), 09:00 to 17:00, and its booking page carries the figure to attach.

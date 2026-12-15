@@ -90,7 +90,7 @@ What this means in practice: budget your day in thirds, not in one heroic sittin
 
 The jobs that finish inside a day all have the same silhouette. Something collects the raw material, something writes a first version from it, and something checks that version against a stated standard. Three narrow steps, each testable on its own - [the scout, drafter, reviewer pattern](/guides/scout-drafter-reviewer-pattern/) in full.
 
-In [Cohort 1’s room](/events/oxford-agentic-bootcamp-cohort-1/), the tasks that surfaced were lead generation, internal reporting and marketing content. Different industries, same shape: gather, produce, check. If the thing you want to build has that shape and runs on words and documents rather than on a system you cannot reach from a laptop, a day is enough. If it does not, no amount of time in a room will help, and [choosing the task](/guides/how-to-choose-your-first-agentic-task/) matters more than choosing the tool.
+At [the first bootcamp](/events/oxford-agentic-bootcamp-cohort-1/), the tasks that surfaced were lead generation, internal reporting and marketing content. Different industries, same shape: gather, produce, check. If the thing you want to build has that shape and runs on words and documents rather than on a system you cannot reach from a laptop, a day is enough. If it does not, no amount of time in a room will help, and [choosing the task](/guides/how-to-choose-your-first-agentic-task/) matters more than choosing the tool.
 
 ## Four things that will not fit
 
@@ -129,4 +129,4 @@ You find that out before lunch, which is what the three passes are for. The firs
 
 Three things, if the day has gone well: a workflow running against a real task from your own work, a review step inside it that checks its own output, and a written recipe so you can rebuild and extend it on Monday. The recipe is the part people underrate. A workflow you cannot rebuild is a demo you happened to attend.
 
-That is a smaller claim than "transform your business in a day", and a much more useful one. Cohort 4 ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and Cohort 5 is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/). The task you bring decides most of what you get.
+That is a smaller claim than "transform your business in a day", and a much more useful one. The last one ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and the next is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/). The task you bring decides most of what you get.

@@ -302,7 +302,7 @@ const config: SiteConfig = {
      */
     longDescription:
       `${BRAND_NAME} runs in-person, hands-on AI training in Oxford for business leaders, across four ` +
-      'one-day bootcamps, each in a small cohort. Build and run a working agentic AI workflow on a real ' +
+      'one-day bootcamps, each in a small group. Build and run a working agentic AI workflow on a real ' +
       'task from your own work, so the routine runs itself and the hours go back into the work only you ' +
       'can do. Build a second brain: the structured store of your own context that AI tools draw on. ' +
       'Build a website in guided sessions. Or, if you run your own practice or a small business, build the ' +

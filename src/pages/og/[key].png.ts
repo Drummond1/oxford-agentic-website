@@ -62,7 +62,7 @@ export const getStaticPaths: GetStaticPaths = async () => {
     },
     {
       path: paths.events(),
-      options: { eyebrow: `${config.brand.name} - Events`, title: 'Every cohort, past and upcoming', meta: 'Oxford' },
+      options: { eyebrow: `${config.brand.name} - Events`, title: 'Every date, past and upcoming', meta: 'Oxford' },
     },
     {
       path: paths.about(),
@@ -75,7 +75,7 @@ export const getStaticPaths: GetStaticPaths = async () => {
     entries.push({
       path: paths.event(event.data.slug),
       options: {
-        eyebrow: [programme?.data.name, event.data.edition ?? event.data.cohort].filter(Boolean).join(' - '),
+        eyebrow: [programme?.data.name, event.data.edition].filter(Boolean).join(' - '),
         title: event.data.title,
         meta: `${formatDate(event.data.startDate, { weekday: 'short' })} - ${venueLine(event.data.venue)}`,
       },

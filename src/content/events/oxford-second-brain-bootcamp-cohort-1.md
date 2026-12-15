@@ -1,8 +1,7 @@
 ---
-title: The Oxford Second Brain Bootcamp - Cohort 1
+title: The Oxford Second Brain Bootcamp - 21 October 2026
 slug: oxford-second-brain-bootcamp-cohort-1
 programme: second-brain-bootcamp
-cohort: Cohort 1
 # Ran on 21 Oct 2026, 09:00-17:00. `effectiveStatus` derives "past" from endDate
 # anyway, but the file should not still claim the day is on sale - same reasoning as
 # Cohort 2 of the Agentic Bootcamp. No outcomes are recorded here yet, and no further
@@ -25,7 +24,7 @@ lumaUrl: https://luma.com/secondbrain
 # group" is the standing wording for this programme; no number is published.
 summary: The first Oxford Second Brain Bootcamp. A small group built a second brain from their own material, not a template.
 capsule: >-
-  Cohort 1 of the Oxford Second Brain Bootcamp ran on Wednesday 21 October 2026 at
+  The Oxford Second Brain Bootcamp ran on Wednesday 21 October 2026 at
   the Pitt Rivers Museum, Oxford. It was a one-day, in-person course for business
   leaders who use AI daily and have hit the ceiling of prompting alone: everyone built
   a structured second brain from their own material and left with it working and set
@@ -71,12 +70,11 @@ faqs:
   - q: When and where was it?
     a: >-
       Wednesday 21 October 2026, 09:00 to 17:00, at the Pitt Rivers Museum on South
-      Parks Road in central Oxford. That date has passed and dates for the next cohort
-      are being confirmed.
-  - q: Can I still join this cohort?
+      Parks Road in central Oxford. That date has passed and the next date is being confirmed.
+  - q: Can I still book this date?
     a: >-
-      No - this date has passed and registration for it has closed. Dates for the next
-      cohort are being confirmed.
+      No - this date has passed and registration for it has closed. The next date is being
+      confirmed.
   - q: What is a second brain?
     a: >-
       A structured, maintained store of your own context - how you write, what good

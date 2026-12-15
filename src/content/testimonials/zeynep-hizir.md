@@ -21,7 +21,6 @@ quote: I left with more than ideas. I left with something I could apply the foll
 name: Dr Zeynep Hizir
 role: Transformation Executive
 programme: oxford-agentic-bootcamp
-cohort: Cohort 1
 date: "2026-08-02T00:00:00+01:00"
 featured: true
 consentGiven: true

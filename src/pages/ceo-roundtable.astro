@@ -44,7 +44,7 @@ const ceoQuote = testimonials.find((t) => t.data.name === 'Kirsten Samuel');
 const facts = [
   { label: 'Who', value: 'Chief executives, managing directors, founders, chairs and other C-suite' },
   { label: 'What', value: 'A chaired leadership debate on AI, then dinner in an Oxford college hall' },
-  { label: 'Seats', value: `${rt.seats} in the first cohort` },
+  { label: 'Seats', value: `${rt.seats} at the first roundtable` },
   { label: 'When', value: 'Date announced to applicants' },
 ];
 
@@ -59,7 +59,7 @@ const pillars = [
   },
   {
     title: 'Built on the Bootcamp',
-    body: 'From the team behind the Oxford Agentic Bootcamp, where sixteen founders, directors and senior professionals spent Cohort 1 building working agents on their own tasks. The same standard applies here: real organisations, real decisions.',
+    body: 'From the team behind the Oxford Agentic Bootcamp, where sixteen founders, directors and senior professionals spent the first bootcamp building working agents on their own tasks. The same standard applies here: real organisations, real decisions.',
   },
   {
     title: 'Dinner in an Oxford college hall',
@@ -195,7 +195,7 @@ const timings = ['Weekday daytime and dinner', 'Evening only', 'Either'];
   </style>
 
   <Hero
-    eyebrow="By application - first cohort"
+    eyebrow="By application - first roundtable"
     title="A closed table for the people who run the company."
     subline={`${rt.name}: a small, senior room to debate what AI should and should not do in your organisation, followed by dinner in an Oxford college hall. There are ${rt.seats} seats. Apply to be considered.`}
     motif
@@ -287,7 +287,7 @@ const timings = ['Weekday daytime and dinner', 'Evening only', 'Either'];
       <section class:list={['band', `band--${bands.proof}`]} aria-label="What a Bootcamp attendee said">
         <div class="wrap wrap--narrow">
           <Quote testimonial={ceoQuote} variant="lead" />
-          <p class="quote-context">Said of the Oxford Agentic Bootcamp, Cohort 1.</p>
+          <p class="quote-context">Said of the Oxford Agentic Bootcamp, 21 July 2026.</p>
         </div>
       </section>
     )

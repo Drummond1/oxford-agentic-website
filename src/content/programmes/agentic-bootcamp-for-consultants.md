@@ -74,7 +74,7 @@ faqs:
       onboarding to invoice reminders.
   - q: Where in Oxford is it held?
     a: >-
-      Cohort 1 is at Oxford North, on Thomas White Street, OX2 8GD. The event page confirms its own venue and date,
+      The 20 January 2027 date is at Oxford North, on Thomas White Street, OX2 8GD. The event page confirms its own venue and date,
       and that is the page to go by.
   - q: What time does the day start and finish?
     a: >-

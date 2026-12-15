@@ -39,6 +39,14 @@ const socialLabels: Record<string, string> = { luma: 'Luma', linkedin: 'LinkedIn
  * what, where - and the footer stays right.
  */
 const entityLine = `${config.brand.longDescription.split('. ')[0]}.`;
+
+/*
+ * Event titles end in their date ("... - 20 January 2027"), and the footer
+ * already sets the date on its own line under each link, so the title here
+ * drops that trailing " - <day> <Month> <Year>". A title without one is left
+ * untouched.
+ */
+const withoutDate = (title: string) => title.replace(/\s+-\s+\d{1,2}\s+[A-Za-z]+\s+\d{4}$/, '');
 ---
 
 <footer class="site-footer">
@@ -77,7 +85,7 @@ const entityLine = `${config.brand.longDescription.split('. ')[0]}.`;
             {upcoming.map((event) => (
               <li>
                 <a href={paths.event(event.data.slug)}>
-                  {event.data.title}
+                  {withoutDate(event.data.title)}
                   <span class="site-footer__date">{formatShortDate(event.data.startDate)}</span>
                 </a>
               </li>
