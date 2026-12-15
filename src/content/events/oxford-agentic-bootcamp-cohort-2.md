@@ -1,8 +1,7 @@
 ---
-title: The Oxford Agentic Bootcamp - Cohort 2
+title: The Oxford Agentic Bootcamp - 16 September 2026
 slug: oxford-agentic-bootcamp-cohort-2
 programme: oxford-agentic-bootcamp
-cohort: Cohort 2
 # Ran on 16 Sept 2026. It sold out first: Luma's only ticket (Full Day Pass, 13 of 14
 # sold) stopped selling at 17:00 BST on 15 Sept. `effectiveStatus` derives "past" from
 # endDate anyway, but the file should not still claim the day is on sale.
@@ -23,7 +22,7 @@ lumaUrl: https://luma.com/oxfordagentic2
 # a 33-character prefix, so the real budget here is 127 and not the schema's 160.
 # At 136 this fell past it and the page published date and venue alone, with no
 # prose at all - 72 characters where every other event page carries a sentence.
-summary: The second Oxford Agentic Bootcamp. A sold-out day at Worcester College, in Cohort 1’s build-against-your-own-task format.
+summary: The second Oxford Agentic Bootcamp. A sold-out day at Worcester College, in the same build-against-your-own-task format.
 # The programme's shortPitch would do, but it opens "A one-day AI bootcamp in
 # Oxford" and the date and venue render on the very next line. This says the
 # part the meta line cannot. Substance is the capsule's, front-loaded.
@@ -34,7 +33,7 @@ promise: Bring one real task from your own work. Leave with a working agentic AI
 # a typed cohort number here goes stale in three places at once. It did: it read
 # "Cohort 3 runs on 19 November" until 19 Nov 2026, the morning Cohort 3 ran.
 capsule: >-
-  Cohort 2 of the Oxford Agentic Bootcamp ran on Wednesday 16 September 2026 at Worcester
+  The Oxford Agentic Bootcamp ran on Wednesday 16 September 2026 at Worcester
   College, Oxford, and sold out beforehand. Everyone brought one real task from their own
   work and spent the day building a working agentic AI workflow against it, facilitated
   rather than lectured.
@@ -46,7 +45,7 @@ capsule: >-
 # Each line restates a promise this page already makes further down, moved to
 # where it is actually needed. Nothing new is offered here.
 assurances:
-  - If 16 September stops working, your place transfers to a future cohort at no charge.
+  - If 16 September stops working, your place transfers to a future date at no charge.
   - Lunch and refreshments are included, and you leave with the workflow rather than a recording.
   - Bringing a colleague or two? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
@@ -54,7 +53,7 @@ whoFor:
   - Graduates of Oxford AI executive education who want the hands-on follow-through
   - Consultants, and senior NHS, university and public-sector staff
   - Anyone who uses AI daily but has never chained several steps together
-  - Engineers who build AI for a living - several came to Cohort 1
+  - Engineers who build AI for a living - several came to the first bootcamp
 whatYoullBuild:
   - A working agentic pipeline running on a real task from your own work
   - A review step that checks its own output, so it compounds rather than single-shots
@@ -113,15 +112,15 @@ faqs:
   # sourced answer about what people actually built.
   - q: Has the Oxford Agentic Bootcamp run before?
     a: >-
-      Yes. Cohort 1 ran on Tuesday 21 July 2026 at St Anne’s College, Oxford, with
-      sixteen attendees, and Cohort 2 on Wednesday 16 September 2026 at Worcester
-      College. Later cohorts have run the same one-day format in an Oxford college, and
+      Yes. It first ran on Tuesday 21 July 2026 at St Anne’s College, Oxford, with
+      sixteen attendees, and again on Wednesday 16 September 2026 at Worcester
+      College. Later dates have run the same one-day format in an Oxford college, and
       the events page lists the dates on sale.
-  - q: Can I still join this cohort?
+  - q: Can I still book this date?
     a: >-
-      No - this date has passed. The next cohort is the one to book; it runs the same
+      No - this date has passed. The next date is the one to book; it runs the same
       format, in the same kind of small, capped room.
-  - q: What did people in Cohort 1 actually build?
+  - q: What did people at the first bootcamp actually build?
     a: >-
       Real tasks from their own work rather than a set exercise, so they varied. The
       ones that surfaced in the room were lead generation, internal reporting and

@@ -5,10 +5,9 @@
 # guided sessions. No coding or technical background needed." and "A real
 # understanding of how software gets built, and a website you built." Do not add a
 # prototype, a live deployment or a take-home kit (see DRU-13).
-title: The Oxford Agentic Coding Bootcamp - Cohort 2
+title: The Oxford Agentic Coding Bootcamp - 4 March 2027
 slug: oxford-agentic-coding-bootcamp-cohort-2
 programme: agentic-coding-bootcamp
-cohort: Cohort 2
 status: upcoming
 # 4 March is GMT, hence +00:00.
 startDate: "2027-03-04T09:00:00+00:00"
@@ -28,7 +27,7 @@ lumaUrl: https://luma.com/agenticcoding2
 summary: Build a website in guided sessions, with no coding or technical background needed.
 promise: Build a website in guided sessions, and leave with a real understanding of how software gets built.
 capsule: >-
-  Cohort 2 of the Oxford Agentic Coding Bootcamp runs for one day, in person, on
+  The Oxford Agentic Coding Bootcamp runs for one day, in person, on
   Thursday 4 March 2027 at Oxford North, 09:00 to 17:00. You build a website in guided
   sessions and leave with a real understanding of how software gets built. No coding or
   technical background is needed.
@@ -36,7 +35,7 @@ capsule: >-
 # truth for how many places are left.
 # Each line restates an answer further down this page.
 assurances:
-  - If 4 March stops working, your place transfers to a future cohort at no charge.
+  - If 4 March stops working, your place transfers to a future date at no charge.
   - A laptop you can install software on is essential, so it is worth checking yours before you book.
   - Bringing a colleague or two? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
@@ -109,7 +108,7 @@ faqs:
       hello@oxfordagentic.com and we will arrange it.
   - q: What if I cannot make the date?
     a: >-
-      Tickets are not refundable, but your place transfers to a future cohort at no
+      Tickets are not refundable, but your place transfers to a future date at no
       charge. A date that no longer works should not mean a lost seat - just let us
       know and we will move you.
   - q: Can my organisation pay by invoice?

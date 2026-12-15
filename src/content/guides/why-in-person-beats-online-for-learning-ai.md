@@ -50,7 +50,7 @@ The case for a room is narrower and stronger than "in-person is better": it is t
 
 The honest test of any AI training is not whether the slides were good. It is whether you have something working afterwards. Online learning is measured in modules completed. A day in the room is measured in a workflow that runs against your real task after you have gone home.
 
-That is the whole design of the [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/): a small cohort, a facilitated day in Oxford, and one working agentic workflow built against a task you actually brought. No coding, and nothing to watch later, because you built it in the room.
+That is the whole design of the [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/): a small group, a facilitated day in Oxford, and one working agentic workflow built against a task you actually brought. No coding, and nothing to watch later, because you built it in the room.
 
 The [Oxford Second Brain Bootcamp](/bootcamps/second-brain-bootcamp/) is built on the same principle and points it at a different problem. You spend the day populating a second brain with your own documents and notes rather than a worked example, and leave with it organised and running.
 

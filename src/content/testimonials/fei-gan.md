@@ -15,7 +15,7 @@
 # state of this is never guessed at later:
 #   - She gave the testimonial willingly, unprompted and in writing, but has not
 #     been shown this page or agreed this attribution format.
-#   - `role` is "Cohort 1 attendee" because the vault holds her company and her
+#   - `role` is "July 2026 attendee" (was "Cohort 1 attendee" until 15 Dec 2026) because the vault holds her company and her
 #     email and has never held her job title. It is accurate, not chosen by her.
 #     Replace it when she gives one.
 # If she objects to either, set consentGiven back to false - the quote band and
@@ -33,10 +33,9 @@ quote: >-
   Claude, and I left with the ability to start building professional-grade agents for my
   own workflow.
 name: Fei Gan
-role: Cohort 1 attendee
+role: July 2026 attendee
 company: Serambi Alam
 programme: oxford-agentic-bootcamp
-cohort: Cohort 1
 date: "2026-08-14T11:29:00+00:00"
 # `featured` now means "this is the page's lead pull-quote", and there can only be
 # one. Zeynep Hizir holds it: her line restates the page's own promise back in a

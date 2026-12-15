@@ -2,10 +2,9 @@
 # Added 8 Dec 2026. Date, times, venue, hosts and Luma id read from
 # https://luma.com/oxfordagenticconsultants the same day, and the date and times
 # agree with the vault (memory/decisions/events.md, 3 Dec 2026).
-title: The Oxford Agentic Bootcamp for Consultants and Small Business Owners - Cohort 1
+title: The Oxford Agentic Bootcamp for Consultants and Small Business Owners - 20 January 2027
 slug: oxford-agentic-bootcamp-for-consultants-cohort-1
 programme: agentic-bootcamp-for-consultants
-cohort: Cohort 1
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
@@ -27,7 +26,7 @@ summary: Bring your laptop and your real business. Leave with six working AI ski
 shortTitle: Oxford Agentic Bootcamp for Consultants
 promise: A connected stack, six working skills and two workflows you built yourself, ready to use the next morning.
 capsule: >-
-  Cohort 1 of the Oxford Agentic Bootcamp for Consultants and Small Business Owners
+  The Oxford Agentic Bootcamp for Consultants and Small Business Owners
   runs on Wednesday 20 January 2027 at Oxford North, 09:00 to 17:00. It is a
   hands-on day for people who run their own practice or a small team and already use
   AI day to day. No coding is needed: you leave with six skills and two workflows

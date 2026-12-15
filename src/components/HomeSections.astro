@@ -78,11 +78,11 @@ const bands = {
           data-analytics-event="next_event_cta_click"
           data-analytics-slug={heroEvent.data.slug}
         >
-          Book the next cohort
+          Book the next date
         </a>
       ) : (
         <a href={paths.events()} class="btn btn--primary">
-          See past cohorts
+          See past dates
         </a>
       )
     }
@@ -95,12 +95,12 @@ const bands = {
   <div class="wrap">
     <div class="section-head" data-reveal>
       <hr class="dash" />
-      <h2 id="next-events">{upcoming.length > 0 ? 'Next in Oxford' : 'The next cohort'}</h2>
+      <h2 id="next-events">{upcoming.length > 0 ? 'Next in Oxford' : 'The next date'}</h2>
       <p>
         {
           upcoming.length > 0
             ? 'Small enough that someone can walk over when you get stuck, and that you leave knowing everyone in the room.'
-            : 'Dates for the next cohort are not fixed yet. Leave your email and you will hear the date and venue as soon as they are.'
+            : 'The next date is not fixed yet. Leave your email and you will hear the date and venue as soon as they are.'
         }
       </p>
     </div>
@@ -117,7 +117,7 @@ const bands = {
       ) : (
         showNewsletter && (
           <div data-reveal>
-            <NewsletterForm label="Tell me when the next cohort opens" />
+            <NewsletterForm label="Tell me when the next date opens" />
           </div>
         )
       )
@@ -207,7 +207,7 @@ const bands = {
         <div class="section-head" data-reveal>
           <hr class="dash" />
           <h2 id="room">This is what the day looks like</h2>
-          <p>Cohort 1, at St Anne’s College. Laptops open, one task each, and somebody on their feet the whole day.</p>
+          <p>21 July 2026, at St Anne’s College. Laptops open, one task each, and somebody on their feet the whole day.</p>
         </div>
 
         <div class="room__grid">
@@ -328,10 +328,10 @@ const bands = {
               singular branch the events index already uses for its meta description. */}
           <p class="capture__copy">
             {upcoming.length === 0
-              ? 'You will get the date, venue and booking link as soon as the next cohort is set.'
+              ? 'You will get the date, venue and booking link as soon as the next one is set.'
               : upcoming.length === 1
-                ? 'The cohort above is open for booking. Leave your email and you will hear about the ones after it as soon as the dates are set.'
-                : 'The cohorts above are open for booking. Leave your email and you will hear about the ones after them as soon as the dates are set.'}
+                ? 'The date above is open for booking. Leave your email and you will hear about the ones after it as soon as the dates are set.'
+                : 'The dates above are open for booking. Leave your email and you will hear about the ones after them as soon as the dates are set.'}
           </p>
         </div>
         <NewsletterForm label="Hear about new dates first" />

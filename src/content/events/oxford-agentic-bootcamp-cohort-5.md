@@ -2,10 +2,9 @@
 # Authored 15 Nov 2026 from the Cohort 3 file. Date, times, venue, hosts and Luma id read
 # from https://luma.com/oxfordagentic5 the same day. The comments below came with the copy and explain
 # why each field reads as it does.
-title: The Oxford Agentic Bootcamp - Cohort 5
+title: The Oxford Agentic Bootcamp - 28 January 2027
 slug: oxford-agentic-bootcamp-cohort-5
 programme: oxford-agentic-bootcamp
-cohort: Cohort 5
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
@@ -45,9 +44,9 @@ promise: Bring one real task from your own work. Leave with a working agentic AI
 # The forecast counted 9 windows on 9 pages before and after this edit; the
 # adjective version counted 8, and the missing one was this page.
 capsule: >-
-  Cohort 5 of the Oxford Agentic Bootcamp runs for one day, in person, on Thursday 28 January 2027 at Jesus College, Oxford. You bring one real task from your own work and leave having built a
+  The Oxford Agentic Bootcamp runs for one day, in person, on Thursday 28 January 2027 at Jesus College, Oxford. You bring one real task from your own work and leave having built a
   working agentic AI workflow against it, so the routine runs itself and the hours go back
-  into the work only you can do. A small cohort, facilitated rather than lectured.
+  into the work only you can do. A small group, facilitated rather than lectured.
 # Deliberately unset. The published cap has to match whatever Luma will actually
 # sell, and re-syncing a number across two event files, two programme pages, the
 # About page and four guides every time the ticket limit moves is how the site
@@ -56,7 +55,7 @@ capsule: >-
 # Each line restates a promise this page already makes further down, moved to
 # where it is actually needed. Nothing new is offered here.
 assurances:
-  - If 28 January stops working, your place transfers to a future cohort at no charge.
+  - If 28 January stops working, your place transfers to a future date at no charge.
   - Lunch and refreshments are included, and you leave with the workflow rather than a recording.
   - Bringing a colleague or two? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
@@ -64,7 +63,7 @@ whoFor:
   - Graduates of Oxford AI executive education who want the hands-on follow-through
   - Consultants, and senior NHS, university and public-sector staff
   - Anyone who uses AI daily but has never chained several steps together
-  - Engineers who build AI for a living - several came to Cohort 1
+  - Engineers who build AI for a living - several came to the first bootcamp
 whatYoullBuild:
   - A working agentic pipeline running on a real task from your own work
   - A review step that checks its own output, so it compounds rather than single-shots
@@ -126,7 +125,7 @@ faqs:
   # "Will this work for MY task?" is the objection that stops this booking, and the
   # only honest answer is what people actually brought last time. Sourced from the
   # Cohort 1 page, which is the one place this was already written down.
-  - q: What did people in Cohort 1 actually build?
+  - q: What did people at the first bootcamp actually build?
     a: >-
       Real tasks from their own work rather than a set exercise, so they varied. The
       ones that surfaced in the room were lead generation, internal reporting and
@@ -139,7 +138,7 @@ faqs:
       facilitated in the room, so nobody spends it stuck on setup. Nothing is
       hand-waved either: part of the day goes on where these workflows break, how you
       would notice and what you constrain. Engineers are welcome, and several people
-      who build AI for a living came to Cohort 1.
+      who build AI for a living came to the first bootcamp.
   - q: What should I bring?
     a: >-
       A laptop, and one real task from your own work that currently costs you
@@ -172,7 +171,7 @@ faqs:
     a: >-
       Worth checking before you book. Corporate and government devices often block new
       tool sign-ups, and the day involves setting things up on your own machine. This
-      caught people out in Cohort 1, so it is better found now than at 09:30 on the
+      caught people out at the first bootcamp, so it is better found now than at 09:30 on the
       day. If your laptop is locked down, email hello@oxfordagentic.com and we will
       work out what you need beforehand.
   - q: How do I justify this to my manager?
@@ -190,9 +189,9 @@ faqs:
       Yes. Pricing and the booking form are on this page. If your organisation would
       rather pay by invoice than book on the form, email hello@oxfordagentic.com and we
       will arrange it.
-  - q: How big is the cohort?
+  - q: How big is the group?
     a: >-
-      Small, and capped. Cohort 1 ran with sixteen. The day is facilitated rather than
+      Small, and capped. The first bootcamp ran with sixteen. The day is facilitated rather than
       lectured, which stops working in a large room. The exact number of places left is
       on the booking page.
   # Published on the homepage FAQ and nowhere else, while this is the page that

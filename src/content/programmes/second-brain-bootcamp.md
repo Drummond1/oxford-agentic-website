@@ -92,7 +92,7 @@ faqs:
       looks like, and the decisions you have already made and why.
   - q: Where in Oxford is it held?
     a: >-
-      In central Oxford. Cohort 1 was at the Pitt Rivers Museum on South Parks Road.
+      In central Oxford. The 21 October 2026 bootcamp was at the Pitt Rivers Museum on South Parks Road.
       The exact venue and date are confirmed on each event’s own page.
   # See the note on the same answer on the Agentic programme page: the hours are
   # on every event page and were on no programme page.
@@ -127,7 +127,7 @@ faqs:
       page.
   - q: What if I book but cannot make the date?
     a: >-
-      Tickets are not refundable, but your place transfers to a future cohort at no
+      Tickets are not refundable, but your place transfers to a future date at no
       charge. A date that no longer works should not mean a lost seat - just let us
       know and we will move you.
   # The credibility answer, and this was the last of the three product lines whose

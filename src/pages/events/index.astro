@@ -33,7 +33,7 @@ const bands = { upcoming: rhythm.next(), past: past.length > 0 ? rhythm.next() :
 const nextDates = upcoming
   .slice(0, 3)
   .map((event) => formatDate(event.data.startDate, { weekday: undefined }));
-const indexLine = `Every ${config.brand.name} cohort, upcoming and past, with its date and venue.`;
+const indexLine = `Every ${config.brand.name} bootcamp date, upcoming and past, with its venue.`;
 
 let description = `AI bootcamps and events in Oxford. ${indexLine}`;
 if (nextDates.length > 0) {
@@ -64,7 +64,7 @@ if (nextDates.length > 0) {
 >
   <Hero
     eyebrow={`${config.brand.name} - Events`}
-    title="Every cohort, past and upcoming"
+    title="Every date, past and upcoming"
     subline="Small, in-person, hands-on days in Oxford. Upcoming events are open for registration; past ones stay here with what came out of them."
   />
 
@@ -86,7 +86,7 @@ if (nextDates.length > 0) {
           </div>
         ) : (
           <p class="empty">
-            Nothing is open for registration right now. The next cohort is being scheduled - the{' '}
+            Nothing is open for registration right now. The next date is being scheduled - the{' '}
             <a href={paths.programme(programmes[0].data.slug)}>{programmes[0].data.name}</a> page has the format, and how to hear about the next one.
           </p>
         )
@@ -101,7 +101,7 @@ if (nextDates.length > 0) {
           <div class="section-head" data-reveal>
             <hr class="dash" />
             <h2 id="past">Already run</h2>
-            <p>Past cohorts stay online. Each one keeps its agenda and what came out of the day.</p>
+            <p>Past dates stay online. Each one keeps its agenda and what came out of the day.</p>
           </div>
 
           <div class="grid grid--3">

@@ -34,11 +34,10 @@ const statusLabel: Record<string, string> = {
   }
   <h3 class="event-card__title">
     <span class="eyebrow event-card__programme">{programme.data.name}</span>
-    {event.data.cohort ?? event.data.edition ?? event.data.title}
+    {formatDate(event.data.startDate)}
   </h3>
 
   <p class="event-card__meta">
-    <span class="event-card__part">{formatDate(event.data.startDate)}</span>
     <span class="event-card__part">{venueLine(event.data.venue)}</span>
     {
       /* `venue.confirmed` is false while the *booking* is provisional, not while
