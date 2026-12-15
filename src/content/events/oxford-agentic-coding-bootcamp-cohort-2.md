@@ -24,7 +24,7 @@ venue:
   confirmed: true
 lumaEventId: evt-QqnAh8xUozP67kW
 lumaUrl: https://luma.com/agenticcoding2
-summary: Build a website in guided sessions. No coding background needed, and nothing hand-waved.
+summary: Build a website in guided sessions. No coding or technical background needed, and nothing hand-waved.
 promise: Build a website in guided sessions, and leave with a real understanding of how software gets built.
 capsule: >-
   The Oxford Agentic Coding Bootcamp runs for one day, in person, on
@@ -40,7 +40,7 @@ assurances:
   - Bringing colleagues? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
   - People who understand the concepts but have not yet built and shipped something
-  - Founders and operators with no coding background who want to know how software gets built
+  - Founders and operators with no coding or technical background who want to know how software gets built
   - Anyone who has watched a coding agent work and wants to know what to do around it
 whatYoullBuild:
   - A website of your own, in guided sessions

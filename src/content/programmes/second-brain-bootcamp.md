@@ -43,8 +43,7 @@ faqs:
   - q: Do I need to be technical?
     a: >-
       No. If you use AI tools most days you have everything the day requires - the work
-      is thinking clearly about your own business, not writing code. Nothing is
-      hand-waved either.
+      is thinking clearly about your own business, not writing code.
   - q: Who is it not for?
     a: >-
       Anyone after an overview of AI - this is a build day, not a briefing. You need your

@@ -70,7 +70,7 @@ export const homeHeadline = 'Build impactful agentic AI workflows';
 export const homeFaqs = [
   {
     q: `What is ${config.brand.name}?`,
-    a: `Hands-on AI training in Oxford for business leaders - four one-day bootcamps, each in a small room. You build something that runs on your own work, and nobody needs to arrive able to code. Nothing is hand-waved either.`,
+    a: `Hands-on AI training in Oxford for business leaders - four one-day bootcamps, each in a small room. You leave with something you built, and nobody needs to arrive able to code. Nothing is hand-waved either.`,
   },
   {
     q: 'Who are the bootcamps for?',
@@ -86,11 +86,11 @@ export const homeFaqs = [
   },
   {
     q: 'What do I need to bring?',
-    a: 'A laptop you can install software on - work laptops often block this, so it is worth checking first. Each event page says what else to bring.',
+    a: 'A laptop you can install software on - work laptops often block this, so it is worth checking first. Each bootcamp page says what else to bring.',
   },
   {
     q: 'Where in Oxford are the events held?',
-    a: 'In Oxford colleges and at Oxford North. The Oxford Agentic Bootcamp is at Jesus College on 28 January 2027. The consultants and small business owners day (20 January) and the Coding Bootcamp (4 March) are at Oxford North. Each event page confirms its venue.',
+    a: 'In Oxford colleges and museums, and at Oxford North. The Oxford Agentic Bootcamp is at Jesus College on 28 January 2027. The consultants and small business owners day (20 January 2027) and the Coding Bootcamp (4 March 2027) are at Oxford North. Each event page confirms its venue.',
   },
   {
     q: 'Which organisations is Oxford Agentic affiliated to?',
@@ -110,6 +110,6 @@ export const homeFaqs = [
   },
   {
     q: 'How much does it cost?',
-    a: 'The price is on each event page, with any early-bird rate. To pay by invoice, email hello@oxfordagentic.com.',
+    a: 'The price is on each upcoming event’s booking page, with any early-bird rate. To pay by invoice, email hello@oxfordagentic.com.',
   },
 ];

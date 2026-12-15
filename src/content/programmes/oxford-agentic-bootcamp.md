@@ -96,7 +96,7 @@ faqs:
   - q: What do I need to bring?
     a: >-
       A laptop and one real task from your own work that currently costs you meaningful
-      time. Check you can install software on the laptop - work devices often block it - if
+      time. Check you can install software on it, as work devices often block it. If
       yours does, email hello@oxfordagentic.com before you book. A
       paid plan such as ChatGPT Plus or Claude Pro helps, but it is not essential.
   # Which task, as its own question. The page has always said to bring "one real
@@ -189,7 +189,7 @@ faqs:
       Drummond Gilbert, who tutors in AI in Management at Saïd Business School and runs
       Oxford’s Practical AI meetup, with Nicolai Thomson (founder, Jenesys AI), Emine
       Gokce Phillips (co-founder and CEO, Novaria) and Jonathan Waddingham (product
-      consultant). Each runs part of the day, in the room with you while you build.
+      consultant). Each runs part of the day, and there are people in the room with you while you build.
 ---
 
 Most people use AI one question at a time. The step up is orchestration: a scout that gathers, a drafter that produces, a reviewer that checks. None of them is magic, and the judgement call still lands with you.

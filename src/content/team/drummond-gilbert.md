@@ -18,6 +18,6 @@ bio: >-
   and shipping with these tools rather than writing about them.
 ---
 
-Drummond spent the last decade running marketing and growth for technology companies, latterly as a fractional CMO. He is a graduate of the University of Oxford's AI programme, teaches on AI at Saïd Business School, and organises Oxford's Practical AI meetup.
+Drummond has spent the last decade running marketing and growth for technology companies, latterly as a fractional CMO. He is a graduate of the University of Oxford's AI programme, teaches on AI at Saïd Business School, and organises Oxford's Practical AI meetup.
 
 He started the bootcamp because plenty of senior people had done the reading and still had not built anything.

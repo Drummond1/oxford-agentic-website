@@ -48,7 +48,7 @@ outcomes:
   - A real understanding of how software gets built
 whoFor:
   - People who understand the concepts but have not yet shipped something of their own
-  - Founders and operators with no coding background who want to see how software gets built
+  - Founders and operators with no coding or technical background who want to see how software gets built
   - Anyone who has watched a coding agent work and wants to know what to do around it
 # Schema only, for `Course.coursePrerequisites` - no template renders it.
 # Both sentences restate this page's own FAQ answers, "Do I need to be able to

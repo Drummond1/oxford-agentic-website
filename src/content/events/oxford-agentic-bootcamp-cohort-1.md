@@ -21,7 +21,7 @@ summary: The first Oxford Agentic Bootcamp. Sixteen leaders spent a day at St An
 capsule: >-
   The Oxford Agentic Bootcamp ran on Tuesday 21 July 2026 at St Anne’s
   College, Oxford. Sixteen founders, directors and senior professionals took a real
-  workflow apart, built agents and skills against their own work, and worked out how to
+  workflow apart, built agents and skills against their own work, and worked through what it takes to
   bring that back into an organisation. No coding was involved, and the afternoon covered
   where data integrity and risk sit.
 outcomes:

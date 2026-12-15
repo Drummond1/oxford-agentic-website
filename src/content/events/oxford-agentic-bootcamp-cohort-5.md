@@ -128,7 +128,7 @@ faqs:
   - q: What did people at the first bootcamp build?
     a: >-
       Their own tasks - lead generation, internal reporting and marketing content among
-      them. Each was a step that gathers, one that produces and one that checks. If yours
+      them. The common shape was a step that gathers, one that produces and one that checks. If yours
       has that shape, it fits.
   - q: Do I need to be technical?
     a: >-
@@ -189,5 +189,5 @@ faqs:
       Drummond Gilbert, who tutors in AI in Management at Saïd Business School and runs
       Oxford’s Practical AI meetup, with Nicolai Thomson (founder, Jenesys AI), Emine
       Gokce Phillips (co-founder and CEO, Novaria) and Jonathan Waddingham (product
-      consultant). Each runs part of the day, and they are in the room while you build.
+      consultant). Each runs part of the day, and there are people in the room with you while you build.
 ---

@@ -84,10 +84,10 @@ agenda:
     detail: AI coding and agentic tooling in practice.
   - time: 14:15
     title: Build three - the real thing
-    detail: On the task each person came with - the one they took home.
+    detail: On the task each person brought.
   - time: 15:30
     title: Showcase and debrief
-    detail: Everyone ran what they built.
+    detail: A showcase of what was built.
   - time: 16:00
     title: Making it stick
   - time: 16:20
@@ -119,5 +119,5 @@ faqs:
   - q: What did people at the first bootcamp build?
     a: >-
       Their own tasks - lead generation, internal reporting and marketing content among
-      them. Each was a step that gathers, one that produces and one that checks.
+      them. The common shape was a step that gathers, one that produces and one that checks.
 ---

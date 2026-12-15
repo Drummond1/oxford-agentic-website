@@ -17,4 +17,4 @@ bio: >-
 
 Nicolai works at the practical end of applied AI: model fine-tuning, agent workflows, and the plumbing into real business data. His company, Jenesys AI, builds a multimodal AI platform for accounting practices.
 
-He is especially keen on bringing agentic ways of working to non-technical teams in finance and accounting.
+He is especially keen on bringing agentic ways of working to non-technical operators, especially in finance and accounting.
