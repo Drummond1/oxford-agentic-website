@@ -685,6 +685,50 @@ const bands = {
     transform: translateX(5px);
   }
 
+  /*
+   * ---- The gold band: the email route ----
+   *
+   * With no newsletter service connected, the band's ask is one mailto link,
+   * the only capture route on the page, and it answered the pointer with
+   * nothing. It now behaves like a reading link on amber: the underline closes
+   * in and thickens. Ink on gold at rest, as before.
+   *
+   * A mailto does nothing at all on a computer with no mail app set up, which
+   * is a dead end at the one moment someone has decided to ask. So a click also
+   * copies the address, and the link says "copied" for a moment, the same
+   * acknowledgement the guides' heading links give. The mail app still opens
+   * wherever there is one. The note is announced to screen readers through the
+   * band's own live region in the script below.
+   */
+  .capture :global(.signup__fallback a) {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    transition:
+      text-decoration-thickness 160ms var(--ease),
+      text-underline-offset 160ms var(--ease);
+  }
+
+  .capture :global(.signup__fallback a:hover) {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.12em;
+  }
+
+  .capture :global(.signup__fallback a[data-copied])::after {
+    content: ' copied';
+    font-family: var(--font-label);
+    font-size: 0.72em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    animation: capture-copied 240ms var(--ease);
+  }
+
+  @keyframes capture-copied {
+    from {
+      opacity: 0;
+    }
+  }
+
   .capture__inner {
     display: grid;
     gap: clamp(1.75rem, 1rem + 3vw, 3.5rem);
@@ -727,6 +771,33 @@ const bands = {
           frame = 0;
         });
       });
+    });
+  }
+
+  // The gold band's email link also copies the address, because a mailto is a
+  // silent dead end on a computer with no mail app. The default action is left
+  // alone, so the mail app still opens where there is one.
+  const mail = document.querySelector<HTMLAnchorElement>('.capture .signup__fallback a[href^="mailto:"]');
+  if (mail && navigator.clipboard) {
+    const live = document.createElement('span');
+    live.className = 'visually-hidden';
+    live.setAttribute('role', 'status');
+    mail.after(live);
+    let timer = 0;
+    mail.addEventListener('click', () => {
+      const address = mail.href.replace(/^mailto:/, '').split('?')[0];
+      navigator.clipboard.writeText(decodeURIComponent(address)).then(
+        () => {
+          mail.dataset.copied = '';
+          live.textContent = 'Email address copied';
+          window.clearTimeout(timer);
+          timer = window.setTimeout(() => {
+            delete mail.dataset.copied;
+            live.textContent = '';
+          }, 2200);
+        },
+        () => {},
+      );
     });
   }
 </script>
