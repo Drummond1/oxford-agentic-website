@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-10T08:00:00+00:00"
+updatedDate: "2026-12-15T12:00:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -44,9 +44,9 @@ promise: Bring one real task from your own work. Leave with a working agentic AI
 # The forecast counted 9 windows on 9 pages before and after this edit; the
 # adjective version counted 8, and the missing one was this page.
 capsule: >-
-  The Oxford Agentic Bootcamp runs for one day, in person, on Thursday 28 January 2027 at Jesus College, Oxford. You bring one real task from your own work and leave having built a
-  working agentic AI workflow against it, so the routine runs itself and the hours go back
-  into the work only you can do. A small group, facilitated rather than lectured.
+  The Oxford Agentic Bootcamp runs for one day, in person, on Thursday 28 January 2027 at Jesus College, Oxford. Bring one real task from your own work and leave with an
+  agentic AI workflow running it - the routine work automated, and hours back for the work
+  only you can do.
 # Deliberately unset. The published cap has to match whatever Luma will actually
 # sell, and re-syncing a number across two event files, two programme pages, the
 # About page and four guides every time the ticket limit moves is how the site
@@ -55,37 +55,36 @@ capsule: >-
 # Each line restates a promise this page already makes further down, moved to
 # where it is actually needed. Nothing new is offered here.
 assurances:
-  - If 28 January stops working, your place transfers to a future date at no charge.
-  - Lunch and refreshments are included, and you leave with the workflow rather than a recording.
-  - Bringing a colleague or two? Email hello@oxfordagentic.com and we will arrange it.
+  - If 28 January stops working, your place moves to a future date at no charge.
+  - Lunch and refreshments are included. You leave with the workflow, not a recording.
+  - Bringing colleagues? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
-  - Founders, directors and C-suite building with AI, not reading about it
-  - Graduates of Oxford AI executive education who want the hands-on follow-through
+  - Founders, directors and C-suite who use AI daily but have never chained steps together
+  - Oxford AI executive-education graduates who want the hands-on follow-through
   - Consultants, and senior NHS, university and public-sector staff
-  - Anyone who uses AI daily but has never chained several steps together
   - Engineers who build AI for a living - several came to the first bootcamp
 whatYoullBuild:
-  - A working agentic pipeline running on a real task from your own work
-  - A review step that checks its own output, so it compounds rather than single-shots
-  - A written recipe, so you can rebuild and extend it on Monday
+  - An agentic workflow running on one real task from your own work
+  - A review step that checks its own output
+  - A written recipe to rebuild and extend it on Monday
 agenda:
   - time: 09:00
     title: Registration and coffee
   - time: 09:15
     title: Welcome and framing
-    detail: Why prompting and orchestrating are different skills, and what today is actually for.
+    detail: Why prompting and orchestrating are different skills.
   - time: 09:35
     title: Anatomy of an agent pipeline
-    detail: Built live in front of the room, on a real example - scout, drafter, reviewer.
+    detail: Built live - scout, drafter, reviewer.
   - time: 10:15
     title: Build one - your own task, first pass
-    detail: Facilitated. Everyone gets to a rough working pass, however untidy.
+    detail: A rough working pass, however untidy.
   - time: 11:30
     title: Guest session
-    detail: A working practitioner on how they use this daily.
+    detail: A practitioner on how they use this daily.
   - time: 12:15
     title: Build two - add a review step
-    detail: Push the pipeline past single-shot by giving it something that checks its own work.
+    detail: Add a step that checks its own work.
   - time: 13:00
     title: Lunch
   - time: 13:45
@@ -93,10 +92,10 @@ agenda:
     detail: AI coding and agentic tooling in practice.
   - time: 14:15
     title: Build three - the real thing
-    detail: Apply it properly to the task you came with. This is the one you take home.
+    detail: On the task you came with - the one you take home.
   - time: 15:30
     title: Showcase and debrief
-    detail: Everyone runs what they built, and says what they will use it for next week.
+    detail: Everyone runs what they built.
   - time: 16:00
     title: Making it stick
   - time: 16:20
@@ -125,26 +124,21 @@ faqs:
   # "Will this work for MY task?" is the objection that stops this booking, and the
   # only honest answer is what people actually brought last time. Sourced from the
   # Cohort 1 page, which is the one place this was already written down.
-  - q: What did people at the first bootcamp actually build?
+  - q: What did people at the first bootcamp build?
     a: >-
-      Real tasks from their own work rather than a set exercise, so they varied. The
-      ones that surfaced in the room were lead generation, internal reporting and
-      marketing content. The common shape was a step that gathers, a step that produces
-      and a step that checks, handing off to each other. If your task has that shape,
-      it will fit the day.
+      Their own tasks - lead generation, internal reporting and marketing content among
+      them. Each was a step that gathers, one that produces and one that checks. If yours
+      has that shape, it fits.
   - q: Do I need to be technical?
     a: >-
-      No, and that is not the whole answer. No coding is required and the day is
-      facilitated in the room, so nobody spends it stuck on setup. Nothing is
-      hand-waved either: part of the day goes on where these workflows break, how you
-      would notice and what you constrain. Engineers are welcome, and several people
-      who build AI for a living came to the first bootcamp.
+      No. No coding is needed, but nothing is hand-waved - we cover where these
+      workflows break and how you would notice. Engineers are welcome too.
   - q: What should I bring?
     a: >-
-      A laptop, and one real task from your own work that currently costs you
-      meaningful time each week. That task is what you build against all day. A paid
-      plan such as ChatGPT Plus or Claude Pro gets you more out of it, but it is not
-      essential and we make sure everyone can take part either way.
+      A laptop you can install software on, and one real task that costs you time every
+      week. Work laptops often block new tools - if yours does, email
+      hello@oxfordagentic.com before you book. A paid plan such as ChatGPT Plus or Claude
+      Pro helps, but is not essential.
   # The day's whole premise is that you bring a real task from your own work, and
   # the page never said what to do if that work is confidential. Its Second Brain
   # sibling answers the same question on both its pages; the wording and the
@@ -160,57 +154,25 @@ faqs:
   # precaution about tools.
   - q: What if my task is confidential?
     a: >-
-      You choose the task, so a useful test is to bring one you would be comfortable
-      describing to an external supplier, and leave the rest out. Credentials, keys and
-      other people’s personal data do not belong in an AI workflow in any form. You
-      build on your own machine, and the day is not recorded. It does close with a
-      showcase, where you describe your own workflow to the room, so apply the supplier
-      test to what you will say out loud as well as to what you type. That still leaves
-      most of the tasks that cost you a morning every week.
-  - q: Can I install software on my work laptop?
-    a: >-
-      Worth checking before you book. Corporate and government devices often block new
-      tool sign-ups, and the day involves setting things up on your own machine. This
-      caught people out at the first bootcamp, so it is better found now than at 09:30 on the
-      day. If your laptop is locked down, email hello@oxfordagentic.com and we will
-      work out what you need beforehand.
+      Bring one you would be happy to describe to an external supplier - the day closes
+      with a showcase where you describe it to the room. Credentials, keys and other
+      people’s personal data stay out. You build on your own machine, and the day is not
+      recorded.
   - q: How do I justify this to my manager?
     a: >-
-      If you need to put it in an email, this is the version that survives being
-      forwarded: a day out to build one working agentic workflow on a task we already
-      do by hand every week, and come back able to build the next one without help.
-      Pricing is on the booking page, so the numbers are easy to attach.
+      Try this: a day to build one working agentic workflow on a task we already do by
+      hand every week, and come back able to build the next one.
   # The procurement question, and the only published answer to it was on the
   # homepage FAQ. Nobody books a bootcamp from the homepage: an organisation that
   # cannot put a card through reaches this page, sees a card form and stops. The
   # wording is `src/lib/home.ts`'s own, so no new term is offered here.
   - q: Can my organisation pay by invoice?
     a: >-
-      Yes. Pricing and the booking form are on this page. If your organisation would
-      rather pay by invoice than book on the form, email hello@oxfordagentic.com and we
-      will arrange it.
-  - q: How big is the group?
-    a: >-
-      Small, and capped. The first bootcamp ran with sixteen. The day is facilitated rather than
-      lectured, which stops working in a large room. The exact number of places left is
-      on the booking page.
-  # Published on the homepage FAQ and nowhere else, while this is the page that
-  # takes the booking. Same wording, with this page's own `whatYoullBuild` recipe
-  # line and `assurances` recording line in front of it.
-  - q: What happens after the day?
-    a: >-
-      You leave with the workflow running, plus the written recipe for rebuilding and
-      extending it on Monday, rather than a recording. You also leave with the group:
-      everyone in the room has built the same thing, people stay in touch afterwards,
-      and you hear first when the next one is on - reunions and build sessions,
-      editions for particular functions, and the free meetups. Some of those are paid
-      and some are free. It is an upside rather than a reason to come.
+      Yes - email hello@oxfordagentic.com and we will arrange it.
   - q: Who is it not for?
     a: >-
-      People who want a conceptual overview of AI - this is a build day, not a briefing.
-      Anyone who cannot bring a real task from their own work, because the whole day
-      runs against one and without it you get a demonstration instead of an outcome.
-      And anyone expecting a vendor or platform pitch, because no tool is being sold.
+      Anyone after an overview of AI or a vendor pitch - this is a build day, and you
+      need a real task to bring.
   # Same answer as the programme page, which is where the facts live. This line
   # answered it on neither surface before this entry. Names unlinked, and the
   # guest speakers stay unnamed.
@@ -226,6 +188,5 @@ faqs:
       Drummond Gilbert, who tutors in AI in Management at Saïd Business School and runs
       Oxford’s Practical AI meetup, with Nicolai Thomson (founder, Jenesys AI), Emine
       Gokce Phillips (co-founder and CEO, Novaria) and Jonathan Waddingham (product
-      consultant). Each runs part of the day, and the day is facilitated rather than
-      lectured, so there are people in the room with you while you build.
+      consultant). Each runs part of the day, and they are in the room while you build.
 ---

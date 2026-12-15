@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: past
 startDate: "2026-12-03T09:00:00+00:00"
 endDate: "2026-12-03T17:00:00+00:00"
-updatedDate: "2026-12-09T14:00:00+00:00"
+updatedDate: "2026-12-15T12:00:00+00:00"
 venue:
   name: Worcester College
   street: Walton Street
@@ -38,9 +38,8 @@ promise: Bring one real task from your own work. Leave with a working agentic AI
 capsule: >-
   The Oxford Agentic Bootcamp ran on Thursday 3 December 2026 at Worcester
   College, Oxford. The day asked each person to bring one real task from their own work
-  and to build a working agentic AI workflow against it, so the routine would run itself
-  and the hours go back into the work only they can do. A small group, facilitated
-  rather than lectured.
+  and build an agentic AI workflow against it - the routine automated, and hours back for
+  the work only they can do.
 # Deliberately unset. The published cap has to match whatever Luma will actually
 # sell, and re-syncing a number across two event files, two programme pages, the
 # About page and four guides every time the ticket limit moves is how the site
@@ -53,33 +52,31 @@ assurances:
   - Lunch and refreshments are included, and you leave with the workflow rather than a recording.
   - Bringing a colleague or two? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
-  - Founders, directors and C-suite building with AI, not reading about it
-  - Graduates of Oxford AI executive education who want the hands-on follow-through
+  - Founders, directors and C-suite who use AI daily but had never chained steps together
   - Consultants, and senior NHS, university and public-sector staff
-  - Anyone who uses AI daily but has never chained several steps together
   - Engineers who build AI for a living - several came to the first bootcamp
 whatYoullBuild:
-  - A working agentic pipeline running on a real task from your own work
-  - A review step that checks its own output, so it compounds rather than single-shots
-  - A written recipe, so you can rebuild and extend it on Monday
+  - An agentic workflow running on one real task from each person’s own work
+  - A review step that checks its own output
+  - A written recipe to rebuild and extend it afterwards
 agenda:
   - time: 09:00
     title: Registration and coffee
   - time: 09:15
     title: Welcome and framing
-    detail: Why prompting and orchestrating are different skills, and what today is actually for.
+    detail: Why prompting and orchestrating are different skills.
   - time: 09:35
     title: Anatomy of an agent pipeline
-    detail: Built live in front of the room, on a real example - scout, drafter, reviewer.
+    detail: Built live - scout, drafter, reviewer.
   - time: 10:15
     title: Build one - your own task, first pass
-    detail: Facilitated. Everyone gets to a rough working pass, however untidy.
+    detail: A rough working pass, however untidy.
   - time: 11:30
     title: Guest session
-    detail: A working practitioner on how they use this daily.
+    detail: A practitioner on how they use this daily.
   - time: 12:15
     title: Build two - add a review step
-    detail: Push the pipeline past single-shot by giving it something that checks its own work.
+    detail: Adding a step that checked its own work.
   - time: 13:00
     title: Lunch
   - time: 13:45
@@ -87,10 +84,10 @@ agenda:
     detail: AI coding and agentic tooling in practice.
   - time: 14:15
     title: Build three - the real thing
-    detail: Apply it properly to the task you came with. This is the one you take home.
+    detail: On the task each person came with - the one they took home.
   - time: 15:30
     title: Showcase and debrief
-    detail: Everyone runs what they built, and says what they will use it for next week.
+    detail: Everyone ran what they built.
   - time: 16:00
     title: Making it stick
   - time: 16:20
@@ -124,16 +121,13 @@ speakers:
 faqs:
   - q: Can I still book this date?
     a: >-
-      No - this date has passed. The next date is the one to book; it runs the same
-      format, in the same kind of small, capped room.
+      No - this date has passed. The next date runs the same format in the same kind of
+      small, capped room.
   # "Will this work for MY task?" is the question a reader of a past page still has,
   # and the only honest answer is what people actually brought. Sourced from the
   # Cohort 1 page, which is the one place this was already written down.
-  - q: What did people at the first bootcamp actually build?
+  - q: What did people at the first bootcamp build?
     a: >-
-      Real tasks from their own work rather than a set exercise, so they varied. The
-      ones that surfaced in the room were lead generation, internal reporting and
-      marketing content. The common shape was a step that gathers, a step that produces
-      and a step that checks, handing off to each other. If your task has that shape,
-      it will fit the day.
+      Their own tasks - lead generation, internal reporting and marketing content among
+      them. Each was a step that gathers, one that produces and one that checks.
 ---

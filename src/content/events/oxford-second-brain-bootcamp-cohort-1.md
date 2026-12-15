@@ -10,7 +10,7 @@ programme: second-brain-bootcamp
 status: past
 startDate: "2026-10-21T09:00:00+01:00"
 endDate: "2026-10-21T17:00:00+01:00"
-updatedDate: "2026-11-05T20:00:00+00:00"
+updatedDate: "2026-12-15T12:00:00+00:00"
 venue:
   name: Pitt Rivers Museum
   street: South Parks Road
@@ -25,19 +25,18 @@ lumaUrl: https://luma.com/secondbrain
 summary: The first Oxford Second Brain Bootcamp. A small group built a second brain from their own material, not a template.
 capsule: >-
   The Oxford Second Brain Bootcamp ran on Wednesday 21 October 2026 at
-  the Pitt Rivers Museum, Oxford. It was a one-day, in-person course for business
-  leaders who use AI daily and have hit the ceiling of prompting alone: everyone built
-  a structured second brain from their own material and left with it working and set
-  up to maintain. No coding was required.
+  the Pitt Rivers Museum, Oxford. A one-day, in-person course for business leaders who
+  had hit the ceiling of prompting alone. Everyone built a second brain from their own
+  material and left with it working and set up to maintain.
 whoFor:
   - Business leaders, founders, partners and senior operators who use AI most days
-  - People who have hit the ceiling of what prompting alone can do
+  - People who had hit the ceiling of what prompting alone can do
   - Anyone tired of re-explaining their business to a tool that forgets by Tuesday
 whatYoullBuild:
-  - A working second brain, populated with your own material during the day
-  - An architecture for your context, so it stays findable as it grows
-  - A maintenance routine, so the system improves with use rather than decaying
-  - The connections that let your AI tools draw on it, across tools
+  - A working second brain, filled with your own material during the day
+  - A structure that keeps it findable as it grows
+  - A maintenance routine, so it improves with use rather than decaying
+  - Connections that let your AI tools draw on it
 agenda:
   - time: Morning
     title: Why context beats prompting
@@ -67,17 +66,12 @@ faqs:
   # Cohort 2 kept a third answer, what people built, sourced from the room. There is
   # no equivalent here: no Second Brain outcome has been confirmed, and none is
   # invented. Backlog 37 stays open for it.
-  - q: When and where was it?
-    a: >-
-      Wednesday 21 October 2026, 09:00 to 17:00, at the Pitt Rivers Museum on South
-      Parks Road in central Oxford. That date has passed and the next date is being confirmed.
   - q: Can I still book this date?
     a: >-
-      No - this date has passed and registration for it has closed. The next date is being
-      confirmed.
+      No - this date has passed. The next date is being confirmed.
   - q: What is a second brain?
     a: >-
-      A structured, maintained store of your own context - how you write, what good
-      looks like, what your business knows - that your AI assistants can draw on. With
-      it, answers stop being generic; without it, every conversation starts from zero.
+      A maintained store of your own context - how you write, what good looks like, what
+      your business knows - that your AI tools can draw on. Without it, every
+      conversation starts from zero.
 ---
