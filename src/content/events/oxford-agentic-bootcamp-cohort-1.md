@@ -1,8 +1,7 @@
 ---
-title: The Oxford Agentic Bootcamp - Cohort 1
+title: The Oxford Agentic Bootcamp - 21 July 2026
 slug: oxford-agentic-bootcamp-cohort-1
 programme: oxford-agentic-bootcamp
-cohort: Cohort 1
 status: past
 startDate: "2026-07-21T09:00:00+01:00"
 endDate: "2026-07-21T17:00:00+01:00"
@@ -20,14 +19,14 @@ summary: The first Oxford Agentic Bootcamp. Sixteen leaders spent a day at St An
 # three session recordings of the day (Digital Brain, 28 July 2026), not from the
 # pre-event draft run sheet that stood here until 17 August.
 capsule: >-
-  Cohort 1 of the Oxford Agentic Bootcamp ran on Tuesday 21 July 2026 at St Anne’s
+  The Oxford Agentic Bootcamp ran on Tuesday 21 July 2026 at St Anne’s
   College, Oxford. Sixteen founders, directors and senior professionals spent the day
   taking a real workflow apart, building agents and skills against their own work, and
   working through what it takes to bring that back into an organisation. No coding
   was involved.
 outcomes:
   - stat: '16'
-    label: attendees, Cohort 1, 21 July 2026
+    label: attendees, 21 July 2026
   - stat: '3'
     label: 'teaching blocks: deconstruction, build, adoption'
   - stat: '1'
@@ -65,13 +64,13 @@ agenda:
 faqs:
   - q: Has the Oxford Agentic Bootcamp run before?
     a: >-
-      Yes. Cohort 1 ran on Tuesday 21 July 2026 at St Anne’s College, Oxford, with
-      sixteen attendees, and Cohort 2 on Wednesday 16 September 2026 at Worcester College.
-      Later cohorts have run the same one-day format in an Oxford college, and the events
+      Yes. It first ran on Tuesday 21 July 2026 at St Anne’s College, Oxford, with
+      sixteen attendees, and again on Wednesday 16 September 2026 at Worcester College.
+      Later dates have run the same one-day format in an Oxford college, and the events
       page lists the dates on sale.
-  - q: Can I still join this cohort?
+  - q: Can I still book this date?
     a: >-
-      No - this date has passed. The next cohort is the one to book; it runs the same
+      No - this date has passed. The next date is the one to book; it runs the same
       format, in the same kind of small, capped room.
   - q: What did people actually work on?
     a: >-

@@ -1,8 +1,7 @@
 ---
-title: The Oxford Agentic Bootcamp - Cohort 3
+title: The Oxford Agentic Bootcamp - 19 November 2026
 slug: oxford-agentic-bootcamp-cohort-3
 programme: oxford-agentic-bootcamp
-cohort: Cohort 3
 status: past
 startDate: "2026-11-19T09:00:00+00:00"
 endDate: "2026-11-19T17:00:00+00:00"
@@ -34,9 +33,9 @@ promise: Bring one real task from your own work. Leave with a working agentic AI
 # they left with is recorded anywhere yet. When Drummond has the numbers, this is
 # where they go, in the shape Cohort 1 uses (`outcomes`, and a sentence here).
 capsule: >-
-  Cohort 3 of the Oxford Agentic Bootcamp ran on Thursday 19 November 2026 at Worcester
+  The Oxford Agentic Bootcamp ran on Thursday 19 November 2026 at Worcester
   College, Oxford. The day asked each person to bring one real task from their own work
-  and to build a working agentic AI workflow against it. A small cohort, facilitated
+  and to build a working agentic AI workflow against it. A small group, facilitated
   rather than lectured.
 # Deliberately unset. The published cap has to match whatever Luma will actually
 # sell, and re-syncing a number across two event files, two programme pages, the
@@ -46,7 +45,7 @@ capsule: >-
 # Each line restates a promise this page already makes further down, moved to
 # where it is actually needed. Nothing new is offered here.
 assurances:
-  - If 19 November stops working, your place transfers to a future cohort at no charge.
+  - If 19 November stops working, your place transfers to a future date at no charge.
   - Lunch and refreshments are included, and you leave with the workflow rather than a recording.
   - Bringing a colleague or two? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
@@ -54,7 +53,7 @@ whoFor:
   - Graduates of Oxford AI executive education who want the hands-on follow-through
   - Consultants, and senior NHS, university and public-sector staff
   - Anyone who uses AI daily but has never chained several steps together
-  - Engineers who build AI for a living - several came to Cohort 1
+  - Engineers who build AI for a living - several came to the first bootcamp
 whatYoullBuild:
   - A working agentic pipeline running on a real task from your own work
   - A review step that checks its own output, so it compounds rather than single-shots
@@ -119,14 +118,14 @@ speakers:
 # the one sourced answer about what people actually built. Do not reinstate one
 # without checking it answers something this page does not already answer.
 faqs:
-  - q: Can I still join this cohort?
+  - q: Can I still book this date?
     a: >-
-      No - this date has passed. The next cohort is the one to book; it runs the same
+      No - this date has passed. The next date is the one to book; it runs the same
       format, in the same kind of small, capped room.
   # "Will this work for MY task?" is the question a reader of a past page still has,
   # and the only honest answer is what people actually brought. Sourced from the
   # Cohort 1 page, which is the one place this was already written down.
-  - q: What did people in Cohort 1 actually build?
+  - q: What did people at the first bootcamp actually build?
     a: >-
       Real tasks from their own work rather than a set exercise, so they varied. The
       ones that surfaced in the room were lead generation, internal reporting and

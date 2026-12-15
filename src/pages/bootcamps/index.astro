@@ -50,7 +50,7 @@ const formatsLine =
 let description = formatsLine;
 for (let count = nextDates.length; count > 0; count -= 1) {
   const dates = nextDates.slice(0, count);
-  const candidate = `${formatsLine} Next cohort${dates.length > 1 ? 's' : ''}: ${dates.join(', ')}.`;
+  const candidate = `${formatsLine} Next date${dates.length > 1 ? 's' : ''}: ${dates.join(', ')}.`;
   if (candidate.length <= 160) {
     description = candidate;
     break;
@@ -128,7 +128,7 @@ for (let count = nextDates.length; count > 0; count -= 1) {
   <Hero
     eyebrow={config.brand.name}
     title="The programmes"
-    subline="Each programme is a repeating format. Cohorts run several times a year, always in person, always in Oxford."
+    subline="Each programme is a repeating format. Each runs several times a year, always in person, always in Oxford."
   />
 
   <section class="band band--cream" aria-labelledby="all">
@@ -150,7 +150,7 @@ for (let count = nextDates.length; count > 0; count -= 1) {
                 <p class="row__counts">
                   {upcoming.length === 0 && 'Next dates being confirmed'}
                   {upcoming.length === 1 && (
-                    <Fragment>Next cohort <span class="row__nb">{formatShortDate(upcoming[0].data.startDate)}</span></Fragment>
+                    <Fragment>Next date <span class="row__nb">{formatShortDate(upcoming[0].data.startDate)}</span></Fragment>
                   )}
                   {upcoming.length > 1 && (
                     <Fragment>{upcoming.length} upcoming, next <span class="row__nb">{formatShortDate(upcoming[0].data.startDate)}</span></Fragment>

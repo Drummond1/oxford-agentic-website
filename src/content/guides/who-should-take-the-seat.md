@@ -85,13 +85,13 @@ When all three point at the same person, that is who goes, whatever the org char
 
 Go yourself if the decision in front of you is not "can this task be faster" but "is this how we are going to work". Those are different decisions, and the second one is hard to make from a write-up.
 
-In [Cohort 1's room](/events/oxford-agentic-bootcamp-cohort-1/) the afternoon was adoption and governance: the five-level journey from a personal assistant up to autonomous systems, worked through on compliance review and marketing analytics, and where data integrity and risk sit. That material is aimed at whoever will have to decide how far the organisation goes, and how it will know when a workflow has gone wrong. If that is you, send yourself.
+At [the first bootcamp](/events/oxford-agentic-bootcamp-cohort-1/) the afternoon was adoption and governance: the five-level journey from a personal assistant up to autonomous systems, worked through on compliance review and marketing analytics, and where data integrity and risk sit. That material is aimed at whoever will have to decide how far the organisation goes, and how it will know when a workflow has gone wrong. If that is you, send yourself.
 
 The other honest reason to go yourself: if you have approved AI spending without ever having built anything, a day spent building recalibrates what you ask for. It is much harder to be sold something afterwards.
 
 ## When it should be them
 
-Go the other way if the answer to "whose morning" is plainly someone else's. The tasks that surfaced in Cohort 1 were lead generation, internal reporting and marketing content - in most organisations, none of those three sit with the chief executive.
+Go the other way if the answer to "whose morning" is plainly someone else's. The tasks that surfaced at the first bootcamp were lead generation, internal reporting and marketing content - in most organisations, none of those three sit with the chief executive.
 
 If you do delegate the seat, delegate the decision with it. Agree before they go what they are allowed to change when they come back, and who they need to tell rather than ask. A workflow built by someone who then has to campaign for permission to use it is a day half spent.
 
@@ -121,4 +121,4 @@ With one seat, the owner of the task goes, and you book an hour in the same week
 
 That usually means there are two tasks and one ambition, and it is worth saying out loud which one the day is being bought for. Deciding whether to adopt something and getting a specific morning back are both good reasons to spend a day. They are just not the same purchase, and a seat bought for the first while hoping for the second tends to deliver neither.
 
-Cohort 4 ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and Cohort 5 is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/). If you are still deciding between sending a few people and bringing a day in-house, [that comparison is a separate one](/guides/in-house-ai-day-or-send-people-to-a-cohort/) and worth settling first.
+The last one ran on [3 December 2026 at Worcester College](/events/oxford-agentic-bootcamp-cohort-4/), and the next is on [Thursday 28 January 2027 at Jesus College](/events/oxford-agentic-bootcamp-cohort-5/). If you are still deciding between sending a few people and bringing a day in-house, [that comparison is a separate one](/guides/in-house-ai-day-or-send-people-to-a-cohort/) and worth settling first.

@@ -22,7 +22,7 @@ const routes = [
     label: programme.data.name,
     detail: programme.data.shortPitch,
   })),
-  { href: paths.events(), label: 'Events', detail: 'Every cohort, upcoming and past.' },
+  { href: paths.events(), label: 'Events', detail: 'Every date, upcoming and past.' },
   ...(config.features.guides
     ? [{ href: paths.guides(), label: 'Guides', detail: 'Practical writing on agentic AI for business leaders.' }]
     : []),

@@ -115,9 +115,9 @@ const metaDescription = (() => {
      sentence stands and `metaPitch` is not used. */
   if (!next) return data.shortPitch;
   const pitch = data.metaPitch ?? data.shortPitch;
-  const long = `Next cohort ${formatDate(next.data.startDate, { weekday: undefined })}. ${pitch}`;
+  const long = `Next date ${formatDate(next.data.startDate, { weekday: undefined })}. ${pitch}`;
   if (long.length <= 160) return long;
-  const short = `Next cohort ${formatShortDate(next.data.startDate)}. ${pitch}`;
+  const short = `Next date ${formatShortDate(next.data.startDate)}. ${pitch}`;
   return short.length <= 160 ? short : pitch;
 })();
 
@@ -239,7 +239,7 @@ const bands = {
           </div>
         ) : (
           <Fragment>
-            <p class="empty">Dates for the next cohort are being confirmed.</p>
+            <p class="empty">The next date is being confirmed.</p>
             {/*
                 "All events" beside the interest button, and alone in its place
                 where there is no interest page, because the sibling template
@@ -276,7 +276,7 @@ const bands = {
       {
         past.length > 0 && (
           <section class="past" aria-labelledby="past-cohorts">
-            <h2 class="past__title" id="past-cohorts">Previous cohorts</h2>
+            <h2 class="past__title" id="past-cohorts">Previous dates</h2>
             <div class="grid grid--3">
               {past.map((event, i) => (
                 <div data-reveal data-reveal-delay={i * 80}>

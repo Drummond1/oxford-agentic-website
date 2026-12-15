@@ -45,7 +45,7 @@ import { homeFaqs } from './home';
  * day runs.
  */
 const BETWEEN_COHORTS =
-  'No cohort is currently on sale: dates for the next cohort are being confirmed.';
+  'No date is currently on sale: the next date is being confirmed.';
 
 export interface PageRef {
   title: string;
@@ -63,7 +63,7 @@ export async function publicPages(): Promise<PageRef[]> {
     {
       title: 'Events',
       path: paths.events(),
-      description: 'Every cohort, upcoming and past, with dates and venues.',
+      description: 'Every date, upcoming and past, with venues.',
     },
     {
       title: 'Bootcamps',
@@ -211,7 +211,7 @@ export async function renderLlmsTxt(): Promise<string> {
     // homepage and About pages, which is rendered in components rather than
     // held as content. Claiming "every page" was a promise the file did not keep.
     `- [llms-full.txt](${absoluteUrl('/llms-full.txt')}): the full text of the FAQ, ` +
-      `all four bootcamps, every cohort, the people who run them, and all guides.`,
+      `all four bootcamps, every date, the people who run them, and all guides.`,
     '',
   );
 
@@ -423,7 +423,7 @@ export async function renderLlmsFullTxt(): Promise<string> {
     for (const t of testimonials) {
       out.push(
         `"${t.data.quote}" - ${t.data.name}, ${t.data.role}${t.data.company ? `, ${t.data.company}` : ''}` +
-          `${t.data.cohort ? ` (${t.data.cohort}, ${formatDate(t.data.date, { weekday: undefined })})` : ''}`,
+          ` (${formatDate(t.data.date, { weekday: undefined })})`,
         '',
       );
     }

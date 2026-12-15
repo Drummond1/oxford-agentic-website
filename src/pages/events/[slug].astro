@@ -11,7 +11,6 @@ import {
   createRhythm,
   effectiveStatus,
   formatDate,
-  formatMonthYear,
   formatTimeRange,
   getEvents,
   getEventsForProgramme,
@@ -189,17 +188,21 @@ const ogImage = ogPathFor(path);
  * the page no longer calls the day two different things one line apart.
  */
 const SERP_TITLE_LIMIT = 60;
-const monthYear = formatMonthYear(data.startDate);
-const titleWithBrand = `${data.title} | ${monthYear} | ${config.brand.name}`;
-const titleWithMonth = `${data.title} | ${monthYear}`;
-const titleWithoutArticle = `${data.title.replace(/^The /, '')} | ${monthYear}`;
-const titleShort = data.shortTitle ? `${data.shortTitle} | ${monthYear}` : null;
+/* 15 Dec 2026: event titles now end in their date ("The Oxford Agentic
+   Bootcamp - 28 January 2027") instead of a cohort number, so the month and
+   year are no longer appended - they would say the date twice. The short title
+   takes the same date so it still tells one day from another. */
+const dayLabel = formatDate(data.startDate, { weekday: undefined });
+const titleWithBrand = `${data.title} | ${config.brand.name}`;
+const titleWithMonth = data.title;
+const titleWithoutArticle = data.title.replace(/^The /, '');
+const titleShort = data.shortTitle ? `${data.shortTitle} - ${dayLabel}` : null;
 const title =
   [titleWithBrand, titleWithMonth, titleWithoutArticle, titleShort].find(
     (t): t is string => t !== null && t.length <= SERP_TITLE_LIMIT,
   ) ?? titleWithoutArticle;
 
-const eyebrow = [programme.data.name, data.edition ?? data.cohort].filter(Boolean).join(' - ');
+const eyebrow = [programme.data.name, data.edition].filter(Boolean).join(' - ');
 
 /*
  * The eyebrow earns its line only when it says something the heading does not.
@@ -212,7 +215,12 @@ const eyebrow = [programme.data.name, data.edition ?? data.cohort].filter(Boolea
  * leaves the heading to say it once, and keeps the line for an event whose
  * title is ever written differently from its programme and cohort.
  */
-const showEyebrow = eyebrow !== '' && eyebrow !== data.title;
+const showEyebrow = eyebrow !== '' && !data.title.startsWith(eyebrow);
+/* The title ends in the day's date. Kept on one line so a narrow heading
+   never breaks "28 / January 2027" across two lines. */
+const h1Match = data.title.match(/^(.*) - (\d{1,2} [A-Z][a-z]+ \d{4})$/);
+const h1Name = h1Match ? h1Match[1] : data.title;
+const h1Date = h1Match ? h1Match[2] : '';
 
 /*
  * The hero promise. Falls back to the programme's shortPitch so an event
@@ -479,7 +487,7 @@ const metaDescription = (() => {
     <div class="wrap">
       {showEyebrow && <span class="eyebrow">{eyebrow}</span>}
       <hr class="dash" />
-      <h1>{data.title}</h1>
+      <h1>{h1Name}{h1Date && <Fragment> - <span class="h1-date">{h1Date}</span></Fragment>}</h1>
 
       {promise && <p class="event-hero__promise">{promise}</p>}
 
@@ -527,12 +535,12 @@ const metaDescription = (() => {
             <hr class="dash" />
             <h2 id="register-heading">This event has run</h2>
             <p class="ran__copy">
-              {data.title} took place on {formatDate(data.startDate)} at {venueLine(data.venue)}.
+              {programme.data.name} took place on {formatDate(data.startDate)} at {venueLine(data.venue)}.
               {successor
                 ? successorMovesVenue
-                  ? ` The next cohort runs the same format, at ${successor.data.venue.name} - details below.`
-                  : ' The next cohort runs the same format - details below.'
-                : ' Dates for the next cohort are being confirmed.'}
+                  ? ` The next date runs the same format, at ${successor.data.venue.name} - details below.`
+                  : ' The next date runs the same format - details below.'
+                : ' The next date is being confirmed.'}
             </p>
             {successor ? (
               <div class="btn-row">
@@ -542,7 +550,7 @@ const metaDescription = (() => {
                   data-analytics-event="next_event_cta_click"
                   data-analytics-slug={successor.data.slug}
                 >
-                  {successor.data.cohort ?? 'The next cohort'} - {formatDate(successor.data.startDate, { weekday: undefined, month: 'long' })}
+                  Next date - {formatDate(successor.data.startDate, { weekday: undefined, month: 'long' })}
                 </a>
                 <a href={paths.events()} class="btn btn--ghost">
                   All events
@@ -606,7 +614,7 @@ const metaDescription = (() => {
           <div class="section-head" data-reveal>
             <hr class="dash" />
             <h2 id="proof">
-              {predecessor.data.cohort ?? 'The last cohort'} ran on{' '}
+              What happened on{' '}
               {formatDate(predecessor.data.startDate, { weekday: undefined })}
             </h2>
           </div>
@@ -772,7 +780,7 @@ const metaDescription = (() => {
                       data-analytics-event="next_event_cta_click"
                       data-analytics-slug={other.data.slug}
                     >
-                      {other.data.cohort ?? other.data.title} - {formatDate(other.data.startDate, { weekday: undefined })}
+                      {formatDate(other.data.startDate, { weekday: undefined })}
                     </a>
                   </Fragment>
                 ))}
@@ -886,7 +894,7 @@ const metaDescription = (() => {
                   ? 'You build a website in guided sessions, with no coding or technical background needed.'
                   : smallGroupBand
                     ? 'The day stays facilitated rather than lectured.'
-                    : 'A small cohort, so the day stays facilitated rather than lectured.'}
+                    : 'A small group, so the day stays facilitated rather than lectured.'}
             </p>
           </div>
           <a
@@ -1406,5 +1414,8 @@ const metaDescription = (() => {
     :global(body.has-sticky-bar) {
       padding-block-end: 4.25rem;
     }
+  }
+  .h1-date {
+    white-space: nowrap;
   }
 </style>

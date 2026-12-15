@@ -25,7 +25,7 @@ capsule: >-
   The Oxford Agentic Bootcamp is a one-day, in-person bootcamp in Oxford for business
   leaders. Attendees bring one real task from their own work and leave having built a
   working agentic AI workflow against it, so the routine runs itself and the hours go
-  back into the work only they can do. Cohorts are capped small and hands-on, not
+  back into the work only they can do. Groups are capped small and hands-on, not
   lecture-led.
 description: >-
   A full day, in a small room of senior people, spent building rather than
@@ -55,16 +55,14 @@ faqs:
   - q: What is the Oxford Agentic Bootcamp?
     a: >-
       A one-day, in-person, hands-on course in Oxford where business leaders build and
-      run a working agentic AI workflow on a real task from their own work. Cohorts are
-      small and capped, and no coding is required.
+      run a working agentic AI workflow on a real task from their own work. Groups are small and capped, and no coding is required.
   - q: Do I need to be technical?
     a: >-
       No, and that is not the whole answer. If you can use a spreadsheet and have used
-      a chatbot you have enough, everything is facilitated in the room, and the point
-      of the small cohort is that nobody gets left stuck on tooling. Nothing is
+      a chatbot you have enough, everything is facilitated in the room, and the point of the small group is that nobody gets left stuck on tooling. Nothing is
       hand-waved either: part of the day goes on where these workflows break, how you
       would notice and what you constrain so a bad run cannot do damage. Engineers are
-      welcome - several people who build AI for a living came to the first cohort.
+      welcome - several people who build AI for a living came to the first bootcamp.
   # The buyer's own question shape for an answer this page already gives in a
   # definitional one. "What does “agentic” actually mean here?" below opens on
   # "Most people use AI one question at a time" and closes on "the shift is from
@@ -218,8 +216,7 @@ faqs:
   - q: Can I install software on my work laptop?
     a: >-
       Worth checking before you book. Corporate and government devices often block new
-      tool sign-ups, and the day is spent building on your own machine. This caught
-      people out in Cohort 1, so it is better found now than at 09:30 on the day. If
+      tool sign-ups, and the day is spent building on your own machine. This caught people out at the first bootcamp, so it is better found now than at 09:30 on the day. If
       your laptop is locked down, email hello@oxfordagentic.com and we will work out
       what you need beforehand.
   # Two colleges as of 15 Nov 2026, so this answer stopped being a single
@@ -245,9 +242,8 @@ faqs:
   # passed cohort read as the current one.
   - q: Where in Oxford is it held?
     a: >-
-      In central Oxford, and which college depends on the cohort. Cohort 5 is on
-      Thursday 28 January 2027, at Jesus College on Turl Street. Cohorts 2, 3 and 4 were
-      all at Worcester College on Walton Street, and Cohort 1 ran at St Anne’s College
+      In central Oxford, and which college depends on the date. The next date is
+      Thursday 28 January 2027, at Jesus College on Turl Street. The September, November and December 2026 days were all at Worcester College on Walton Street, and the first, in July 2026, ran at St Anne’s College
       in a seminar room laid out cabaret-style for small-group work, so an older listing
       may still show one of those addresses. Each event page confirms its own venue and
       date, and that is the page to go by.
@@ -266,7 +262,7 @@ faqs:
   - q: How many people are in the room?
     a: >-
       Not many, and it is capped. The size is deliberate: the day is facilitated, not
-      lectured, which stops working in a large room. Cohort 1 ran with sixteen, and the
+      lectured, which stops working in a large room. The first bootcamp ran with sixteen, and the
       places left in the next one are shown on its booking page.
   - q: Do I need a paid AI subscription?
     a: >-
@@ -301,7 +297,7 @@ faqs:
       email hello@oxfordagentic.com and we will arrange it.
   - q: What if I book but cannot make the date?
     a: >-
-      Tickets are not refundable, but your place transfers to a future cohort at no
+      Tickets are not refundable, but your place transfers to a future date at no
       charge. A date that no longer works should not mean a lost seat - just let us
       know and we will move you.
   - q: Is the day recorded?

@@ -133,7 +133,7 @@ The formats above differ in how much new material they put in front of you, whic
 
 ### How much new material does one day cover?
 
-One pattern, and the reliability questions that come with it. The day teaches [scout, drafter, reviewer](/guides/scout-drafter-reviewer-pattern/), applies it to the task you brought, and spends part of itself on where these workflows break, how you would notice and what you constrain so that a bad run cannot do damage. That is the extent of the new material. A course covers a subject and a conference runs several tracks at once, and both put far more in front of you than one idea used once. The day is also facilitated rather than lectured, so there is no front-of-room pace to keep up with: the pace is set by your own task, and the small cohort exists so that nobody is left stuck on tooling.
+One pattern, and the reliability questions that come with it. The day teaches [scout, drafter, reviewer](/guides/scout-drafter-reviewer-pattern/), applies it to the task you brought, and spends part of itself on where these workflows break, how you would notice and what you constrain so that a bad run cannot do damage. That is the extent of the new material. A course covers a subject and a conference runs several tracks at once, and both put far more in front of you than one idea used once. The day is also facilitated rather than lectured, so there is no front-of-room pace to keep up with: the pace is set by your own task, and the small group exists so that nobody is left stuck on tooling.
 
 ### Is a day the wrong format if you need time to absorb new things?
 

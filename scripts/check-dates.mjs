@@ -335,6 +335,12 @@ function forwardWindows(text, cohort) {
     if (at === -1) break;
     from = at + cohort.short.length;
 
+    // 15 Dec 2026: event titles end in their date ("The Oxford Agentic
+    // Bootcamp - 21 July 2026") instead of a cohort number. Where the date is
+    // the tail of that name it is a label, not a claim about when the day is,
+    // and the nearest tense word before it is the header's "Next Bootcamp".
+    if (/Bootcamp(?: for Consultants and Small Business Owners)? - $/.test(text.slice(Math.max(0, at - 120), at))) continue;
+
     const before = text.slice(Math.max(0, at - WINDOW), at);
     const after = text.slice(from, from + WINDOW);
     const window = `${before.slice(before.lastIndexOf('. ') + 1)}${cohort.short}${
