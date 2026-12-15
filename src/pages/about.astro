@@ -6,7 +6,7 @@ import Hero from '../components/Hero.astro';
 import EmailAddress from '../components/EmailAddress.astro';
 import config from '../../site.config';
 import { createRhythm, getPhotos, paths } from '../lib/site';
-import { aboutIndependence, aboutSetting, aboutStory } from '../lib/about';
+import { aboutIndependence, aboutSetting, aboutStory, aboutSubline } from '../lib/about';
 import { personSchema } from '../lib/schema';
 import { ogPathFor } from '../lib/og';
 
@@ -93,7 +93,7 @@ const bands = {
   <Hero
     eyebrow={`About ${config.brand.name}`}
     title="Understanding AI is not the same as building with it."
-    subline={config.brand.longDescription}
+    subline={aboutSubline}
   />
 
   <section class:list={['band', `band--${bands.story}`]} aria-labelledby="story">
@@ -118,16 +118,15 @@ const bands = {
             budget (Search Console, 24 Aug). This page is the one that already enumerates
             the site's sections in prose, and it is neither the homepage nor a booking page,
             so it does not touch the recorded decision that linking guides from those is a
-            conversion call. The wording is /guides/'s own subline verbatim, so the two
-            cannot drift. Guarded on `features.guides`, which is what removes the hub, so
+            conversion call. Cut to one short sentence on 15 Dec 2026; the links stay,
+            since they are the point. Guarded on `features.guides`, which is what removes the hub, so
             the sentence and the link go together. Added 24 Nov 2026. */}
         <p>
-          Start with the <a href={paths.programmes()}>bootcamps</a>, or the <a href={paths.events()}>events page</a>{' '}
-          for every date, past and upcoming.{
+          Start with the <a href={paths.programmes()}>bootcamps</a>, or see every date on the{' '}
+          <a href={paths.events()}>events page</a>.{
             config.features.guides && (
               <>
-                {' '}The <a href={paths.guides()}>guides</a> are short, practical pieces for people who intend to build
-                something rather than form a view.
+                {' '}The <a href={paths.guides()}>guides</a> are short and practical.
               </>
             )
           }
@@ -203,7 +202,7 @@ const bands = {
     <div class="wrap contact__inner">
       <div>
         <h2 class="contact__title">Questions before you book?</h2>
-        <p class="contact__copy">Email us and someone who has run the day will reply.</p>
+        <p class="contact__copy">Email us - someone who has run the day will reply.</p>
       </div>
       <a href={`mailto:${config.brand.email}`} class="btn btn--onGold"><EmailAddress /></a>
     </div>

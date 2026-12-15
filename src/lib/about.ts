@@ -62,22 +62,16 @@ export const aboutCopyLastmod = '2026-12-15T12:00:00Z';
  */
 export const aboutStory = [
   /*
-   * The opening gap, and the h1 above it states the same thing: the city is
-   * thick with people who understand AI, and understanding is not building.
+   * Cut on 15 Dec 2026 at Drummond's request ("reduce unnecessary text, use my
+   * tone of voice"). Five paragraphs became four. The three gaps stay - the
+   * first day, the second brain and the coding day - because this is the one
+   * page that says why the organisation exists, and `llms-full.txt` reads it.
+   * "No coding" stays paired with what replaces it, per the message house.
    */
-  'Oxford has no shortage of people who understand AI - courses, diplomas, reading groups, panels. What was missing was a day where you actually build the thing.',
-  'Senior people arrive having read widely, and have still never chained three AI steps together on a task they own. Nobody ever sat them down for a day and got them through the first one.',
-  'So the format is narrow: one day, one real task each, a small room. Everyone leaves with something running, and the pattern to build the next one.',
-  'Behind that sits a second gap: most AI tools know nothing about you. That has its own day - building the store of your own context those tools draw on.',
-  /*
-   * The third line - the Agentic Coding Bootcamp, on sale since 25 Sept 2026 -
-   * was missing from the origin story, which still described exactly two gaps
-   * and two days. Backlog 14 names this page as one of the surfaces that
-   * silently keeps describing the old product when a line launches, and it was
-   * the one still unswept for this line. Every clause is drawn from the coding
-   * programme file's own capsule, description and FAQs. Added 17 Oct 2026.
-   */
-  'And a third: plenty of people have never built and shipped something of their own. That has its own day too, with coding agents doing the typing. None of the days expects you to arrive able to code.',
+  'Oxford has plenty of people who understand AI. What it lacked was a day where you actually build something.',
+  'Most senior people have read widely and still never chained three AI steps together on a task they own.',
+  'So the format is narrow - one day, one real task each, a small room. You leave with something running, and the pattern to build the next one.',
+  'Two more days followed: one to build a second brain of your own context, and one to build and ship software with coding agents doing the typing. None of them expects you to arrive able to code.',
 ];
 
 /**
@@ -90,8 +84,15 @@ export const aboutStory = [
  * cannot drift. Added to the page 11 Oct 2026.
  */
 export const aboutIndependence =
-  `${config.brand.name} is independent - no affiliation with the University of Oxford, its colleges, or any other institution. We hire the city’s rooms because they are good rooms. The name is about the city, not a university credential.`;
+  `${config.brand.name} is independent - no affiliation with the University of Oxford, its colleges, or any other institution. We hire the city’s rooms because they are good rooms.`;
 
 /** The setting, which the venue band carries above its photographs. */
-export const aboutSetting =
-  'Most of the events run in Oxford colleges - a working day, but somewhere worth travelling to.';
+export const aboutSetting = 'Most days run in Oxford colleges - a working day, somewhere worth travelling to.';
+
+/**
+ * The hero subline on /about/. It used to be `brand.longDescription`, a
+ * 90-word paragraph listing every bootcamp, which the story below then said
+ * again. The long version stays in the config for the footer and llms.txt.
+ * Added 15 Dec 2026.
+ */
+export const aboutSubline = 'One-day, hands-on AI bootcamps in Oxford for business leaders. Small rooms, your own work.';
