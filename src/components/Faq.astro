@@ -33,15 +33,19 @@ const { faqs } = Astro.props;
   // toggles the visitor caused (the summary is focused or hovered), so the
   // item open on load never moves the page.
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Where the answer's height animates (see `::details-content` below), the
+  // item is still growing when `toggle` fires, so it is measured once it has
+  // settled; measured at once it always looked short enough to fit.
+  const settle = !reduced && CSS.supports('interpolate-size', 'allow-keywords') ? 320 : 0;
   document.querySelectorAll<HTMLDetailsElement>('.faq__item').forEach((item) => {
     item.addEventListener('toggle', () => {
       if (!item.open || !item.matches(':hover, :focus-within')) return;
-      requestAnimationFrame(() => {
+      window.setTimeout(() => requestAnimationFrame(() => {
         const r = item.getBoundingClientRect();
         if (r.bottom > window.innerHeight || r.top < 88) {
           item.scrollIntoView({ block: 'nearest', behavior: reduced ? 'auto' : 'smooth' });
         }
-      });
+      }), settle);
     });
   });
 </script>
@@ -164,6 +168,57 @@ const { faqs } = Astro.props;
       opacity: 0;
       transform: translateY(-4px);
     }
+  }
+
+  /*
+   * The answer's height eases open and, more to the point, eases shut. Before
+   * this a closing answer vanished in one frame, and because the accordion is
+   * exclusive, opening the next question made the page jump by the height of
+   * the one it closed. Now the old answer folds away while the new one unfolds,
+   * so the question under the pointer stays near the pointer.
+   *
+   * Progressive: browsers without `interpolate-size` open and close exactly as
+   * before. Reduced motion never animates it, and print opens every answer
+   * through the `::details-content` rule in global.css.
+   */
+  @supports (interpolate-size: allow-keywords) {
+    @media (prefers-reduced-motion: no-preference) {
+      .faq {
+        interpolate-size: allow-keywords;
+      }
+
+      .faq__item::details-content {
+        block-size: 0;
+        overflow-y: clip;
+        transition:
+          block-size 300ms var(--ease),
+          content-visibility 300ms allow-discrete;
+      }
+
+      .faq__item[open]::details-content {
+        block-size: auto;
+      }
+
+      /* The words leave a beat before the space they sat in closes. */
+      .faq__a {
+        transition: opacity 180ms var(--ease);
+      }
+
+      .faq__item:not([open]) .faq__a {
+        opacity: 0;
+      }
+    }
+  }
+
+  /* A tapped question answers under the finger before the answer arrives:
+     touch has no hover, so this is all a phone gets between tap and open. */
+  .faq__q {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .faq__q:active > span:first-child {
+    transform: translateX(2px);
+    transition-duration: 70ms;
   }
 
   .faq__a p {

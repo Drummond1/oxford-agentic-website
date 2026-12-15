@@ -114,6 +114,33 @@ const jsonLd = graph([organizationSchema(founder), websiteSchema(), pageNode, ..
 {!hidden && <script type="application/ld+json" is:inline set:html={jsonLd} />}
 
 {
+  /* The next page is fetched while the pointer rests on its link (about 200ms
+     of hover) or the moment a finger lands, so by the click it is usually
+     already here and the cross-page fade runs into a ready page instead of a
+     wait. Prefetch, never prerender: a prerendered page would run its
+     analytics for a visit that may not happen. Same-origin only, so Luma and
+     every other outside link are untouched; files and new-tab links are left
+     out. Browsers without speculation rules ignore the block. */
+}
+<script
+  type="speculationrules"
+  is:inline
+  set:html={JSON.stringify({
+    prefetch: [
+      {
+        where: {
+          and: [
+            { href_matches: '/*' },
+            { not: { selector_matches: "[download], [target='_blank'], [rel~='nofollow'], [href$='.pdf'], [href$='.txt']" } },
+          ],
+        },
+        eagerness: 'moderate',
+      },
+    ],
+  })}
+/>
+
+{
   /* Analytics is provider-agnostic (PRD §14, §21) — swapping providers is a
      config change. Nothing loads while provider is 'none'. */
 }

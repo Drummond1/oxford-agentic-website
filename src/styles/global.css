@@ -631,6 +631,19 @@ a.card:hover [aria-hidden='true'],
   transition-duration: 70ms;
 }
 
+/*
+ * Buttons and openable cards answer a tap with their own press state, so the
+ * phone's grey tap box is switched off on them: it drew a rounded grey patch
+ * over a squared, printerly button, the one moment the brand looked like a
+ * default. Prose links keep it, as they have no press state of their own.
+ * (Base.astro registers the touch listener iOS needs before `:active` fires.)
+ */
+.btn,
+a.card,
+.card--interactive {
+  -webkit-tap-highlight-color: transparent;
+}
+
 /* Amber fill, ink text, squared, no shadow. Hover DARKENS the fill ~8%
    (guidelines §04), rather than brightening it. */
 .btn--primary {
