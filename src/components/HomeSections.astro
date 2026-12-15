@@ -429,6 +429,29 @@ const bands = {
     }
   }
 
+  /*
+   * Each photograph develops as it arrives: it reveals in monochrome and the
+   * house grade comes up through it, like a print in the tray. One beat after
+   * the frame itself lands, using the stagger the reveal already gives each
+   * figure. The opacity fade from global.css is restated because this rule
+   * replaces the image's transition list.
+   */
+  @media (prefers-reduced-motion: no-preference) {
+    /* Only the developing direction is timed. The script marks the page as
+       animating after first paint, and a filter transition on the base rule
+       would visibly fade every photograph to grey a second after load. */
+    .room__figure.is-revealed :global(img) {
+      transition:
+        transform 620ms var(--ease),
+        filter 1100ms var(--ease) 180ms,
+        opacity 480ms var(--ease);
+    }
+
+    :global(.js-motion) .room__figure[data-reveal]:not(.is-revealed) :global(img) {
+      filter: grayscale(1) brightness(1.06);
+    }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     .room__figure :global(img) {
       transition: none;

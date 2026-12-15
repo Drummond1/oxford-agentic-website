@@ -261,6 +261,45 @@ const { eyebrow, title, subline, motif = false, size = 'compact', photo } = Astr
     }
   }
 
+  /*
+   * The room behind the headline has depth. On load the photograph settles
+   * from a touch closer, as if the camera had just stepped back into the room;
+   * as the page scrolls on, it drifts down more slowly than the words recede,
+   * so the two layers part. Transform only: the photo is the largest
+   * contentful paint, and a scale never delays or changes when it is painted.
+   * The drift is bounded so its top edge never comes into view (the band has
+   * already scrolled further than the photo moves). Off under reduced motion.
+   */
+  @media (prefers-reduced-motion: no-preference) {
+    .hero--photo .hero__photo :global(img) {
+      animation: hero-photo-settle 1800ms var(--ease) both;
+    }
+
+    /* Keyed to the page's own scroll from the very top, not to the hero's exit:
+       the full hero is taller than many viewports, so an exit range has already
+       begun at rest and would hold the photo a few pixels low before anyone
+       scrolls. From zero, it is exactly where it was at scroll 0. */
+    @supports (animation-timeline: scroll()) {
+      .hero--photo .hero__photo {
+        animation: hero-photo-drift linear both;
+        animation-timeline: scroll(root);
+        animation-range: 0 100vh;
+      }
+    }
+  }
+
+  @keyframes hero-photo-settle {
+    from {
+      transform: scale(1.06);
+    }
+  }
+
+  @keyframes hero-photo-drift {
+    to {
+      transform: translateY(14%);
+    }
+  }
+
   @keyframes hero-recede {
     to {
       transform: translateY(-2.5rem);
