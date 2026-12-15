@@ -162,11 +162,13 @@ faqs:
   # Every clause restates copy already published on this line, so no new claim is made
   # about a day that has not yet run: sentence one is the closing band that
   # `src/pages/events/[slug].astro` prints verbatim on this line's event page when
-  # `capacity` is unset, and the site footer's "each in a small cohort" says it on this
+  # `capacity` is unset, and the site footer's "each in a small group" says it on this
   # page itself; sentence two is Cohort 1's own "How does the day run?" answer, and
   # "Every session is show, then do" is also this page's "Who runs it?"; sentence three
   # is the reasoning both Agentic answers publish, "which stops working in a large room".
-  # OPEN: research pack s10 Q1 (may the Coding Bootcamp say "small group"?) is with Drummond on DRU-13. Restored to main's wording until he answers; do not reword.
+  # 15 Dec 2026: "small cohort" became "small group" when Drummond asked for every
+  # mention of cohorts to go. This also answers research pack s10 Q1 (DRU-13) if he
+  # approves the wording on PR #15; until then it stands as his call, not settled.
   - q: How many people are in the room?
     a: >-
       A small group, so the day stays facilitated rather than lectured. Every session is
@@ -181,7 +183,7 @@ faqs:
       hello@oxfordagentic.com before you book and we will work out what you need.
   - q: Where in Oxford is it held?
     a: >-
-      The next date is at Oxford North on Thomas White Street, OX2 8GD, on Thursday 4 March 2027. The last one was at Worcester College on Walton Street on Thursday 26 November
+      The next date is at Oxford North on Thomas White Street, OX2 8GD, on Thursday 4 March 2027. The first one was at Worcester College on Walton Street on Thursday 26 November
       2026, so an older listing may still show that address. Each
       event page confirms its own venue and date, and that is the page to go by.
   # See the note on the same answer on the Agentic programme page: the hours are

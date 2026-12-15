@@ -90,6 +90,6 @@ On a cohort day, only the people who will build. Every seat is spent on a task t
 
 ## Where this gets practical
 
-The [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) is the cohort version: one day in Oxford, a small capped room, and everyone builds a working agentic AI workflow against a real task they brought. Teams are welcome. Email hello@oxfordagentic.com and we will arrange it.
+The [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) is the open-seat version: one day in Oxford, a small capped room, and everyone builds a working agentic AI workflow against a real task they brought. Teams are welcome. Email hello@oxfordagentic.com and we will arrange it.
 
 If what you need is alignment across a larger team, be honest about that and buy the in-house version from someone who does it well. A cohort seat is the wrong instrument for that job, and you would be back in six months.

@@ -15,7 +15,7 @@
 # state of this is never guessed at later:
 #   - She gave the testimonial willingly, unprompted and in writing, but has not
 #     been shown this page or agreed this attribution format.
-#   - `role` is "Cohort 1 attendee" because the vault holds her company and her
+#   - `role` is "July 2026 attendee" (was "Cohort 1 attendee" until 15 Dec 2026) because the vault holds her company and her
 #     email and has never held her job title. It is accurate, not chosen by her.
 #     Replace it when she gives one.
 # If she objects to either, set consentGiven back to false - the quote band and
