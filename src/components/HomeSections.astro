@@ -127,7 +127,7 @@ const bands = {
 
     {
       upcoming.length > 0 ? (
-        <div class:list={['grid', upcoming.length === 4 ? 'grid--2' : 'grid--3']}>
+        <div class:list={['grid', 'next-grid', upcoming.length === 4 ? 'grid--2' : 'grid--3']}>
           {upcoming.map((event, i) => (
             <div data-reveal data-reveal-delay={i * 80}>
               <EventCard event={event} programme={byId.get(event.data.programme.id)!} />
@@ -347,6 +347,72 @@ const bands = {
 }
 
 <style>
+  /*
+   * ---- Next in Oxford: choosing between dates ----
+   *
+   * Four cards side by side read as four equal claims. While the pointer (or
+   * keyboard focus) is on one, the others ease back, so the eye settles on the
+   * date being weighed and comes straight back the moment the pointer leaves.
+   * The card itself is untouched; only its neighbours change. Pointer devices
+   * only for hover, so a tapped card on a phone never leaves the rest dimmed.
+   *
+   * Each card also carries a lamp: a faint wash of the accent that follows the
+   * pointer across it, so the card answers where the hand is, not only that it
+   * is there. The position is written by the script below as two custom
+   * properties; without the script there is no lamp. Hover devices only, and
+   * none of it under reduced motion.
+   *
+   * The `:has()` selectors are written wholly global: Astro passes a
+   * `:global()` nested inside `:has()` through untouched, which the browser
+   * then drops as invalid. `.next-grid` exists only on this page.
+   */
+  .next-grid :global(.event-card) {
+    position: relative;
+    isolation: isolate;
+    transition:
+      transform 260ms var(--ease),
+      border-color 260ms var(--ease),
+      opacity 320ms var(--ease);
+  }
+
+  .next-grid :global(.event-card)::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(
+      22rem circle at var(--lamp-x, 50%) var(--lamp-y, 50%),
+      color-mix(in srgb, var(--gold) 9%, transparent),
+      transparent 70%
+    );
+    opacity: 0;
+    transition: opacity 320ms var(--ease);
+  }
+
+  :global(.band--cream) .next-grid :global(.event-card)::after {
+    background: radial-gradient(
+      22rem circle at var(--lamp-x, 50%) var(--lamp-y, 50%),
+      color-mix(in srgb, var(--rust) 8%, transparent),
+      transparent 70%
+    );
+  }
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    :global(.next-grid:has(.event-card:hover) .event-card:not(:hover)) {
+      opacity: 0.62;
+    }
+
+    .next-grid :global(.event-card[data-lamp]:hover)::after {
+      opacity: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.next-grid:has(.event-card:focus-visible) .event-card:not(:focus-visible)) {
+      opacity: 0.62;
+    }
+  }
   /* Sits under the three cards as a single paragraph rather than a fourth card:
      it is a concession and an aside, and giving it equal visual weight to the
      selling points would overstate it. */
@@ -553,3 +619,30 @@ const bands = {
     color: rgba(5, 24, 23, 0.78);
   }
 </style>
+
+<script>
+  // The lamp on the date cards follows the pointer. One rAF-throttled write of
+  // two custom properties per frame, only on hover devices with motion allowed;
+  // `data-lamp` is set here, so with no script the CSS shows nothing.
+  const fine = window.matchMedia('(hover: hover)').matches;
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (fine && !still) {
+    document.querySelectorAll<HTMLElement>('.next-grid .event-card').forEach((card) => {
+      card.dataset.lamp = '';
+      let frame = 0;
+      let x = 0;
+      let y = 0;
+      card.addEventListener('pointermove', (event) => {
+        x = event.clientX;
+        y = event.clientY;
+        if (frame) return;
+        frame = requestAnimationFrame(() => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty('--lamp-x', `${x - r.left}px`);
+          card.style.setProperty('--lamp-y', `${y - r.top}px`);
+          frame = 0;
+        });
+      });
+    });
+  }
+</script>
