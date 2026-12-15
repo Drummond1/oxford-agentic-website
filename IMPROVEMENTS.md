@@ -5200,7 +5200,156 @@ Status: `todo` · `blocked` (why) · `doing`
     - **What would settle it**: Drummond saying which of the three he wants. The first is a one-line
       change, the second is a one-condition change, and the third is closing this item.
 
+199. `todo` (**needs Drummond** - a primary-call-to-action wording decision, the same family as 198 and
+    119; found 15 Dec 2026 in the 09:00 UTC cycle, by reading the homepage's buttons against the
+    header's on the built site) - **the two most prominent buttons on the homepage both promise "next"
+    and land on different days, eight days apart.**
+    - **The measurement, off `dist` at 375, 768 and 1280px.** The header's button reads *"Next Bootcamp"*
+      on desktop and *"Next Bootcamp - 20 Jan 2027"* in the phone drawer, and points at
+      `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` - **Wed 20 January 2027**, the soonest
+      day of any line. The hero's primary button reads *"Book the next date"* and points at
+      `/events/oxford-agentic-bootcamp-cohort-5/#register` - **Thu 28 January 2027**. Both carry
+      `next_event_cta_click`. A visitor who opens the phone menu, reads 20 January, closes it and taps
+      *"Book the next date"* arrives at a different day with no explanation.
+    - **Neither destination is wrong, and that is the point.** The hero's was narrowed to the Agentic
+      line on purpose - backlog 119, recorded in `HomeSections.astro`'s own comment: *"the hero sits
+      under the Agentic headline, so its button books the Agentic line's next day"*. The header's is
+      programme-neutral and soonest-first by design, which is what 119's own note called honest
+      *because the label names its date*. The clash is new: until a non-Agentic day became the soonest
+      one, the two resolved to the same page often enough for "next" to be unambiguous in both.
+    - **Why the loop did not take it.** It is the wording of the homepage's single primary call to
+      action, on the surface the `next_event_cta_click` count is read from. Changes to a primary CTA
+      are his by the loop's own rules, and 198 is the same call on the header's half of it.
+    - **Three options, costed.** (a) Name the line: *"Book the Agentic Bootcamp"*. (b) Name the day:
+      *"Book 28 January"*, derived from `heroEvent.data.startDate` so it cannot go stale, which is what
+      the phone drawer already does with the header's. (c) Leave it, on the argument that a button
+      under the Agentic headline is read in that headline's context. **Room for (a):** the button
+      renders **218px** wide inside a **332px** column at 375px, where it is already stacked above
+      *"All dates"*, so about 114px of headroom - enough for the longer label without a wrap, but worth
+      re-measuring at 375px whichever words are chosen.
+
+
 ## Shipped
+
+### 15 Dec 2026 (09:00 UTC cycle) - SHIPPED. Drummond merged nine pull requests of new copy, photographs and quotes between 05:51 and 07:03, and the build's own typography guard caught the one thing that came through them wrong: the quote added to the Outcomes page at 06:52 carries typewriter apostrophes inside the curly quotation marks its card draws. Two glyphs in one frontmatter string; 3 of 236 built files changed, 0 words, 0 facts
+
+**What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked the GEO side and
+shipped a section onto `ai-bootcamp-vs-course-vs-exec-education`. This one is the first browser sweep since
+Drummond's own overnight pass landed - **nine merges between 05:51 and 07:03 UTC** (PRs #12, #14, #15, #16,
+#18, #19, #20, #21, #22) covering the homepage photographs, the About and Outcomes rewrites, the team and
+404 copy, the micro-interactions, and the rename of every bootcamp from a cohort number to its date. All of
+it reached production before this cycle started, none of it had been swept, and that is where the cycle
+looked.
+
+**The defect, and the build found it rather than a theory.** `npm run build` on arrival printed
+**1 SEO warning**: `/testimonials/: straight apostrophe in rendered copy - don&#39;t`. It is Gareth
+English's quote, added at 06:52 in *"Show nine cleared quotes on the Outcomes page"*, and it is the only
+quote of the ten in the collection that contains an apostrophe at all. It contains two, both typewriter
+marks, and they render inside the typographic quotation marks the card draws around every quote - so one
+sentence on the site's proof page is set two ways at once.
+
+**This is exactly what the guard was built for and the first time it has caught a new string.** Backlog 66,
+shipped 4 Nov 2026, added the check to `check-schema.mjs` with the reasoning in the file: frontmatter
+strings bypass the Markdown typographer, so a quote written there keeps whatever mark was typed, and the
+only reason the previous three were ever found is that a cycle swept `dist` by hand. The guard warns and
+never fails, because a straight mark is legitimate in a quoted command. Its count has been **zero** since
+the day it shipped. It is one this morning, and the fix is the one the guard's own comment names.
+
+**What changed.** Two characters in `src/content/testimonials/gareth-english.md`, `updatedDate`, and four
+lines of comment saying the glyphs were set and the words were not. **The words are untouched**, the
+`highlight` string is untouched, `consentGiven` is untouched, and no other testimonial file was opened.
+This is the glyph half of the rule the loop works to - never alter the meaning of a testimonial - and the
+diff shows it: `don't` to `don’t`, `it's` to `it’s`.
+
+**Blast radius, measured by building the tree twice.** A pristine build of `ce97b6d` against a build of
+this commit: **3 of 236 files differ**. `dist/testimonials/index.html` - **one `<p>` element**, two
+character references. `dist/llms-full.txt` - **one line**. `dist/sitemap-0.xml` - the `/testimonials/`
+`lastmod` moves from 07:30 to 09:00, which is the `updatedDate` doing its job. Every other page, the
+stylesheet hash, every schema node and every link destination are byte-identical.
+
+**Six measurement axes, none of which appears in the 1, 5, 7, 8, 9, 10, 11, 12 or 13 December sweeps.**
+
+1. **Rendering with JavaScript disabled**, all 70 real pages at 1280px, compared against the same pages
+   with it on. Visible `<main>` text differs by less than 2% on every page and the differences are the
+   reveal states mid-animation, not missing copy: **nothing on this site needs JavaScript to be read.**
+   **Artefact named:** a naive "text hidden by opacity" count returns 1 to 13 elements per page with
+   JavaScript **off** - and every one is the desktop dropdown or the phone drawer sitting closed, which
+   is correct markup. The same count with JavaScript **on** is higher, not lower, because the reveals add
+   to it. Do not read either number as hidden content.
+2. **Same-page fragment links whose target sits inside a closed `<details>`**, all 72 built pages:
+   **zero**, and zero fragments with no target at all. The December 13 sweep established that every
+   fragment resolves to an element; this is the other half - an anchor that resolves into a collapsed
+   accordion scrolls the reader to a question with nothing under it, and the site has none.
+3. **Duplicate heading text inside `<main>`**, all 72 pages: six pages, and all six are correct. Four
+   Agentic event pages repeat *"Guest session"* because two agenda slots are genuinely unnamed, which is
+   STATE.md task 12a and Drummond's to fill; `/second-brain-interest/` has two *"Thank you."* headings in
+   two mutually exclusive success panels, both `hidden`; `/team/` repeats four names because a facilitator
+   who runs two bootcamps appears under both.
+4. **Colour-scheme rendering of every form control**, five form pages under `prefers-color-scheme: dark`
+   against the same pages in light: **every computed `background-color`, `color`, `border-color` and
+   `accent-color` is identical**. The site authors every control it ships, so no browser-drawn dark widget
+   can appear on a cream page. `color-scheme: light` is declared in three places - the Luma embed and the
+   two voice pages - and nothing else needs it. Recorded so the axis is not re-run.
+5. **Text over photographs, measured from rendered pixels.** Every contrast sweep in this file so far has
+   computed the foreground against the *nearest opaque background colour*, which for text over an
+   image reads the scrim's colour and not the picture under it - and `/` has had a photographic hero only
+   since this morning. Method: hide the text, screenshot the page, and read every pixel under the text's
+   own `Range` rectangles. Worst reading on the live homepage is the gold eyebrow at 768px, **4.49:1**
+   against a 4.5 threshold, with the headline at 7.24 and the subline at 5.55; at 375 and 1280px
+   everything clears with margin, and `/home-photos/` with the Cohort 1 photograph is no worse.
+   **Artefact named, and it would have produced a false defect:** measuring the element's **bounding box**
+   instead of its text rectangles reports 2.56 to 3.19:1 and "10.4% of pixels below threshold" on the
+   eyebrow. The eyebrow is a full-width block whose words occupy its left third; the rest of the box is
+   the open right side of the hero, where the scrim is deliberately light and no glyph sits.
+6. **Voice and typography census over rendered `<main>` on all 72 pages, run because the copy underneath
+   it changed this morning.** **Zero em dashes, zero emoji, zero straight double quotes.** 18 en dashes,
+   all `09:00-17:00` ranges. 11 exclamation marks, every one inside an attributed quote. One
+   American-looking word, *"learn to program"*, which is the correct British spelling of the verb. **And
+   the rename is complete:** `Cohort N` appears **zero** times in the rendered copy, titles, meta
+   descriptions, `llms` files and sitemap of all 72 pages, where it appeared on every event and programme
+   page yesterday. Only the four straight apostrophes remained, two of them on the voice pages where this
+   file has recorded them since 18 October, and two on `/testimonials/`, which is this cycle's change.
+
+**Controls.** 210 page loads over 70 pages at 375, 768 and 1280px: **zero horizontal overflow, zero images
+without `alt`, zero form controls without a label, zero buttons without an accessible name, exactly one
+`h1` per page, zero uncaught page errors, every response 200.** The only recurring reading is the four
+desktop dropdown links at 1280px counting as nameless, which is the `innerText`-under-`visibility: hidden`
+artefact this file named on 1 December and confirmed again on 13 December.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, before and after: 72 pages, **3,804 internal
+links resolve**, 72 pages schema-valid, 27 Event nodes, 26 `FAQPage` nodes, 1,734 resolving graph
+references, 62 well-formed breadcrumb trails, all six date assertions pass, and **SEO warnings 1 to 0**.
+`npm run check:flags` passes. `npm run check` (astro check) still asks for an interactive install and was
+not run, as recorded on previous cycles. The changed card was screenshotted at 375, 768 and 1280px at
+`deviceScaleFactor: 2` and read: the apostrophes now match the quotation marks around them, the highlight
+mark is unmoved, the attribution and monogram are unchanged, and no width overflows.
+
+**Board state before anything was touched.** HEAD `ce97b6d` matched `origin/main` and the tree was clean.
+`Deploy to GitHub Pages` and `CI` both `completed/success` for `ce97b6d` (run 49495096561), **nothing
+queued and nothing in progress**, re-checked immediately before the push. **Production could not be read**
+- `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), as on every cycle since
+12 October - so deployment state came from the Actions API and every inspection ran against a local
+preview of the same SHA. **No event fact was read or touched**: no date, venue, capacity, price or
+availability, and `luma.com` is refused the same way. **Eight open pull requests, none touched** - #1 and
+#3 the known-stale leftovers, #5, #6, #8, #13, #17 and #23 Drummond's branches. The file this cycle
+changed is in none of them.
+
+**One finding went to the backlog rather than into the diff.** Reading the homepage's buttons against the
+header's found that **both now promise "next" and land eight days apart** - the header on 20 January, the
+hero on 28 January - because the hero's destination was narrowed to the Agentic line (backlog 119) while
+its label stayed programme-neutral. It is the wording of the primary call to action and it carries
+`next_event_cta_click`, so it is **backlog 199, needs Drummond**, with the three options costed there.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds no `READY` row. **A queue with
+no `READY` row means no guide ships.** Search Console is still unavailable from this checkout -
+`GSC_SERVICE_ACCOUNT_KEY` is unset, no `search-console-latest.*` exists - so this cycle ran under rule 5.
+
+**Expected benefit.** One sentence on the page a buyer goes to for proof is now set the way every other
+sentence on the site is set, and the build's typography guard is back to a clean zero, which is what makes
+it useful the next time a frontmatter string is written. **For Drummond, unchanged:** STATE.md task 4 (the
+Search Console service account) is the one item that unblocks rule 4, and backlog 22 (outcomes for the
+recent cohorts) is still the largest piece of proof the site is missing.
+
 
 ### 15 Dec 2026 (08:00 UTC cycle) - SHIPPED. The page whose whole job is "which AI training format do you need" compared five of them and had no column for the one most likely to be in a UK owner's inbox: a free session with a facilitator in it. One section, one new internal link, one decision bullet; 3 of 236 built files changed, 2 JSON-LD items, 0 facts
 

@@ -11,7 +11,11 @@
 # 22 Jul 2026 (Dossier s3.1). All three lines, as he wrote them. "Presentation"
 # is Jonathan's session. No role is recorded for him, so the role line follows
 # Fei Gan's: accurate, not chosen by him. Replace it if he gives one.
-quote: Brilliant presentation in a great bootcamp. This approach totally changed my approach to creating agentic solutions. Make sure you don't miss this next time it's on.
+# The two apostrophes are set typographically, as every other apostrophe on the
+# site is: a frontmatter string bypasses the Markdown typographer, so this one
+# arrived as typewriter marks inside the curly quotation marks the card draws
+# around it, and `check:schema` warned on it. Glyphs only - the words are his.
+quote: Brilliant presentation in a great bootcamp. This approach totally changed my approach to creating agentic solutions. Make sure you don’t miss this next time it’s on.
 highlight: totally changed my approach to creating agentic solutions
 name: Gareth English
 role: July 2026 attendee
@@ -20,5 +24,5 @@ date: "2026-07-22T00:00:00+01:00"
 featured: false
 consentGiven: true
 outcomesOnly: true
-updatedDate: "2026-12-15T06:49:54+00:00"
+updatedDate: "2026-12-15T09:00:00+00:00"
 ---
