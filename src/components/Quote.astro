@@ -23,10 +23,25 @@ interface Props {
   /** Passed through by the index page for its CSS-only programme filter. */
   programmeSlug?: string;
   revealDelay?: number;
+  /**
+   * Mark the quote's `highlight` words with the gold highlighter. Only the
+   * Outcomes page passes it (15 Dec 2026); every other page shows plain text.
+   */
+  highlight?: boolean;
 }
 
-const { testimonial, variant = 'card', programmeSlug, revealDelay = 0 } = Astro.props;
+const { testimonial, variant = 'card', programmeSlug, revealDelay = 0, highlight = false } = Astro.props;
 const t = testimonial.data;
+
+/*
+ * The schema guarantees `highlight` is an exact run of `quote`, so splitting on
+ * its first occurrence always rebuilds the quote word for word.
+ */
+const hlAt = highlight && t.highlight ? t.quote.indexOf(t.highlight) : -1;
+const parts =
+  hlAt >= 0
+    ? { before: t.quote.slice(0, hlAt), mark: t.highlight!, after: t.quote.slice(hlAt + t.highlight!.length) }
+    : null;
 
 /*
  * Initials, ignoring honorifics and post-nominals: "Dr Zeynep Hizir" has to give
@@ -53,7 +68,17 @@ const attribution = [t.role, t.company].filter(Boolean).join(', ');
 >
   {variant === 'lead' && <span class="quote__mark" aria-hidden="true">&ldquo;</span>}
 
-  <p class="quote__text">&ldquo;{t.quote}&rdquo;</p>
+  {
+    parts ? (
+      <p class="quote__text">
+        &ldquo;{parts.before}
+        <mark class="quote__hl">{parts.mark}</mark>
+        {parts.after}&rdquo;
+      </p>
+    ) : (
+      <p class="quote__text">&ldquo;{t.quote}&rdquo;</p>
+    )
+  }
 
   <footer class="quote__by">
     <span class="quote__monogram" aria-hidden="true">{initials}</span>
@@ -115,6 +140,35 @@ const attribution = [t.role, t.company].filter(Boolean).join(', ');
     opacity: 0.22;
     pointer-events: none;
     user-select: none;
+  }
+
+  /* The highlighter. A gold bar under the lower half of the words, so the
+     phrase reads first while the ink stays the ink. It sweeps in left to right
+     as the card reveals, keyed off the sitewide reveal class like the monogram,
+     so it inherits that class's reduced-motion and no-JS behaviour: without
+     motion the bar is simply there. */
+  .quote__hl {
+    color: inherit;
+    background-color: transparent; /* a bare <mark> is browser yellow */
+    font-weight: 600;
+    background-image: linear-gradient(transparent 46%, rgba(212, 175, 55, 0.62) 46%, rgba(212, 175, 55, 0.62) 94%, transparent 94%);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    padding-inline: 0.06em;
+    transition: background-size 900ms var(--ease) 380ms;
+  }
+
+  :global(.js-motion) .quote:not(.is-revealed) .quote__hl {
+    background-size: 0% 100%;
+  }
+
+  @media (forced-colors: active) {
+    .quote__hl {
+      background: Mark;
+      color: MarkText;
+    }
   }
 
   .quote__by {

@@ -417,7 +417,8 @@ export async function renderLlmsFullTxt(): Promise<string> {
     out.push('---', '');
   }
 
-  const testimonials = await getTestimonials();
+  // Everything the Outcomes page shows, including its Outcomes-only quotes.
+  const testimonials = await getTestimonials(undefined, { includeOutcomesOnly: true });
   if (testimonials.length > 0) {
     out.push('## Outcomes and testimonials', '');
     for (const t of testimonials) {

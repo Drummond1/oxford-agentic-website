@@ -15,8 +15,15 @@ export async function getStaticPaths() {
   return [{ params: { slug: undefined } }];
 }
 
-const testimonials = await getTestimonials();
+// The Outcomes page is the one place that shows every cleared quote, including
+// those marked `outcomesOnly` (15 Dec 2026).
+const testimonials = await getTestimonials(undefined, { includeOutcomesOnly: true });
 const programmes = await getProgrammes();
+
+// The featured quote leads the page in the pull-quote weight; the rest follow
+// in the grid. With no featured quote the page is all grid, as before.
+const leadQuote = testimonials.find((t) => t.data.featured);
+const gridQuotes = testimonials.filter((t) => t !== leadQuote);
 const byId = new Map(programmes.map((p) => [p.id, p]));
 
 // Filtering is CSS-driven off a radio group, so it works without JavaScript.
@@ -72,6 +79,12 @@ const usedProgrammes = programmes.filter((p) => testimonials.some((t) => t.data.
       {
         testimonials.length > 0 ? (
           <>
+            {leadQuote && (
+              <div class="lead">
+                <Quote testimonial={leadQuote} variant="lead" highlight />
+              </div>
+            )}
+
             {usedProgrammes.length > 1 && (
               <div class="filter" role="group" aria-label="Filter by programme">
                 <input class="visually-hidden filter__input" type="radio" name="prog" id="prog-all" value="all" checked />
@@ -94,11 +107,12 @@ const usedProgrammes = programmes.filter((p) => testimonials.some((t) => t.data.
                 be got right once. The programme slug still rides along for the
                 CSS-only filter above. */}
             <div class="grid grid--2 quotes">
-              {testimonials.map((t, i) => (
+              {gridQuotes.map((t, i) => (
                 <Quote
                   testimonial={t}
                   programmeSlug={byId.get(t.data.programme.id)?.data.slug}
                   revealDelay={Math.min(i, 6) * 70}
+                  highlight
                 />
               ))}
             </div>
@@ -153,6 +167,18 @@ const usedProgrammes = programmes.filter((p) => testimonials.some((t) => t.data.
 </script>
 
 <style>
+  .lead {
+    margin-block: 0.5rem clamp(2.5rem, 2rem + 2vw, 3.75rem);
+    padding-inline-start: clamp(0.5rem, 0.2rem + 1.5vw, 1.5rem);
+  }
+
+  /* The lead quote is the page's headline proof, so it takes the size the
+     event pages give a section title rather than the pull-quote's default. */
+  .lead :global(.quote--lead .quote__text) {
+    font-size: var(--step-2xl);
+    max-width: 30ch;
+  }
+
   .filter {
     display: flex;
     flex-wrap: wrap;
