@@ -35,6 +35,13 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
   attendee opted out of photos (16 Sept); her face is already blurred in the hall-lunch file,
   and she must not be identifiable in any other Cohort 2 photo used. Revert with
   `withPhotos={false}`.
+- **About page photos (15 Dec 2026, PR for Drummond's merge).** "The setting" on `/about/`
+  shows the photos tagged `venue`. These are now the three Cohort 2 Worcester shots
+  (dining hall, session, working), laid out with the tall hall photo on the left and
+  the two room shots stacked on the right, every frame cropped to fill. The St Anne's
+  panorama and the registration desk lost the `venue` tag. The desk shot showed a
+  "University of Oxford" tablecloth, which implies an endorsement we do not have, and
+  the two mismatched shapes left an empty box. Both still show on the Cohort 1 event page.
 - **Homepage design (Drummond, 28 Jul): typographic, not photographic.** `/` is the
   plain ink design with the motif and micro-interactions; the photo variant lives at
   `/home-photos/` (noindex, out of sitemap, unlinked; `/home-original/` redirects

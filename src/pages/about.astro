@@ -35,7 +35,25 @@ const HostBio = host ? (await render(host)).Content : null;
  */
 const SHOW_HOST_BAND = false;
 
-const venuePhotos = await getPhotos('venue');
+/*
+ * "The setting" used to put a wide St Anne's panorama beside a tall shot of a
+ * registration desk in a two-column grid. The mixed shapes left a large empty
+ * box under the panorama, and the desk shot was mostly concrete wall, with a
+ * "University of Oxford" tablecloth that reads as an endorsement we do not
+ * have. Since 15 Dec 2026 the band uses the Cohort 2 Worcester College photos
+ * (the cohort with photo permission): the dining hall leads tall on the left,
+ * and the room shots stack on the right, each cropped to fill its frame.
+ * A portrait photo leads. With no portrait the first photo leads.
+ */
+const venuePhotosAll = await getPhotos('venue');
+const leadIndex = Math.max(
+  0,
+  venuePhotosAll.findIndex((p) => p.data.file.height > p.data.file.width),
+);
+const venuePhotos = [
+  venuePhotosAll[leadIndex],
+  ...venuePhotosAll.filter((_, i) => i !== leadIndex),
+].filter(Boolean).slice(0, 3);
 const rhythm = createRhythm('cream');
 // A hidden band must not take a turn in the alternation, or the two bands either
 // side of it come out the same colour.
@@ -163,10 +181,16 @@ const bands = {
             <p>{aboutSetting}</p>
           </div>
 
-          <div class="grid grid--2">
+          <div class:list={['setting', `setting--${venuePhotos.length}`]}>
             {venuePhotos.map((photo, i) => (
-              <figure class="photo" data-reveal data-reveal-delay={i * 80}>
-                <Image src={photo.data.file} alt={photo.data.alt} widths={[480, 800, 1200]} sizes="(max-width: 48rem) 100vw, 34rem" loading="lazy" />
+              <figure class:list={['photo', i === 0 && 'photo--lead']} data-reveal data-reveal-delay={i * 80}>
+                <Image
+                  src={photo.data.file}
+                  alt={photo.data.alt}
+                  widths={[480, 800, 1200]}
+                  sizes={i === 0 ? '(max-width: 48rem) 100vw, 34rem' : '(max-width: 48rem) 100vw, 36rem'}
+                  loading="lazy"
+                />
               </figure>
             ))}
           </div>
@@ -254,6 +278,11 @@ const bands = {
     font-size: var(--step-xs);
   }
 
+  .setting {
+    display: grid;
+    gap: clamp(0.75rem, 0.5rem + 1vw, 1.25rem);
+  }
+
   .photo {
     margin: 0;
     border-radius: var(--radius);
@@ -262,8 +291,44 @@ const bands = {
   }
 
   .photo :global(img) {
+    display: block;
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Phone: one column. The lead keeps a portrait frame, the rest go landscape. */
+  .photo--lead {
+    aspect-ratio: 4 / 5;
+  }
+
+  .photo:not(.photo--lead) {
+    aspect-ratio: 3 / 2;
+  }
+
+  /* The dining hall is wide-angle: keep the chandeliers and the table in frame. */
+  .photo--lead :global(img) {
+    object-position: 50% 40%;
+  }
+
+  @media (min-width: 48rem) {
+    .setting--2 {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .setting--3 {
+      grid-template-columns: 0.95fr 1fr;
+      grid-template-rows: 1fr 1fr;
+    }
+
+    .setting--3 .photo--lead {
+      grid-row: 1 / span 2;
+      aspect-ratio: auto;
+    }
+
+    .setting--2 .photo {
+      aspect-ratio: 4 / 3;
+    }
   }
 
   .contact__inner {

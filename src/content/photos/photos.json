@@ -3,7 +3,7 @@
     "id": "cohort-1-seminar-room-working",
     "file": "./cohort-1-seminar-room-working.jpeg",
     "alt": "Attendees working at long cabaret-style tables with laptops in a bright, vaulted seminar room at St Anne’s College, Oxford, during the first Oxford Agentic Bootcamp.",
-    "tags": ["hero", "event", "venue"],
+    "tags": ["hero", "event"],
     "event": "oxford-agentic-bootcamp-cohort-1",
     "order": 1,
     "consentCleared": true
@@ -21,7 +21,7 @@
     "id": "cohort-1-st-annes-registration-desk",
     "file": "./cohort-1-st-annes-registration-desk.jpeg",
     "alt": "A registration desk draped in a St Anne’s College, University of Oxford tablecloth, with sign-in sheets laid out ready for arrivals.",
-    "tags": ["venue", "event"],
+    "tags": ["event"],
     "event": "oxford-agentic-bootcamp-cohort-1",
     "order": 3,
     "consentCleared": true
@@ -102,7 +102,7 @@
     "id": "cohort-2-worcester-session",
     "file": "./cohort-2-worcester-session.jpeg",
     "alt": "The second Oxford Agentic Bootcamp at Worcester College, Oxford: attendees at their laptops, seen from the back of the room, while a facilitator walks through an example workflow on the screen.",
-    "tags": ["hero", "event"],
+    "tags": ["hero", "event", "venue"],
     "order": 20,
     "consentCleared": true
   },
@@ -110,7 +110,7 @@
     "id": "cohort-2-worcester-working",
     "file": "./cohort-2-worcester-working.jpeg",
     "alt": "A facilitator talks to the room while attendees work on laptops and take notes at long tables during the second Oxford Agentic Bootcamp at Worcester College.",
-    "tags": ["event", "people"],
+    "tags": ["event", "people", "venue"],
     "order": 21,
     "consentCleared": true
   },
@@ -126,7 +126,7 @@
     "id": "cohort-2-worcester-hall-lunch",
     "file": "./cohort-2-worcester-hall-lunch.jpeg",
     "alt": "Attendees of the second Oxford Agentic Bootcamp at lunch along one long table in the Worcester College dining hall, under chandeliers and portraits.",
-    "tags": ["event", "people"],
+    "tags": ["event", "people", "venue"],
     "order": 23,
     "consentCleared": true
   }
