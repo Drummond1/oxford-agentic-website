@@ -86,17 +86,20 @@ export async function getEventsForIndex(now = new Date()) {
 }
 
 /**
- * The upcoming cohorts the homepage shows, capped at three.
+ * The upcoming cohorts the homepage shows: every one of them, soonest first.
+ *
+ * This was capped at three until 14 December 2026, when Drummond asked for every
+ * current bootcamp to be on the homepage (backlog 104). With four on sale the cap
+ * dropped the last one from the cards and from the structured data.
  *
  * Shared because the homepage now publishes the same set twice: once as the
  * "Next in Oxford" cards in `HomeSections.astro`, and once as the
  * `EducationEvent` nodes in its JSON-LD. Structured data has to describe what
- * the page actually shows, so the two cannot be allowed to drift - a second
- * hard-coded `slice(0, 3)` is exactly how they would.
+ * the page actually shows, so the two cannot be allowed to drift.
  */
 export async function getHomeUpcoming(now = new Date()) {
   const { upcoming } = await getEventsForIndex(now);
-  return upcoming.slice(0, 3);
+  return upcoming;
 }
 
 /** The single soonest upcoming event — powers the header CTA. */
