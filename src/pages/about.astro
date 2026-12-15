@@ -6,7 +6,7 @@ import Hero from '../components/Hero.astro';
 import EmailAddress from '../components/EmailAddress.astro';
 import config from '../../site.config';
 import { createRhythm, getPhotos, paths } from '../lib/site';
-import { aboutIndependence, aboutSetting, aboutStory, aboutSubline } from '../lib/about';
+import { aboutSetting, aboutStory, aboutSubline } from '../lib/about';
 import { personSchema } from '../lib/schema';
 import { ogPathFor } from '../lib/og';
 
@@ -131,7 +131,6 @@ const bands = {
             )
           }
         </p>
-        <p>{aboutIndependence}</p>
       </div>
     </div>
   </section>

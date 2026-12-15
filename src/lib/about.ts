@@ -74,17 +74,11 @@ export const aboutStory = [
   'Two more days followed: one to build a second brain of your own context, and one to build and ship software with coding agents doing the typing. None of them expects you to arrive able to code.',
 ];
 
-/**
- * The independence statement.
- *
- * It was on the homepage FAQ, the privacy page and `llms.txt`, but not on the
- * one page whose job is saying what this organisation is - a third-party event
- * directory had taken the trouble to state it about us before we stated it
- * ourselves. The first sentence matches the homepage FAQ verbatim so the two
- * cannot drift. Added to the page 11 Oct 2026.
+/*
+ * The independence statement was removed from the page on 15 Dec 2026 at
+ * Drummond's request. It still stands in llms.txt, llms-full.txt's site
+ * summary and `Organization.disambiguatingDescription` in the config.
  */
-export const aboutIndependence =
-  `${config.brand.name} is independent - no affiliation with the University of Oxford, its colleges, or any other institution. We hire the city’s rooms because they are good rooms.`;
 
 /** The setting, which the venue band carries above its photographs. */
 export const aboutSetting = 'Most days run in Oxford colleges - a working day, somewhere worth travelling to.';

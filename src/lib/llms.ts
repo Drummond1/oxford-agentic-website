@@ -12,7 +12,7 @@ import {
   venueLine,
 } from './site';
 import { getCollection } from 'astro:content';
-import { aboutCopyLastmod, aboutIndependence, aboutSetting, aboutStory } from './about';
+import { aboutCopyLastmod, aboutSetting, aboutStory } from './about';
 import { homeFaqs } from './home';
 
 /**
@@ -332,8 +332,6 @@ export async function renderLlmsFullTxt(): Promise<string> {
     `Last updated: ${formatDate(new Date(aboutCopyLastmod), { weekday: undefined })}`,
     '',
     ...aboutStory.flatMap((paragraph) => [paragraph, '']),
-    aboutIndependence,
-    '',
     aboutSetting,
     '',
     '---',
