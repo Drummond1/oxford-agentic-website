@@ -20,9 +20,16 @@ import { homeFaqs, homeHeadline } from '../lib/home';
 interface Props {
   /** Off for the reference variant, which keeps the original typographic hero. */
   withPhotos?: boolean;
+  /**
+   * Where the hero's photograph goes when photos are on. `background` is the
+   * July design, the room behind the headline under an ink scrim (kept on
+   * `/home-photos/`). `plate` is the December experiment on `/`: the band
+   * stays typographic, and one out-of-focus photo sits framed beside the copy.
+   */
+  heroPhoto?: 'background' | 'plate';
 }
 
-const { withPhotos = true } = Astro.props;
+const { withPhotos = true, heroPhoto: heroPhotoMode = 'background' } = Astro.props;
 
 const programmes = await getProgrammes();
 const testimonials = await getTestimonials();
@@ -32,9 +39,15 @@ const testimonials = await getTestimonials();
 const photos = withPhotos ? await getPhotos() : [];
 const photoById = new Map(photos.map((p) => [p.id, p]));
 const heroPhoto = photoById.get('cohort-1-seminar-room-working');
-const roomPhotos = ['cohort-1-room-and-cohort', 'cohort-1-flipchart-group', 'cohort-1-st-annes-registration-desk']
-  .map((id) => photoById.get(id))
-  .filter((p) => p !== undefined);
+// With the plate, the blurred room above the fold comes into focus here, beside the two
+// most human frames. The registration desk is left off this variant: its "St Anne's
+// College, University of Oxford" tablecloth is the grey area STATE.md flags against the
+// college-logo constraint, and the homepage is the page that most needs to be clean.
+const roomIds =
+  heroPhotoMode === 'plate'
+    ? ['cohort-1-room-and-cohort', 'cohort-1-flipchart-group', 'cohort-1-seminar-room-working']
+    : ['cohort-1-room-and-cohort', 'cohort-1-flipchart-group', 'cohort-1-st-annes-registration-desk'];
+const roomPhotos = roomIds.map((id) => photoById.get(id)).filter((p) => p !== undefined);
 const byId = new Map(programmes.map((p) => [p.id, p]));
 
 // Every upcoming cohort. Exactly four sit two by two below, so the last is not alone on its row.
@@ -67,7 +80,12 @@ const bands = {
   subline="One day in Oxford. One real task from your own work. A workflow that runs by the time you leave."
   motif
   size="full"
-  photo={heroPhoto && { src: heroPhoto.data.file, alt: heroPhoto.data.alt }}
+  photo={heroPhotoMode === 'background' && heroPhoto ? { src: heroPhoto.data.file, alt: heroPhoto.data.alt } : undefined}
+  plate={
+    heroPhotoMode === 'plate' && heroPhoto
+      ? { src: heroPhoto.data.file, alt: heroPhoto.data.alt, caption: 'Cohort 1 · St Anne’s College' }
+      : undefined
+  }
 >
   <div class="btn-row">
     {

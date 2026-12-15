@@ -24,6 +24,15 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
   every cycle in `IMPROVEMENTS.md`. That file is the loop's memory — read it before
   changing anything, so work compounds instead of repeating. (An in-session overnight
   loop ran cycles 18–22 on 26–28 Jul on the same rules.)
+- **Homepage photos experiment (Drummond, 15 Dec 2026) - supersedes the 28 Jul line below
+  for `/` only, once its PR is merged.** He asked for impactful photos back on the homepage,
+  starting with one blurred photo above the fold, but not behind the headline as before.
+  `/` now renders `HomeSections withPhotos heroPhoto="plate"`: the hero band stays ink and
+  motif, and `cohort-1-seminar-room-working` sits blurred in a gold-framed plate beside the
+  copy (under the buttons on phones). The "This is what the day looks like" band shows the
+  room-and-cohort, flipchart-group and seminar-room photos sharp. The registration desk is
+  left off `/` (the tablecloth grey area, see the college-logo note). Revert with
+  `withPhotos={false}` in `index.astro`. `/home-photos/` keeps the July background design.
 - **Homepage design (Drummond, 28 Jul): typographic, not photographic.** `/` is the
   plain ink design with the motif and micro-interactions; the photo variant lives at
   `/home-photos/` (noindex, out of sitemap, unlinked; `/home-original/` redirects

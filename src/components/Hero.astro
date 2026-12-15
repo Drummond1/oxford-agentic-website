@@ -20,12 +20,21 @@ interface Props {
    * its contrast ratio; the room only surfaces as you look at it.
    */
   photo?: { src: ImageMetadata; alt: string };
+  /**
+   * Optional photograph in a frame beside the copy rather than behind it: the
+   * room is out of focus, so it sets the scene without competing with the
+   * headline, and the band itself stays flat ink with the motif. Beside the
+   * copy on wide screens, under the buttons on narrow ones. Not combined with
+   * `photo`; if both are passed, `photo` wins.
+   */
+  plate?: { src: ImageMetadata; alt: string; caption?: string };
 }
 
 const { eyebrow, title, subline, motif = false, size = 'compact', photo } = Astro.props;
+const plate = photo ? undefined : Astro.props.plate;
 ---
 
-<section class:list={['band band--dark hero', `hero--${size}`, photo && 'hero--photo']}>
+<section class:list={['band band--dark hero', `hero--${size}`, photo && 'hero--photo', plate && 'hero--plate']}>
   {
     photo && (
       <div class="hero__photo">
@@ -35,13 +44,31 @@ const { eyebrow, title, subline, motif = false, size = 'compact', photo } = Astr
   }
   {motif && <div class="hero__motif" aria-hidden="true" />}
   {motif && <div class="hero__glow" aria-hidden="true" />}
-  <div class="wrap hero__inner">
-    <span class="eyebrow">{eyebrow}</span>
-    <hr class="dash" />
-    <h1 class="hero__title">{title}</h1>
-    {subline && <p class="hero__subline">{subline}</p>}
-    <slot />
-  </div>
+  {
+    plate ? (
+      <div class="wrap hero__inner hero__split">
+        <div class="hero__copy">
+          <span class="eyebrow">{eyebrow}</span>
+          <hr class="dash" />
+          <h1 class="hero__title">{title}</h1>
+          {subline && <p class="hero__subline">{subline}</p>}
+          <slot />
+        </div>
+        <figure class="hero__plate">
+          <Image src={plate.src} alt={plate.alt} widths={[480, 800, 1200]} sizes="(max-width: 60rem) 100vw, 40vw" loading="eager" />
+          {plate.caption && <figcaption class="hero__plate-caption">{plate.caption}</figcaption>}
+        </figure>
+      </div>
+    ) : (
+      <div class="wrap hero__inner">
+        <span class="eyebrow">{eyebrow}</span>
+        <hr class="dash" />
+        <h1 class="hero__title">{title}</h1>
+        {subline && <p class="hero__subline">{subline}</p>}
+        <slot />
+      </div>
+    )
+  }
 </section>
 
 <style>
@@ -109,6 +136,88 @@ const { eyebrow, title, subline, motif = false, size = 'compact', photo } = Astr
 
     .hero__photo::after {
       background: linear-gradient(to bottom, rgba(5, 24, 23, 0.86), rgba(5, 24, 23, 0.7) 45%, rgba(5, 24, 23, 0.92));
+    }
+  }
+
+  /*
+   * The framed, out-of-focus photograph beside the copy. The copy keeps the
+   * left column and its own measure; the plate takes what is left on the
+   * right. Below 60rem it drops under the buttons as a wide strip, so a phone
+   * reads headline first and room second.
+   */
+  .hero__split {
+    display: grid;
+    gap: clamp(2.25rem, 1.5rem + 3vw, 4rem);
+    grid-template-columns: 1fr;
+    align-items: center;
+  }
+
+  @media (min-width: 60rem) {
+    .hero__split {
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    }
+  }
+
+  .hero__plate {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    /* A gold hairline and a quiet offset rule behind it, so it reads as a
+       framed plate in a printed programme rather than a stray image. */
+    border: 1px solid rgba(212, 175, 55, 0.55);
+    background: var(--deep-card, #0b2a28);
+    box-shadow: 14px 14px 0 -1px rgba(212, 175, 55, 0.12);
+  }
+
+  @media (max-width: 59.99rem) {
+    .hero__plate {
+      box-shadow: 8px 8px 0 -1px rgba(212, 175, 55, 0.12);
+    }
+  }
+
+  @media (min-width: 60rem) {
+    .hero__plate {
+      aspect-ratio: 4 / 5;
+    }
+  }
+
+  .hero__plate :global(img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 46% 58%;
+    /* Out of focus on purpose: the room sets the scene and the headline stays
+       the thing you read. Scaled up a touch so the blur cannot soften the
+       frame's edge into a halo. */
+    filter: blur(7px) saturate(1.1) brightness(0.82);
+    transform: scale(1.08);
+  }
+
+  /* An ink wash up from the bottom edge, for the caption to sit on. */
+  .hero__plate::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(5, 24, 23, 0.78), rgba(5, 24, 23, 0.1) 46%, rgba(5, 24, 23, 0.18));
+    pointer-events: none;
+  }
+
+  .hero__plate-caption {
+    position: absolute;
+    inset-inline: 1.1rem;
+    inset-block-end: 1rem;
+    z-index: 1;
+    font-size: var(--step-xs, 0.8rem);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero--full .hero__plate {
+      animation: hero-rise 760ms var(--ease) 520ms both;
     }
   }
 
