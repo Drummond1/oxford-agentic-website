@@ -132,6 +132,13 @@ const nodes = hidden ? [] : [...schemaNodes, trail.length > 1 ? breadcrumbSchema
         );
       }
 
+      // iOS Safari only applies `:active` once a page listens for touches, so
+      // every press state on the site (buttons settling, cards dipping, FAQ
+      // questions answering the finger) was silent on an iPhone. An empty,
+      // passive listener is the documented switch; it does no work and never
+      // delays scrolling.
+      document.addEventListener('touchstart', () => {}, { passive: true });
+
       // Lazy photographs fade in as they load. The class that hides unloaded
       // images is added here, in the same synchronous pass that marks the ones
       // already complete, so nothing already on screen can blink.
