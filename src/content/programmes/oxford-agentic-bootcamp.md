@@ -96,7 +96,8 @@ faqs:
   - q: What do I need to bring?
     a: >-
       A laptop and one real task from your own work that currently costs you meaningful
-      time. Check you can install software on the laptop - work devices often block it. A
+      time. Check you can install software on the laptop - work devices often block it - if
+      yours does, email hello@oxfordagentic.com before you book. A
       paid plan such as ChatGPT Plus or Claude Pro helps, but it is not essential.
   # Which task, as its own question. The page has always said to bring "one real
   # task from your own work that currently costs you meaningful time" and never
@@ -193,6 +194,6 @@ faqs:
 
 Most people use AI one question at a time. The step up is orchestration: a scout that gathers, a drafter that produces, a reviewer that checks. None of them is magic, and the judgement call still lands with you.
 
-So the day is three build cycles, not three talks. A rough working pass before the first break, a review step before lunch, and the afternoon on the task you came with. No talk runs past 25 minutes.
+So the day is three build cycles, not three talks. A rough working pass before the first break, a review step before lunch, and the afternoon on the task you came with.
 
 You leave with it running, and with the pattern to build the next one.

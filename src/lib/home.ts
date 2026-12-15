@@ -70,7 +70,7 @@ export const homeHeadline = 'Build impactful agentic AI workflows';
 export const homeFaqs = [
   {
     q: `What is ${config.brand.name}?`,
-    a: `Hands-on AI training in Oxford for business leaders - four one-day bootcamps, each in a small room. You build something that runs on your own work, and nobody needs to arrive able to code.`,
+    a: `Hands-on AI training in Oxford for business leaders - four one-day bootcamps, each in a small room. You build something that runs on your own work, and nobody needs to arrive able to code. Nothing is hand-waved either.`,
   },
   {
     q: 'Who are the bootcamps for?',
@@ -82,7 +82,7 @@ export const homeFaqs = [
   },
   {
     q: 'Do I need to be technical?',
-    a: 'No. Nothing on the day needs code, and someone is always on hand. We also cover where workflows break and how you would notice.',
+    a: 'No. Nothing on the day needs code, and someone is on hand. We also cover where workflows break and how you would notice.',
   },
   {
     q: 'What do I need to bring?',

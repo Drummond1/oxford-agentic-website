@@ -59,7 +59,8 @@ assurances:
   - Lunch and refreshments are included. You leave with the workflow, not a recording.
   - Bringing colleagues? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
-  - Founders, directors and C-suite who use AI daily but have never chained steps together
+  - Founders, directors and C-suite who use AI daily
+  - Anyone who uses AI daily but has never chained several steps together
   - Oxford AI executive-education graduates who want the hands-on follow-through
   - Consultants, and senior NHS, university and public-sector staff
   - Engineers who build AI for a living - several came to the first bootcamp

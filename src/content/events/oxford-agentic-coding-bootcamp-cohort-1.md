@@ -97,10 +97,10 @@ faqs:
   # what to bring, the manager, the team, the transfer and the invoice - all live
   # on Cohort 2's page and the programme page, the two surfaces that can still take
   # a booking.
-  - q: How did the day run?
+  - q: How does the day run?
     a: >-
-      Every session was show, then do. A facilitator built each step in front of the
-      room, then everyone built it on their own laptop with facilitators moving between
+      Every session is show, then do. A facilitator builds each step in front of the
+      room, then you build it on your own laptop with facilitators moving between
       tables.
   - q: Who runs it?
     a: >-

@@ -35,8 +35,7 @@ promise: Bring one real task from your own work. Leave with a working agentic AI
 capsule: >-
   The Oxford Agentic Bootcamp ran on Wednesday 16 September 2026 at Worcester
   College, Oxford, and sold out beforehand. Everyone brought one real task from their own
-  work and spent the day building an agentic AI workflow against it - the routine
-  automated, and hours back for the work only they can do.
+  work and spent the day building an agentic AI workflow against it.
 # Deliberately unset. The published cap has to match whatever Luma will actually
 # sell, and re-syncing a number across two event files, two programme pages, the
 # About page and four guides every time the ticket limit moves is how the site
@@ -49,7 +48,7 @@ assurances:
   - Lunch and refreshments are included, and you leave with the workflow rather than a recording.
   - Bringing a colleague or two? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
-  - Founders, directors and C-suite who use AI daily but had never chained steps together
+  - Founders, directors and C-suite who use AI daily
   - Consultants, and senior NHS, university and public-sector staff
   - Engineers who build AI for a living - several came to the first bootcamp
 whatYoullBuild:

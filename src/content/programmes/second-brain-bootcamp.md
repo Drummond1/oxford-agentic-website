@@ -57,7 +57,7 @@ faqs:
     a: >-
       A laptop, and your own material - the documents, notes and examples that carry how
       you work and what you know. Check you can install software on the laptop, as work
-      devices often block it.
+      devices often block it - if yours does, email hello@oxfordagentic.com before you book.
   - q: What if my material is confidential?
     a: >-
       Bring what you would be comfortable putting in an email to an external supplier,
