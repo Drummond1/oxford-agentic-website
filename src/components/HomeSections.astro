@@ -432,6 +432,37 @@ const bands = {
   }
 
   /*
+   * The line a technical reader forwards on is marked in the margin as it
+   * arrives: a 2px rule in the accent draws down beside it, a beat after the
+   * words land, the way a reader pencils the sentence that matters. It sits in
+   * the gutter, outside the text box, so nothing reflows; the gutter is never
+   * narrower than 1.25rem and the rule needs 0.85rem. With no script, or under
+   * reduced motion, the rule is simply there.
+   */
+  .why__reliability {
+    position: relative;
+  }
+
+  .why__reliability::before {
+    content: '';
+    position: absolute;
+    inset-block: 0.3em;
+    inset-inline-start: -0.85rem;
+    width: 2px;
+    background: var(--gold);
+    transform-origin: top;
+    transition: transform 640ms var(--ease) 260ms;
+  }
+
+  :global(.band--cream) .why__reliability::before {
+    background: var(--rust);
+  }
+
+  :global(.js-motion .why__reliability[data-reveal]:not(.is-revealed))::before {
+    transform: scaleY(0);
+  }
+
+  /*
    * Every source frame is landscape, so the layout is built from landscape
    * crops: one wide plate of the room across the top, two supporting frames
    * beneath. Fixed aspect ratios rather than row-spanning — a grid row that
