@@ -24,6 +24,17 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
   every cycle in `IMPROVEMENTS.md`. That file is the loop's memory — read it before
   changing anything, so work compounds instead of repeating. (An in-session overnight
   loop ran cycles 18–22 on 26–28 Jul on the same rules.)
+- **Homepage photos (Drummond, 15 Dec 2026) - supersedes the 28 Jul line below for `/`
+  only, once its PR is merged.** `/` follows the `/home-photos/` design (room behind the
+  headline under the ink scrim, three photos in "This is what the day looks like") but with
+  **Cohort 2 photos from Worcester College**, because Drummond says that cohort has photo
+  permission and Cohort 1's room shots do not specifically. `HomeSections photoSet="cohort-2"`
+  in `index.astro`; `/home-photos/` keeps the Cohort 1 set. The four files came from the
+  Cohort 2 Drive folder `1NNLCCRnQs1Av2XqPUjCpGtYRXLn0lfPD`, house-graded, `consentCleared:
+  true`, and carry no `event` reference, so they show only on `/`. **Watch:** one Cohort 2
+  attendee opted out of photos (16 Sept); her face is already blurred in the hall-lunch file,
+  and she must not be identifiable in any other Cohort 2 photo used. Revert with
+  `withPhotos={false}`.
 - **Homepage design (Drummond, 28 Jul): typographic, not photographic.** `/` is the
   plain ink design with the motif and micro-interactions; the photo variant lives at
   `/home-photos/` (noindex, out of sitemap, unlinked; `/home-original/` redirects

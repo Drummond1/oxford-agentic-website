@@ -164,8 +164,9 @@ const description = dated.length <= 160 ? dated : `${HOME_LEAD} ${HOME_PROMISE}`
   schemaNodes={[faqSchema(homeFaqs, '/'), ...eventNodes, ...courseNodes]}
   footerSignup={false}
 >
-  {/* Drummond's call (28 Jul): the homepage is the typographic design — ink,
-      motif and micro-interactions. The photo variant lives at /home-photos/;
-      swap the two withPhotos values to trade them back. */}
-  <HomeSections withPhotos={false} />
+  {/* Drummond's call (28 Jul) made `/` typographic. Superseded on 15 Dec at his
+      request: `/` follows the /home-photos/ design (the room behind the headline,
+      photographs lower down) but with Cohort 2's Worcester College photos, which
+      have permission. To go back to pure typography, set withPhotos={false}. */}
+  <HomeSections withPhotos={true} photoSet="cohort-2" />
 </Base>

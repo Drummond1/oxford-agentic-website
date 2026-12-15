@@ -20,9 +20,16 @@ import { homeFaqs, homeHeadline } from '../lib/home';
 interface Props {
   /** Off for the reference variant, which keeps the original typographic hero. */
   withPhotos?: boolean;
+  /**
+   * Which cohort's photographs to show. `cohort-2` (Worcester College, 16 Sept)
+   * is the set on `/` from 15 Dec 2026: Drummond's call, because that cohort's
+   * photos have permission and Cohort 1's room shots do not specifically.
+   * `cohort-1` (St Anne's) stays on `/home-photos/` as the July reference.
+   */
+  photoSet?: 'cohort-1' | 'cohort-2';
 }
 
-const { withPhotos = true } = Astro.props;
+const { withPhotos = true, photoSet = 'cohort-1' } = Astro.props;
 
 const programmes = await getProgrammes();
 const testimonials = await getTestimonials();
@@ -31,10 +38,23 @@ const testimonials = await getTestimonials();
 // the markup — so a photo can be pulled by flipping one flag in photos.json.
 const photos = withPhotos ? await getPhotos() : [];
 const photoById = new Map(photos.map((p) => [p.id, p]));
-const heroPhoto = photoById.get('cohort-1-seminar-room-working');
-const roomPhotos = ['cohort-1-room-and-cohort', 'cohort-1-flipchart-group', 'cohort-1-st-annes-registration-desk']
-  .map((id) => photoById.get(id))
-  .filter((p) => p !== undefined);
+// The registration desk is not in the Cohort 2 set: nothing in it carries a college
+// name, so the tablecloth grey area STATE.md flags does not arise on `/`.
+const sets = {
+  'cohort-1': {
+    hero: 'cohort-1-seminar-room-working',
+    room: ['cohort-1-room-and-cohort', 'cohort-1-flipchart-group', 'cohort-1-st-annes-registration-desk'],
+    caption: '21 July 2026, at St Anne’s College.',
+  },
+  'cohort-2': {
+    hero: 'cohort-2-worcester-session',
+    room: ['cohort-2-worcester-working', 'cohort-2-worcester-group-wave', 'cohort-2-worcester-hall-lunch'],
+    caption: '16 September 2026, at Worcester College.',
+  },
+} as const;
+const set = sets[photoSet];
+const heroPhoto = photoById.get(set.hero);
+const roomPhotos = set.room.map((id) => photoById.get(id)).filter((p) => p !== undefined);
 const byId = new Map(programmes.map((p) => [p.id, p]));
 
 // Every upcoming cohort. Exactly four sit two by two below, so the last is not alone on its row.
@@ -207,12 +227,16 @@ const bands = {
         <div class="section-head" data-reveal>
           <hr class="dash" />
           <h2 id="room">This is what the day looks like</h2>
-          <p>21 July 2026, at St Anne’s College. Laptops open, one task each, and somebody on their feet the whole day.</p>
+          <p>{set.caption} Laptops open, one task each, and somebody on their feet the whole day.</p>
         </div>
 
         <div class="room__grid">
           {roomPhotos.map((photo, i) => (
-            <figure class:list={['room__figure', i === 0 && 'room__figure--lead']} data-reveal data-reveal-delay={i * 90}>
+            <figure
+              class:list={['room__figure', i === 0 && 'room__figure--lead', photo.id === 'cohort-2-worcester-hall-lunch' && 'room__figure--hall']}
+              data-reveal
+              data-reveal-delay={i * 90}
+            >
               <Image
                 src={photo.data.file}
                 alt={photo.data.alt}
@@ -407,6 +431,12 @@ const bands = {
        loses its own name off the bottom edge. */
     object-position: 50% 56%;
     transition: transform 620ms var(--ease);
+  }
+
+  /* The hall lunch is the one portrait frame. Cropped to landscape at the long
+     table and the front faces, with the columns and portraits above them. */
+  .room__figure--hall :global(img) {
+    object-position: 50% 66%;
   }
 
   /* A slow push-in on hover. Purely a reward for lingering, so it is dropped
