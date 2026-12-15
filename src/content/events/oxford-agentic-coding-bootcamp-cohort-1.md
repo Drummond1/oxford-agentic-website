@@ -7,7 +7,7 @@ status: past
 # 26 November is GMT, hence +00:00.
 startDate: "2026-11-26T09:00:00+00:00"
 endDate: "2026-11-26T17:00:00+00:00"
-updatedDate: "2026-12-14T16:30:00+00:00"
+updatedDate: "2026-12-15T12:00:00+00:00"
 venue:
   name: Worcester College
   street: Walton Street
@@ -18,12 +18,12 @@ lumaEventId: evt-zaLSsbdEhtA1THK
 lumaUrl: https://luma.com/agenticcoding
 # Opens on the promise, not the date: the card prints the date and the venue on
 # the line directly above. (12 Oct 2026, same fix as Cohort 3.)
-summary: Build a website in guided sessions, with no coding or technical background needed.
+summary: The first Oxford Agentic Coding Bootcamp. A hands-on day building a website in guided sessions.
 promise: Build a website in guided sessions, with no coding or technical background needed.
 capsule: >-
   The Oxford Agentic Coding Bootcamp ran on Thursday 26 November 2026 at
-  Worcester College, Oxford. It was a practical, hands-on day showing how to build
-  effectively with AI, built around making a website in guided sessions.
+  Worcester College, Oxford. A practical, hands-on day on building effectively with AI,
+  centred on making a website in guided sessions.
 # Capacity deliberately unset, as on every other event: Luma is the source of
 # truth for how many places are left.
 # Each line restates an answer this page already gives further down, moved to
@@ -36,7 +36,7 @@ assurances:
   - A laptop you can install software on is essential, so it is worth checking yours before you book.
   - Bringing a colleague or two? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
-  - People who understand the concepts but have not yet built and shipped something of their own
+  - People who understand the concepts but had not yet built and shipped something
   - Founders and operators who want to prototype an idea without waiting on a developer
   - Anyone who has watched a coding agent work and wants to know what to do around it
 whatYoullBuild:
@@ -50,7 +50,7 @@ agenda:
     detail: Writing the brief the agent reads first, and asking for a plan before it builds.
   - time: Session 2
     title: Your workbench
-    detail: The editor, the terminal and repositories, and why they are less scary than they look.
+    detail: The editor, the terminal and repositories - less scary than they look.
   - time: Session 3
     title: Version control as your undo button
     detail: Commits, branches and pull requests.
@@ -62,7 +62,7 @@ agenda:
     detail: A real database, API keys, and what never goes in the repository.
   - time: Session 6
     title: Trust but verify
-    detail: Tests, fact-checking what the AI wrote, and a second model reviewing the code.
+    detail: Tests, checking what the AI wrote, and a second model reviewing the code.
   - time: Session 7
     title: Testing on a real person
     detail: Swapping prototypes and capturing feedback.
@@ -89,87 +89,19 @@ faqs:
       in central Oxford. The next date is Thursday 4 March 2027, at Oxford North.
   - q: Do I need to be able to code?
     a: >-
-      No, and that is not the whole answer. The agents do the typing, so the day does
-      not assume you can code. It does teach everything around the code - the terminal,
-      version control, deployment, databases and tests - and how to check what the AI
-      wrote rather than trusting it.
-  # The other half of the level screen, and this was the only one of the two
-  # on-sale booking pages without it. The Agentic event page added it on the
-  # stated grounds that "the Coding Bootcamp answers this on both its programme
-  # and its booking page" - which was true of the programme page and not of this
-  # one, so that line got its booking-page answer and this line never did.
-  # Backlog 61 reserved the entry for a cycle where a probe showed the level being
-  # misread rather than merely unasked, and 12 Nov 2026 (20:00) produced it: asked
-  # about this bootcamp by name, an engine answered "The closest match is The
-  # Oxford Agentic Bootcamp" and handed back that day's prerequisites for this
-  # one - "it assumes you already use AI day to day. It doesn't assume you can
-  # code" - off a past cohort's Luma listing, closing "I didn't find an official
-  # Oxford or organiser page with a full syllabus, so the listing is the only
-  # source on the audience." Tickets are not refundable (see below), so the page
-  # that takes the money is where the screen belongs. Answer is the programme
-  # page's own, verbatim, so no new claim is made about a day that has not run.
-  - q: Who is it not for?
-    a: >-
-      Anyone who wants to come out of the day a working developer: the agents do the
-      typing, and what the day teaches is the workflow around the code rather than how
-      to write it. Anyone whose problem is a recurring task they already do by hand,
-      because the Oxford Agentic Bootcamp is the day for that one. And anyone who
-      cannot bring a laptop they can install software on, since the day sets up a code
-      editor, a terminal and a GitHub account on your own machine, which is worth
-      checking before you book.
+      No - the agents do the typing. Nothing is hand-waved, though: the day covers what
+      sits around the code - the terminal, version control, deployment, databases and
+      tests - and how to check what the AI wrote rather than trust it.
+  # Trimmed on 15 Dec 2026, nineteen days after the day ran, on backlog 37's rule
+  # (see Agentic Cohorts 3 and 4): the booking-era questions - who it is not for,
+  # what to bring, the manager, the team, the transfer and the invoice - all live
+  # on Cohort 2's page and the programme page, the two surfaces that can still take
+  # a booking.
   - q: How does the day run?
     a: >-
       Every session is show, then do. A facilitator builds each step in front of the
       room, then you build it on your own laptop with facilitators moving between
-      tables, so nobody spends the day stuck on setup.
-  - q: What should I bring?
-    a: >-
-      A laptop you can install software on. The day involves setting up a code editor,
-      a terminal and a GitHub account on your own machine, and corporate or government
-      devices often block that. If your laptop is locked down, email
-      hello@oxfordagentic.com before you book and we will work out what you need.
-  # The approval question. The 19 Nov 2026 08:00 cycle published it on the Coding
-  # programme page and deliberately stopped there; the Agentic line publishes it on
-  # its programme page and on all four of its event pages. So this line answered it
-  # on one of its two surfaces, and the surface it was missing from is the page that
-  # takes the booking, seven days out. The answer is the programme page's own, word
-  # for word, without its closing pricing sentence: no price is stated or pointed to
-  # in this answer (DRU-21 covers the programme page's clause). Placed where the
-  # programme page places it, before the team and invoice pair. Nothing new is
-  # asserted - every clause is a restatement of this file's own promise,
-  # whatYoullBuild and whoFor.
-  - q: How do I justify this to my manager?
-    a: >-
-      If you need to put it in an email, this is the version that survives being
-      forwarded: a day out to build a website in guided sessions, and to come back with
-      a real understanding of how software gets built. No coding or technical background
-      is needed.
-  # The two questions a buyer asks after deciding and before paying. Both are
-  # answered verbatim on the programme page and on both sibling event pages; this
-  # is the booking page, which is where they are actually asked.
-  - q: Can I bring my team?
-    a: >-
-      Yes. Bringing a colleague means two of you go back able to build rather than
-      one, and it helps if you arrive with the same idea in mind. Email
-      hello@oxfordagentic.com and we will arrange it.
-  - q: What if I cannot make the date?
-    a: >-
-      Tickets are not refundable, but your place transfers to a future date at no
-      charge. A date that no longer works should not mean a lost seat - just let us
-      know and we will move you.
-  # The procurement question, and the only published answer to it was on the
-  # homepage FAQ. Nobody books a bootcamp from the homepage: an organisation that
-  # cannot put a card through reaches this page, sees a card form and stops.
-  # The wording was `src/lib/home.ts`'s, which points at the form on the page the
-  # reader is standing on. That clause was true while this day was on sale and
-  # became false the moment it ran: the page carries no booking form now. The
-  # answer below is this programme's own page's, word for word - the version
-  # written for a page with no form on it - so no new term is offered here.
-  # (28 Nov 2026.)
-  - q: Can my organisation pay by invoice?
-    a: >-
-      Yes. If your organisation would rather pay by invoice than book on a card form,
-      email hello@oxfordagentic.com and we will arrange it.
+      tables.
   - q: Who runs it?
     a: >-
       Drummond Gilbert, who tutors in AI in Management at Saïd Business School and runs

@@ -12,7 +12,7 @@ status: upcoming
 # 4 March is GMT, hence +00:00.
 startDate: "2027-03-04T09:00:00+00:00"
 endDate: "2027-03-04T17:00:00+00:00"
-updatedDate: "2026-12-14T16:30:00+00:00"
+updatedDate: "2026-12-15T12:00:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -24,23 +24,23 @@ venue:
   confirmed: true
 lumaEventId: evt-QqnAh8xUozP67kW
 lumaUrl: https://luma.com/agenticcoding2
-summary: Build a website in guided sessions, with no coding or technical background needed.
+summary: Build a website in guided sessions. No coding or technical background needed, and nothing hand-waved.
 promise: Build a website in guided sessions, and leave with a real understanding of how software gets built.
 capsule: >-
   The Oxford Agentic Coding Bootcamp runs for one day, in person, on
   Thursday 4 March 2027 at Oxford North, 09:00 to 17:00. You build a website in guided
-  sessions and leave with a real understanding of how software gets built. No coding or
-  technical background is needed.
+  sessions and leave with a real understanding of how software gets built. No coding
+  background is needed, and you learn to check what the AI wrote rather than trust it.
 # Capacity deliberately unset, as on every other event: Luma is the source of
 # truth for how many places are left.
 # Each line restates an answer further down this page.
 assurances:
-  - If 4 March stops working, your place transfers to a future date at no charge.
-  - A laptop you can install software on is essential, so it is worth checking yours before you book.
-  - Bringing a colleague or two? Email hello@oxfordagentic.com and we will arrange it.
+  - If 4 March stops working, your place moves to a future date at no charge.
+  - You need a laptop you can install software on - worth checking before you book.
+  - Bringing colleagues? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
-  - People who understand the concepts but have not yet built and shipped something of their own
-  - Founders and operators with no coding or technical background who want to understand how software gets built
+  - People who understand the concepts but have not yet built and shipped something
+  - Founders and operators with no coding or technical background who want to know how software gets built
   - Anyone who has watched a coding agent work and wants to know what to do around it
 whatYoullBuild:
   - A website of your own, in guided sessions
@@ -72,49 +72,32 @@ speakers:
   - mike-bailey
 # Apart from the date and venue, every answer restates the programme page's own.
 faqs:
-  - q: When and where is it?
-    a: >-
-      Thursday 4 March 2027, 09:00 to 17:00, at Oxford North on Thomas White Street,
-      OX2 8GD.
   - q: Do I need to be able to code?
     a: >-
-      No, and that is not the whole answer. The agents do the typing, so the day does
-      not assume you can code. It does teach what sits around the code - the terminal,
-      version control, deployment, databases and testing - and how to check what the AI
-      wrote rather than trusting it.
+      No - the agents do the typing. Nothing is hand-waved, though: you learn what sits
+      around the code - the terminal, version control, deployment, databases and testing
+      - and how to check what the AI wrote rather than trust it.
   - q: Who is it not for?
     a: >-
-      Anyone who wants to come out of the day a working developer: the agents do the
-      typing, and what the day teaches is the workflow around the code rather than how
-      to write it. Anyone whose problem is a recurring task they already do by hand,
-      because the Oxford Agentic Bootcamp is the day for that one. And anyone who
-      cannot bring a laptop they can install software on.
+      Anyone who wants to leave a working developer - the day teaches the workflow around
+      the code, not how to write it. For a task you do by hand every week, the Oxford
+      Agentic Bootcamp is the better day.
   - q: What should I bring?
     a: >-
-      A laptop you can install software on. The day involves setting up a code editor,
-      a terminal and a GitHub account on your own machine, and corporate or government
-      devices often block that. If your laptop is locked down, email
-      hello@oxfordagentic.com before you book and we will work out what you need.
+      A laptop you can install software on. You set up a code editor, a terminal and a
+      GitHub account, which work laptops often block - if yours is locked down, email
+      hello@oxfordagentic.com before you book.
   - q: How do I justify this to my manager?
     a: >-
-      If you need to put it in an email, this is the version that survives being
-      forwarded: a day out to build a website in guided sessions, and to come back with
-      a real understanding of how software gets built. No coding or technical background
-      is needed. Pricing is on the booking form, so the numbers are easy to attach.
-  - q: Can I bring my team?
-    a: >-
-      Yes. Bringing a colleague means two of you go back understanding how software
-      gets built rather than one. Email
-      hello@oxfordagentic.com and we will arrange it.
+      Try this: a day to build a website in guided sessions, and come back with a real
+      understanding of how software gets built.
   - q: What if I cannot make the date?
     a: >-
-      Tickets are not refundable, but your place transfers to a future date at no
-      charge. A date that no longer works should not mean a lost seat - just let us
-      know and we will move you.
+      Tickets are not refundable, but your place moves to a future date at no charge -
+      just let us know.
   - q: Can my organisation pay by invoice?
     a: >-
-      Yes. If your organisation would rather pay by invoice than book on the form,
-      email hello@oxfordagentic.com and we will arrange it.
+      Yes - email hello@oxfordagentic.com and we will arrange it.
   - q: Who runs it?
     a: >-
       Drummond Gilbert, who tutors in AI in Management at Saïd Business School and runs

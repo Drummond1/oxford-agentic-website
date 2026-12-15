@@ -104,9 +104,8 @@ const bands = {
             cannot drift. Guarded on `features.guides`, which is what removes the hub, so
             the sentence and the link go together. Added 24 Nov 2026. */}
         <p>
-          {config.brand.name} is the home for that family of events in Oxford. The{' '}
-          <a href={paths.programmes()}>bootcamps</a> are where it happens; the <a href={paths.events()}>events page</a>{' '}
-          lists every date, past and upcoming.{
+          Start with the <a href={paths.programmes()}>bootcamps</a>, or the <a href={paths.events()}>events page</a>{' '}
+          for every date, past and upcoming.{
             config.features.guides && (
               <>
                 {' '}The <a href={paths.guides()}>guides</a> are short, practical pieces for people who intend to build
@@ -180,7 +179,7 @@ const bands = {
     <div class="wrap contact__inner">
       <div>
         <h2 class="contact__title">Questions before you book?</h2>
-        <p class="contact__copy">Ask directly. Someone who has run the day will answer.</p>
+        <p class="contact__copy">Email us and someone who has run the day will reply.</p>
       </div>
       <a href={`mailto:${config.brand.email}`} class="btn btn--onGold"><EmailAddress /></a>
     </div>

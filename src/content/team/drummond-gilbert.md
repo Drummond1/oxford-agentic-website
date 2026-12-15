@@ -1,7 +1,7 @@
 ---
 name: Drummond Gilbert
 slug: drummond-gilbert
-updatedDate: "2026-12-08T12:00:00+00:00"
+updatedDate: "2026-12-15T12:00:00+00:00"
 role: Founder and host
 company: Oxford Agentic
 isHost: true
@@ -20,4 +20,4 @@ bio: >-
 
 Drummond has spent the last decade running marketing and growth for technology companies, latterly as a fractional CMO. He is a graduate of the University of Oxford's AI programme, teaches on AI at Saïd Business School, and organises Oxford's Practical AI meetup.
 
-He started the bootcamp for a straightforward reason: plenty of senior people in Oxford had done the reading, taken the executive course, and still had not built anything. The gap was never understanding. It was a day, a room, and someone to unstick you when the tool misbehaves.
+He started the bootcamp because plenty of senior people had done the reading and still had not built anything.

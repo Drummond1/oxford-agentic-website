@@ -39,7 +39,7 @@ const routes = [
   <Hero
     eyebrow="404"
     title="That page has moved on."
-    subline="The link is broken or the page has been retired. Everything that matters is one click away."
+    subline="The link is broken or the page has been retired. Try one of these instead."
   >
     <div class="btn-row">
       <a href={paths.events()} class="btn btn--primary">All events</a>
@@ -53,7 +53,7 @@ const routes = [
         <div class="wrap">
           <div class="section-head">
             <hr class="dash" />
-            <h2 id="next">You were probably after this</h2>
+            <h2 id="next">Next dates</h2>
           </div>
           <div class="grid grid--3">
             {next.map((event) => (

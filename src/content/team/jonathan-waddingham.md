@@ -1,7 +1,7 @@
 ---
 name: Jonathan Waddingham
 slug: jonathan-waddingham
-updatedDate: "2026-11-15T09:10:41+00:00"
+updatedDate: "2026-12-15T12:00:00+00:00"
 role: Product consultant
 order: 4
 programmes: ['oxford-agentic-bootcamp', 'agentic-coding-bootcamp']
@@ -15,6 +15,6 @@ bio: >-
   precisely enough that it is worth handing to a machine.
 ---
 
-Jonathan spent years as a product leader before returning to independent consulting, and he brings the discipline that makes the rest of the day work. The most common reason an agentic workflow disappoints is not the tooling; it is a task that was never defined sharply enough in the first place.
+Jonathan is a former product leader, now consulting independently. When an agentic workflow disappoints, the usual cause is not the tooling - it is a task that was never defined sharply enough.
 
-He has presented at and been closely involved with Oxford's Practical AI meetup, and co-designed the bootcamp format. His session covers problem definition and use-case discovery: how to choose the right task before you build anything.
+He co-designed the bootcamp format, and his session covers choosing the right task before you build anything.

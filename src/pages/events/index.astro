@@ -65,7 +65,7 @@ if (nextDates.length > 0) {
   <Hero
     eyebrow={`${config.brand.name} - Events`}
     title="Every date, past and upcoming"
-    subline="Small, in-person, hands-on days in Oxford. Upcoming events are open for registration; past ones stay here with what came out of them."
+    subline="Small, hands-on days in Oxford. Book an upcoming one, or see how the past ones went."
   />
 
   <section class:list={['band', `band--${bands.upcoming}`]} aria-labelledby="upcoming">
@@ -86,7 +86,7 @@ if (nextDates.length > 0) {
           </div>
         ) : (
           <p class="empty">
-            Nothing is open for registration right now. The next date is being scheduled - the{' '}
+            Nothing is open right now. The{' '}
             <a href={paths.programme(programmes[0].data.slug)}>{programmes[0].data.name}</a> page has the format, and how to hear about the next one.
           </p>
         )
@@ -101,7 +101,7 @@ if (nextDates.length > 0) {
           <div class="section-head" data-reveal>
             <hr class="dash" />
             <h2 id="past">Already run</h2>
-            <p>Past dates stay online. Each one keeps its agenda and what came out of the day.</p>
+            <p>Each keeps its agenda and what came out of the day.</p>
           </div>
 
           <div class="grid grid--3">

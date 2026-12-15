@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-11T03:50:00+00:00"
+updatedDate: "2026-12-15T12:00:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -27,24 +27,23 @@ shortTitle: Oxford Agentic Bootcamp for Consultants
 promise: A connected stack, six working skills and two workflows you built yourself, ready to use the next morning.
 capsule: >-
   The Oxford Agentic Bootcamp for Consultants and Small Business Owners
-  runs on Wednesday 20 January 2027 at Oxford North, 09:00 to 17:00. It is a
-  hands-on day for people who run their own practice or a small team and already use
-  AI day to day. No coding is needed: you leave with six skills and two workflows
-  running in your own accounts.
+  runs on Wednesday 20 January 2027 at Oxford North, 09:00 to 17:00. A hands-on day for
+  people who run their own practice or a small team. You leave with six skills and two
+  workflows running in your own accounts - routine work off your plate, and hours back
+  for the work only you can do.
 whoFor:
-  - Independent consultants and advisers who run their own practice
+  - Independent consultants and advisers with their own practice
   - Owners of small businesses and small teams
-  - People who already use AI day to day and want it doing real work
+  - People who use AI day to day and want it doing real work
 whatYoullBuild:
   - A connected stack - Claude linked to your email, calendar, documents and pipeline
   - A voice skill that writes like you, a knowledge base and a proposal template
   - A daily brief, meeting prep and LinkedIn posts in your voice
-  - Two workflows of your choice, from lead qualification to invoice reminders
-  - Dashboards for engagements, sales and competitors
+  - Two workflows of your choice, plus dashboards for engagements, sales and competitors
 agenda:
   - time: Morning
     title: From prompting to agentic systems
-    detail: How we got here, and connecting Claude to your email, calendar, documents and pipeline.
+    detail: Connecting Claude to your email, calendar, documents and pipeline.
   - time: Late morning
     title: Your foundations
     detail: A voice skill that writes like you, a knowledge base and a proposal template.
@@ -58,20 +57,16 @@ speakers:
   - emine-gokce-phillips
   - drummond-gilbert
 faqs:
-  - q: When and where is it?
-    a: >-
-      Wednesday 20 January 2027, 09:00 to 17:00, at Oxford North on Thomas White
-      Street, OX2 8GD.
   - q: Do I need to be able to code?
     a: >-
-      No. It assumes you already use AI day to day. It does not assume you can code,
-      and you will not need to.
+      No - it assumes you use AI day to day, not that you can code. Nothing is
+      hand-waved either: the day closes on where to keep a human in the loop, and what
+      to leave alone.
   - q: What do I need to bring?
     a: >-
       A laptop and your real business. Everything is set up in your own accounts, so
       what you build is what you use the next morning.
   - q: Can my organisation pay by invoice?
     a: >-
-      Yes. If you would rather pay by invoice than book on a card form, email
-      hello@oxfordagentic.com and we will arrange it.
+      Yes - email hello@oxfordagentic.com and we will arrange it.
 ---

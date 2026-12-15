@@ -32,7 +32,7 @@ import config from '../../site.config';
  * field changes nothing a reader sees, and the `team` and `testimonials`
  * precedents both recorded the prior content-change date.
  */
-export const aboutCopyLastmod = '2026-12-14T16:30:00Z';
+export const aboutCopyLastmod = '2026-12-15T12:00:00Z';
 
 /**
  * The About page's prose, held here so the page and `llms-full.txt` share one
@@ -65,10 +65,10 @@ export const aboutStory = [
    * The opening gap, and the h1 above it states the same thing: the city is
    * thick with people who understand AI, and understanding is not building.
    */
-  'Oxford has no shortage of people who understand AI. Executive courses, diplomas, reading groups, conference panels - the city is thick with them, and they are good. What was missing was the next step: a day where you actually build the thing.',
-  'That gap is oddly consistent. Senior people arrive having read widely, having sat through the strategy modules, having formed genuine views about where this goes. And they have still never chained three AI steps together on a task they actually own. Not because it is hard. Because nobody ever sat them down for a day and got them through the first one.',
-  'So the format is deliberately narrow. One day. One real task each. A small room, capped so that it stays facilitated rather than lectured. Everyone leaves with something running, and with the pattern underneath it - which is the part that transfers to the next task, and the one after that.',
-  'There is a second gap sitting behind the first. A workflow is only as good as what it knows about you, and most AI tools know nothing - so every run starts by explaining the business again. That is a different problem, and it has its own day behind it: building the structured store of your own context those tools can draw on.',
+  'Oxford has no shortage of people who understand AI - courses, diplomas, reading groups, panels. What was missing was a day where you actually build the thing.',
+  'Senior people arrive having read widely, and have still never chained three AI steps together on a task they own. Nobody ever sat them down for a day and got them through the first one.',
+  'So the format is narrow: one day, one real task each, a small room. Everyone leaves with something running, and the pattern to build the next one.',
+  'Behind that sits a second gap: most AI tools know nothing about you. That has its own day - building the store of your own context those tools draw on.',
   /*
    * The third line - the Agentic Coding Bootcamp, on sale since 25 Sept 2026 -
    * was missing from the origin story, which still described exactly two gaps
@@ -77,7 +77,7 @@ export const aboutStory = [
    * the one still unswept for this line. Every clause is drawn from the coding
    * programme file's own capsule, description and FAQs. Added 17 Oct 2026.
    */
-  'There is a third gap, further along again. Plenty of people understand the concepts and have still never built and shipped something of their own: the brief the agent reads first, the repository, the deploy, the check that what it wrote is right. That has its own day too, with the coding agents doing the typing. The three compound, and none of them assumes another - and none expects you to arrive able to code. The coding day is the exception in subject rather than in prerequisite.',
+  'And a third: plenty of people have never built and shipped something of their own. That has its own day too, with coding agents doing the typing. None of the days expects you to arrive able to code.',
 ];
 
 /**
@@ -90,8 +90,8 @@ export const aboutStory = [
  * cannot drift. Added to the page 11 Oct 2026.
  */
 export const aboutIndependence =
-  `${config.brand.name} is independent - no affiliation with the University of Oxford, its colleges, or any other institution. The city’s rooms are hired because they are good rooms, and that is the whole relationship. The name promises the city and the standard of the day rather than a university credential.`;
+  `${config.brand.name} is independent - no affiliation with the University of Oxford, its colleges, or any other institution. We hire the city’s rooms because they are good rooms. The name is about the city, not a university credential.`;
 
 /** The setting, which the venue band carries above its photographs. */
 export const aboutSetting =
-  'Most of the events run in Oxford colleges. The setting is part of the point - it is a working day, but a working day somewhere worth travelling to.';
+  'Most of the events run in Oxford colleges - a working day, but somewhere worth travelling to.';

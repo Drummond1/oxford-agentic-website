@@ -538,8 +538,8 @@ const metaDescription = (() => {
               {programme.data.name} took place on {formatDate(data.startDate)} at {venueLine(data.venue)}.
               {successor
                 ? successorMovesVenue
-                  ? ` The next date runs the same format, at ${successor.data.venue.name} - details below.`
-                  : ' The next date runs the same format - details below.'
+                  ? ` The next date runs the same format, at ${successor.data.venue.name}.`
+                  : ' The next date runs the same format.'
                 : ' The next date is being confirmed.'}
             </p>
             {successor ? (
@@ -891,10 +891,10 @@ const metaDescription = (() => {
                 : consultantsBand
                   ? 'You build skills and workflows in your own accounts, running by the time you leave.'
                   : codingBand
-                  ? 'You build a website in guided sessions, with no coding or technical background needed.'
+                  ? 'You build a website in guided sessions - no coding or technical background needed, and nothing hand-waved.'
                   : smallGroupBand
                     ? 'The day stays facilitated rather than lectured.'
-                    : 'A small group, so the day stays facilitated rather than lectured.'}
+                    : 'A small group, facilitated rather than lectured.'}
             </p>
           </div>
           <a

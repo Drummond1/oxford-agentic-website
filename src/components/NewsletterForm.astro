@@ -176,7 +176,7 @@ const configured = endpoint.length > 0;
         form.querySelector('.signup__row')?.setAttribute('hidden', '');
         if (status) {
           status.hidden = false;
-          status.textContent = 'You are on the list. We will be in touch when the next date opens.';
+          status.textContent = 'You are on the list - we will email you when new dates are set.';
         }
       } catch {
         if (button) {
@@ -185,7 +185,7 @@ const configured = endpoint.length > 0;
         }
         if (status) {
           status.hidden = false;
-          status.textContent = 'That did not go through. Please try again, or email us directly.';
+          status.textContent = 'That did not go through - please try again, or email us directly.';
         }
       }
     });

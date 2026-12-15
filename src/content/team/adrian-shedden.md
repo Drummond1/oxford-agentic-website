@@ -1,7 +1,7 @@
 ---
 name: Adrian Shedden
 slug: adrian-shedden
-updatedDate: "2026-10-01T06:54:03+01:00"
+updatedDate: "2026-12-15T12:00:00+00:00"
 role: Founder
 company: Accelerated Impact Ops
 order: 5
@@ -16,6 +16,6 @@ bio: >-
   founder, he also hosts Mindstone Practical AI Bristol.
 ---
 
-Adrian runs his own business on one human and teams of AI agents, so the second brain is not a side project for him. It is how the work gets done.
+Adrian runs his own business on one human and teams of AI agents.
 
-He leads the personal second brain strand of the Second Brain Bootcamp: getting your own meetings, files and messages into a shape AI can use, and keeping them working for you after the day ends. He also hosts the Mindstone Practical AI meetup in Bristol.
+At the Second Brain Bootcamp he leads the personal strand: getting your meetings, files and messages into a shape AI can use. He also hosts the Mindstone Practical AI meetup in Bristol.
