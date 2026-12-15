@@ -1,7 +1,7 @@
 ---
 name: Nicolai Thomson
 slug: nicolai-thomson
-updatedDate: "2026-10-01T06:54:03+01:00"
+updatedDate: "2026-12-15T12:00:00+00:00"
 role: Founder
 company: Jenesys AI
 order: 2
@@ -15,11 +15,6 @@ bio: >-
   with these tools daily across a portfolio of accounting and AI projects.
 ---
 
-Nicolai works at the practical end of applied AI: model fine-tuning, agent
-workflows, and the plumbing that connects them to real business data. His company,
-Jenesys AI, builds a multimodal AI platform for accounting practices, which means
-the patterns he teaches are the ones he ships.
+Nicolai works at the practical end of applied AI: model fine-tuning, agent workflows, and the plumbing into real business data. His company, Jenesys AI, builds a multimodal AI platform for accounting practices.
 
-His particular interest is bringing agentic ways of working to non-technical,
-operator audiences - finance and accounting especially - which is exactly the room
-this bootcamp is built for.
+He is especially keen on bringing agentic ways of working to non-technical teams in finance and accounting.
