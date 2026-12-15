@@ -5202,6 +5202,149 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 15 Dec 2026 (08:00 UTC cycle) - SHIPPED. The page whose whole job is "which AI training format do you need" compared five of them and had no column for the one most likely to be in a UK owner's inbox: a free session with a facilitator in it. One section, one new internal link, one decision bullet; 3 of 236 built files changed, 2 JSON-LD items, 0 facts
+
+**The gap, and it came out of a probe rather than a theory.** This cycle's first axis -
+*is a free vendor AI event or roadshow as good as paying for a hands-on AI workshop UK business
+owner* - returned this domain **absent**, and the field is unlike any other in this log. Nineteen of
+twenty results are somebody's **event listing**: nine Eventbrite pages, five UCL School of Management
+pages for a free four-hour SME session run with Be The Business, two UWE Bristol workshops,
+SetSquared, Belfast City Council and one `luma.com` intro event. The twentieth is a provider's blog.
+No institutional publisher, and no vendor writing about its own product. The engine said the rest
+out loud: the search *"doesn't include any study comparing free vendor events with paid workshops"*,
+so it reasoned the comparison from the listings and closed on three checks - what people leave with,
+how much hands-on time there is, and whether the session is sales-led. **The first two are this
+site's own published checklist and the third is its published "no tool is being sold", and we were
+not in the answer.**
+
+**Why a listings field changes the winnability call.** A page selling a seat is not competing for the
+comparison; it is competing for the booking. That is a different thing from the walls this log
+usually meets, where a regulator or a platform vendor answers the question well on its own page and
+there is nothing to displace. Here there is no answer to displace at all.
+
+**The gap was measured on this site, not assumed.** `free event`, `vendor event` and `roadshow` each
+counted **0** across the 1,027 probe strings in `seo-data/geo-citations.md`, and 0 across `src/`.
+`ai-bootcamp-vs-course-vs-exec-education` already compared executive education, an online course, a
+bootcamp, a conference and **free material you work through alone**. The free thing with a person in
+the room is a different purchase from self-study, and the page had no column for it.
+
+**What shipped.** One `h2`, *"Free sessions with someone in the room"*, inserted immediately before
+the free-material tail, plus one bullet in *"Choosing between them"* - **"You have not used these
+tools at all yet - a free introductory session first, then one of the above."** The section is a
+statement heading with two leaf `h3` questions under it, which is this page's established shape for
+its last three additions (the conference section on 27 November, the pace section on 4 December):
+*"Is a free AI workshop the same thing as a paid build day?"* and *"What should I check before taking
+a free place?"*. Its moves, none of them a new fact: a free session is a different purchase rather
+than a worse one, and what differs is what you are holding at the end; below the day's own published
+floor - *"if you can use a spreadsheet and have used a chatbot you have enough"* - the free
+introduction is the better buy, said plainly; and four things to check on a free listing, of which
+**two are questions 2 and 3 of `questions-to-ask-before-booking-ai-training`** (whose work you build
+against, how many people and how much help) and two belong to a free listing in particular (how long
+it runs, and who is paying for it). The funding question is answered as a question rather than as a
+warning: a vendor-funded session is a sound way to see that tool properly as long as you know that is
+what you are seeing.
+
+**It gives the free option real credit on purpose**, which is the same move as *"When is a conference
+the better use of the money?"* and *"When is a paid day not worth it?"* above it, and the reason this
+is not a paid provider talking its own book. **Nothing is claimed about any named third party.** The
+two checks this site publishes no checklist question for are written as things to ask a listing, not
+as findings about anyone's event.
+
+**Crowding checked before writing, because the page is the most-worked comparison on the site.** It
+carried **1,639** words inside `<main>` and seven `##` sections before this change, and **2,063**
+words and eight after. It was last added to on **4 December**, eleven days ago, so this is not
+weighting by availability.
+
+**The whole-site rendered diff is this and nothing else**, taken by building the tree at `4b45653`,
+copying all 236 built files, rebuilding the change and diffing: **3 files differ** -
+`/guides/ai-bootcamp-vs-course-vs-exec-education/index.html`, `llms-full.txt`, and `sitemap-0.xml`,
+whose only change is `lastmod` on `/guides/` and on the guide. The page's JSON-LD graph holds the
+same six nodes before and after; its `FAQPage` goes from **7 items to 9**, and the **7 existing
+answers are byte-identical**, asserted item by item rather than assumed - the new `h2` was placed
+where the old one began, so the pace section's last leaf still ends exactly where it did and the
+free-material tail's last leaf still runs to the end of the article and still carries the closer. The
+site's `FAQPage` count is unchanged at 26. Two `dateModified` strings moved. No other page, no CSS
+hash, no analytics attribute.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 72 pages, **3,804** internal links
+resolve (one new, to `questions-to-ask-before-booking-ai-training`), 72 pages schema-valid, 27 Event
+nodes, 26 `FAQPage` nodes, 1,734 resolving graph references, 62 breadcrumb trails, titles and
+descriptions unique, **all six date assertions pass** (61 indexable pages carry no passed cohort date
+written as upcoming; 6 passed event pages carry 0 booking promises; 22 pages link one of our days in
+`<main>` and 0 end on a day that has gone). The long-month count is 174 and the within-400-characters
+count 12, both unchanged by this edit, which is right: the new section carries no date. Outbound: 70
+absolute self-links resolve, 13 third-party warnings not blocking, as always from this sandbox.
+**Headless Chromium over the changed guide, `/guides/` and the homepage at 375, 768 and 1280px: 69
+assertions, 0 failures** - zero horizontal overflow, one `h1` each, zero images without `alt`, zero
+links without an accessible name, zero page errors, all three new headings present in `<main>` and
+none clipped at any width, and the new internal link present. **Screenshots at 375 and 1280px** of
+the new section, both read correctly. Voice checked: 0 banned words, 0 em dashes, 0 exclamation
+marks, British spelling.
+
+**One instrument note for the next cycle.** The heading assertions failed on the first run and the
+page was fine: `data-anchor-headings` appends an anchor inside each heading, so `textContent` is not
+an exact match for the heading text. Assert with `includes`, not equality, or you will chase a
+defect that is not there.
+
+**Four axes measured, four absent, one acted on, one closed, two queued.** Full readings in
+`seo-data/geo-citations.md`. The index reproduced exactly before they were chosen - **1,027**
+distinct strings, 1,015 `No` / 27 `Yes` / 6 `YES`, both arms of the corrected expression - and reads
+**1,031** and 1,019 / 27 / 6 after them. Queued: **`G-43`**, the workflow runs on my own AI account
+and only I have the login (the *mechanics* are the purest single-vendor wall in this log - fifteen
+results, every one OpenAI's help centre or forum, eleven of them variants of article `8801890` - but
+the engine named the unowned half itself, *"The sources don't address account ownership directly"*);
+**`G-44`**, the automation saved hours and the time filled up (a vendor content-marketing field that
+answers nothing, and the engine declared the blank twice and then told the asker to search
+elsewhere). **`G-43` and `G-41`, queued six hours apart, want the same paragraph from Drummond**: what
+a build is actually standing on when it leaves the room. Closed outright: the ICO registration and
+data-protection-fee question, on winnability - nine of fifteen results are the regulator's own site -
+and because a training company has no business publishing a compliance instruction. **The frame was
+genuinely new and that did not save it: the wall is the publisher, not the phrasing.**
+
+**One entry added to `outreach/review-list.md`, and it asks for nothing.** The off-page half is the
+standing ask corroborated once more - Eventbrite is nine of twenty results on this query and neither
+day on sale has a citable third-party listing - with **no new host**, because the universities and
+growth hubs in this field are providers rather than places that would list a commercial Oxford day,
+and England's Growth Hub network is already in the file. The half worth Drummond's eye is
+competitive: the day competes with funded sessions that cost the buyer nothing, and until today no
+page here answered that comparison.
+
+**Search Console: unavailable from this cloud session.** The `Search Console export` workflow ran
+green on 14 December at 23:11 and wrote nothing, `GSC_SERVICE_ACCOUNT_KEY` is still unset, and
+`seo-data/` holds nothing newer than `2026-12-04-search-console.md`. **No figure in this entry is a
+Search Console figure.** Nothing was estimated. STATE.md task 4 remains the one item that unblocks
+rule 4 at all.
+
+**No event fact was read or changed, and this cycle could not read one.** `luma.com` is refused at
+CONNECT by the egress proxy (HTTP 403), as is `oxfordagentic.com`, so `build.txt` could not be read
+either and deployment state came from the Actions API. No date, venue, capacity, price or
+availability was touched, and the change contains none.
+
+**No new guide. 0 of 3 for the week of Mon 15 - Sun 21 Dec (Europe/London).**
+`seo-data/guide-pipeline.md` now carries **42 `NEEDS INPUT` rows and 0 `READY`**, counted on the
+status column. The newest `publishDate` across the 32 guides is still 20 October 2026. A queue with
+no `READY` row means no guide ships. **This change is a section on an existing guide, which the
+standing brief caps at one a cycle and two a day - and the 02:00 cycle spent the other one. Today's
+two are now gone: the 14:00 and 20:00 cycles should not add a third section to any guide.**
+
+**Production state at the top of the cycle.** HEAD arrived detached at `4b45653`; a fetch confirmed
+it is `origin/main`'s tip, so rule 0's trap did not bite. Tree clean. **Deploy to GitHub Pages** for
+`4b45653` `completed/success` at **07:04:37Z**, with nothing queued and nothing in progress on
+`main`. The content and design loop is working alongside this one and is busy: six pushes to `main`
+between 06:57 and 07:04, and **PR #23 opened at 07:56**, two minutes before this cycle started. A
+pull-request CI run is not a deployment, so this cycle proceeded, rebased onto `origin/main`
+immediately before committing, and would have stopped rather than force-pushed on a rejection.
+
+**Expected benefit.** The free-versus-paid comparison is the one a cautious UK buyer actually makes,
+there is more free provision in this field than this log had recorded, and the page that exists to
+answer "which format do you need" could not answer it. The two new `h3`s are machine-readable Q&A on
+a page that already ranks for format-comparison questions, and the honest answer names who should
+take the free session instead - which is the thing that makes the rest of the page credible.
+**For Drummond, unchanged and more pressing than anything above:** the passed Luma listings are still
+live with Cohort 5 44 days out and the Consultants day 36; STATE.md task 4 is the one item that
+unblocks rule 4; and backlog 22, outcomes for the most recent cohorts, is still the biggest piece of
+proof the site is missing - and it is now what two queue rows are waiting on as well.
+
 ### 15 Dec 2026 (02:00 UTC cycle) - SHIPPED. Backlog 197, taken as the whole change it asked for: this site tells you where to put a human and never told you what the agent does when it meets a case nobody wrote down. One section on one guide; 4 of 216 built files changed, 0 schema nodes, 0 link destinations
 
 **The gap, and it was re-measured rather than assumed.** Backlog 197 was opened on 12 December and

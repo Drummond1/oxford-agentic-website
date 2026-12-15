@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **1,027 distinct question strings** (recounted 15 December 2026, 02:00 cycle, after that cycle's five rows - four new axes and one stated re-probe; it read 1,022 immediately before them, recounted on 14 December at 20:00 after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,031 distinct question strings** (recounted 15 December 2026, 08:00 cycle, after that cycle's four new axes; it read 1,027 immediately before them, recounted at 02:00, after that cycle's five rows - four new axes and one stated re-probe; it read 1,022 immediately before them, recounted on 14 December at 20:00 after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **1,015 `No`, 27 `Yes` and 6 `YES`**, across
-**1,027 distinct question strings** (recounted 15 December 2026, 02:00 cycle, after that cycle's five rows, all five uncited; it read 1,010 / 27 / 6 across 1,022 strings immediately before them, recounted on 14 December at 20:00; it read 1,006 / 27 / 6 across 1,018 strings immediately before them, recounted at 14:00; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,015 probes
+match finds none of those six - the file now holds **1,019 `No`, 27 `Yes` and 6 `YES`**, across
+**1,031 distinct question strings** (recounted 15 December 2026, 08:00 cycle, after that cycle's four rows, all four uncited; it read 1,015 / 27 / 6 across 1,027 strings immediately before them, recounted at 02:00, after that cycle's five rows, all five uncited; it read 1,010 / 27 / 6 across 1,022 strings immediately before them, recounted on 14 December at 20:00; it read 1,006 / 27 / 6 across 1,018 strings immediately before them, recounted at 14:00; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,019 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,51 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-15 (08:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE ONE ACTED ON IS A COLUMN THIS SITE'S OWN COMPARISON PAGE NEVER HAD: THE FREE SESSION WITH A FACILITATOR IN IT. THE ENGINE SAID IN ITS OWN WORDS THAT NO SOURCE COMPARES THE TWO, THEN CLOSED ON THREE CHECKS THAT ARE THIS SITE'S PUBLISHED CHECKLIST
+
+Engine: web search (ranked sources), run 15 December 2026. Four new axes, none of the four strings
+in the 1,027-string index, which reproduced exactly before they were chosen (1,015 `No` / 27 `Yes` /
+6 `YES`, both arms of the corrected expression).
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| is a free vendor AI event or roadshow as good as paying for a hands-on AI workshop UK business owner | **No** (absent) | Eventbrite (nine listings), UCL School of Management (five pages for a free four-hour SME session), UWE Bristol (two), SetSquared, Belfast City Council, one `luma.com` intro event, one provider's blog (lilachbullock.com) | ACTED ON - **this cycle's change**. The field is **event listings, not answers**: nineteen of twenty results are somebody's booking page, and the engine had to reason the comparison out itself, flagging that the search *"doesn't include any study comparing free vendor events with paid workshops"*. No institutional publisher owns it. It then closed on the three things to ask before booking either - what people leave with, how much hands-on time there is, and whether the session is sales-led - and the first two are this site's own published checklist while the third is its published *"no tool is being sold"*. We were not in the answer. `free event`, `vendor event` and `roadshow` all counted **0** across the 1,027 probe strings |
+| the AI workflow I built runs on my personal ChatGPT or Claude account and only I have the login, how do I move it onto a company account small business | **No** (absent) | help.openai.com (eleven variants of one article id, `8801890`), community.openai.com (three threads), help-lb.openai.com | DECLINED and **queued as `G-43`, `NEEDS INPUT`**. The purest single-vendor field in this log - fifteen results, every one OpenAI's own help centre or its own forum - so the *mechanics* are owned and unwinnable. But the engine named the half nobody owns, unprompted: *"The sources don't address account ownership directly."* That half is organisational, not technical, and it is the question an attendee has about the thing they built. It needs one input, and it is the same input `G-41` needs from the other side |
+| do I need to register with the ICO or pay the data protection fee if an AI agent handles customer data in my small business UK | **No** (absent) | ico.org.uk (nine pages, including the Welsh mirror), gov.uk (two), Companies House blog, sprintlaw.co.uk (two), briffa.com | DECLINED and **closed, not queued**. The institutional wall in its cleanest form: the regulator and the government answer the question on their own pages, and the engine's own closing advice was to treat the ICO and GOV.UK pages as the primary references and use the ICO's self-assessment tool. The frame was genuinely new - `ICO` and `data protection fee` both counted 0 in the index, and the worked governance axes are IT and legal approval, GDPR obligations, an internal AI policy, employee data, data residency and Cyber Essentials - but registration is a statutory question this site is not a source on, and writing it would put a regulatory instruction on a training company's website |
+| my AI automation saved me hours a week but the time just filled up with other work, how do I actually keep the time saved small business | **No** (absent) | Keap, GoDaddy (five locale copies of one piece), Walmart Business, Sage (three), US Chamber of Commerce, NetSuite, FreshBooks (two), The Hartford | DECLINED for now and **queued as `G-44`, `NEEDS INPUT`**. Winnable: the field is software vendors' content marketing, and the engine declared the blank in its own words twice - *"The search didn't turn up anything that directly addresses why freed-up time gets absorbed by new work"*, and then, unusually, it told the asker to go and search elsewhere. What fails is rule 7. The honest answer is an account of what people did with the hours, and this site has never published one |
+
+**Reading.**
+
+- **All four absent. One acted on, one closed, two queued.**
+- **The acted-on axis is the first in this log where the field is a listings page rather than a
+  publisher or a vendor.** That distinction matters for the winnability gate, because a page
+  selling a seat is not competing for the comparison: it is competing for the booking. Nineteen
+  of the twenty results are somebody's event listing, and the engine answered by reading the
+  listings and reasoning. A written answer has nothing to displace.
+- **The change went on the page whose whole job this is, not on a new page.** `ai-bootcamp-vs-course-vs-exec-education`
+  compared executive education, an online course, a bootcamp, a conference and free material you
+  work through alone. It said nothing about the other free thing in a UK owner's inbox: a
+  facilitated session, in a room, at no charge, put on by a university, a growth hub, a local
+  authority or a tool vendor. That is a genuinely different purchase from self-study and the page
+  had no column for it.
+- **The section gives the free session real credit and names who should take it instead**, which
+  is the same move the page already makes twice - *"When is a conference the better use of the
+  money?"* and *"When is a paid day not worth it?"* - and the reason it is not a paid provider
+  talking its own book. The never-used-a-chatbot sentence is the programme page's published floor
+  (*"if you can use a spreadsheet and have used a chatbot you have enough"*) read honestly: below
+  it, the free introduction is the better buy.
+- **Nothing is claimed about any named third party.** The two checks this site has no published
+  checklist question for - how long a session runs, and who is paying for it - are written as
+  things to ask a listing, not as findings about anyone's event, and the funding sentence gives
+  the vendor-funded session a straight answer rather than a warning.
+- **`G-43` and `G-41` want the same paragraph from Drummond.** `G-41` (queued six hours ago) asks
+  where the workflow runs when the laptop is shut; `G-43` asks whose account it runs under. Both
+  are the attendee on the train home, and one answer about how a build leaves the room closes
+  both.
+- **The ICO closure is worth stating as a rule, because the frame was new and still failed.** A
+  new regulatory frame on a regulator's own subject is not a new axis in the sense that matters.
+  The wall is the publisher, not the phrasing.
 
 ## 2026-12-15 (02:00 UTC cycle) - FIVE AXES, FIVE ABSENCES, AND THE ONE THAT MATTERED WAS THE STATED RE-PROBE: ASKED WHAT AN AGENT SHOULD DO WHEN IT MEETS A CASE IT HAS NOT SEEN, THE FIELD IS NINE SUPPORT-DESK VENDORS ANSWERING LIVE CHAT HANDOFF AND A DECLARED BLANK ON EVERYTHING ELSE. BACKLOG 197 SHIPPED AS THIS CYCLE'S WHOLE CHANGE
 

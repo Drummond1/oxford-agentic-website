@@ -11,7 +11,7 @@ capsule: >-
   or something built and running against your own work.
 author: drummond-gilbert
 publishDate: "2026-07-25T09:00:00+01:00"
-updatedDate: "2026-12-04T02:00:00+00:00"
+updatedDate: "2026-12-15T08:00:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 # The question tail of this guide is a genuine FAQ section inside an essay, which is
@@ -80,6 +80,36 @@ relatedProgrammes:
 # "What happens after the day?"), several tracks at once (the conference section above),
 # and the course-then-build order (the "Choosing between them" bullet). No fact, figure,
 # price, date, venue or person is added.
+# A fifth column was added on 15 December 2026, same shape again: a statement heading
+# with two leaf `h3` questions, inserted BEFORE the free-material tail so that every
+# existing extracted answer keeps its exact boundaries - the pace leaf above still ends
+# where it did, and the last leaf still runs to the end of the article and still carries
+# the closer. 7 extracted questions become 9.
+# The gap was measured, not assumed. This page compared executive education, an online
+# course, a bootcamp, a conference and free material you work through alone, and said
+# nothing about the other free thing in a UK owner's inbox: a facilitated session, in a
+# room, at no charge. `free event`, `vendor event` and `roadshow` all count 0 across the
+# 1,027 probe strings in `seo-data/geo-citations.md`.
+# The probe on 15 December - "is a free vendor AI event or roadshow as good as paying for
+# a hands-on AI workshop UK business owner" - returned no page of this site. The field is
+# twenty listings: Eventbrite, UCL School of Management, UWE Bristol, SetSquared and
+# Business Sheffield, plus one provider's blog. The engine said in its own words that the
+# search "doesn't include any study comparing free vendor events with paid workshops", and
+# then closed on the three things to ask before booking either: what people leave with, how
+# much hands-on time there is, and whether the session is sales-led. The first two of those
+# are this site's own published checklist and the third is its published "no tool is being
+# sold", and we were not in the answer.
+# The section gives the free session real credit and names who should take it instead,
+# which is the same move as "When is a conference the better use of the money?" and "When
+# is a paid day not worth it?" above, and the reason this is not a paid provider talking
+# its own book. Every clause is traceable to copy already live: "if you can use a
+# spreadsheet and have used a chatbot you have enough" (programme page, "Do I need to be
+# technical?") is the whole basis of the never-used-a-chatbot sentence, "no tool is being
+# sold" is that page's "Who is it not for?", and the two checklist items named are
+# questions 2 and 3 of `questions-to-ask-before-booking-ai-training`. Nothing is claimed
+# about any named third party, no price, date, venue, person or figure is added, and the
+# two items this site does NOT publish a checklist question for - the session's length and
+# who funds it - are written as things to ask, not as findings about anyone's event.
 faqFromHeadings: true
 ---
 
@@ -111,6 +141,7 @@ That is a narrower promise than most training pages make, and it is worth being 
 - **You want broad knowledge on your own schedule** - an online course.
 - **You want something built and running against your own work** - a bootcamp.
 - **You need to see what exists and who else is doing it** - a conference.
+- **You have not used these tools at all yet** - a free introductory session first, then one of the above.
 - **You have already done the first two** - that is the most common person in our room, and the gap they describe is exactly what a bootcamp closes.
 
 They compound rather than compete: the frame from a programme, the depth from a course and a working result from a day of building are worth more together than any one alone.
@@ -138,6 +169,18 @@ One pattern, and the reliability questions that come with it. The day teaches [s
 ### Is a day the wrong format if you need time to absorb new things?
 
 It depends which thing you need time for. If it is the idea, a day is the wrong first instrument and the online course above is the right one - read it twice, take the weeks you need, then come and build. That is the most common order among the people in our rooms. If what you need time for is the doing - the stuck moments, the false starts, the point where you would otherwise give up and go back to the inbox - that is what a facilitated day is for, and it is the part self-paced study leaves you alone with. You also leave with the workflow running rather than with notes to revise, so using it afterwards does not depend on how much of the day you can recall.
+
+## Free sessions with someone in the room
+
+Free turns up twice in this comparison. One version is the public material you work through alone, and the section below is about that one. The other is a free session with a facilitator in it: a morning or an afternoon put on without charge by a university, a growth hub, a local authority or a company that sells an AI tool. That is a genuine alternative to a paid day rather than a cheaper copy of one, and it is worth answering on its own terms.
+
+### Is a free AI workshop the same thing as a paid build day?
+
+Rarely, and the difference is not quality. Free sessions are often taught by people who know the subject well, and if you have never used a chatbot at all then one of them is the better place to start, because this day assumes you have and spends its time further along. What a free session is unlikely to be is the same purchase, because the two leave you holding different things. An introduction leaves you with the vocabulary, a view of what exists and a sense of where you would begin. A build day starts after that and spends itself on one task from your own work until it runs. As with a conference, the two sit in sequence more often than they compete.
+
+### What should I check before taking a free place?
+
+Four things, and the first two are already on [the checklist we would have you take to a paid day](/guides/questions-to-ask-before-booking-ai-training/): whose work you build against, yours or a prepared example, and how many people will be in the room with how much help. Two more belong to a free listing in particular. How long the session actually runs, because a format is largely a length. And who is paying for it, which is a question rather than an objection: a session funded by a tool vendor can be a sound way to see that tool properly, as long as you know that is what you are seeing, and a session funded to reach as many businesses as possible was designed for whoever that funding was meant to reach, which the listing itself usually tells you. Neither is a mark against a session. Both tell you what you would walk out holding, which is the only comparison this page is making.
 
 ## The fourth option: doing it yourself, for nothing
 

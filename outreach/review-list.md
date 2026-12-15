@@ -11,6 +11,25 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, and the finding is competitive rather than off-page: the field this cycle probed is
+  full of free, publicly funded AI sessions for SMEs.** 15 Dec 2026 (08:00 UTC cycle), from one probe in
+  `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid for, and no
+  account was made.** Asked whether a free vendor AI event is as good as paying for a hands-on workshop,
+  the engine returned twenty results of which nineteen are somebody's event listing: **nine Eventbrite
+  pages**, five UCL School of Management pages for a free four-hour SME session run with Be The Business,
+  two UWE Bristol workshops, SetSquared, Belfast City Council and one `luma.com` intro event.
+  - **The off-page half is the standing ask, corroborated again rather than extended.** Eventbrite is
+    nine of the twenty results on a comparison query, and the two days on sale still have no citable
+    third-party listing anywhere. That is `outreach/off-page-listings.md` unchanged (Eventbrite, a
+    LinkedIn Company Page, UK AI-event aggregators). **No new target.** SetSquared, UCL, UWE and Belfast
+    City Council are providers in this field, not hosts that would list an Oxford commercial day, and
+    England's Growth Hub network - the one host type here that would - is already recorded in this file.
+  - **The half worth Drummond's eye is not a link, it is the competitor set.** The day competes with
+    funded sessions that cost the buyer nothing, taught by universities and growth hubs. That is not a
+    threat to the format - they are introductions and ours is a build day - but it is the comparison a
+    cautious buyer makes, and until today no page of this site answered it. One shipped this cycle, on
+    `ai-bootcamp-vs-course-vs-exec-education`. **No action requested.**
+
 - **No new host, and this one argues for the listing targets rather than for the Luma clean-up.** 15 Dec
   2026 (02:00 UTC cycle), from one probe in `seo-data/geo-citations.md`. **Nothing contacted, submitted,
   claimed, signed up for or paid for, and no account was made.** Asked by a small consultancy whether to

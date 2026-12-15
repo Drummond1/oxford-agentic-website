@@ -495,12 +495,44 @@ a method.
 
 ---
 
+### Cluster L - the hours you got back, and whose account the thing runs under
+
+Two rows added 15 December 2026 (08:00 cycle). `G-43` is the same attendee as `G-41`, asked from the
+other side: six hours ago the question was *where* the workflow runs, and this one is *whose account*
+it runs under. `G-44` is the owner a month later, looking for the time the automation was supposed to
+have given back.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-43 | The workflow I built runs on my own AI account and only I have the login - how do I move it onto a company account? | none. The nearest is `G-41`, which asks where an automation runs rather than who owns it; `personal account` and `company account` count 0 across the 1,027 probe strings and 0 across the 32 guides | The same paragraph `G-43` and `G-41` both want: what a build is actually standing on when it leaves the room, whose account and subscription it uses, and what he tells someone whose employer later wants it moved | NEEDS INPUT |
+| G-44 | The automation saved me hours a week and the time just filled up - how do I actually keep what it saved? | `is-your-ai-workflow-saving-time-or-just-effort` measures whether a saving is real, and since 12 December says what to do when the measurement comes back small. It never asks what happens to the hours once they are real | What attendees did with the time. This is backlog 22 in another costume: without one account of an hour actually banked, the page is an opinion piece arguing for its own product | NEEDS INPUT |
+
+**Why `G-43` is queued and not written.** Winnability splits in two, which is why the row exists at
+all. The *mechanics* are a single-vendor wall: fifteen results, every one OpenAI's own help centre
+(eleven variants of article `8801890`) or its own community forum, and nobody writes migration steps
+better than the company that built the migration. The *ownership* half has no owner, and the engine
+said so unprompted - *"The sources don't address account ownership directly"*. Conversion is good: it
+is the buyer asking whether what they build on the day belongs to them or to their employer, which is
+also the IP question the citation log has probed three times. It fails rule 7 and nothing else.
+
+**Why `G-44` is queued and not written.** The field is software vendors' content marketing - Keap,
+GoDaddy in five locales, Walmart Business, Sage, NetSuite, FreshBooks, the US Chamber - and none of
+them answers it, which the engine stated twice and then closed by telling the asker to go and search
+elsewhere. That is a winnable blank. The conversion case is weaker than most rows here, because the
+asker has already automated something, and the honest answer needs the one thing this site has never
+published: what the hours were actually spent on afterwards. Do not write this from reasoning. An
+unsourced page here would argue for the product using the product's own promise as evidence.
+
+
+---
+
 ## Rows closed without writing
 
 Keep declines here so no cycle re-pitches them.
 
 | Axis | Why closed |
 |---|---|
+| Do I need to register with the ICO or pay the data protection fee if an AI agent handles customer data? | Probed 15 Dec 2026 (08:00). **Closed on winnability, and the frame being new does not save it.** Nine of fifteen results are `ico.org.uk` itself, two are `gov.uk`, one is the Companies House blog, and the rest are law firms reading those back. The engine closed by naming the ICO and GOV.UK pages as the primary references and pointing at the regulator's own self-assessment tool. The frame genuinely was new - `ICO` and `data protection fee` both counted 0 in the 1,027-string index, and the worked governance axes are IT and legal approval, GDPR obligations, an internal AI policy, employee data, data residency and Cyber Essentials - but registration is a statutory question, the regulator publishes the answer, and a training company has no business putting a compliance instruction on its website. **The wall is the publisher, not the phrasing.** |
 | I run a small consultancy - should I book a general agentic AI bootcamp or a day aimed at consultants? | Probed 15 Dec 2026 (02:00). **Closed because a live page answers it.** The Consultants programme page carries the FAQ *"How is this different from the Oxford Agentic Bootcamp?"* and answers it in the buyer's terms: same build-it-yourself approach, a different working week. The engine said it *"found no one-day, in-person agentic AI course aimed specifically at consultants"*, but that is reach - the pages are a day old - and the field behind it is the institutional wall anyway (City Lit, Imperial, Cambridge Judge, Oxford lifelong learning, Essex) plus national training vendors (QA, NobleProg, Jellyfish, CIM) |
 | Can an AI agent tell me which customers have gone quiet and need chasing? | Probed 15 Dec 2026 (02:00). **Closed on winnability, and the task frame being new does not save it.** Every result is a CRM selling the template inside it - Keap, Thryv in three copies, ActiveCampaign in three, Zapier, Taskade in three, Salesforce, Pedowitz - with one content farm alongside. The honest UK half also runs through PECR consent before any automated chase goes out, which this site is not a source on. Lapsed customers are genuinely absent from the probed task vocabulary; the field is not |
 | Does building agent workflows add or reduce value when I sell the business? | Probed 14 Dec 2026 (08:00). **Closed on both gates.** The field is corporate-finance advisers on their own subject - KPMG, Thomson Reuters, Price Bailey, Clutch, a law firm's buy-and-build report - and the question turns on how a buyer treats AI spend in the accounts and whether they accept the add-backs, which is a valuation answer this site is not a source on. New vocabulary (`sell the business`, `valuation`, `acquirer` and `exit` all 0 across 1,010 axes). One note worth keeping: the engine declared its own blank on **owner-dependence** - *"Buyers may also discount a business if the agents only work because of you. Sources here don't address this directly"* - and that half is `G-22`'s subject, already `NEEDS INPUT`, so this probe is a second independent reason to want that row. It does not make the exit axis writable: a guide that cannot speak to valuation would be a guide about the wrong half |
