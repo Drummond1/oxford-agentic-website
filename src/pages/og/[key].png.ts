@@ -126,7 +126,7 @@ export const getStaticPaths: GetStaticPaths = async () => {
    * node named that same card as `primaryImageOfPage`. Same reasoning as the
    * guide and team cards above: whoever shares this page is sharing the proof,
    * so the card should carry it. The title is the page's own h1 and the meta
-   * is its own subline, both verbatim - no new claim is made here. Gated on
+   * is the locality, as on the other index cards - no new claim. Gated on
    * the same flag as the page, so an all-off build produces no orphan card.
    */
   if (showSection('testimonials')) {
@@ -135,7 +135,7 @@ export const getStaticPaths: GetStaticPaths = async () => {
       options: {
         eyebrow: `${config.brand.name} - Outcomes`,
         title: 'What came out of the room',
-        meta: 'Named and attributed. Specific beats polished.',
+        meta: 'Oxford',
       },
     });
   }
