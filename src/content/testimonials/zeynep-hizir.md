@@ -18,6 +18,8 @@
 # code they used, what they have booked since — belongs in the vault and must not
 # be written into these files, however useful it is as internal context.
 quote: I left with more than ideas. I left with something I could apply the following week.
+# Highlight added 15 Dec 2026 (Outcomes page only); quote unchanged.
+highlight: something I could apply the following week
 name: Dr Zeynep Hizir
 role: Transformation Executive
 programme: oxford-agentic-bootcamp

@@ -32,6 +32,8 @@ quote: >-
   I came into the July 2026 AI Agentic Bootcamp as a basic AI user who had never used
   Claude, and I left with the ability to start building professional-grade agents for my
   own workflow.
+# Highlight added 15 Dec 2026 (Outcomes page only); quote unchanged.
+highlight: the ability to start building professional-grade agents for my own workflow
 name: Fei Gan
 role: July 2026 attendee
 company: Serambi Alam

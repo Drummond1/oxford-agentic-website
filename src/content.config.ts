@@ -379,6 +379,27 @@ const testimonials = defineCollection({
        * would be the same untruth in the other direction.
        */
       updatedDate: isoDateTime,
+      /**
+       * The words the Outcomes page marks with the gold highlighter. Added
+       * 15 Dec 2026 at Drummond's request ("use more impactful highlight").
+       * Must be an exact run of characters from `quote` - the refine below
+       * fails the build otherwise - so a highlight can only ever point at what
+       * the person said, never paraphrase it. Only the Outcomes page renders it;
+       * the homepage, programme and event pages show the plain quote.
+       */
+      highlight: z.string().optional(),
+      /**
+       * True keeps a quote on the Outcomes page and off every other page.
+       * Added 15 Dec 2026 with the second batch of cleared quotes: the homepage,
+       * programme and event pages pick their quotes by date, so a new quote
+       * would otherwise silently reshuffle the bands beside the booking form,
+       * which are Drummond's call (IMPROVEMENTS backlog 42 and 119).
+       */
+      outcomesOnly: z.boolean().default(false),
+    })
+    .refine((t) => !t.highlight || t.quote.includes(t.highlight), {
+      message: '`highlight` must be an exact run of characters from `quote`.',
+      path: ['highlight'],
     }),
 });
 

@@ -13,6 +13,8 @@
 # code they used, what they have booked since — belongs in the vault and must not
 # be written into these files, however useful it is as internal context.
 quote: Best, most practical AI session I have attended to date - highly recommend it!
+# Highlight added 15 Dec 2026 (Outcomes page only); quote unchanged.
+highlight: most practical AI session I have attended to date
 name: Kirsten Samuel
 role: CEO
 company: Kamwell

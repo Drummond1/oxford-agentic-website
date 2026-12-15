@@ -189,9 +189,17 @@ export async function getProgrammes(): Promise<ProgrammeEntry[]> {
  * Testimonials are filtered by consent BEFORE anything else. PRD §21: names may
  * not appear until the "can we quote you?" ask comes back yes.
  */
-export async function getTestimonials(programmeId?: string) {
+/**
+ * Consent-cleared quotes, newest first. Quotes marked `outcomesOnly` are left
+ * out unless the caller asks for them - only the Outcomes page does - so adding
+ * one never moves the bands on the homepage, programme or event pages.
+ */
+export async function getTestimonials(programmeId?: string, { includeOutcomesOnly = false } = {}) {
   if (!config.features.testimonials) return [];
-  const all = await getCollection('testimonials', ({ data }) => data.consentGiven);
+  const all = await getCollection(
+    'testimonials',
+    ({ data }) => data.consentGiven && (includeOutcomesOnly || !data.outcomesOnly),
+  );
   const filtered = programmeId ? all.filter((t) => t.data.programme.id === programmeId) : all;
   return filtered.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
