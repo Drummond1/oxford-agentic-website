@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-15T12:00:00+00:00"
+updatedDate: "2026-12-15T20:30:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -23,6 +23,15 @@ venue:
 lumaEventId: evt-kF6Ty6DrQkdKiAJ
 lumaUrl: https://luma.com/oxfordagenticconsultants
 summary: Bring your laptop and your real business. Leave with six working AI skills and two workflows running in your own accounts.
+# The summary's own second sentence, so the search snippet can carry the date.
+# At 122 characters the summary pushed every dated rung in the composer past 160
+# - the barest of them by three characters - and the page for the nearest day on
+# sale published no date, no venue, no city and no format. With this it composes
+# the full form at 152: "One day, in person. Wednesday, 20 January 2027 at Oxford
+# North, Oxford. Leave with six working AI skills and two workflows running in
+# your own accounts." Nothing new is claimed - the sentence is published verbatim
+# in `summary` above, on the cards and in llms.txt - and nothing visible moves.
+metaPitch: Leave with six working AI skills and two workflows running in your own accounts.
 shortTitle: Oxford Agentic Bootcamp for Consultants
 promise: A connected stack, six working skills and two workflows you built yourself, ready to use the next morning.
 capsule: >-

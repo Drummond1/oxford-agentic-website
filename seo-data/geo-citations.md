@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **1,035 distinct question strings** (recounted 15 December 2026, 14:00 cycle, after that cycle's four new axes, all four uncited; it read 1,031 immediately before them, recounted at 08:00, after that cycle's four new axes; it read 1,027 immediately before them, recounted at 02:00, after that cycle's five rows - four new axes and one stated re-probe; it read 1,022 immediately before them, recounted on 14 December at 20:00 after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,039 distinct question strings** (recounted 15 December 2026, 20:00 cycle, after that cycle's four new axes, all four uncited; it read 1,035 immediately before them, recounted at 14:00, after that cycle's four new axes, all four uncited; it read 1,031 immediately before them, recounted at 08:00, after that cycle's four new axes; it read 1,027 immediately before them, recounted at 02:00, after that cycle's five rows - four new axes and one stated re-probe; it read 1,022 immediately before them, recounted on 14 December at 20:00 after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **1,023 `No`, 27 `Yes` and 6 `YES`**, across
-**1,035 distinct question strings** (recounted 15 December 2026, 14:00 cycle, after that cycle's four rows, all four uncited; it read 1,019 / 27 / 6 across 1,031 strings immediately before them, recounted at 08:00, after that cycle's four rows, all four uncited; it read 1,015 / 27 / 6 across 1,027 strings immediately before them, recounted at 02:00, after that cycle's five rows, all five uncited; it read 1,010 / 27 / 6 across 1,022 strings immediately before them, recounted on 14 December at 20:00; it read 1,006 / 27 / 6 across 1,018 strings immediately before them, recounted at 14:00; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,023 probes
+match finds none of those six - the file now holds **1,027 `No`, 27 `Yes` and 6 `YES`**, across
+**1,039 distinct question strings** (recounted 15 December 2026, 20:00 cycle, after that cycle's four rows, all four uncited; it read 1,023 / 27 / 6 across 1,035 strings immediately before them, recounted at 14:00 cycle, after that cycle's four rows, all four uncited; it read 1,019 / 27 / 6 across 1,031 strings immediately before them, recounted at 08:00, after that cycle's four rows, all four uncited; it read 1,015 / 27 / 6 across 1,027 strings immediately before them, recounted at 02:00, after that cycle's five rows, all five uncited; it read 1,010 / 27 / 6 across 1,022 strings immediately before them, recounted on 14 December at 20:00; it read 1,006 / 27 / 6 across 1,018 strings immediately before them, recounted at 14:00; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,027 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,58 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-15 (20:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, ONE QUEUED AND THREE CLOSED - AND ONE CLOSURE REVERSED THIS CYCLE'S OWN FIRST VERDICT, WHICH IS THE METHOD NOTE. THE ONE WORTH READING IS THE SECOND: THE FIELD FOR "HOW DO I WRITE THE BRIEF AN AGENT WORKS FROM" HAS NO OWNER AT ALL, AND THIS SITE TELLS A READER TWICE TO WRITE THE STANDARD DOWN AND NOWHERE WHAT GOES IN IT
+
+Engine: web search (ranked sources), run 15 December 2026. Four new axes, none of the four
+strings in the 1,035 already indexed, checked against the index this file's header builds
+rather than by keyword over its prose.
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| I tried building it with ChatGPT myself and gave up - would a hands-on AI workshop get me further UK | **No** | Nine Eventbrite beginner listings, Cambridge UIS, Loughborough (free, and online despite the "in action" name), Oxford Newcomers' Club, a London Meetup, Leicester College, one `luma.com` | Closed, covered - and this cycle's own first verdict on it was wrong |
+| how do I write the brief an AI agent works from so it does the job the way I would, small business | **No** | lilachbullock.com in **seven** of eighteen slots, rework.com, pravinkumar.co, a `pages.dev` consultancy, sureprompts, simplified.com, eesel.ai, invideo - practitioner blogs and template vendors, **no institutional publisher anywhere in the field** | **Queued** - see below |
+| AI training for estate agents and lettings agencies UK hands-on one day in person | **No** | aiawareness.ai (four slots, one-day on-site, ChatGPT-led, priced), Propertymark (the sector's professional body), Rightmove's own hub, Property Industry Eye, The Negotiator, Udemy | Declined, field owned |
+| who runs the AI workflows while the person who built them is on maternity leave or long-term sick, small business UK | **No** | Acas-adjacent HR estate: Brightmine/XpertHR, Sage, BreatheHR, HR Dept, LeaveWizard, Employment Hero, ADP, totaljobs, st-andrews.ac.uk | Declined, already a queue row |
+
+**Axis 2 is the find, and it is a gap in our own corpus rather than in the field's.** The
+engine's own synthesis closed on *"the most useful step is to write down the decisions you
+normally make without thinking"* - which is this site's method, in a stranger's words, on a
+query where the ranked field is one marketer's blog seven times over and a row of template
+vendors. Measured against the site before the verdict was written: `how-to-notice-when-an-ai-workflow-is-wrong`
+says **"Write the standard down before you build"** and `why-the-code-an-agent-wrote-is-not-live`
+says **"Write the brief before the code"**, so this site instructs a reader to do it twice and
+nowhere says what goes in it. That is not reason 1 - the pages do not answer the question, they
+issue the instruction - so it goes to the pipeline rather than being closed. What it needs from
+Drummond is the part that would beat the template blogs: what he actually watches people get
+wrong when they write the first one in the room.
+
+**Axis 1 was written up as a queue row and then closed, and the reversal is the more useful
+record.** The field is not an owner, it is a listings page - nine of twenty results Eventbrite, the
+rest universities and a Meetup, not one of them answering the question - and the buyer has already
+spent their own evening and stopped, so it reads as winnable and converting on sight. The first
+write-up said the three format guides argue to someone who has **not** tried yet. Reading the pages
+instead of the probe overturned that: `stuck` runs through **nine** of the 32 guides, and this exact
+buyer is named in as many words three times over - *"the likeliest thing to stop you is getting stuck
+alone at your desk"* (`why-in-person-beats-online-for-learning-ai`), *"the first stuck moment at their
+own desk, with no one to unstick them"* (`getting-an-ai-bootcamp-approved`), and *"the point where you
+would otherwise give up"* (`ai-bootcamp-vs-course-vs-exec-education`). Reason 1, closed in the
+pipeline's own table. **The method note is the point**: an absence in the field is evidence about the
+field, never about our own corpus, and this file's own instruction to check the nearest page first is
+what caught it.
+
+**Axis 3 is declined on ownership, not on interest.** `aiawareness.ai` sells exactly this - a
+one-day on-site day for estate agents, priced by travel zone - and Propertymark is the sector
+body. A page from us would be a third voice in a field with a vendor and a regulator in it, and
+we hold no material about a property business in one of our rooms. No queue row: the input is
+not one fact, it is a vertical we have not served.
+
+**Axis 4 is closed into `G-12`, not opened as its own row.** The engine declared the blank in
+its own words - *"none of these sources address documenting or handing over AI automations"* -
+but the question is `G-12`'s ("what happens to a workflow when the person who built it leaves?")
+with the absence made temporary instead of permanent. The HR half of the field is owned
+outright, and the answer to the AI half is the same one `G-12` is waiting on an input for. Noted
+there; no new row.
 
 ## 2026-12-15 (14:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND ALL FOUR CLOSE WITHOUT A GUIDE ROW. TWO OF THEM ARE THE SAME BUYER QUESTION ASKED TWO WAYS, AND THEY ARE THE FINDING: PHRASED AS A TENDER THE FIELD LOOKS EMPTY, PHRASED AS A CLIENT QUESTIONNAIRE THE SAME QUESTION IS OWNED BY ACCA, THE SRA AND AN INSURANCE BROKER. THE CYCLE'S CHANGE CAME OFF THE BACKLOG INSTEAD
 

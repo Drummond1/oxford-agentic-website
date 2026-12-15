@@ -451,17 +451,36 @@ const metaDescription = (() => {
    * The last two rungs are what this branch returned before today, so a page
    * long enough to need them reads exactly as it did.
    */
+  /*
+   * 15 Dec 2026: the prose this ladder carries is `metaPitch` where a cohort
+   * sets one, because a summary long enough to push every dated rung past 160
+   * drops the date rather than itself.
+   *
+   * The Consultants cohort is the case: a 122-character summary puts the barest
+   * dated rung at 163, three characters over, so the composer fell through to
+   * the summary alone and the page selling the nearest day on sale named no
+   * date, no venue, no city and no format - the same silent failure the
+   * programme-side `metaPitch` was created for on 2 Nov 2026, on the other
+   * surface that composes one of these. Nothing visible moves: `summary` still
+   * runs the event cards on `/events/`, `/bootcamps/` and the homepage, and
+   * `llms.txt`, and the `Event` node's description is `capsule` as before.
+   *
+   * Only this branch reads it. A PAST page keeps `summary`: its ladder already
+   * names the date on the rung it lands on, and what it trades away there - the
+   * venue - was chosen and measured on 5 Nov 2026.
+   */
+  const pitch = data.metaPitch ?? data.summary;
   const format = 'One day, in person.';
-  const withWeekday = `${formatDate(data.startDate)} at ${venue}. ${data.summary}`;
-  const noWeekday = `${formatDate(data.startDate, { weekday: undefined })} at ${venue}. ${data.summary}`;
+  const withWeekday = `${formatDate(data.startDate)} at ${venue}. ${pitch}`;
+  const noWeekday = `${formatDate(data.startDate, { weekday: undefined })} at ${venue}. ${pitch}`;
   const rungs = [
     `${format} ${withWeekday}`,
     `${format} ${noWeekday}`,
     withWeekday,
     noWeekday,
-    data.summary,
+    pitch,
   ];
-  return rungs.find((rung) => rung.length <= 160) ?? data.summary;
+  return rungs.find((rung) => rung.length <= 160) ?? pitch;
 })();
 ---
 

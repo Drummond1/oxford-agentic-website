@@ -11,6 +11,25 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle, and four hosts considered and declined by name.** 15 Dec 2026 (20:00 UTC
+  cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed,
+  signed up for or paid for, and no account was made.**
+  - **`propertymark.co.uk` - declined.** The estate and lettings sector's professional body. It lists its
+    own courses and its own members' events; there is no route on it for a commercial day from outside the
+    sector, and we hold no material about a property business in one of our rooms.
+  - **`propertyindustryeye.com` and `thenegotiator.co.uk` - declined.** Estate-agency trade press. Both
+    would only carry this if we were selling a property-sector day, which the same probe argues against:
+    the field already has a vendor running exactly that course and a regulator writing the compliance half.
+  - **`newcomers.ox.ac.uk` - declined, and it is the near miss worth writing down.** The Oxford University
+    Newcomers' Club runs beginner AI sessions in Oxford and is a genuine local Oxford host, which is the
+    scarce thing on this list. It is declined on audience rather than on quality: its members are people
+    who have recently moved to Oxford, largely accompanying partners of university staff, and the day sells
+    to an operator with a budget and a task. Recorded so a later cycle does not spend a find re-deriving it.
+  - **Eventbrite came back again, as nine of twenty results on the beginner-workshop probe.** That is the
+    fourth consecutive cycle it has dominated a field we are absent from. Nothing new to add: it is the top
+    item in `outreach/off-page-listings.md` with copy drafted in `outreach/submission-drafts.md`, and it
+    still needs only Drummond's yes. `Organization.sameAs` is still empty - backlog 2b.
+
 - **No new host this cycle, and three hosts considered and declined by name, so no later cycle spends a
   find on them.** (No ordinal: the "fourteenth consecutive" on 8 December was not carried forward by every
   cycle since, so counting from it would be guessing.) 15 Dec 2026 (14:00 UTC cycle), from the four probes in

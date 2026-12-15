@@ -152,6 +152,29 @@ const events = defineCollection({
        */
       summary: z.string().max(160, 'summary doubles as the meta description — keep it ≤160 chars'),
       /**
+       * A shorter form of `summary`, used only where an UPCOMING event page
+       * composes its meta description (`events/[slug].astro`). It changes no
+       * visible copy: the event cards on `/events/`, `/bootcamps/` and the
+       * homepage, `llms.txt` and the `Event` node all keep `summary`.
+       *
+       * It is the event-side twin of `metaPitch` on programmes above, and it
+       * exists for the same reason, now measured on a second surface. The date
+       * clause, the format clause and the prose share a 160-character budget,
+       * and when they do not all fit it is the date that is dropped - silently,
+       * on a page that is taking bookings. Measured 15 Dec 2026 on
+       * `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/`, the nearest
+       * day on sale: its 122-character summary overflows the barest dated rung by
+       * 3 characters, so the composer fell all the way through to the summary
+       * alone and the snippet named no date, no venue, no city and no format,
+       * while both other bookable cohorts name all four.
+       *
+       * The cap is derived, not guessed: the longest no-weekday clause the
+       * composer can build is `One day, in person. 29 September 2027 at Pitt
+       * Rivers Museum, Oxford. ` at 69 characters, so 91 leaves the dated form
+       * always able to fit.
+       */
+      metaPitch: z.string().max(91).optional(),
+      /**
        * One line of promise in the hero, under the H1.
        *
        * Event heroes had no reason-to-care in them at all: the eyebrow and the

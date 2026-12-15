@@ -105,7 +105,7 @@ experience is genuinely differentiating and where no competitor writes from prac
 | G-09 | How do I hand a workflow I built over to the rest of my team? | none | One handover that worked and one that did not | NEEDS INPUT |
 | G-10 | What do I do when the agent I built stops working? | `why-the-code-an-agent-wrote-is-not-live` (different question) | The three failures he has actually watched happen | NEEDS INPUT |
 | G-11 | Will my workflow break when the model is upgraded? | none | What happened to his own workflows across model releases | NEEDS INPUT |
-| G-12 | What happens to a workflow when the person who built it leaves? | none | His view, and anything seen in an alumni follow-up | NEEDS INPUT |
+| G-12 | What happens to a workflow when the person who built it leaves? **Second phrasing probed 15 Dec 2026 (20:00) and folded in here rather than opened as its own row: maternity leave or long-term sickness, where the builder comes back.** The engine declared the blank in its own words - *"none of these sources address documenting or handing over AI automations"* - over a field owned outright by the HR estate (Brightmine/XpertHR, Sage, BreatheHR, HR Dept, Acas-adjacent guidance). Distinct from the holiday-cover axis closed on 11 Dec, which was a shift-cover question; this one asks who holds a workflow nobody else can run | none | His view, and anything seen in an alumni follow-up | NEEDS INPUT |
 | G-13 | Who maintains an agent workflow, and how much work is it? **Sharpened 13 Dec 2026 (02:00): the question buyers ask is not per-workflow upkeep but the portfolio ceiling - "I now look after five and checking them eats a morning a week; how many can one person carry?"** | `how-to-run-an-ai-pilot-that-survives` (overlaps - check first) | An honest hours-per-month figure he will stand behind, **and the second half added 13 Dec: how many workflows he actually runs, and whether any attendee has hit the point where upkeep overtook the saving. One figure without the other cannot answer the question that is being asked** | NEEDS INPUT |
 | G-14 | Can I get two agents to hand work to each other? | `scout-drafter-reviewer-pattern` (overlaps - check first) | Whether the day goes this far, and the honest ceiling | NEEDS INPUT |
 
@@ -507,6 +507,35 @@ have given back.
 | G-43 | The workflow I built runs on my own AI account and only I have the login - how do I move it onto a company account? | none. The nearest is `G-41`, which asks where an automation runs rather than who owns it; `personal account` and `company account` count 0 across the 1,027 probe strings and 0 across the 32 guides | The same paragraph `G-43` and `G-41` both want: what a build is actually standing on when it leaves the room, whose account and subscription it uses, and what he tells someone whose employer later wants it moved | NEEDS INPUT |
 | G-44 | The automation saved me hours a week and the time just filled up - how do I actually keep what it saved? | `is-your-ai-workflow-saving-time-or-just-effort` measures whether a saving is real, and since 12 December says what to do when the measurement comes back small. It never asks what happens to the hours once they are real | What attendees did with the time. This is backlog 22 in another costume: without one account of an hour actually banked, the page is an opinion piece arguing for its own product | NEEDS INPUT |
 
+---
+
+### Cluster M - the brief itself
+
+One row added 15 December 2026 (20:00 cycle). `G-45` is the one gap in this site's corpus that its own
+pages point at twice and never fill.
+
+**A second axis was written into this cluster in the same cycle and taken out again before the commit,
+which is worth a line because the check that removed it is the one this file's own instruction asks
+for.** The axis was *"I tried to build this with ChatGPT myself and gave up - would a day in a room get me
+further?"*, and the first reading was that the three format guides argue to someone who has not tried yet.
+Reading the pages rather than the probe overturned it: `stuck` appears in **nine** of the 32 guides, and
+three of them answer this buyer in as many words - *"the likeliest thing to stop you is getting stuck alone
+at your desk"* and *"the first stuck moment at their own desk, with no one to unstick them"*, with
+`ai-bootcamp-vs-course-vs-exec-education` naming *"the point where you would otherwise give up"*. That is
+reason 1, so it is closed in the table at the end of this file and never re-pitched.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-45 | How do I write the brief an AI agent works from, so it does the job the way I would? | none, and the shape of the absence is the argument: `how-to-notice-when-an-ai-workflow-is-wrong` says **"Write the standard down before you build"** and `why-the-code-an-agent-wrote-is-not-live` says **"Write the brief before the code"**, so this site issues the instruction twice and nowhere says what goes in it. Distinct from `G-42`, which is the voice an agent writes in rather than the standard it works to | What he watches people get wrong writing their first one in the room - the judgement they leave out because they make it without noticing. The field's template lists are already written; an account of where a first brief fails is not | NEEDS INPUT |
+
+**Why `G-45` is queued and not written.** It passes winnability more cleanly than almost any row in this
+file: eighteen results and **one marketer's blog holds seven of them**, the rest template vendors and
+consultancy posts, with no institutional publisher anywhere in the field. The engine's own synthesis
+closed on *"write down the decisions you normally make without thinking"*, which is this site's method in
+a stranger's words. It fails only rule 7: a guide assembled from what the blogs already say would be the
+nineteenth such list, and the thing that would make it ours is an account of a brief being written badly
+and then fixed, which nobody here has watched.
+
 **Why `G-43` is queued and not written.** Winnability splits in two, which is why the row exists at
 all. The *mechanics* are a single-vendor wall: fifteen results, every one OpenAI's own help centre
 (eleven variants of article `8801890`) or its own community forum, and nobody writes migration steps
@@ -594,3 +623,4 @@ Keep declines here so no cycle re-pitches them.
 | I work with several clients - how do I stop an AI agent mixing up one client's data with another? | none | Probed 11 Dec 2026 (14:00). **Closed outright, and no input would change it.** The honest answer runs through tenant identifiers on every record, per-client vector namespaces, least-privilege credentials, row-level security or a tool-call gateway, and per-client logs - multi-tenant architecture, taught by the cloud providers and database vendors who sell it (AWS twice, CockroachDB, Gravitee twice, JumpCloud twice). This site is not a source on it, which is the 9 Dec engagement-letter ground. The engine even marked its own UK GDPR paragraph *"not from the search, verify before relying on it"* |
 | My business software needs two-factor authentication - can an AI agent log in and do the task? | `getting-an-ai-workflow-past-it-and-legal` (adjacent: access and approval, never authentication) | Probed 11 Dec 2026 (14:00). **Closed outright, the fourth in this family after certification (11 Dec, 08:00), data residency (8 Dec) and employment law (11 Dec).** The engine declared the blank and the field is password-manager and identity vendors arguing their own products. The binding reason is its own caveat: *"Whether automated logins are allowed is a question for each vendor's terms, which I didn't find."* A page here would tell a reader how to get an agent past a second factor on somebody else's product under somebody else's terms |
 | I run the business on my own - who reviews the agent's work when there is nobody else? | `where-the-human-goes-in-an-agentic-workflow` | Probed 8 Dec 2026 (14:00) and **answered without a new guide**. A genuine blank in a field that is *not* the institutional wall (Fast Company, Zapier, DEV.to, Verizon, no single authority, and the engine said so), on this site's own core method: every workflow page here puts a human at a review step and none said what happens when only one person is available to be it. Both halves were already published - the dependency threshold in `scout-drafter-reviewer-pattern`, the written standard in the target page itself - so it shipped as one `h2` question there. Not a guide |
+| I tried to build this with ChatGPT myself and gave up - would a day in a room get me further? | `why-in-person-beats-online-for-learning-ai`, `getting-an-ai-bootcamp-approved`, `ai-bootcamp-vs-course-vs-exec-education` | Probed 15 Dec 2026 (20:00) and **closed on reason 1, after the first reading said the opposite.** The field is a listings page - nine of twenty results Eventbrite, the rest universities and a Meetup, none of them answering - which reads as winnable. The site answers it already: `stuck` runs through **nine** of the 32 guides, and the stalled-alone buyer is named directly in *"the likeliest thing to stop you is getting stuck alone at your desk"*, *"the first stuck moment at their own desk, with no one to unstick them"* and *"the point where you would otherwise give up"*. A page here would restate three pages that already say it |

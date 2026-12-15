@@ -5239,9 +5239,143 @@ Status: `todo` · `blocked` (why) · `doing`
       renders **218px** wide inside a **332px** column at 375px, where it is already stacked above
       *"All dates"*, so about 114px of headroom - enough for the longer label without a wrap, but worth
       re-measuring at 375px whichever words are chosen.
+200. `todo` (loop-actionable in principle, **measured in the cycle that opened it and deliberately not
+    taken in the same commit**; found 15 Dec 2026 in the 20:00 UTC cycle) - **the newest commercial line
+    is reached from one guide out of 32, and the flagship from 23.** Counted over `relatedProgrammes` in
+    the frontmatter of all 32 guides: `oxford-agentic-bootcamp` **23**, `second-brain-bootcamp` **11**,
+    `agentic-coding-bootcamp` **7**, `agentic-bootcamp-for-consultants` **1** - only
+    `agentic-ai-for-consultants`. Counted again as `<main>` links across the 69 built pages, the
+    Consultants programme page is reached from **9** pages of which **2** are guides, against **39** and
+    **26** for the Agentic page. The day it sells is the **next one on sale**, 20 January 2027.
+    - **Why nothing was linked tonight.** Backlog 193 settled the rule for `/team/` and it holds here: a
+      link is earned by the sentence it sits in, and one earned link is worth more than eight unearned
+      ones. The obvious candidate, `what-you-can-build-in-one-day-with-ai`, argues that a day is enough
+      for **one** workflow; the Consultants day's published promise is six skills and two workflows, so
+      the link cannot be dropped in without a sentence reconciling the two, and that sentence is a
+      positioning call about our own products rather than a link-graph repair.
+    - **`questions-to-ask-before-booking-ai-training` is not the gap it looks like.** It lists three
+      programmes in `relatedProgrammes` and links the Consultants page in prose, deliberately: *"The
+      newest, for consultants and small business owners, has its own page. These are the other three."*
+      What it does not do is answer the ten questions for that day as it does for the other three - which
+      is a copy job, not a frontmatter one.
+    - **What would settle it**: a cycle finding a sentence in another guide that genuinely wants that day
+      behind it, or Drummond saying the Consultants day should be offered wherever the Agentic day is.
+
+201. `todo` (loop-actionable, small, **measured on this cycle's own change**; found 15 Dec 2026 in the
+    20:00 UTC cycle) - **a change to the event route submits all 61 URLs to IndexNow, and that route
+    builds 9 pages.** `scripts/indexnow-ping.mjs` maps `src/pages/events/[slug].astro` into the
+    whole-site bucket, because its page regex cannot match a filename containing `[slug]` and the file is
+    not in `SINGLE_PAGE_SOURCES`. That bucket is right for a template that could move any page, and the
+    script's own comment says so - *"every other dynamic route builds many pages, so the whole-site
+    bucket is right for those"* - but "many" is 9 event pages here, 32 guides for the guide route and 8
+    for team, against 61 sitemap URLs. The reasoning that earned `/testimonials/` its own line on 15 Nov
+    applies in a weaker form: a route-to-prefix rule (`src/pages/events/[slug].astro` → every
+    `/events/<slug>/` in the sitemap) would submit 9 instead of 61.
+    - **Not taken tonight because it is not this cycle's defect**, and because it is a change to the
+      deploy path, which deserves its own commit and its own measurement rather than riding along with
+      the change it was noticed on. `src/content.config.ts`, the other file in tonight's commit, belongs
+      in the whole-site bucket and should stay there: it can change any collection's schema.
+
 
 
 ## Shipped
+
+### 15 Dec 2026 (20:00 UTC cycle) - SHIPPED. The page selling the nearest day on sale - 20 January 2027, 36 days out - published a search snippet with no date, no venue, no city and no format in it, because its summary overflowed the barest dated rung of the composer by **three characters** and the composer dropped the date instead. The event-side twin of the field that was built for exactly this failure on 2 November. 3 of 236 built files changed, 3 strings, 0 visible copy, 0 facts
+
+**The measurement, taken before anything was written.** The `<meta name="description">` of all ten
+commercial surfaces, read off the built tree. Both other bookable cohorts compose the full form -
+`/events/oxford-agentic-bootcamp-cohort-5/` at 155 and
+`/events/oxford-agentic-coding-bootcamp-cohort-2/` at 159, each opening *"One day, in person."* and
+naming its date, venue and city. `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` served
+**122 characters of pitch and nothing else**: *"Bring your laptop and your real business. Leave with six
+working AI skills and two workflows running in your own accounts."* No date, no venue, no city, no
+format, and **38 characters of the budget unused**.
+
+**Why, to the character.** The composer in `src/pages/events/[slug].astro` walks a ladder of five rungs
+and takes the first that fits 160. With a 122-character summary this cohort's rungs measure **194, 183,
+174, 163** and then the summary alone. So the barest dated rung misses by **three characters** and the
+page falls through to the one rung that names nothing. This is not a new class of bug: it is the failure
+recorded on 2 November 2026, when the Coding programme's pitch overflowed both forms and *"published no
+date at all on the page for a cohort 24 days out"*. That one produced the `metaPitch` field on
+programmes. The event composer, which is the other surface that assembles one of these, never got the
+same field - and the first cohort whose summary is long enough to need it went on sale on 8 December.
+
+**What changed.** Three files. `metaPitch` added to the events collection in `src/content.config.ts`,
+optional, capped at **91** - derived, not guessed: the longest no-weekday clause the composer can build
+is `One day, in person. 29 September 2027 at Pitt Rivers Museum, Oxford. ` at 69 characters, so 91 leaves
+the dated form always able to fit. The upcoming branch of the composer reads `data.metaPitch ??
+data.summary`. And the Consultants cohort sets one: **the second sentence of its own summary, verbatim** -
+*"Leave with six working AI skills and two workflows running in your own accounts."* (80). Nothing is
+asserted that the page did not already publish: the sentence is in `summary` above it, on the event
+cards, and in `llms.txt`.
+
+**What it now serves**, read back out of the rendered DOM rather than assumed: *"One day, in person.
+Wednesday, 20 January 2027 at Oxford North, Oxford. Leave with six working AI skills and two workflows
+running in your own accounts."* (152). With the pitch short enough the page clears the **top** rung, so
+it is the only one of the three bookable cohorts whose snippet carries the weekday as well.
+
+**Only the upcoming branch reads it, and that is a decision rather than an oversight.** A past page keeps
+`summary`: its own ladder already lands on a rung that names the date, and what it trades away there -
+the venue - was chosen and measured on 5 November 2026. Letting `metaPitch` into that branch would have
+rewritten three live past-event descriptions as a side effect of a change measured on a bookable page.
+
+**Blast radius, measured by building the tree twice.** A pristine build of `44d13b4` against a build of
+this commit: **3 of 236 files differ**.
+`dist/events/oxford-agentic-bootcamp-for-consultants-cohort-1/index.html` - **three strings**, all the
+same sentence: `<meta name="description">`, `og:description` and `twitter:description`. `sitemap-0.xml`
+and `sitemap-index.xml` - `lastmod`, which is `updatedDate` doing its job. **`llms.txt` and
+`llms-full.txt` did not change**, and neither did the `Event` node: its description is `capsule`, as
+before. No hero, no card, no body copy and no schema node moved.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, before and after: 72 pages, **3,804 internal
+links resolve**, 72 pages schema-valid, 27 Event nodes, 26 `FAQPage` nodes, 1,734 resolving graph
+references, 62 well-formed breadcrumb trails, **all titles and descriptions unique**, and all six date
+assertions pass with the same counts as the baseline. `npm run check:flags` passes (both the all-on and
+all-off builds). `npm run check` (astro check) still asks for an interactive install and was not run, as
+on every previous cycle. The 13 outbound "failures" are the egress proxy refusing all thirteen hosts
+(`0/13 reachable`), as on every cycle since 12 October, and are not findings.
+
+**The changed page was inspected in a headless browser**, served from `dist` at 375, 768 and 1280px at
+`deviceScaleFactor: 2`: **200 on all three, zero horizontal overflow at every width, exactly one `h1`,
+zero images without `alt`, zero uncaught page errors**, canonical
+`https://oxfordagentic.com/events/oxford-agentic-bootcamp-for-consultants-cohort-1/`, no `robots` meta,
+and the new sentence read back out of the DOM in `description` and `og:description`. The hero still shows
+the `promise` line and the date band still reads *"Wednesday, 20 January 2027 / 09:00-17:00 - Oxford
+North, Oxford"*, which is the visible-copy check: nothing a visitor sees has moved.
+
+**Board state before anything was touched.** HEAD `44d13b4` matched `origin/main` and the tree was clean
+(the checkout arrived detached at the true tip, as step 0 of this file warns). `Deploy to GitHub Pages`
+and `CI` both `completed/success` for `44d13b4`, **nothing queued and nothing in progress**. **Production
+could not be read** - `oxfordagentic.com` does not resolve from this session and is refused at CONNECT by
+the egress proxy (HTTP 403), as on every cycle since 12 October - so deployment state came from the
+Actions API and every inspection ran against a local preview of the same SHA. **No event fact was read or
+touched**: no date, venue, capacity, price or availability, and `luma.com` is refused the same way.
+
+**IndexNow blast radius, stated because it is wider than the change.** Two of the three files -
+`src/content.config.ts` and `src/pages/events/[slug].astro` - fall in `scripts/indexnow-ping.mjs`'s
+whole-site bucket, so the deploy job will submit all 61 sitemap URLs for a change that moves one page.
+That is the mapping working as written rather than a defect, and a narrower rule for the event route is
+backlog 201 above. Submission is not indexing and is not claimed as such.
+
+**Four GEO axes, four absences, one queued, three closed - and the closure worth reading reversed this
+cycle's own first verdict.** Axis 2, *"how do I write the brief an AI agent works from"*, is queued as
+`G-45`: one marketer's blog holds **seven of eighteen** results and there is no institutional publisher
+anywhere in the field, while this site tells a reader to *"write the standard down before you build"* and
+to *"write the brief before the code"* and nowhere says what goes in it. Axis 1, the buyer who tried with
+ChatGPT and gave up, was written up as a second queue row and then **closed**: `stuck` runs through nine
+of the 32 guides and three of them name that buyer in as many words, so an absence in the field turned
+out to be evidence about the field and not about our corpus. Axis 3 (estate and lettings agents) is owned
+by a vendor selling that exact day and by Propertymark. Axis 4 (who holds a workflow while its builder is
+on maternity or sick leave) is `G-12` with a temporary absence, and is noted there rather than opened
+again. Full tables in `seo-data/geo-citations.md`; the index now reproduces at **1,039 distinct strings,
+1,027 `No`, 27 `Yes`, 6 `YES`**, recounted with the header's own corrected expression. Four hosts
+considered and declined by name in `outreach/review-list.md`, nothing contacted.
+
+**Search Console: unavailable from the cloud**, as on every cycle. No export newer than
+`seo-data/2026-12-04-search-console.md` exists in `seo-data/`, `GSC_SERVICE_ACCOUNT_KEY` is still unset,
+and nothing was estimated. The 4 December reading was used only as context, and its named next rule-4
+candidate - the scout playbook's human-review step - was checked rather than re-taken: it was already
+worked in commit `04af24b`.
 
 ### 15 Dec 2026 (14:00 UTC cycle) - SHIPPED. The Coding line's meta description said "one-day" and "in Oxford" and never said the day is in person - the row backlog 194 reserved for "the cycle that schedules a Coding cohort", unblocked when 4 March 2027 went on sale. Two words in one frontmatter field; 3 of 236 built files changed, 4 strings, 0 visible copy, 0 facts
 
