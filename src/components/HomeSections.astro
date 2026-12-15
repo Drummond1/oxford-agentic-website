@@ -266,7 +266,7 @@ const bands = {
             More on the <a href={paths.testimonials()}>outcomes page</a>.
           </p>
         </div>
-        <div class="grid grid--2">
+        <div class="grid grid--2 proof-grid">
           {testimonials.slice(0, 3).map((t, i) => (
             <Quote testimonial={t} revealDelay={i * 90} />
           ))}
@@ -347,6 +347,59 @@ const bands = {
 }
 
 <style>
+  /*
+   * ---- What people said ----
+   *
+   * The standfirst's "outcomes page" link is the only sentence on the page that
+   * sends a reader to the proof, and it answered the pointer with nothing: as a
+   * bare paragraph link it inherits the muted colour and has no hover. It now
+   * behaves like every reading link on the site, the underline closing in and
+   * thickening as the colour warms to the accent. Colour at rest is unchanged.
+   */
+  .section-head p a {
+    transition:
+      color 160ms var(--ease),
+      text-decoration-thickness 160ms var(--ease),
+      text-underline-offset 160ms var(--ease);
+  }
+
+  .section-head p a:hover {
+    color: var(--gold);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.12em;
+  }
+
+  :global(.band--cream) .section-head p a:hover {
+    color: var(--rust);
+  }
+
+  /*
+   * Resting on a quote inks its monogram, as if the stamp had just been
+   * pressed: the square fills with the accent and the initials turn to ink.
+   * The cards are not links, so nothing lifts or promises a click; this only
+   * acknowledges attention. The stamp-in delay on reveal is kept for transform
+   * and opacity only, so the fill answers at once. Hover devices only.
+   */
+  .proof-grid :global(.quote__monogram) {
+    transition:
+      transform 320ms var(--ease) 240ms,
+      opacity 320ms var(--ease) 240ms,
+      background-color 220ms var(--ease),
+      color 220ms var(--ease);
+  }
+
+  @media (hover: hover) {
+    .proof-grid :global(.quote--card:hover .quote__monogram) {
+      background-color: var(--gold);
+      color: var(--ink-dark);
+    }
+
+    :global(.band--cream) .proof-grid :global(.quote--card:hover .quote__monogram) {
+      background-color: var(--rust);
+      color: var(--cream);
+    }
+  }
+
   /*
    * ---- Next in Oxford: choosing between dates ----
    *
