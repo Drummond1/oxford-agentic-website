@@ -5093,6 +5093,18 @@ Status: `todo` · `blocked` (why) · `doing`
       *"Next cohort 28 January 2027. A one-day, in-person AI bootcamp in Oxford. You build and run an agentic
       AI workflow on a real task from your own work."* (148). No visible copy moved - `shortPitch` still runs
       the hero, the cards and `llms.txt`.
+    - **ONE MORE ROW TAKEN 15 Dec 2026 (14:00 cycle): `/bootcamps/agentic-coding-bootcamp/`, the
+      `metaPitch` field, by the condition this item itself set.** The reason written below for leaving it -
+      *"has no cohort on sale… the cycle that schedules a Coding cohort should do both at once"* - expired
+      when **4 March 2027** went on sale at Oxford North and the date half was done without the clause half.
+      It now reads *"A one-day, in-person bootcamp in Oxford for people who have not yet shipped software.
+      Claude Code and Codex do the typing."* (122 of the 129 the schema allows; 146 of 160 composed, so the
+      full dated form still fits). No visible copy moved - `shortPitch` still runs the hero, the cards and
+      `llms.txt` - and `capsule` has published "one-day, in-person" on that page throughout. **Three rows
+      remain** of the four listed below: `/` at 155 of 160, needing a homepage copy call;
+      `/bootcamps/second-brain-bootcamp/` under the standing demand-not-ranking decision; and `/events/`,
+      still open and still, by this item's own words, the easiest edit on the list and the least
+      valuable.
     - **Four rows remain, and the reasons they were not taken are not "scope" any more.** `/events/` is at
       **13.2**, page two, where a snippet change is read by almost nobody, and it is the row that needs a cycle
       to say plainly that its 34 characters of headroom are the easiest edit on this list and the least
@@ -5230,6 +5242,118 @@ Status: `todo` · `blocked` (why) · `doing`
 
 
 ## Shipped
+
+### 15 Dec 2026 (14:00 UTC cycle) - SHIPPED. The Coding line's meta description said "one-day" and "in Oxford" and never said the day is in person - the row backlog 194 reserved for "the cycle that schedules a Coding cohort", unblocked when 4 March 2027 went on sale. Two words in one frontmatter field; 3 of 236 built files changed, 4 strings, 0 visible copy, 0 facts
+
+**What this cycle ran that the three before it did not.** The 02:00, 08:00 and 09:00 cycles took,
+in order, a Q&A section on `where-the-human-goes-in-an-agentic-workflow`, a section on
+`ai-bootcamp-vs-course-vs-exec-education`, and the typographic apostrophes on `/testimonials/`.
+All three worked a page's *body*. This cycle looked at the one field a searcher reads before
+deciding whether to click at all, on the only line of the three whose entire competing field is
+online.
+
+**The change, and it is a backlog row rather than a new finding.** Backlog 194 (10 Dec, 20:00
+cycle) counted the `<meta name="description">` of all 58 indexable built pages and found **three of
+six commercial pages saying "one-day" without saying "in person"**. It took one row on 11 December
+- `/bootcamps/oxford-agentic-bootcamp/` - and left the other three with their reasons written down.
+One of those reasons has now expired. It read: *"`/bootcamps/agentic-coding-bootcamp/` has no cohort
+on sale, so it is already serving the no-date fallback and has a `metaPitch` waiting for the next
+date; the clause belongs in that `metaPitch`, not in `shortPitch`, and the cycle that schedules a
+Coding cohort should do both at once."* **A Coding cohort is now on sale - 4 March 2027 at Oxford
+North - and the date half was done when it was scheduled. The clause half was not.** This is the
+second half, taken by the condition the backlog itself set.
+
+**What changed.** `metaPitch` in `src/content/programmes/agentic-coding-bootcamp.md`, from *"A
+one-day bootcamp in Oxford…"* to *"A one-day, in-person bootcamp in Oxford…"*, plus `updatedDate`
+and a comment recording the measurement. **No new claim**: `capsule` on the same page has read *"a
+one-day, in-person course in Oxford"* throughout, so the word is already published above the field
+that now carries it, and the sibling Agentic page has said *"A one-day, in-person AI bootcamp in
+Oxford"* in this same field since 11 December. The two pages are now parallel.
+
+**Measured before it was written, not after.** `metaPitch` goes from **111 to 122** characters
+against the schema's cap of **129** (`src/content.config.ts`), and the composed description from
+**135 to 146** against the 160 the composer in `src/pages/bootcamps/[slug].astro` allows before it
+drops to the short-month form and then to the bare pitch. So the full dated form still fits with
+14 characters to spare, and **the date is not dropped** - which is the exact failure this
+`metaPitch` field was created to avoid on 2 November, when the Coding pitch overflowed both forms
+and published no date at all on the page for a cohort 24 days out. Headroom checked against the
+longest month name too: *"Next date 28 September 2027. "* would compose to 151.
+
+**Why this field earns the two characters on this line more than on the other two rows.** The
+Coding day's competing field is online, almost without exception, and the buyer says so: of the
+**120** probe strings in `seo-data/geo-citations.md` that name code, Claude Code, Codex or shipping
+software, **24** ask for *"in person"* or *"not online"* in those words. "In Oxford" says where the
+company is; it does not say the buyer will be in a room. **The other two rows are untouched and
+their reasons stand**: `/` is at 155 of 160 and needs a homepage copy call to make room, and
+`/bootcamps/second-brain-bootcamp/` sits under the standing decision that Second Brain's constraint
+is demand rather than ranking.
+
+**Blast radius, measured by building the tree twice.** A pristine build of `477abb3` against a
+build of this commit: **3 of 236 files differ**. `dist/bootcamps/agentic-coding-bootcamp/index.html`
+- **four strings**, all of them the same sentence: `<meta name="description">`, `og:description`,
+`twitter:description` and `WebPage.description` in the JSON-LD graph. `sitemap-0.xml` and
+`sitemap-index.xml` - `lastmod`, which is `updatedDate` doing its job. **`llms-full.txt` did not
+change**, and that is the confirmation rather than an omission: `llms` and every visible surface
+read `shortPitch`, so no word of body copy, no hero, no card and no schema node other than the
+`WebPage` description moved. The `Course` node's description, which comes from `capsule`, is
+byte-identical.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, before and after: 72 pages, **3,804
+internal links resolve**, 72 pages schema-valid, 27 Event nodes, 26 `FAQPage` nodes, 1,734 resolving
+graph references, 62 well-formed breadcrumb trails, all titles and descriptions unique, all six date
+assertions pass, and **SEO warnings 0 before and 0 after** - the typography guard the 09:00 cycle
+reset stayed at zero, which it would not have done had the new comment reached rendered copy.
+`npm run check:flags` passes (both the all-on and all-off builds). `npm run check` (astro check)
+still asks for an interactive install and was not run, as on every previous cycle. The 13 outbound
+"failures" are the egress proxy refusing all thirteen hosts (`0/13 reachable`), as on every cycle
+since 12 October, and are not findings.
+
+**The changed page was inspected in a headless browser**, served from `dist` at 375, 768 and 1280px
+at `deviceScaleFactor: 2`: **200 on all three, zero horizontal overflow at every width, exactly one
+`h1`, zero images without `alt`, zero uncaught page errors**, canonical `https://oxfordagentic.com/bootcamps/agentic-coding-bootcamp/`,
+no `robots` meta, and the new sentence read back out of the live DOM in `description` and
+`og:description`. The hero paragraph still reads the old `shortPitch` sentence at all three widths,
+which is the visible-copy check: nothing a visitor sees has moved.
+
+**Board state before anything was touched.** HEAD `477abb3` matched `origin/main` and the tree was
+clean. `Deploy to GitHub Pages` and `CI` both `completed/success` for `477abb3` (run 49516724995),
+**nothing queued and nothing in progress**, re-checked immediately before the push. **Production
+could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), as
+on every cycle since 12 October - so deployment state came from the Actions API and every inspection
+ran against a local preview of the same SHA. **No event fact was read or touched**: no date, venue,
+capacity, price or availability, and `luma.com` is refused the same way. **Seven open pull requests,
+none touched** - #1 and #3 the known-stale leftovers, #5, #6, #13, #17 and #23 Drummond's branches.
+The file this cycle changed is in none of them.
+
+**Four GEO axes, four absences, and all four declined - with one method note worth more than any of
+them.** Axes 1 and 2 are the same buyer asked two ways: *a small professional-services firm being
+asked by its clients what it does with AI*. Phrased as a **tender**, eighteen results are
+procurement portals and the engine declared a blank in its own words - which normally reads as
+WINNABLE. Phrased as a **client questionnaire**, the same question comes back owned by **ACCA, the
+SRA, gov.uk and an insurance broker**. **A declared blank is evidence about the phrasing's
+retrieval, not about the field**, and a future cycle should re-ask an empty-looking field in the
+buyer's own words before promoting it. Axis 3 (consulting staff before automating a job) is
+employment-law firms and Acas; axis 4 (an agent posting into Teams or Slack) is seventeen vendor
+product pages. **Nothing was queued as `NEEDS INPUT`**, deliberately: the pipeline takes axes the
+*site* lacks material for, and these were declined because the field is owned and, in three cases,
+because the honest answer is legal, regulatory or professional-body advice this site must not give.
+Full tables in `seo-data/geo-citations.md`; the index now reproduces at **1,035 distinct strings,
+1,023 `No` / 27 `Yes` / 6 `YES`**.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds no `READY` row. **A queue
+with no `READY` row means no guide ships.** Nothing has been published since 20 October, so the
+week of 15-21 December stands at **0 of 3**. Search Console is still unavailable from this checkout
+- `GSC_SERVICE_ACCOUNT_KEY` is unset, no `search-console-latest.*` exists in `seo-data/` - so this
+cycle ran under rule 5.
+
+**Expected benefit.** The one line a searcher reads before clicking now says the thing that
+separates this day from every competitor in its field, on the page that outlives every Coding
+cohort, in the field that also feeds the social card and the `WebPage` node an answer engine reads.
+**For Drummond, unchanged:** STATE.md task 4 (the Search Console service account) is the one item
+that unblocks rule 4; backlog 2b (one external link, so `Organization.sameAs` stops being empty) is
+the largest off-page item; and backlog 199 (the header and hero both promising "next" and landing
+eight days apart) is still the open call on the primary call to action.
+
 
 ### 15 Dec 2026 (09:00 UTC cycle) - SHIPPED. Drummond merged nine pull requests of new copy, photographs and quotes between 05:51 and 07:03, and the build's own typography guard caught the one thing that came through them wrong: the quote added to the Outcomes page at 06:52 carries typewriter apostrophes inside the curly quotation marks its card draws. Two glyphs in one frontmatter string; 3 of 236 built files changed, 0 words, 0 facts
 

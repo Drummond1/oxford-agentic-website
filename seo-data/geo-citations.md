@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **1,031 distinct question strings** (recounted 15 December 2026, 08:00 cycle, after that cycle's four new axes; it read 1,027 immediately before them, recounted at 02:00, after that cycle's five rows - four new axes and one stated re-probe; it read 1,022 immediately before them, recounted on 14 December at 20:00 after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,035 distinct question strings** (recounted 15 December 2026, 14:00 cycle, after that cycle's four new axes, all four uncited; it read 1,031 immediately before them, recounted at 08:00, after that cycle's four new axes; it read 1,027 immediately before them, recounted at 02:00, after that cycle's five rows - four new axes and one stated re-probe; it read 1,022 immediately before them, recounted on 14 December at 20:00 after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **1,019 `No`, 27 `Yes` and 6 `YES`**, across
-**1,031 distinct question strings** (recounted 15 December 2026, 08:00 cycle, after that cycle's four rows, all four uncited; it read 1,015 / 27 / 6 across 1,027 strings immediately before them, recounted at 02:00, after that cycle's five rows, all five uncited; it read 1,010 / 27 / 6 across 1,022 strings immediately before them, recounted on 14 December at 20:00; it read 1,006 / 27 / 6 across 1,018 strings immediately before them, recounted at 14:00; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,019 probes
+match finds none of those six - the file now holds **1,023 `No`, 27 `Yes` and 6 `YES`**, across
+**1,035 distinct question strings** (recounted 15 December 2026, 14:00 cycle, after that cycle's four rows, all four uncited; it read 1,019 / 27 / 6 across 1,031 strings immediately before them, recounted at 08:00, after that cycle's four rows, all four uncited; it read 1,015 / 27 / 6 across 1,027 strings immediately before them, recounted at 02:00, after that cycle's five rows, all five uncited; it read 1,010 / 27 / 6 across 1,022 strings immediately before them, recounted on 14 December at 20:00; it read 1,006 / 27 / 6 across 1,018 strings immediately before them, recounted at 14:00; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,023 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,51 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-15 (14:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND ALL FOUR CLOSE WITHOUT A GUIDE ROW. TWO OF THEM ARE THE SAME BUYER QUESTION ASKED TWO WAYS, AND THEY ARE THE FINDING: PHRASED AS A TENDER THE FIELD LOOKS EMPTY, PHRASED AS A CLIENT QUESTIONNAIRE THE SAME QUESTION IS OWNED BY ACCA, THE SRA AND AN INSURANCE BROKER. THE CYCLE'S CHANGE CAME OFF THE BACKLOG INSTEAD
+
+Engine: web search (ranked sources), run 15 December 2026. Four new axes, none of the four strings
+in the 1,031-string index, which reproduced exactly before they were chosen (1,019 `No` / 27 `Yes` /
+6 `YES`, both arms of the corrected expression).
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| our clients now ask in tenders what our AI capability and AI policy is, how should a small UK consultancy answer, hands-on AI training | **No** (absent) | contractsfinder.service.gov.uk (six notices), find-tender.service.gov.uk (seven), applytosupply.digitalmarketplace.service.gov.uk (four G-Cloud supplier listings) | DECLINED, and **the reason is the row below it rather than this row**. Read alone this looks like the emptiest field in the log: eighteen results, every one a procurement portal, and the engine said *"The search didn't turn up guidance on how to write a tender answer about AI policy"* and then that *"the points below are mainly my own suggestions"*. A blank that clean normally means WINNABLE. It is not, and the next probe is why |
+| our clients ask us to complete an AI questionnaire before awarding work, what should a small professional services firm be able to show, UK 2026 | **No** (absent) | accaglobal.com (six locale copies of one technical page on engagement letters, AI and PCRT), gov.uk (the AI Adoption Plan for Professional and Business Services), form.sra.org.uk (AI Risk Outlook), thomsonreuters.com, global.lockton.com, consultancy.uk, accountingweb.co.uk, chambers.com, itbrief.co.uk, bmmagazine.co.uk, a PFS AI-literacy guide (PDF) | DECLINED and **closed, not queued - and it closes the row above it too**. This is the same buyer with the same problem, and asked in the words they would actually use it is an **institutional wall**: a professional body (ACCA), a regulator (the SRA), the government, and an insurance broker, each on its own subject. The honest answer runs through engagement-letter wording, professional-body rules and what a PI insurer expects - none of which this site is a source on, and rule 7 forbids writing it anyway |
+| do I have to tell or consult my staff before automating part of their job with an AI agent, UK small business employment obligations | **No** (absent) | clydeco.com (four locale copies), twobirds.com, lewissilkin.com, osborneclarke.com, cripps.co.uk, hrreview.co.uk (three), raconteur.net, recruiter.co.uk, positioniseverything.net | DECLINED and **closed, not queued**. Employment-law commentary by employment-law firms, plus Acas referenced as the primary guidance. The frame was genuinely new - `union`, `consult` and `redundancy` all counted **0** in the index, and the worked people axes are 632 (staff fearing for their jobs), 241 (employee data) and 505 (headcount), none of which is about an obligation - but a statutory duty is not something a training company should publish an answer to. Same rule as the ICO closure six hours ago: **the wall is the publisher, not the phrasing** |
+| can an AI agent post updates into Microsoft Teams or Slack where my team already works, small business UK, build the workflow yourself no coding | **No** (absent) | help.wrike.com, marketplace.microsoft.com, servicenow.com, zapier.com (two), salesforce.com (two), lindy.ai, slack.com (four locale copies of its own blog and resources), hellotars.com (three), creao.ai, toolhouse.ai, smallbiztrends.com | DECLINED and **closed, not queued**. Seventeen of eighteen results are a platform vendor describing its own product, which is the unwinnable case named in the standing topic-probe rule. The channel frame was new - the probed task list reaches email, inbox, phone, bookings, WhatsApp and multilingual support and never the two places a UK team actually talks - but the answer is *"here is how our connector works"*, and this site does not sell a connector |
+
+**Reading.**
+
+- **All four absent, none queued, no guide row, and no on-site change from any of them.** A cycle
+  that correctly declines is a good cycle, and this one declined four times on the merits.
+- **The pair at the top is the finding, and it is a method note rather than a topic.** Axis 1 and
+  axis 2 are one buyer - a small professional-services firm being asked by a client what it does
+  with AI - phrased two ways. Phrased as a *tender*, the search engine goes to tender portals,
+  finds no prose, and declares a blank; phrased as a *questionnaire*, the same question returns
+  ACCA, the SRA, gov.uk and an insurance broker answering it directly. **A declared blank is
+  evidence about the phrasing's retrieval, not about the field.** Before a future cycle promotes
+  an empty-looking field to WINNABLE, re-ask it in the words the buyer would use to a colleague,
+  because that is the phrasing the index actually has prose behind. The same trap is what the
+  8 December `READY` row in `guide-pipeline.md` recorded from the other direction.
+- **Three of the four closures are the same wall in three costumes**: a professional body, a
+  regulator and a government department (axis 2); employment-law firms and Acas (axis 3); and
+  seventeen vendor product pages (axis 4). The log now has the ICO closure, the DSC closure, the
+  pricing-blog closure and these, and they say one thing between them: **a new frame on someone
+  else's subject is not a new axis in the sense that matters.**
+- **Nothing was queued as `NEEDS INPUT`, deliberately.** The pipeline takes an axis declined
+  because the *site* lacks material. These four were declined because the *field* is owned and,
+  in three cases, because the honest answer is legal, regulatory or professional-body advice that
+  this site must not give. Queueing them would put four rows in front of Drummond that no input
+  of his could unblock.
+- **So the cycle's change came off the backlog instead**, which is where rule 5 sends a cycle when
+  the probes produce no evidenced on-site gap: backlog 194's reserved Coding row, now unblocked by
+  4 March 2027 going on sale. It is recorded in `IMPROVEMENTS.md`, not here, because no probe
+  produced it.
+- **No new outreach host from this field either.** `bmmagazine.co.uk`, `accountingweb.co.uk`,
+  `consultancy.uk` and `accaglobal.com` are all already on `outreach/review-list.md`, and
+  `itbrief.co.uk`, `chambers.com` and `global.lockton.com` are recorded as declined there now so
+  no later cycle spends a find on them.
 
 ## 2026-12-15 (08:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND THE ONE ACTED ON IS A COLUMN THIS SITE'S OWN COMPARISON PAGE NEVER HAD: THE FREE SESSION WITH A FACILITATOR IN IT. THE ENGINE SAID IN ITS OWN WORDS THAT NO SOURCE COMPARES THE TWO, THEN CLOSED ON THREE CHECKS THAT ARE THIS SITE'S PUBLISHED CHECKLIST
 

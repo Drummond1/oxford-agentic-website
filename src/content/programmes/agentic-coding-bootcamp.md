@@ -3,7 +3,7 @@ name: The Oxford Agentic Coding Bootcamp
 slug: agentic-coding-bootcamp
 accent: gold
 order: 3
-updatedDate: "2026-12-15T12:00:00+00:00"
+updatedDate: "2026-12-15T14:00:00+00:00"
 # Every claim below comes from Drummond's own Luma page (luma.com/agenticcoding,
 # evt-zaLSsbdEhtA1THK), re-read 22 Nov 2026. Its "You'll leave with" is, in full:
 # "A real understanding of how software gets built, and a website you built."
@@ -28,9 +28,25 @@ shortPitch: >-
 # above - which leaves the date, the format, the city, the level and the tools in
 # a search result. The level still reads off "have not yet shipped software", and
 # "no coding" is not left standing on its own anywhere here.
+# `in-person` added 15 Dec 2026 - the row backlog 194 reserved for "the cycle
+# that schedules a Coding cohort". That row listed three commercial pages whose
+# meta description said "one-day" and not "in person"; this is one of the three,
+# and the only one the backlog said to take here, because it had no cohort on
+# sale to make room for a date until 4 March 2027 was scheduled. The other two
+# are untouched and their reasons stand: `/` has 5 characters of headroom and
+# needs a homepage copy call, and Second Brain sits under the standing decision
+# that its constraint is demand, not ranking. The word is already published on
+# this page - `capsule` reads "a one-day, in-person course in Oxford" - so
+# nothing new is claimed. Measured: 122 of the 129 the schema allows, and 146 of
+# 160 once the composer prepends "Next date 4 March 2027. ", so the full dated
+# form still fits and the date is not dropped. It earns the characters on this
+# line more than on the others because the competing one-day coding courses in
+# the field are online: of the 120 probed buyer phrasings in
+# `seo-data/geo-citations.md` that name code, Claude Code, Codex or shipping
+# software, 24 ask for "in person" or "not online" in those words.
 metaPitch: >-
-  A one-day bootcamp in Oxford for people who have not yet shipped software.
-  Claude Code and Codex do the typing.
+  A one-day, in-person bootcamp in Oxford for people who have not yet shipped
+  software. Claude Code and Codex do the typing.
 capsule: >-
   The Oxford Agentic Coding Bootcamp is a one-day, in-person course in Oxford for
   people who understand the concepts but have not yet built and shipped something of

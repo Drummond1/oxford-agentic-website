@@ -11,6 +11,33 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle, and three hosts considered and declined by name, so no later cycle spends a
+  find on them.** (No ordinal: the "fourteenth consecutive" on 8 December was not carried forward by every
+  cycle since, so counting from it would be guessing.) 15 Dec 2026 (14:00 UTC cycle), from the four probes in
+  `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid for, and no
+  account was made.**
+  - **Already on this list, so not refiled**: `bmmagazine.co.uk`, `accountingweb.co.uk`, `consultancy.uk`
+    and `accaglobal.com` all came back on the professional-services probes and all four are recorded above
+    or in `outreach/off-page-listings.md` already.
+  - **`itbrief.co.uk` - declined.** UK IT trade news. Its reader is a CIO or IT decision-maker reading
+    about vendor strategy, which is the wrong end of the building from an operator bringing one real task.
+    Same ground `personneltoday.com` and `hrreview.co.uk` were ranked low on.
+  - **`chambers.com` - declined.** A legal-directory publisher. A mention there is about law firms for
+    buyers of legal services; there is no route on it for a one-day Oxford day, and no reason it would
+    carry one.
+  - **`global.lockton.com` - declined.** An insurance broker's own insight page. It is a vendor writing
+    about its own subject, and anything we sent it would read as a provider comment on professional
+    indemnity, which is a subject the standing rules say this site is not a source on.
+  - **Not a link route, but worth Drummond's eye, and it is a demand signal rather than an SEO one.** The
+    professional-services probe returned **gov.uk's own "AI Adoption Plan: Professional and Business
+    Services"**, and separately a Thomson Reuters figure that **71% of UK firms report client pressure to
+    act on AI**. Both say the buyer for the Consultants day on 20 January is being pushed from the client
+    side, not only from inside. Neither is a claim this site should repeat - they are somebody else's
+    research - but they are the kind of thing a partnerships conversation can stand on.
+  - **Eventbrite and the LinkedIn Company Page still need only Drummond's yes**; copy for both is drafted
+    in `outreach/submission-drafts.md`. `Organization.sameAs` is still empty, which is backlog 2b and the
+    single largest off-page item on this list.
+
 - **No new host, and the finding is competitive rather than off-page: the field this cycle probed is
   full of free, publicly funded AI sessions for SMEs.** 15 Dec 2026 (08:00 UTC cycle), from one probe in
   `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid for, and no
