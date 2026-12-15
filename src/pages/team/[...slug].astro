@@ -53,15 +53,6 @@ const initials = (name: string) =>
     .join('');
 
 /*
- * Counted, not typed. The subline read "Four practitioners" while five people
- * were listed, because the number was hardcoded when the team had four and
- * nobody updated the prose when Nicolai was added. A count that can contradict
- * the list beside it should not be a string.
- */
-const NUMBER_WORDS = ['no', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
-const memberCountWord = NUMBER_WORDS[members.length] ?? String(members.length);
-
-/*
  * Labelled in a fixed order so profiles read consistently regardless of which
  * links a person happens to have. "Website" is deliberately vague: these are
  * studios and consultancies whose names are not self-explanatory, and guessing
@@ -94,8 +85,7 @@ const profileLinks = speaker
  * Nothing here is a new claim. `/team/` already publishes this association
  * visibly, as the programme heading each person is grouped under, and that
  * heading already links the programme page - so this is the same fact and the
- * same link, moved to the page a search result actually lands on. The verb is
- * the index's own: its subline reads "Each runs part of a day".
+ * same link, moved to the page a search result actually lands on.
  *
  * Derived from `groups`, which the index branch builds, so the order follows
  * the programmes' own `order` field and a person added to a programme appears
@@ -328,7 +318,6 @@ function profileDescription(name: string, role: string, company: string | undefi
       <Hero
         eyebrow={config.brand.name}
         title="The people who run it"
-        subline={`${memberCountWord} practitioners who build with these tools daily. Each runs part of a day.`}
       />
 
       <section class="band band--cream" aria-labelledby="all">
