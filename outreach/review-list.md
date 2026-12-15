@@ -11,6 +11,20 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, and this one argues for the listing targets rather than for the Luma clean-up.** 15 Dec
+  2026 (02:00 UTC cycle), from one probe in `seo-data/geo-citations.md`. **Nothing contacted, submitted,
+  claimed, signed up for or paid for, and no account was made.** Asked by a small consultancy whether to
+  book a general agentic AI bootcamp or a day aimed at consultants, the engine answered that it *"found no
+  one-day, in-person agentic AI course aimed specifically at consultants"* and offered City Lit, Imperial,
+  Cambridge Judge, Oxford lifelong learning, Essex, QA, NobleProg, Jellyfish, CIM and Global Knowledge
+  instead. The 20 January 2027 Consultants day is exactly that course and it did not appear anywhere.
+  - **Why this is different from the three readings above.** Those were a passed listing of ours supplying
+    a wrong fact. This is the newest day being **absent altogether** from a question written for it. The
+    pages are a day old, so some of it is simply time, and the rest is the standing point: the two days on
+    sale have no citable third-party listing anywhere, which is what `outreach/off-page-listings.md`
+    already asks for (Eventbrite, a LinkedIn Company Page, UK AI-event aggregators). **No new target, and
+    the ask is unchanged.**
+
 - **No new host. Third corroboration of the standing Luma ask in three days, and the first to produce a
   *third* wrong college and to quote a passed day's seat count against a query about a different
   programme.** 14 Dec 2026 (20:00 UTC cycle), from two commercial reach probes in

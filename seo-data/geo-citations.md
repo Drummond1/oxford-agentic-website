@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **1,022 distinct question strings** (recounted 14 December 2026, 20:00 cycle, after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,027 distinct question strings** (recounted 15 December 2026, 02:00 cycle, after that cycle's five rows - four new axes and one stated re-probe; it read 1,022 immediately before them, recounted on 14 December at 20:00 after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -48,9 +48,9 @@ closed outright, and it is closed in the pipeline's own table so nobody re-pitch
 one", recounted on 8 December at 02:00, 08:00 and 14:00, and recounted again on 10 December at 14:00 and 20:00.**
 Counting verdict cells across both table shapes with `grep -oE '\| *\*\*(No|Yes|YES)'` - which is the
 reliable form, because a capitalised win is written `**YES - third result...**` and a `\*\*(No|Yes|YES)\*\*`
-match finds none of those six - the file now holds **1,010 `No`, 27 `Yes` and 6 `YES`**, across
-**1,022 distinct question strings** (recounted 14 December 2026, 20:00 cycle, after that cycle's four new axes, all four uncited; it read 1,006 / 27 / 6 across 1,018 strings immediately before them, recounted at 14:00; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
-across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,010 probes
+match finds none of those six - the file now holds **1,015 `No`, 27 `Yes` and 6 `YES`**, across
+**1,027 distinct question strings** (recounted 15 December 2026, 02:00 cycle, after that cycle's five rows, all five uncited; it read 1,010 / 27 / 6 across 1,022 strings immediately before them, recounted on 14 December at 20:00; it read 1,006 / 27 / 6 across 1,018 strings immediately before them, recounted at 14:00; it read 1,002 / 27 / 6 across 1,014 strings immediately before them, recounted at 08:00; it read 998 / 27 / 6 across 1,010 strings immediately before them, recounted at 02:00, after that cycle's four rows; it read 994 / 27 / 6 across 1,006 strings immediately before them, recounted on 13 December at 20:00; it read 990 / 27 / 6 across 1,002 strings immediately before them, recounted at 14:00; it read 984 / 27 / 6 across 996 strings immediately before them, recounted at 08:00; it read 980 / 27 / 6 across 992 strings immediately before that cycle's four rows, recounted at 02:00; it read 975 / 27 / 6 across 987 strings immediately before that cycle's five rows; it read 971 / 27 / 6
+across 983 strings immediately before that cycle's four rows, and 962 at 02:00). So the record is **1,015 probes
 with no citation and 33 with one**, of which **31 are organic** (the same two exceptions as before were
 domain-restricted or forced).
 
@@ -72,6 +72,46 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-15 (02:00 UTC cycle) - FIVE AXES, FIVE ABSENCES, AND THE ONE THAT MATTERED WAS THE STATED RE-PROBE: ASKED WHAT AN AGENT SHOULD DO WHEN IT MEETS A CASE IT HAS NOT SEEN, THE FIELD IS NINE SUPPORT-DESK VENDORS ANSWERING LIVE CHAT HANDOFF AND A DECLARED BLANK ON EVERYTHING ELSE. BACKLOG 197 SHIPPED AS THIS CYCLE'S WHOLE CHANGE
+
+Engine: web search (ranked sources), run 15 December 2026. Four new axes and one **stated
+re-probe**, none of the five strings in the 1,022-string index, which reproduced exactly before
+they were chosen (1,010 `No` / 27 `Yes` / 6 `YES`, both arms of the corrected expression). The
+re-probe is stated because its axis - what an agent does when it meets a case it was not told
+about - was first probed on 12 December (08:00) and parked as backlog 197; this cycle re-ran it in
+new words to check the gap was still open before spending the cycle on it.
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| re-probe, stated: what should an AI agent do when it hits a case it has not seen - stop and ask a human or guess, small business workflow design | **No** (absent) | Salesforce (four locale copies), Zendesk, Intercom, Freshworks, Sinch, eesel (three), fin.ai, getnextphone, Bluehost (two), Enterprise DNA, bitbybit.studio | ACTED ON - **this cycle's whole change**. The field is **customer-support vendors on their own products**, and every one of them answers a *different* question: a live chat handed to an agent who is already sitting there. Nobody answers it for a back-office workflow running unattended, and the engine said so in its own words - the sources *"offer little on how to handle low-stakes, routine cases the agent has never seen"*. `escalat` counted **0** across all 61 indexable pages before tonight |
+| I run a small consultancy - should I book a general agentic AI bootcamp or a day aimed at consultants, one day in person UK | **No** (absent) | City Lit, Imperial lifelong learning, Cambridge Judge, Oxford lifelong learning, Essex (a two-day Colchester masterclass, £650), QA (three), NobleProg (five), Jellyfish, CIM, Global Knowledge, two unrelated `luma.com` events | NOT A CONTENT GAP, and the second reading in two days to declare a blank over a day we now sell. The engine said it *"found no one-day, in-person agentic AI course aimed specifically at consultants"*. Ours is 20 January 2027 at Oxford North; its pages reached `main` at 17:05 on 14 December and deployed at 19:05, so this is a statement about the index, not about the page. The choice question itself **is** answered on site - the Consultants programme page's own FAQ *"How is this different from the Oxford Agentic Bootcamp?"* - so there is nothing to write. Closed in the pipeline |
+| does an AI agent workflow need my laptop to be switched on to run, where does an automation actually run, small business no developer | **No** (absent) | MindStudio (three), tomtunguz (two), dev.to (four), Cursor docs (two), augmentcode, Warp docs, Cloudflare, northflank, techbloat, Bluehost, deeplearning.ai, positioniseverything | DECLINED for now and **queued as `G-41`, `NEEDS INPUT`**. Winnable - no institutional owner, and the engine declared a blank for the no-code small-business framing - and squarely converting, because it is the buyer asking whether the thing they built on the day is still running on Tuesday. It needs one input: what attendees' workflows actually run on after they leave, which this site has never said. `schedule` appears in five guides and not one of them says *where* |
+| can an AI agent tell me which customers have gone quiet and need chasing, small business UK build the workflow yourself no coding | **No** (absent) | Keap, Thryv (three), ActiveCampaign (three), Zapier templates, Taskade (three), Salesforce, Pedowitz, skool, Enterprise DNA (two) | DECLINED and **closed, not queued**. The platform-vendor wall in its ordinary form: every answer is a template inside a CRM the reader is being sold, and the honest UK half of it runs through PECR consent before any automated chase goes out, which this site is not a source on. The task frame is new to this log - the probed task vocabulary runs to inbox, invoices, contracts, CRM, meeting notes and prep, SOPs, proposals, board packs, phone, bookings, tender, onboarding, diary, the weekly report, supplier payment, stock, competitor watching, feedback, expenses, rota, complaints, social posts, newsletters, CV screening, prospect research, returns and export paperwork, and never **lapsed customers** - but a new frame on an owned field is still an owned field |
+| our customers can tell the emails our AI agent writes are AI, how do I stop AI output sounding like AI in client work, small business | **No** (absent) | Constant Contact, Entrepreneur, Heymarket, maestrolabs (three locale copies), Cyprus Mail, NPR and three public-radio syndications of one piece, Tom's Guide, dev.to, Inc, Medium, unifygtm, TechRadar, bigtincan, a Substack | DECLINED for now and **queued as `G-42`, `NEEDS INPUT`**. Winnable - marketing blogs, one syndicated public-radio piece and vendor posts, no institutional owner - and the assembled answer is this site's own method in other people's words: give it your own writing, name the real specifics, keep a written standard. The Consultants day already sells *"a voice skill that writes like you"*, so the claim is published and the account behind it is not. It needs one input: how that skill is actually built in the room, and what it took to stop the output reading as generic |
+
+**Reading.**
+
+- **All five absent. One acted on, two queued, two closed.**
+- **The re-probe confirmed the gap rather than assuming it.** Backlog 197 was opened on 12 December
+  and deliberately left for a cycle willing to take it as its whole change, on the grounds that a
+  third section on one page inside thirty hours would be weighting by availability rather than by
+  value. Three days later the field has not moved, the site still had no word for it, and this
+  cycle had spent nothing else. The section shipped on
+  `where-the-human-goes-in-an-agentic-workflow` and not on `scout-drafter-reviewer-pattern`,
+  because the reviewer checks a finished draft against a standard and this is the step stopping
+  before there is a draft at all.
+- **The support-desk field is worth naming precisely, because it is not the usual wall.** These
+  vendors are not writing about the buyer's question badly; they are writing about a different
+  question well. Chat escalation has a person waiting. An invoice workflow running at 07:00 on a
+  Tuesday has nobody waiting, which is why what the step *leaves behind* is the whole of the
+  handover, and that is the half nobody in the field writes.
+- **Two commercial blanks in two days over the Consultants day.** 14 December (20:00) had the
+  engine answering off two passed Luma listings and naming a third wrong college. Tonight it
+  simply said no such day exists. Both readings are about reach rather than about the pages, and
+  both point at the same ask already on `outreach/review-list.md`, which is Drummond's: unpublish
+  or clearly mark the passed Luma listings. Nothing new added there this cycle - no probe
+  surfaced a host this business could be listed on.
 
 ## 2026-12-14 (20:00 UTC cycle) - FOUR NEW AXES, FOUR ABSENCES, AND A *THIRD* WRONG COLLEGE: ASKED ABOUT THE 20 JANUARY CONSULTANTS DAY, THE ENGINE ANSWERED OFF TWO PASSED LUMA LISTINGS AND SAID THE BOOTCAMP "IS HOSTED AT ST ANNE'S COLLEGE". THE ONE SURFACE OF OURS STILL FEEDING A PASSED COLLEGE IN THE PRESENT TENSE IS THE PROGRAMME PAGE, AND IT SHIPPED
 

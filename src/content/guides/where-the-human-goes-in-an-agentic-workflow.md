@@ -12,7 +12,7 @@ capsule: >-
   workflow was meant to save.
 author: drummond-gilbert
 publishDate: "2026-09-11T18:00:00+01:00"
-updatedDate: "2026-12-12T02:00:00+00:00"
+updatedDate: "2026-12-15T02:00:00+00:00"
 # The closer was repointed on 9 December 2026. The 3 December sweep put this
 # paragraph into the past tense on the evening Cohort 4 ran, correctly, but left the
 # forward half of the sentence as "the events page carries the dates currently on
@@ -33,6 +33,20 @@ updatedDate: "2026-12-12T02:00:00+00:00"
 # approval was given once and was correct, and the repeat is downstream of it.
 # No new fact, and no new internal link - the one page worth citing is already
 # linked above, and the section says that guide answers a different question.
+# Section added 15 December 2026 (02:00 cycle): "When the agent meets a case
+# nobody told it about" - backlog 197, opened on 12 December and left for a cycle
+# willing to take it as its whole change. A stated re-probe this cycle - what
+# should an AI agent do when it hits a case it has not seen, stop and ask or
+# guess - returned this site absent again, off a field of customer-support
+# vendors (Salesforce, Zendesk, Intercom, Freshworks, Sinch, eesel, fin.ai) all
+# answering live chat handoff, plus a declared blank: the sources "offer little
+# on how to handle low-stakes, routine cases the agent has never seen". `escalat`
+# counted 0 across every indexable page before this section. It belongs here and
+# not on `scout-drafter-reviewer-pattern`, whose reviewer checks a finished draft
+# against a standard: this is the step stopping before there is a draft at all.
+# The three places above are where YOU put a human in advance; this is the step
+# handing over at the moment it meets something it was not told about. No new
+# fact, no new link.
 relatedProgrammes:
   - oxford-agentic-bootcamp
 ---
@@ -70,6 +84,18 @@ A checkpoint does not catch this, which is why it belongs in a guide about where
 What closes it is giving the step something to check before it acts, and that something has to sit outside the agent. A sent-items folder, a column on the row that says the job is done, a reference the other system will not accept twice: anything the workflow writes when it acts and reads before it acts. The agent's own recollection of the run does not count, because the repeat usually happens in a run that has lost its thread.
 
 For one task, this is a question you can answer before you build anything. Before a workflow is allowed to do something you cannot undo, decide what it would look at to know the job was already done. If the answer is nothing, the step is not ready to run unattended, however good its output is.
+
+## When the agent meets a case nobody told it about
+
+Both of those are cases where the work was defined and the risk sat in the doing of it. The other half of the same decision is the case nobody defined: the invoice in a currency you have never been sent, the email that is three requests in one, the form with a field blank that every previous one filled in. The step has to do something, and it has two options. It can decide what you would probably have wanted, or it can stop and say what it found.
+
+Left to itself it decides. A model asked to produce an answer produces one, and it is exactly as fluent about the case it is guessing at as about the forty it has handled before, which is why the output does not look any different when it is wrong. So stopping has to be granted in writing, as something the step is allowed and expected to do, and it needs saying as plainly as the rest of the instruction: if this happens, do not continue, hand it back.
+
+Naming "this" is the hard part, and "stop if you are not sure" is not a trigger. It asks the step to assess its own confidence, which is the one judgement it is worst at. The conditions that hold are factual and checkable without judgement: a field it could not find, a value outside a range you set, more than one record that matches, a document that is not one of the kinds you listed. Each of those is something a step can test rather than feel.
+
+Then say what stopping looks like, because a step that stops silently is a quiet failure in different clothes. Three parts are enough: what it was working on, how far it got, and the one thing it could not resolve. Support desks call this escalation, and theirs is a live conversation handed to a person who is already there. A workflow running on a Tuesday morning has nobody waiting, so what it leaves behind is all the handover there is.
+
+The limit is the approval problem from earlier in this guide, reached from the other side. A step that stops at everything trains you to wave things through unread, and the queue it builds is the work you were trying to put down. Few conditions, written where the standard is written, and each one a thing that has actually happened.
 
 ## What if every one of those three places is me?
 

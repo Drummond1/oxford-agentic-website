@@ -467,12 +467,42 @@ hours-per-month number Drummond can give in one sentence and nobody here may inv
 
 ---
 
+### Cluster K - where the thing you built actually lives, and whether it sounds like you
+
+Two rows added 15 December 2026 (02:00 cycle). They come from opposite ends of the same day: `G-41`
+is the attendee on the train home wondering whether the workflow is still running, and `G-42` is the
+one whose clients can tell which emails it wrote.
+
+| ID | Question buyers ask | Nearest existing page | What only Drummond can supply | Status |
+|---|---|---|---|---|
+| G-41 | Does the workflow I built keep running when my laptop is shut - where does an AI automation actually run? | none. `schedule` appears in five guides and not one says *where*; `cloud`, `server` and `overnight` count 0 across the 32 guides in this sense | What attendees' workflows actually run on after they leave the room, and what he tells someone whose first build only runs while their own machine is awake | NEEDS INPUT |
+| G-42 | Our clients can tell which emails the AI wrote - how do I stop the output reading as generic? | none directly. The Consultants programme page sells *"a voice skill that writes like you"*, so the claim is published and the method is not | How that voice skill is actually built on the day - what goes into it, how many of his own pieces it takes, and what stopped the output sounding generic | NEEDS INPUT |
+
+**Why `G-41` is queued and not written.** Both gates pass. Winnability: the field is vendor
+documentation (Cursor, Warp, Cloudflare), one content farm in three copies and four `dev.to` posts,
+with no institutional owner anywhere, and the engine declared a blank for the no-code small-business
+framing in its own words. Conversion is as direct as it gets - this is the buyer asking whether the
+thing this site promises they will leave with is still working on Tuesday. What fails is rule 7: the
+honest answer is specific to what was built, and this site has never published what attendees' builds
+run on. One paragraph from Drummond closes it.
+
+**Why `G-42` is queued and not written.** Winnability is fine - marketing blogs, one public-radio
+piece syndicated four ways, and tool vendors - and the engine's assembled answer is this site's own
+method in other people's words: feed it your own writing, use real specifics, keep a written standard
+and read it before it goes. What fails is that the site already *sells* the answer on the Consultants
+page and has published no account of it, and a guide written without one would be a claim rather than
+a method.
+
+---
+
 ## Rows closed without writing
 
 Keep declines here so no cycle re-pitches them.
 
 | Axis | Why closed |
 |---|---|
+| I run a small consultancy - should I book a general agentic AI bootcamp or a day aimed at consultants? | Probed 15 Dec 2026 (02:00). **Closed because a live page answers it.** The Consultants programme page carries the FAQ *"How is this different from the Oxford Agentic Bootcamp?"* and answers it in the buyer's terms: same build-it-yourself approach, a different working week. The engine said it *"found no one-day, in-person agentic AI course aimed specifically at consultants"*, but that is reach - the pages are a day old - and the field behind it is the institutional wall anyway (City Lit, Imperial, Cambridge Judge, Oxford lifelong learning, Essex) plus national training vendors (QA, NobleProg, Jellyfish, CIM) |
+| Can an AI agent tell me which customers have gone quiet and need chasing? | Probed 15 Dec 2026 (02:00). **Closed on winnability, and the task frame being new does not save it.** Every result is a CRM selling the template inside it - Keap, Thryv in three copies, ActiveCampaign in three, Zapier, Taskade in three, Salesforce, Pedowitz - with one content farm alongside. The honest UK half also runs through PECR consent before any automated chase goes out, which this site is not a source on. Lapsed customers are genuinely absent from the probed task vocabulary; the field is not |
 | Does building agent workflows add or reduce value when I sell the business? | Probed 14 Dec 2026 (08:00). **Closed on both gates.** The field is corporate-finance advisers on their own subject - KPMG, Thomson Reuters, Price Bailey, Clutch, a law firm's buy-and-build report - and the question turns on how a buyer treats AI spend in the accounts and whether they accept the add-backs, which is a valuation answer this site is not a source on. New vocabulary (`sell the business`, `valuation`, `acquirer` and `exit` all 0 across 1,010 axes). One note worth keeping: the engine declared its own blank on **owner-dependence** - *"Buyers may also discount a business if the agents only work because of you. Sources here don't address this directly"* - and that half is `G-22`'s subject, already `NEEDS INPUT`, so this probe is a second independent reason to want that row. It does not make the exit axis writable: a guide that cannot speak to valuation would be a guide about the wrong half |
 | What should a finance director insist on before approving the team's first agents? | Probed 14 Dec 2026 (08:00). **Closed on both gates, and the wall is a regulator plus the Big Four.** The FCA's November 2026 guidance on AI agents anchors the field, with Deloitte twice, PwC, KPMG, Ropes & Gray, the Cloud Security Alliance twice and AccountingWEB reading it back. The frame was genuinely new - every prior approval row in the index sits in the *requester's* seat and this one sits in the *approver's* - but a new seat is not a new field, and the honest answer is a governance and regulatory answer, the 9 December engagement-letter ground. Intelligence recorded in `geo-citations.md`: the FCA has said it does not plan AI-specific rules, so existing rules apply, which means this subject will keep being answered by regulators and their readers rather than by training providers |
 | Can an agent produce the annual paperwork an insurer or certification body asks for? | Probed 14 Dec 2026 (08:00). **Closed on winnability, and it is the fourth consecutive confirmation of the 02:00 rule** - a task with an off-the-shelf product category behind it is not a winnable axis, whatever the task is. Every result is a filing or compliance product: Sage three times including its own MTD agent launch, Xero, Sleek three times, ANNA twice, Employment Hero, OneAdvanced, a browser-agent vendor, GetApp. The engine declared a blank (*"Insurance and certification specifics were not covered"*) and it is again the wrong blank - the insurer half is an insurer's answer, the certification half a certification body's, and the filing half runs through which recognised software to buy. **Three declared blanks in two cycles have now all been the wrong blank: an engine admitting a gap is not evidence the gap is ours** |

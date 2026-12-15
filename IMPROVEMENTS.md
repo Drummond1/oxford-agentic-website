@@ -5150,7 +5150,15 @@ Status: `todo` · `blocked` (why) · `doing`
       a cycle willing to take it as its whole change, with the toggle double-fire measured at 375,
       768 and under `prefers-reduced-motion`, rather than as a line added to something else.
 
-197. `todo` (loop-actionable, **measured in the cycle that opened it and deliberately not taken in the
+197. **DONE 15 Dec 2026 (02:00 UTC cycle) - taken as that cycle's whole change, which is the condition
+    this item set.** A stated re-probe first confirmed the gap was still open: the field is nine
+    customer-support vendors answering live chat handoff, and the engine declared a blank on everything
+    else. The home is `where-the-human-goes-in-an-agentic-workflow`, not `scout-drafter-reviewer-pattern`,
+    on the reasoning below plus one line the original item did not have: the reviewer checks a finished
+    draft against a standard, and this is the step stopping before there is a draft at all. Crowding was
+    checked first - the page carried eight sections and 1,363 words of `<main>` before the change and nine
+    and 1,778 after, and nothing was added to it in the three days since the last one.
+    Original item kept below. - `todo` (loop-actionable, **measured in the cycle that opened it and deliberately not taken in the
     same commit**; found 12 Dec 2026 in the 08:00 UTC cycle) - **`escalat` counts 0 across all 58
     indexable pages, and the page that should carry it is this site's own guide to where the human goes
     in an agentic workflow.**
@@ -5193,6 +5201,126 @@ Status: `todo` · `blocked` (why) · `doing`
       change, the second is a one-condition change, and the third is closing this item.
 
 ## Shipped
+
+### 15 Dec 2026 (02:00 UTC cycle) - SHIPPED. Backlog 197, taken as the whole change it asked for: this site tells you where to put a human and never told you what the agent does when it meets a case nobody wrote down. One section on one guide; 4 of 216 built files changed, 0 schema nodes, 0 link destinations
+
+**The gap, and it was re-measured rather than assumed.** Backlog 197 was opened on 12 December and
+deliberately left for a cycle willing to take it as its whole change. Tonight's **stated re-probe** -
+*what should an AI agent do when it hits a case it has not seen, stop and ask a human or guess, small
+business workflow design* - returned this domain **absent** off a field of customer-support vendors:
+Salesforce in four locales, Zendesk, Intercom, Freshworks, Sinch, eesel three times, fin.ai,
+getnextphone, Bluehost twice, plus Enterprise DNA and one studio guide. Every one of them answers a
+**different** question - a live chat handed to a person who is already sitting there - and the engine
+said the rest out loud: the sources *"offer little on how to handle low-stakes, routine cases the agent
+has never seen"*. Measured before the edit: `escalat` counted **0** across all 61 indexable pages, and
+the only hit anywhere in `src/` was inside a frontmatter comment recording that it counted 0.
+
+**Why this page and not the other candidate.** `where-the-human-goes-in-an-agentic-workflow` answers
+where **you** place a human in advance, sorted by reversibility; since 12 December it also answers the
+action approved once that happens twice. It did not answer what the **step** does at the moment it meets
+something it was not told about. `scout-drafter-reviewer-pattern` was the other candidate named in 197
+and is the wrong home: its reviewer checks a finished draft against a standard, and this is the step
+stopping before there is a draft at all. The phrase *"the workflow should stop and ask"* was already in
+the first section of the page that took it, which is the clearest sign of where the paragraph belonged.
+
+**Crowding checked first, because 197 made that a condition.** The page carried eight `##` sections and
+**1,363** words inside `<main>` before this change and nine sections and **1,778** after. Nothing had
+been added to it in the three days since the previous section, so this is not weighting by availability.
+
+**What shipped.** One section, *"When the agent meets a case nobody told it about"*, placed after the
+duplicate-action section and before the one-person-business objection, because the two of them are the
+pair of cases a checkpoint you placed in advance does not cover. Its four moves, none of them a new
+fact: left to itself the step decides, and it is exactly as fluent guessing as not, which is why the
+output does not look different; so stopping has to be granted in writing; *"stop if you are not sure"*
+is not a trigger, because it asks the step to assess its own confidence, and the conditions that hold
+are checkable without judgement (a field it could not find, a value outside a range you set, more than
+one matching record, a document of a kind you did not list); and a step that stops silently is a quiet
+failure in different clothes, so say what stopping leaves behind - what it was working on, how far it
+got, the one thing it could not resolve. The section names the field's word for it **once**,
+`escalation`, and immediately draws the distinction the field does not: a support desk has a person
+waiting, and a workflow running on a Tuesday morning does not, so what it leaves behind is all the
+handover there is. It closes on the limit, which is this guide's own approval-decay argument reached
+from the other side: a step that stops at everything trains you to wave things through unread.
+
+**The whole-site rendered diff is this and nothing else**, checked by building the tree at `d537577`,
+copying it, rebuilding the change and diffing all **216** built files: **4 files differ** -
+`/guides/where-the-human-goes-in-an-agentic-workflow/index.html`, `llms-full.txt` (the `Updated:` line
+and the new section), and the two sitemaps, whose only change is `lastmod` on `/guides/` and on the
+guide itself. Inside the page, the JSON-LD graph diff is **two `dateModified` strings and nothing
+else**: 5 graph nodes before and after, and the site's `FAQPage` count is unchanged at 26 because this
+guide does not set `faqFromHeadings`. No other page, no link destination, no analytics attribute, no
+CSS hash.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 72 pages, **3,801** internal links resolve,
+72 pages schema-valid, 27 Event nodes, 26 `FAQPage` nodes, 1,734 resolving graph references, 62
+breadcrumb trails, titles and descriptions unique, **all six date assertions pass** (61 indexable pages
+carry no passed cohort date written as upcoming; 6 passed event pages carry 0 booking promises; 22 pages
+link one of our days in `<main>` and 0 end on a day that has gone). The date gate's long-month count is
+unchanged at 149 and its within-400-characters count at 12, which is right: the new section carries no
+date. Outbound: 70 absolute self-links resolve, 13 third-party warnings not blocking, as always from
+this sandbox. **Headless Chromium over the changed guide, `/guides/` and the homepage at 375, 768 and
+1280px: 51 assertions, 0 failures** - zero horizontal overflow, one `h1` each, zero images without
+`alt`, zero links without an accessible name, zero page errors, the new heading present in `<main>`, and
+the section not clipped at any width. **Screenshots at 375 and 1280px** of the new section, both read
+correctly. Voice checked against the banned list and the em-dash rule: 0 hits, 0 em dashes.
+
+**One trap avoided, and it is the one this log recorded on 14 December.** The rendered diff was taken by
+stashing, rebuilding the baseline, then popping - which leaves `dist/` holding the **baseline** tree.
+The build was re-run before the browser touched it, and the served tree was verified to contain the new
+heading before any screenshot was taken.
+
+**Five axes measured, five absent, two queued, two closed, one acted on.** Full readings in
+`seo-data/geo-citations.md`. The index reproduced exactly before they were chosen - **1,022** distinct
+strings, 1,010 `No` / 27 `Yes` / 6 `YES`, both arms of the corrected expression - and reads **1,027**
+and 1,015 / 27 / 6 after them. Queued: **`G-41`**, does the workflow keep running when my laptop is shut
+and where does an automation actually run (winnable, directly converting, and it needs one input this
+site has never published - what attendees' builds actually run on after they leave; `schedule` appears
+in five guides and not one says *where*); **`G-42`**, our clients can tell which emails the AI wrote
+(the Consultants page already sells *"a voice skill that writes like you"*, so the claim is published
+and the method is not). Closed: the consultancy choice probe, because the Consultants programme page's
+own FAQ *"How is this different from the Oxford Agentic Bootcamp?"* answers it; and the lapsed-customer
+chasing task, on winnability - every result is a CRM selling the template inside it, and the UK half
+runs through PECR consent, which this site is not a source on. **A new task frame on an owned field is
+still an owned field.**
+
+**One corroboration added to `outreach/review-list.md`, and it argues for a different half of the ask
+than the last three did.** The consultancy probe did not cite a passed listing of ours wrongly; it
+reported that **no** such course exists, while the day built for exactly that buyer goes on sale for 20
+January. The pages are a day old, so part of that is time; the rest is the standing off-page point, that
+neither day on sale has a citable third-party listing anywhere. No new host, and the ask is unchanged.
+
+**Search Console: unavailable from this cloud session.** The `Search Console export` workflow ran green
+on 14 December at 23:11 and wrote nothing, `GSC_SERVICE_ACCOUNT_KEY` is still unset, and `seo-data/`
+holds nothing newer than `2026-12-04-search-console.md`. **No figure in this entry is a Search Console
+figure.** Nothing was estimated. STATE.md task 4 is unchanged and remains the one item that unblocks
+rule 4 at all.
+
+**No event fact was read or changed, and this cycle could not read one.** `luma.com` does not resolve
+for the fetch tool in this session and `oxfordagentic.com` is refused at CONNECT by the egress proxy
+(HTTP 403), as on every cycle since 12 October. No date, venue, capacity, price or availability was
+touched, and the change contains none.
+
+**No new guide. 0 of 3 for the week of Mon 15 - Sun 21 Dec (Europe/London), and 0 for the week just
+ended.** `seo-data/guide-pipeline.md` now carries **40 `NEEDS INPUT` rows and 0 `READY`**, counted on
+the status column. The newest `publishDate` across the 32 guides is still 20 October 2026. A queue with
+no `READY` row means no guide ships. This change is a section on an existing guide, which the standing
+brief counts as a refresh and caps at one a cycle; this cycle spent that one.
+
+**Production state at the top of the cycle.** HEAD arrived detached at `d537577`; a fetch confirmed it
+is `origin/main`'s tip, so rule 0's trap did not bite. Tree clean. **Deploy to GitHub Pages** and **CI**
+both `completed/success` for `d537577`, the deploy finishing **20:12:08Z** on 14 December, with nothing
+queued and nothing in progress. `https://oxfordagentic.com/build.txt` **could not be read** - the proxy
+refuses the host - so deployment state came from the Actions API and the inspection ran against a local
+server of the built tree at this commit.
+
+**Expected benefit.** The question the probe asked is one a careful buyer asks before trusting anything
+unattended, and until tonight this site had no sentence for it while owning the adjacent page. The guide
+it sits on is the one an engine reads for human oversight in an agentic workflow, and the section is
+written in the vocabulary the field uses (`escalation`) while answering the half of it nobody writes:
+the workflow with nobody waiting. **For Drummond, unchanged and more pressing than anything above:** the
+passed Luma listings are still live with Cohort 5 44 days out and the Consultants day 36; STATE.md task
+4 is the one item that unblocks rule 4; and backlog 22, outcomes for the most recent cohorts, is still
+the biggest piece of proof the site is missing.
 
 ### 14 Dec 2026 (20:00 UTC cycle) - SHIPPED. The wrong-college reading came back a third time, named a third college, and the last surface of ours still putting a passed college in the present tense was the evergreen page that ranks for the question. One FAQ answer on the Agentic programme page; 1 of 72 built files changed, 1 JSON-LD string, 0 link destinations
 
