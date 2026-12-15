@@ -82,7 +82,7 @@ const bands = {
 ---
 
 <Hero
-  eyebrow="One day · Hands-on · An Oxford Experience"
+  eyebrow="One day · Hands-on · Oxford"
   title={homeHeadline}
   subline="One day in Oxford. One real task from your own work. A workflow that runs by the time you leave."
   motif
@@ -119,8 +119,8 @@ const bands = {
       <p>
         {
           upcoming.length > 0
-            ? 'Small enough that someone can walk over when you get stuck, and that you leave knowing everyone in the room.'
-            : 'The next date is not fixed yet. Leave your email and you will hear the date and venue as soon as they are.'
+            ? 'Small rooms - someone is always on hand when you get stuck.'
+            : 'Dates are not fixed yet - leave your email and you will hear first.'
         }
       </p>
     </div>
@@ -152,19 +152,11 @@ const bands = {
   <div class="wrap">
     <div class="section-head" data-reveal>
       <hr class="dash" />
-      <h2 id="why">Three reasons this is not another AI talk</h2>
-      {/* The stakes, stated without a manufactured deadline. */}
+      <h2 id="why">Not another AI talk</h2>
+      {/* The ladder, all three rungs and in order (message house s2). */}
       <p>
-        The tools improve every month. The ability to actually build with them does not improve on its own,
-        and the distance between the two is what widens.
-      </p>
-      {/* The ladder, all three rungs and in order. Stopping at "hours back" sells
-          efficiency, which is a commodity; the third rung is the thing senior
-          people actually want. */}
-      <p>
-        So the day is narrow on purpose. You automate the routine work that currently eats your week, that
-        gives you hours back, and you spend those hours on the work only you can do. The automation is never
-        the point. What the reclaimed time is for is the point.
+        You automate the routine work that eats your week, you get hours back, and you spend them on the
+        work only you can do. That last part is the point.
       </p>
     </div>
 
@@ -174,8 +166,7 @@ const bands = {
         <h3>You build, we facilitate</h3>
         <ul class="squares">
           <li>Three build cycles, not three lectures</li>
-          <li>One task you already do by hand every week</li>
-          <li>No stretch of talk runs past twenty-five minutes</li>
+          <li>No talk runs past 25 minutes</li>
         </ul>
       </div>
 
@@ -188,9 +179,8 @@ const bands = {
             claim against a cohort it was never true of. What does not change is
             the entry standard and the condition everyone arrives in. */}
         <ul class="squares">
-          <li>Senior operators and engineers alike, no beginners</li>
-          <li>Everyone arrives fluent at prompting, still doing the work by hand</li>
-          <li>Small enough that you leave knowing everyone in it</li>
+          <li>People who use AI daily but still do the work by hand</li>
+          <li>Small enough that you leave knowing everyone</li>
         </ul>
       </div>
 
@@ -201,9 +191,8 @@ const bands = {
             underplayed it. It is the one concession the copy makes in public,
             and it is what signals judgement rather than enthusiasm. */}
         <ul class="squares">
-          <li>A workflow running against your own task, not a demo</li>
-          <li>Scout, drafter, reviewer - so you can build the next one alone</li>
-          <li>A sense of what to leave alone, which is most of the skill</li>
+          <li>A workflow running on your own task, not a demo</li>
+          <li>The pattern to build the next one alone</li>
         </ul>
       </div>
     </div>
@@ -212,9 +201,8 @@ const bands = {
         can forward this page to their COO. "No coding required" on its own reads
         as "not serious" to a technical buyer, so it is never left on its own. */}
     <p class="why__reliability" data-reveal>
-      No coding required, and nothing hand-waved. Engineers are welcome here and some of the room usually
-      builds AI for a living, so part of the day goes on where these things break: which steps fail quietly,
-      how you would notice, and what you constrain so a bad run cannot do any damage.
+      No coding needed, and nothing hand-waved - we also cover where these workflows break and how you would
+      notice.
     </p>
   </div>
 </section>
@@ -276,8 +264,7 @@ const bands = {
               on the event pages, where anything added beside the booking form is
               a call Drummond reserves. */}
           <p>
-            Named and attributed, because specific beats polished. They are collected on the{' '}
-            <a href={paths.testimonials()}>outcomes page</a>.
+            More on the <a href={paths.testimonials()}>outcomes page</a>.
           </p>
         </div>
         <div class="grid grid--2">
@@ -351,11 +338,7 @@ const bands = {
               count is derived, so the sentence is now derived with it - the same
               singular branch the events index already uses for its meta description. */}
           <p class="capture__copy">
-            {upcoming.length === 0
-              ? 'You will get the date, venue and booking link as soon as the next one is set.'
-              : upcoming.length === 1
-                ? 'The date above is open for booking. Leave your email and you will hear about the ones after it as soon as the dates are set.'
-                : 'The dates above are open for booking. Leave your email and you will hear about the ones after them as soon as the dates are set.'}
+            Leave your email and you will hear about new dates first.
           </p>
         </div>
         <NewsletterForm label="Hear about new dates first" />
