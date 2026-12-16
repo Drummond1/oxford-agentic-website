@@ -11,7 +11,7 @@ capsule: >-
   in advance what better looks like, and plan for week two.
 author: drummond-gilbert
 publishDate: "2026-07-30T09:00:00+01:00"
-updatedDate: "2026-11-18T09:30:00+00:00"
+updatedDate: "2026-12-16T08:30:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 ---
@@ -41,6 +41,14 @@ Be precise about which kind of better you are claiming, too. On small tasks AI h
 ## Build the check into the workflow
 
 The reason pilots lose trust is a bad output that nobody caught. A pipeline that drafts and then explicitly reviews its own draft against a stated standard catches far more than one that drafts and stops, and it leaves you a record of what was checked. Where the output is wrong in a way that would be expensive and hard to spot, that is a signal to keep the human step, not to try harder.
+
+## What if it works on your examples and fails on the real thing?
+
+The examples you build with are the ones you reached for, and you reached for the ones you understand. A pilot that handles those has proved it can do the version of the task you had in mind. Real work brings the other version: the supplier who sends a photograph of an invoice, the request buried in the third paragraph of an email, the file somebody renamed. None of that is an edge case to the person whose job it is. It is Tuesday.
+
+So before anyone relies on it, run it over a stack of the real thing - a fortnight of it, oldest and oddest included, sorted by nobody. You are not looking for a pass rate. You are looking for the shape of what it gets wrong, because that is what tells you whether the fix is a line in the written standard, another step in the chain, or a human on that one kind of input.
+
+This is not the same failure as a workflow that was right and quietly stopped being right, which you catch by [watching it](/guides/how-to-notice-when-an-ai-workflow-is-wrong/). A pilot that has only ever run on examples you chose yourself was never right. It was untested, and this is the cheapest week to find that out.
 
 ## Plan for week two
 

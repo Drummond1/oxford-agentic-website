@@ -5291,7 +5291,141 @@ Status: `todo` · `blocked` (why) · `doing`
 
 
 
+202. `todo` (loop-actionable in principle, **measured in the cycle that opened it and deliberately not
+    taken in the same commit**; found 16 Dec 2026 in the 08:00 UTC cycle) - **nothing on this site tells a
+    reader that the examples they build with are a sample they selected.** Counted over the 72 built pages
+    before this cycle's change: `messy` **0**, `edge case` **0**, `worked once` **0**, `small batch` **0**,
+    `test it on` **0**, and the five pages carrying `real data` all use it for something else - the Coding
+    day's curriculum, in-house versus cohort, and sign-off before an agent touches live records. The idea
+    now exists once, on `how-to-run-an-ai-pilot-that-survives`, where the pilot's first real week is the
+    page's own subject.
+    - **Why the rest was not taken in the same commit, and it is the condition rather than a date.** The
+      obvious second home is `how-to-choose-your-first-agentic-task`, whose test 3 is *"you can check the
+      output at a glance"* and whose test 5 is *"getting it wrong is affordable"* - both about the task,
+      neither about the inputs you try it on. A sentence there would have to say that the examples you
+      bring are part of the choice, which is a change to a five-test structure that has been stable since
+      July and reads as one argument. One page saying a thing well is worth more than three saying it
+      thinly, which is the rule backlog 193 and 195 both settled.
+    - **What would settle it**: a cycle finding the sentence in the choose-the-task guide that genuinely
+      wants it, or a GEO re-probe showing the answer is still not reachable after today.
+
 ## Shipped
+
+### 16 Dec 2026 (08:00 UTC cycle) - SHIPPED. The pilot guide tells you to scope one task, own it, define better, build the check and plan week two - and never says that the examples you built with are a sample you chose yourself. An answer engine declared the gap from the other side: nine competent sources on "it worked in the demo and failed on real data", every one of them answering an engineer. One section and one earned internal link; 5 of 236 built files changed, 1 new internal link, 0 new schema nodes, 0 facts
+
+**The change.** One `h2` and three paragraphs on
+`src/content/guides/how-to-run-an-ai-pilot-that-survives.md`: *"What if it works on your examples and
+fails on the real thing?"*, placed between *"Build the check into the workflow"* and *"Plan for week
+two"*, where the pilot's own chronology puts it. Plus `updatedDate`. Nothing else, and no existing
+sentence was reworded.
+
+**The evidence, and the shape of it is the argument.** The probe *"AI agent worked in the demo but
+fails on my real business data why"* returned this domain absent from nine sources - three
+`medium.com` pieces, `dev.to`, `whitebeardstrategies.com`, `precipitate.ai`, `gvmtechnologies.ai`,
+`dataxworks.com` and `decodingml.substack.com`. **That field is not walled**: no institutional
+publisher, no platform vendor writing about its own product, which is this log's own winnability
+test. What it is, is **addressed to somebody else**. The answer those nine give is schema drift on a
+Fabric table, input normalisation, argument validation, loop limits, eval harnesses, BLEU scores and
+a kill switch that works at 2am. The buyer this site serves built a workflow out of prompts and a
+written standard, has no schema and no retry budget, and reads that as a wall. This is the second
+instance of a pattern first recorded on 11 December about the undo button - *"published here four
+times and every one of them is addressed to someone with a repository"* - and naming it as a pattern
+is worth as much as the section.
+
+**What this site already held, and the census that proves the gap.** The parts were here:
+`how-to-choose-your-first-agentic-task` says pick a task whose output you can check at a glance,
+`how-to-notice-when-an-ai-workflow-is-wrong` says write the standard down and keep one input whose
+answer you already know, `where-the-human-goes-in-an-agentic-workflow` says put the person on the
+irreversible step. Counted over the 72 built pages before the change: `messy` **0**, `edge case`
+**0**, `worked once` **0**, `small batch` **0**, and all five pages carrying `real data` use it for
+something else. **So no page said the three things the new section says**: the examples you build
+with are the ones you reached for, a pass on them is not evidence about the work, and an unsorted
+fortnight of the real thing - oldest and oddest included - is the cheap test, read for the shape of
+what it gets wrong rather than for a pass rate. The census is recorded as backlog 202 with the second
+home deliberately not taken.
+
+**Why that guide and not `how-to-notice-when-an-ai-workflow-is-wrong`.** The notice guide's four
+cases are all workflows that were right and stopped being right - the process changed, the
+instruction changed, nothing changed and the answer did anyway, nobody is watching in August. This is
+the case where it was **never** right, only untested, and that distinction is what the new section's
+last paragraph says and what earns the one new link to that guide. Crowding was checked first: the
+pilot guide carried 835 words of `<main>` and six content `h2`s before the change and 1,060 and seven
+after, and it had not been touched since 18 November, while the notice guide has taken three new
+sections since 11 December, plus its FAQ flag.
+
+**Blast radius, measured by building the tree twice.** A pristine build of `1fdfed2` against a build
+of this commit: **5 of 236 files differ**.
+`dist/guides/how-to-run-an-ai-pilot-that-survives/index.html` (the section, the new link, `dateModified`
+and the byline date), `dist/guides/index.html` (the card's "Updated November 2026" becoming "Updated
+December 2026" - one string), `llms-full.txt` (the same date line plus the section's prose, which is
+the point: whatever this site publishes, the engines and the assistant read), and the two sitemaps'
+`lastmod`. **No other page changed.**
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, before and after. After: 72 pages,
+**3,806 internal links resolve** (3,805 before - the one new link), 72 pages schema-valid, 27 Event
+nodes, 26 `FAQPage` nodes, **1,736 resolving graph references** (unchanged, correctly: a prose link
+adds no graph node), 62 well-formed breadcrumb trails, all titles and descriptions unique, and all six
+date assertions pass with the same counts as the baseline. `faqFromHeadings` was deliberately **not**
+flipped on this guide: one question heading among six statements is not an FAQ, which is the condition
+written into the field's own comment in `src/content.config.ts`. The 13 outbound "failures" are the
+egress proxy refusing all thirteen hosts (`0/13 reachable`), as on every cycle since 12 October, and
+are not findings. `npm run check` (astro check) still asks for an interactive install and was not run,
+as on every previous cycle.
+
+**The changed page was inspected in a headless browser**, served from `dist` at 375, 768 and 1280px at
+`deviceScaleFactor: 2`: **200 at all three widths, zero horizontal overflow at every width, exactly one
+`h1`, zero images without `alt`, zero uncaught page errors**, canonical
+`https://oxfordagentic.com/guides/how-to-run-an-ai-pilot-that-survives/`, no `robots` meta, nine `h2`s
+with the new one reading back out of the DOM at all three widths, and the new prose link resolving to
+`/guides/how-to-notice-when-an-ai-workflow-is-wrong/`. Screenshots confirm the section sets in the same
+Newsreader `h2` and body style as its neighbours, wrapping to three lines at 375 and two at 1280, with
+no layout change above or below it.
+
+**IndexNow blast radius.** `node scripts/indexnow-ping.mjs --dry-run` on this commit's files prints
+**2 URLs**, `/guides/how-to-run-an-ai-pilot-that-survives/` and `/guides/`, and both genuinely moved.
+`IMPROVEMENTS.md` and the two `seo-data/` files fall in the no-URL regex. Submission is not indexing
+and is not claimed as such. Backlog 201 (the event route's 61-for-9 mapping) was read and
+**deliberately not taken**: it is a change to the deploy path and deserves its own commit, which is
+the condition the item itself sets.
+
+**Board state before anything was touched.** The checkout arrived with HEAD `1fdfed2` matching
+`origin/main` and the tree clean. `Deploy to GitHub Pages` and `CI` both `completed/success` for
+`1fdfed2` at 02:08 UTC, **nothing queued and nothing in progress**. **Production could not be read** -
+`oxfordagentic.com` is refused by the egress proxy (CONNECT 403 via `curl`, and the hostname does not
+resolve for the fetch tool), as on every cycle since 12 October - so deployment state came from the
+Actions API and every inspection ran against a local preview of the same SHA. **No event fact was read
+or touched**: no date, venue, capacity, price or availability, and `luma.com` is refused the same way.
+
+**Four GEO axes, four absences, three new and one stated re-probe.** The index was read first and the
+neighbours checked after: axis 4, *"what to write in an AI agent's instructions that you would not say
+to a new employee"*, is `G-45` asked in a different framing 20 hours after the 15 December 20:00 cycle
+queued it, and is written up as a re-probe rather than counted as new. It stays `NEEDS INPUT`, with one
+new piece of field evidence - `learn.microsoft.com`'s Copilot Studio guidance now sits at the top of
+that field, so "no institutional publisher anywhere" gains a platform vendor's documentation beside it,
+and the rule-7 reason it is unwritten is untouched. The two declines are **closed outright rather than
+queued**, because neither needs an input: *"how many AI agents does a small business actually need"* is
+a winnable field of nine vendors selling the agents they are counting, and it closes anyway because
+`scout-drafter-reviewer-pattern` already publishes this site's answer one level down and because sizing
+an implementation is what Drummond's standing decision keeps this site out of; *"what should I do with
+the time an AI workflow gives back"* closes on both gates, a settled consensus from Atlassian,
+Freshworks, dscout and three Substacks, asked by a buyer who already has the workflow running. Full
+tables in `seo-data/geo-citations.md`; the index now reproduces at **1,047 distinct strings**. **No new
+off-page host was worth recording** - practitioner blogs, affiliate sites and one vendor's
+documentation, none of them a publication that takes a contributed piece - so `outreach/review-list.md`
+is unchanged this cycle. Nothing contacted.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` carries **no `READY` row** - every
+live row is `NEEDS INPUT` - so under the file's own gate nothing publishes. Guides published in the
+Monday-Sunday week of 14-20 December 2026 (Europe/London), counted by `publishDate` across
+`src/content/guides/*.md`: **zero**. This cycle's change is a section on a guide published 30 July, which
+is a refresh and not a publication.
+
+**Search Console: unavailable from the cloud.** `seo-data/` holds no `search-console-latest.json` or
+`.md`, so `GSC_SERVICE_ACCOUNT_KEY` is still unset and the export workflow is still writing nothing by
+design; the newest reading on disk is `seo-data/2026-12-04-search-console.md` and no export newer than it
+exists. Nothing was estimated. STATE.md task 4 remains the blocker. The 4 December reading was used only
+as context, and not as evidence for this change: `how-to-run-an-ai-pilot-that-survives` is not in its
+top-10 pages table, so this is a rule-5 cycle and says so.
 
 ### 16 Dec 2026 (02:00 UTC cycle) - SHIPPED. The guide whose whole subject is which of our days run and when already named the 20 January day, its buyers and its venue, and already linked its event page - and tagged two of the four lines, missing the nearest day on sale. One frontmatter line; 4 of 236 built files changed, 1 new internal link, 1 new `Course` node in `Article.about`, 0 words of body copy, 0 facts
 

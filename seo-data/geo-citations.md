@@ -22,7 +22,7 @@ silently hid the rest. Read both:
       grep -oE '^\| [^|]{15,} \| *\*\*(No|Yes|YES)' seo-data/geo-citations.md | sed -E 's/^\| //; s/ \| *\*\*(No|Yes|YES)$//'; } \
       | sed 's/\*\*//g' | sort -u
 
-That prints **1,043 distinct question strings** (recounted 16 December 2026, 02:00 cycle, after that cycle's four rows, all four uncited and only one of the four a new axis; it read 1,039 immediately before them, recounted on 15 December at 20:00 cycle, after that cycle's four new axes, all four uncited; it read 1,035 immediately before them, recounted at 14:00, after that cycle's four new axes, all four uncited; it read 1,031 immediately before them, recounted at 08:00, after that cycle's four new axes; it read 1,027 immediately before them, recounted at 02:00, after that cycle's five rows - four new axes and one stated re-probe; it read 1,022 immediately before them, recounted on 14 December at 20:00 after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
+That prints **1,047 distinct question strings** (recounted 16 December 2026, 08:00 cycle, after that cycle's four rows, all four uncited, three new axes and one stated re-probe of `G-45`; it read 1,043 immediately before them, recounted at 02:00, after that cycle's four rows, all four uncited and only one of the four a new axis; it read 1,039 immediately before them, recounted on 15 December at 20:00 cycle, after that cycle's four new axes, all four uncited; it read 1,035 immediately before them, recounted at 14:00, after that cycle's four new axes, all four uncited; it read 1,031 immediately before them, recounted at 08:00, after that cycle's four new axes; it read 1,027 immediately before them, recounted at 02:00, after that cycle's five rows - four new axes and one stated re-probe; it read 1,022 immediately before them, recounted on 14 December at 20:00 after that cycle's four new axes; it read 1,018 immediately before them, recounted at 14:00 after that cycle's four new axes; it read 1,014 immediately before them, recounted at 08:00 after that cycle's four rows - three new axes and one stated re-probe; it read 1,010 immediately before them, recounted at 02:00, after that cycle's four rows; it read 1,006 immediately before them, recounted on 13 December at 20:00 after that cycle's four rows; it read 1,002 immediately before them, recounted at 14:00 after that cycle's six rows; it read 996 immediately before them, recounted at 08:00 after that cycle's four rows; it read 992 immediately before those, recounted at 02:00 after that cycle's five rows; it read 987 immediately before them, and 983 on 12 December at 20:00, after
 that cycle's four rows were appended; it read **983** immediately before them, and 974 at 02:00, after that cycle's four
 rows were appended; it read 970 on 11 December at 20:00, 966 at 14:00, 962 at 08:00, 958 at 02:00, 954 on 10 December at 20:00, 950 at 14:00 and 917 on 8 December at
 14:00, and the cycles between have added rows, so recount rather than carrying a figure forward). It is long, and reading it in full is still the job: the
@@ -72,6 +72,51 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-16 (08:00 UTC cycle) - FOUR AXES, FOUR ABSENCES, THREE NEW AND ONE STATED RE-PROBE - AND THE ONE ACTED ON IS THE FAILURE THIS SITE'S PILOT GUIDE NEVER NAMED: THE WORKFLOW THAT PASSES ON THE EXAMPLES YOU CHOSE AND FALLS OVER ON THE FIRST WEEK OF REAL WORK. THE FIELD ANSWERS IT, IN FULL, TO SOMEBODY WITH A SCHEMA AND A RETRY LIMIT
+
+Engine: web search (ranked sources), run 16 December 2026. The index was read before the probes
+and the neighbours checked after: **three of the four strings are new to the 1,043 already indexed,
+and axis 4 is a near-exact re-probe of `G-45`**, put 20 hours earlier by the 15 December 20:00 cycle
+in different words. It is written up as a re-probe rather than counted as new.
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| AI agent worked in the demo but fails on my real business data why | **No** (0 of 9) | `medium.com` in three slots (one of them a Microsoft Fabric schema-drift piece), `dev.to`, `whitebeardstrategies.com`, `precipitate.ai`, `gvmtechnologies.ai`, `dataxworks.com`, `decodingml.substack.com` - practitioner and consultancy blogs, **no institutional publisher and no platform vendor writing about its own product** | **New axis, ACTED ON.** See below |
+| how many AI agents does a small business actually need, one agent or several | **No** (0 of 9) | `predictableprofits.com`, `lilachbullock.com`, `setupbots.com`, `myaiagentarmy.com`, `agent-finder.co`, `rubenghosh.com`, `clickzai.com`, `rangemaxtech.com.ng`, `cto.new` - nine agent-build vendors and affiliate blogs, every one of them selling the agents it is counting | **New axis, closed.** Winnable field, and this site's published answer already runs underneath it: `scout-drafter-reviewer-pattern` argues narrow steps over one clever prompt, which is the same answer at the level this site works at. The counting framing ("3-5 agents within 90 days", "5 in July and 500 in December") is an implementation-sizing question, and sizing an implementation is what this site deliberately does not sell |
+| what should I do with the time an AI workflow gives back to my team | **No** (0 of 9) | `atlassian.com`, `freshworks.com`, `dscout.com`, `hatchworks.com`, `deliberatedirections.com`, `ziplyne.agency`, `aiready.app`, two Substacks | **New axis, closed on both gates.** The engine assembled a settled consensus - name the owner and the metric before launch, do not let it drift, be careful about reading saved minutes as headcount - and a page here would restate it. The converting half fails too: a buyer asking this already has the workflow running. Distinct from the measurement axis probed twice before (*"how do I measure whether an AI workflow actually saved time"*, declined 2 Dec), which asks whether the time is real rather than where it should go |
+| what to write in an AI agent's instructions that you would not say to a new employee | **No** (0 of 9) | `learn.microsoft.com` (Copilot Studio guidance), `voltagecontrol.com`, `dev.to`, `linkedin.com/pulse`, `talkable.so`, `workclaw.com`, `glorytecks.com`, `emergent.sh`, `garimadua.medium.com` | **Re-probe of `G-45`**, queued 15 December. Stays `NEEDS INPUT`, with one piece of field evidence added: asked in the new-hire framing rather than the brief framing, a **platform vendor's own documentation** enters the field at the top, which the 15 December reading did not have. Everything else holds - practitioner blogs and template lists, no institutional publisher - and so does the reason it is not written: rule 7 |
+
+**Axis 1 is the one that earned a change, and the argument is who the field is talking to.** Nine
+sources, all of them competent, and the answer they give is an engineering answer: schema drift on a
+Fabric table, input normalisation, argument validation, loop limits, eval harnesses, BLEU scores, a
+kill switch that works at 2am. The buyer this site serves built a workflow out of prompts and a
+written standard, has no schema and no retry budget, and reads that answer as a wall. The same shape
+was recorded on 11 December about the undo button - *"published here four times and every one of them
+is addressed to someone with a repository"* - and this is the second instance of it, which is worth
+stating plainly: **this field is not walled, it is addressed elsewhere.**
+
+**What this site held, and what it did not.** The material was already here in pieces:
+`how-to-choose-your-first-agentic-task` says pick a task whose output you can check at a glance,
+`how-to-notice-when-an-ai-workflow-is-wrong` says write the standard down and keep one input whose
+answer you already know, `where-the-human-goes-in-an-agentic-workflow` says put the person on the
+irreversible step. What **no page said** is that the examples you build with are a sample you
+selected, that a pass on them is not evidence about the work, and that the cheapest week to find out
+is before anyone relies on it. Counted over the 72 built pages before the change: `messy` 0,
+`edge case` 0, `worked once` 0, `small batch` 0, and the five pages carrying `real data` all use it
+for something else (the Coding day's curriculum, in-house versus cohort, sign-off before an agent
+touches live records). So the gap was real and the home was obvious: the pilot guide, whose whole
+subject is the fortnight where a build meets the organisation.
+
+**The verdict on each of the other three is a decline, and two of them are closures rather than
+queue rows**, because neither needs an input from Drummond: axis 2's honest answer is already
+published one level down, and axis 3 is a management question this site is not a source on. Both go
+into the closed table in `guide-pipeline.md` so they are never re-pitched. Axis 4 stays queued where
+it already was.
+
+**No new off-page host was worth recording.** The three fields are practitioner blogs, affiliate
+sites and one vendor's documentation; none is a publication that takes a contributed piece from a
+named practitioner, which is the bar this list applies. Nothing contacted.
 
 ## 2026-12-16 (02:00 UTC cycle) - FOUR AXES, FOUR ABSENCES, AND ONLY ONE OF THE FOUR IS NEW. THE HONEST HEADLINE IS THE CHECK, NOT THE RESULT: TWO OF THE FOUR WERE ALREADY IN THE INDEX AND ARE WRITTEN UP AS RE-PROBES. THE ONE NEW AXIS IS THE NATIONAL, UNDATED, COURSE-FINDING QUERY FOR THE LINE THAT SELLS THE NEXT DAY ON SALE, AND THE ENGINE ANSWERED IT WITH *"I FOUND NO COURSE AIMED SPECIFICALLY AT CONSULTANTS"*
 
