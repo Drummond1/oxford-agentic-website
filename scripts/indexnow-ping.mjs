@@ -15,6 +15,8 @@
  *   src/content/team/x.md        -> /team/<slug>/ and /team/, plus /about/ if
  *                                   that file is the host's
  *   src/pages/a/b.astro (static) -> /a/b/, if it is in the sitemap
+ *   src/pages/x/[slug].astro     -> every /x/... URL in the sitemap, for the four
+ *                                   routes whose output is confined to one prefix
  *   any template/config/style change -> every URL in the sitemap, since every
  *   page was rebuilt
  *
@@ -143,9 +145,49 @@ const SINGLE_PAGE_SOURCES = new Map([
   ['src/pages/testimonials/[...slug].astro', '/testimonials/'],
 ]);
 
+/**
+ * The dynamic routes whose output is confined to one URL prefix. A change to one
+ * of these template files rebuilds only the pages that route builds, so the
+ * whole-site bucket over-submits by the whole rest of the site. `withIndex` says
+ * whether the route also builds the section's own index page: the two `[...slug]`
+ * routes emit it from the entry their getStaticPaths returns with no slug, and
+ * the two `[slug]` routes do not, because `events/index.astro` and
+ * `bootcamps/index.astro` are separate files that map to those URLs themselves.
+ *
+ * Measured 16 December 2026 by appending a comment to each template in turn and
+ * rebuilding against a sha256 snapshot of all 236 built files. Files that differ,
+ * against 61 sitemap URLs submitted before this map existed:
+ *
+ *   events/[slug].astro      9  - the 9 event pages, and /events/ byte-identical
+ *   bootcamps/[slug].astro   4  - the 4 programme pages, /bootcamps/ identical
+ *   guides/[...slug].astro  33  - the 32 guides and /guides/
+ *   team/[...slug].astro     9  - the 8 profiles and /team/
+ *
+ * No route moved llms.txt, llms-full.txt or either sitemap, which is the other
+ * half of the measurement: a template cannot change what the content files say.
+ *
+ * Keys are exact paths on purpose, as in `SINGLE_PAGE_SOURCES` above. A route
+ * renamed without touching this map falls through to the whole-site bucket,
+ * which over-submits rather than submitting nothing - the safe direction, and
+ * the reason this is a map of literals rather than a pattern over src/pages.
+ */
+const ROUTE_PREFIXES = new Map([
+  ['src/pages/events/[slug].astro', { prefix: '/events/', withIndex: false }],
+  ['src/pages/bootcamps/[slug].astro', { prefix: '/bootcamps/', withIndex: false }],
+  ['src/pages/guides/[...slug].astro', { prefix: '/guides/', withIndex: true }],
+  ['src/pages/team/[...slug].astro', { prefix: '/team/', withIndex: true }],
+]);
+
+// Prefixes collected from this push, resolved against the sitemap once below.
+const prefixCandidates = [];
+
 for (const file of changed) {
   if (SINGLE_PAGE_SOURCES.has(file)) {
     pageCandidates.add(`https://${HOST}${SINGLE_PAGE_SOURCES.get(file)}`);
+    continue;
+  }
+  if (ROUTE_PREFIXES.has(file)) {
+    prefixCandidates.push(ROUTE_PREFIXES.get(file));
     continue;
   }
   const page = file.match(/^src\/pages\/((?:[a-z0-9-]+\/)*)([a-z0-9-]+)\.astro$/);
@@ -243,9 +285,20 @@ for (const file of changed) {
   }
 }
 
-if (!wholeSite && pageCandidates.size > 0) {
-  const inSitemap = new Set(await allSitemapUrls());
+if (!wholeSite && (pageCandidates.size > 0 || prefixCandidates.length > 0)) {
+  const sitemap = await allSitemapUrls();
+  const inSitemap = new Set(sitemap);
   for (const url of pageCandidates) if (inSitemap.has(url)) urls.add(url);
+  for (const { prefix, withIndex } of prefixCandidates) {
+    const base = `https://${HOST}${prefix}`;
+    for (const url of sitemap) {
+      if (url === base) {
+        if (withIndex) urls.add(url);
+      } else if (url.startsWith(base)) {
+        urls.add(url);
+      }
+    }
+  }
 }
 
 const urlList = wholeSite ? await allSitemapUrls() : [...urls];

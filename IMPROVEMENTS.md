@@ -5274,7 +5274,11 @@ Status: `todo` · `blocked` (why) · `doing`
       `what-you-can-build-in-one-day-with-ai` is untouched and still needs the positioning sentence
       this item describes.
 
-201. `todo` (loop-actionable, small, **measured on this cycle's own change**; found 15 Dec 2026 in the
+201. `done` **16 Dec 2026 (20:00 UTC cycle), and widened to four routes on its own measurement** - the
+    map is `ROUTE_PREFIXES` in `scripts/indexnow-ping.mjs`, and the events route submits 9 instead of 61.
+    The other three templates had the same defect and were measured the same way: bootcamps 4, guides 33,
+    team 9. `src/pages/og/[key].png.ts` is the remainder, unmeasured and left in the whole-site bucket.
+    (loop-actionable, small, **measured on this cycle's own change**; found 15 Dec 2026 in the
     20:00 UTC cycle) - **a change to the event route submits all 61 URLs to IndexNow, and that route
     builds 9 pages.** `scripts/indexnow-ping.mjs` maps `src/pages/events/[slug].astro` into the
     whole-site bucket, because its page regex cannot match a filename containing `[slug]` and the file is
@@ -5328,6 +5332,97 @@ Status: `todo` · `blocked` (why) · `doing`
       taking bookings either way.
 
 ## Shipped
+
+### 16 Dec 2026 (20:00 UTC cycle) - SHIPPED. A change to any one of four page templates told IndexNow that all 61 pages had moved. Measured route by route against a hash of every built file, those four templates move 9, 4, 33 and 9 pages, and nothing else. One map in `scripts/indexnow-ping.mjs`, 0 of 236 built files changed, 0 published bytes, and the submission for this commit is nothing at all
+
+**Why this is not a Search Console cycle.** No reading newer than
+`seo-data/2026-12-04-search-console.md` exists in `seo-data/`, and that one has been worked twice
+already. The `Search Console export` workflow ran green at 16:14 UTC today and exported nothing, which
+is what it does until `GSC_SERVICE_ACCOUNT_KEY` is set: STATE.md task 4 is still the blocker, and it is
+still ten minutes of Drummond's time. **No number was estimated and none was invented.**
+
+**What the probes said.** Four axes, all four new to the 1,056-string index, all four uncited, and all
+four declined on the **same** gate rather than four different ones: every field is owned by somebody
+writing about their own product, their own rulebook or their own directory - Salesforce defining the
+category it sells into, the WooCommerce plugin estate documenting its own plugins, ICAEW, ACCA and the
+SRA publishing their own codes, and one directory holding eight of seventeen slots on the consultancy
+question. **No row was added to the guide pipeline**, and the reason is worth stating because it breaks
+this log's recent pattern: the last three cycles queued rows blocked on a fact only Drummond holds,
+whereas none of tonight's four is blocked on a fact. They are blocked on who owns the field, and no
+answer from Drummond would move any of them. The full tables are in `seo-data/geo-citations.md`.
+
+**So the change came from the backlog, and it is backlog 201, opened on 15 December by the cycle that
+found it and deliberately left for its own commit.** `scripts/indexnow-ping.mjs` maps a changed file to
+the URLs that moved. A file it does not recognise falls to the whole-site bucket, which is right for a
+layout, a component or a style, because any of those can move any page. Four dynamic page templates
+were falling there too, and they cannot: each one builds the pages under one prefix and nothing else.
+
+**The measurement, and it is the whole argument.** A sha256 of all 236 built files was taken from a
+clean build. Each of the four templates was then edited in turn with an appended HTML comment, rebuilt,
+and the hashes diffed:
+
+| Template | Built files that differ | Submitted before | Submitted now |
+|---|---|---|---|
+| `src/pages/events/[slug].astro` | 9, the event pages | 61 | 9 |
+| `src/pages/bootcamps/[slug].astro` | 4, the programme pages | 61 | 4 |
+| `src/pages/guides/[...slug].astro` | 33, the 32 guides and `/guides/` | 61 | 33 |
+| `src/pages/team/[...slug].astro` | 9, the 8 profiles and `/team/` | 61 | 9 |
+
+**The two `[slug]` routes do not move their own index page and the two `[...slug]` routes do**, which is
+why the map carries a `withIndex` flag rather than a bare prefix. `dist/events/index.html` and
+`dist/bootcamps/index.html` came back byte-identical, because `events/index.astro` and
+`bootcamps/index.astro` are separate files that already map to those URLs through the static page regex.
+The rest routes emit their index from the `getStaticPaths` entry with no slug, the same construction
+that earned `/testimonials/` its line on 15 November. **No template moved `llms.txt`, `llms-full.txt` or
+either sitemap**, which is the other half of the measurement: a template cannot change what the content
+files say.
+
+**Seven behaviours were re-run against the built sitemap to prove nothing else moved.** A guide content
+file still submits 2 URLs; an unrecognised component still submits all 61; an event *content* file still
+submits all 61, correctly, because the header call to action and the footer print the next cohort's date
+on every page and only an event file can move them; the event template together with `about.astro`
+submits 10, the union of both rules; a ledger-only commit still submits nothing; a no-argument run still
+submits all 61; and `/testimonials/` still submits its one URL.
+
+**Keys are exact paths, and that is a safety property rather than a style.** A route renamed without
+touching the map falls back to the whole-site bucket, so the failure mode is over-submission, never
+silence. The script's own comment already refuses to widen a pattern over `src/pages`, for that reason,
+and this map follows it.
+
+**Checks.** `npm run build` green, exit 0. Internal links **3,806 across 72 pages all resolve**; outbound
+70 self-links resolve; schema **72 pages valid, 27 Event nodes, 26 FAQPage nodes, 1,736 resolving graph
+references, all titles and descriptions unique**; all five date assertions pass. The 20 January 2027
+forecast is unchanged at 3 windows on 3 pages and 5 source files. The 13 outbound warnings and 0/13
+third-party reachability are the sandbox's egress policy, as on every cycle since 12 October.
+
+**The measurement that matters most for a deploy-path change: `dist` is byte-identical.** Against the
+sha256 snapshot taken before the edit, **0 of 236 built files differ, none added, none removed.** The
+script is not imported by the build and cannot be; it runs after the deploy. **And this commit's own
+IndexNow submission is nothing at all**, because `scripts/indexnow-ping.mjs` is already named in the
+script's own exclusion list, which is the correct answer for a commit that publishes no byte.
+
+**Inspected at 375px and 1280px** with headless Chromium against the built site served locally: the
+Consultants event page plus the four section indexes the mapped routes cover (`/events/`, `/bootcamps/`,
+`/team/`, `/guides/`). Ten page loads, all 200, **zero horizontal overflow and zero page errors**. The
+inspection is a formality on a change that moves no published byte, and it was run anyway because the
+standing rule makes it the condition of shipping.
+
+**Off-page: no new host, two new names declined.** `sra.org.uk` and `legalfutures.co.uk` are recorded in
+`outreach/review-list.md` as not routes, so no later cycle spends a find on them, together with one
+field declined on a standing decision rather than on its hosts: the consultancy directories would list
+us as an AI consultancy on somebody else's domain, which is the query cluster Drummond ruled out on
+13 September. **Nothing contacted, submitted, claimed, signed up for or paid for.**
+
+**Two standing checks could not run, as on every cycle since 12 October.** Neither `oxfordagentic.com`
+nor `luma.com` resolves from this session, so the live page could not be read and **no event fact could
+be re-verified against Luma**. Nothing shipped here asserts one. Deployment was followed through the
+Actions API, which is reachable.
+
+**What is left of this item, measured and not taken.** `src/pages/og/[key].png.ts` still falls to the
+whole-site bucket. It builds the Open Graph images, which are real published files and are not sitemap
+URLs, so the honest submission for a change to it is nothing - the same case as `rss.xml.ts` rather than
+this cycle's. It was left alone because it was not measured tonight, and a line in that map is worth
+only what its measurement is worth.
 
 ### 16 Dec 2026 (14:00 UTC cycle) - SHIPPED. The line selling the next day on sale is sold to people whose working material belongs to somebody else, and it was the only "bring your own work" line on this site that answered the confidentiality question on neither of its pages. Both siblings answer it on theirs. One FAQ on the Consultants programme page, every clause of it already published; 4 of 236 built files changed, 1 JSON-LD question, 0 new facts, 0 new link destinations
 

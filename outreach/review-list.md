@@ -11,6 +11,29 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle, and two new names declined so no later cycle spends a find on them.**
+  16 Dec 2026 (20:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing
+  contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+  - **`sra.org.uk` and `legalfutures.co.uk` - NEW names in the log, both declined.** They came back on
+    the professional-body probe, the SRA with its warning notice of 17 August 2026 and Legal Futures
+    with commentary on it. The SRA is a regulator publishing its own rulebook, which is not a host for
+    anybody's listing, and Legal Futures covers the legal services market rather than training days for
+    the people who buy them. Neither is a route, and both are written down here so the next cycle that
+    probes a regulated-profession question does not spend a find rediscovering them.
+  - **Already on this list, so not refiled**: `icaew.com` (six slots on the same probe) and
+    `accaglobal.com` (four), both filed earlier as publishers rather than hosts; `clutch.co` (eight
+    slots on the consultancy probe); `consultancy.uk`; `salesforce.com` (five); `sage.com`;
+    `enterprisenation.com`; `zapier.com`; `clickup.com`; `ionos.co.uk`.
+  - **One field declined on a standing decision rather than on its hosts, and it matters for this
+    list.** The consultancy probe's field is one directory's ranked lists of AI consultancies. Even if a
+    listing there were offered, it sits inside the query cluster Drummond ruled out on 13 September: do
+    not target agentic AI providers, consultants, services or companies. A directory entry describing us
+    as an AI consultancy would do exactly that, on somebody else's domain, where we could not take it
+    back. **Do not pursue `clutch.co` or `consultancy.uk` as hosts**, whatever their domain strength.
+  - **Unchanged and still Drummond's call**, from earlier cycles: the Eventbrite listing and the
+    LinkedIn Company Page, both with copy drafted in `outreach/submission-drafts.md`.
+    `Organization.sameAs` is still empty - backlog 2b, and still the one item on this list that moves the most.
+
 - **One new host, and it needs Drummond's call rather than the loop's; one more declined by name.**
   16 Dec 2026 (02:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing
   contacted, submitted, claimed, signed up for or paid for, and no account was made.**
