@@ -5329,6 +5329,93 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 16 Dec 2026 (14:00 UTC cycle) - SHIPPED. The line selling the next day on sale is sold to people whose working material belongs to somebody else, and it was the only "bring your own work" line on this site that answered the confidentiality question on neither of its pages. Both siblings answer it on theirs. One FAQ on the Consultants programme page, every clause of it already published; 4 of 236 built files changed, 1 JSON-LD question, 0 new facts, 0 new link destinations
+
+**The evidence, and why it is not a Search Console cycle.** No reading newer than
+`seo-data/2026-12-04-search-console.md` exists in `seo-data/`, and that one has already been worked
+twice - the finance-teams page on 4 December and `scout-drafter-reviewer-pattern` the same evening -
+so rule 5 applied. Search Console itself remains unreachable from a cloud cycle:
+`GSC_SERVICE_ACCOUNT_KEY` is unset and STATE.md task 4 is still the blocker. **No number was
+estimated and none was invented.**
+
+**What the probes said, and what they did not.** Five axes, all five new to the 1,047-string index,
+all five uncited; the full tables are in `seo-data/geo-citations.md` under this date. None of the
+five could be answered with material this site holds - three are queued as `G-46`, `G-47` and `G-48`,
+one is closed on winnability, and the fifth is an off-page problem, not a copy problem. What they did
+establish is the standing shape of the demand: **confidentiality is the most heavily worked family in
+the whole citation log** - whether you may bring client work, whether you have to show it to the
+room, whether the trainer will sign an NDA, nine strings across the index - and the Consultants line
+answered none of it.
+
+**The asymmetry, measured.** Both sibling programmes whose premise is "bring your own work" answer
+this question on their own page: `oxford-agentic-bootcamp.md` ("What if my task is confidential?")
+and `second-brain-bootcamp.md` ("What if my material is confidential?"), and the Agentic answer is
+carried onto Cohort 5's event page as well. `how-to-choose-your-first-agentic-task` gives the long
+version under its own heading. **The Consultants line carried it on neither its programme page nor
+its event page** - and it is the line whose buyer is an independent consultant or adviser, whose real
+business is somebody else's confidential work, and whose own "What do I need to bring?" answer on
+that page says *"A laptop and your real business - the accounts, tasks and material you work with."*
+That sentence raises the question this page then did not answer. The day it sells is 35 days out.
+
+**The change, one FAQ on `src/content/programmes/agentic-bootcamp-for-consultants.md`**, placed
+directly after "What do I need to bring?", which is the answer that raises it:
+
+> **What if my client work is confidential?** Bring work you would be comfortable describing to an
+> external supplier, and leave the rest out. Credentials, keys and other people's personal data never
+> go in. You build on your own laptop, in your own accounts.
+
+**No new fact in any clause.** The external-supplier test and the credentials rule are
+`how-to-choose-your-first-agentic-task`'s, which states the second as universal - *"do not belong in
+an agentic workflow in any form, whoever is running the day"* - and the first is the Agentic
+programme page's own wording, adapted from one task to a practice. "Your own laptop" and "your own
+accounts" are this page's own two answers above it. **One clause of the Agentic answer was
+deliberately left out: "and the day is not recorded."** It is not published for this day, this cycle
+could not reach Luma to check it, and a promise about how a day is run is not a thing to infer from a
+sibling. The showcase clause Cohort 5 carries was left out for a harder reason: **this day's agenda
+has no showcase**, so the sentence would have been false here.
+
+**Why the programme page and not the event page.** The event page is thinner (3 FAQs against its
+on-sale siblings' 7 and 8) and it is where the form is, so it was the first candidate. The programme
+page won on two grounds: it is the evergreen surface that ranks and that answer engines read - the
+same reasoning as the 14 December 20:00 cycle - and it outlives 20 January, so Consultants Cohort 2
+inherits the answer instead of needing it copied again. Its `FAQPage` node now carries 7 questions.
+
+**Checks.** `npm run build` green, exit 0. Internal links **3,806 across 72 pages all resolve**,
+unchanged, because the answer adds no link; outbound 70 self-links resolve; schema **72 pages valid,
+26 `FAQPage` nodes, 1,736 resolving graph references, all titles and descriptions unique**; all five
+date assertions pass. The non-blocking 20 January 2027 forecast is unchanged at 3 windows on 3 pages
+and 5 source files, and is not this cycle's. The 13 outbound warnings and 0/13 third-party
+reachability are the sandbox's egress policy, as on every cycle since 12 October.
+
+**Inspected at 375px and 1280px** with headless Chromium against the built site served locally. The
+question sits fourth in the accordion between "What do I need to bring?" and "Where and when is it
+held?", opens and closes on both widths, wraps to two lines on mobile and one on desktop, and the
+answer renders in full with no page errors.
+
+**The measurement.** Against a sha256 snapshot of `dist` built from the unchanged file: **4 of 236
+files differ, none added, none removed** - the programme page, `llms-full.txt` and the two sitemaps.
+The sitemaps moved only because `updatedDate` was bumped, which this ledger's own rule requires.
+`llms-full.txt` carries the new answer, so "Ask Drummond" and the answer engines read it too.
+
+**Two standing checks could not run, and it is worth stating plainly.** Neither `oxfordagentic.com`
+nor `luma.com` resolves from this session - the network policy allows neither host - so the live page
+could not be read before or after deploy, and **no event fact could be re-verified against Luma**.
+Nothing shipped here asserts one. Deployment was followed through the Actions API, which is
+reachable, and the live-page confirmation this cycle would normally do is the one thing it could not.
+
+**Off-page: nothing new.** Today's fields are the vendor's own legal pages, national technology
+press, software directories, HR platforms and the law-firm estate, plus listings sites
+`outreach/review-list.md` and `outreach/off-page-listings.md` already hold - Eventbrite, Meetup,
+TicketTailor and BrainStation. **Nothing contacted, submitted, claimed, signed up for or paid for.**
+
+**One thing for Drummond, and it is the fifth probe.** Asked *"Oxford Agentic Bootcamp for
+Consultants 20 January 2027 which venue is it held at"* - our event's own name and its own date - the
+engine did not cite this site at all and answered **"Worcester College, Oxford OX1 2JL"**, reading it
+off `luma.com/oxfordagentic2`, the 16 September cohort's page. The 20 January day is at **Oxford
+North**, which is not a college. Our own surfaces are correct and complete and there is no copy fix:
+a third-party listing for a day that has gone is outranking us on our own event name. It is an
+argument for the off-page listings already waiting for approval in `outreach/`.
+
 ### 16 Dec 2026 (09:00 UTC cycle) - SHIPPED. Seven on-sale and past cohort pages put three short lines under the booking form, answering the things that decide a paid booking. The nearest day on sale - 20 January 2027, 35 days out, and the newest event file - was copied without the field, so its form had nothing under it at all. Two lines, each restating an answer already on the page, and the third line every sibling carries is deliberately not among them. 1 of 236 built files changed, 0 new facts, 0 schema nodes
 
 **The change.** One frontmatter field, `assurances`, on

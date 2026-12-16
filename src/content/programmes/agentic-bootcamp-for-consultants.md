@@ -11,7 +11,7 @@ name: The Oxford Agentic Bootcamp for Consultants and Small Business Owners
 slug: agentic-bootcamp-for-consultants
 accent: gold
 order: 4
-updatedDate: "2026-12-15T12:00:00+00:00"
+updatedDate: "2026-12-16T14:00:00+00:00"
 shortPitch: A one-day bootcamp in Oxford for consultants and small business owners. Build the AI skills and workflows that run your week for you.
 serpTitle: Oxford Agentic Bootcamp for Consultants | One-day course
 metaPitch: A one-day Oxford bootcamp for consultants and small business owners. Build the AI workflows that run your week.
@@ -58,6 +58,22 @@ faqs:
     a: >-
       A laptop and your real business - the accounts, tasks and material you work with.
       What you build is what you use the following week.
+  # The day is built around your real business, and for an independent consultant
+  # most of that material belongs to a client. It is the objection that gates this
+  # booking and the one question this line answered on neither surface, while both
+  # sibling programmes whose premise is "bring your own work" answer it on theirs -
+  # the Oxford Agentic Bootcamp and the Second Brain Bootcamp. The wording is the
+  # Agentic page's, with `how-to-choose-your-first-agentic-task` behind it, adapted
+  # from one task to a practice. No new fact: the external-supplier test and the
+  # credentials rule are that guide's ("whoever is running the day"), and the
+  # laptop and the own accounts are this page's own two answers above. The Agentic
+  # answer's "the day is not recorded" clause is deliberately not carried across -
+  # it is not published for this day, and this cycle could not reach Luma to check.
+  - q: What if my client work is confidential?
+    a: >-
+      Bring work you would be comfortable describing to an external supplier, and leave
+      the rest out. Credentials, keys and other people’s personal data never go in. You
+      build on your own laptop, in your own accounts.
   - q: Where and when is it held?
     a: >-
       The 20 January 2027 date is at Oxford North on Thomas White Street, OX2 8GD, from 09:00 to 17:00.
