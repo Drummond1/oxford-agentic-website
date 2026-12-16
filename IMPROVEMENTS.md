@@ -5260,6 +5260,19 @@ Status: `todo` · `blocked` (why) · `doing`
       is a copy job, not a frontmatter one.
     - **What would settle it**: a cycle finding a sentence in another guide that genuinely wants that day
       behind it, or Drummond saying the Consultants day should be offered wherever the Agentic day is.
+    - **PARTLY TAKEN 16 Dec 2026 (02:00 UTC cycle), on the first of those two conditions, and the item
+      stays `todo`.** The sentence was found in `when-ai-executive-cohorts-run`, whose whole subject is
+      which of our days run and when. That guide already names the day, its audience and its venue in
+      prose and already links its event page - *"[20 January 2027](...) for consultants and small
+      business owners at Oxford North"* - and its `relatedProgrammes` listed two of the four lines.
+      Read against the one rule the field follows there, it was listing **the lines with a day on
+      sale**, and the Consultants line was the omission: Agentic (28 January) and Coding (4 March) were
+      tagged, Second Brain correctly was not because it has no day on sale, and the nearest day of the
+      three was missing. One frontmatter line. `<main>` inbound links to
+      `/bootcamps/agentic-bootcamp-for-consultants/` go **9 to 10, guides 2 to 3**, against 39 and 26
+      for the Agentic page, so the imbalance this item measures is barely dented and the item stands.
+      `what-you-can-build-in-one-day-with-ai` is untouched and still needs the positioning sentence
+      this item describes.
 
 201. `todo` (loop-actionable, small, **measured on this cycle's own change**; found 15 Dec 2026 in the
     20:00 UTC cycle) - **a change to the event route submits all 61 URLs to IndexNow, and that route
@@ -5279,6 +5292,119 @@ Status: `todo` · `blocked` (why) · `doing`
 
 
 ## Shipped
+
+### 16 Dec 2026 (02:00 UTC cycle) - SHIPPED. The guide whose whole subject is which of our days run and when already named the 20 January day, its buyers and its venue, and already linked its event page - and tagged two of the four lines, missing the nearest day on sale. One frontmatter line; 4 of 236 built files changed, 1 new internal link, 1 new `Course` node in `Article.about`, 0 words of body copy, 0 facts
+
+**The change.** `agentic-bootcamp-for-consultants` added to `relatedProgrammes` in
+`src/content/guides/when-ai-executive-cohorts-run.md`, and `updatedDate` with it. Nothing else.
+
+**Why that guide and not another, which is the whole argument.** Backlog 200 measured on 15 December
+that the Consultants line is reached from **1 of 32 guides** by `relatedProgrammes` and from **9**
+pages by `<main>` link, of which 2 are guides, against 23 and 39/26 for the flagship - and it declined
+to link anything, on backlog 193's rule that a link is earned by the sentence it sits in. This cycle
+found the sentence rather than inventing one. `when-ai-executive-cohorts-run` already publishes
+*"Three 2027 days are on sale: [20 January 2027](/events/oxford-agentic-bootcamp-for-consultants-cohort-1/)
+for consultants and small business owners at Oxford North, [28 January 2027](...) for the Agentic
+Bootcamp at Jesus College, and [4 March 2027](...) for the second Coding Bootcamp"*. It names the day,
+the buyer and the venue, and links the event page. The programme card at the foot was the only part
+missing.
+
+**The field was following a rule, and the omission broke it.** Before tonight the guide tagged
+`oxford-agentic-bootcamp` and `agentic-coding-bootcamp`. Read against the events collection, that is
+exactly **the lines with a day on sale**: Agentic has 28 January, Coding has 4 March, and
+`second-brain-bootcamp` has one event, cohort 1, which ran on 21 October, so leaving it untagged is
+correct and a reader clicking it would find nothing to book. The Consultants line has 20 January 2027,
+**the nearest of the three**, and was the one line on sale with no card. So this is not a new editorial
+judgement about what the guide should recommend; it is the guide's own existing rule applied to the
+case it missed.
+
+**Blast radius, measured by building the tree twice.** A pristine build of `2c2436f` against a build of
+this commit: **4 of 236 files differ**.
+`dist/guides/when-ai-executive-cohorts-run/index.html` - one new `<li>` in the "Which bootcamp this
+leads to" panel, a third `Course` node in the `Article.about` array, and `dateModified` and the byline
+moving from 14 to 16 December. `llms-full.txt` - **one line**, the same "Updated:" date; the guide's
+prose is byte-identical in it. `sitemap-0.xml` and `sitemap-index.xml` - `lastmod`, on this guide and
+on `/guides/`, which is `updatedDate` doing its job. **No other page changed**, and that is worth
+stating: the "More guides" block ranks on shared programme, so adding one could have reordered the
+block on this guide and on `agentic-ai-for-consultants`, and it reordered neither. The Consultants
+programme page is byte-identical, because guides deliberately do not surface there (Drummond, 4 Aug);
+the reverse edge is the whole point and it is the edge that moved.
+
+**What the structured data gained.** `Article.about` on this guide now carries three `Course` nodes
+rather than two, the third being
+`https://oxfordagentic.com/bootcamps/agentic-bootcamp-for-consultants/#course`. An engine reading this
+guide - which is the page on this site whose subject is "which day, and when" - can now resolve it to
+the day that is on sale soonest. Site-wide resolving graph references go **1,734 to 1,736**.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, before and after: 72 pages, **3,805
+internal links resolve** (3,804 before, the one new link), 72 pages schema-valid, 27 Event nodes,
+26 `FAQPage` nodes, **1,736 resolving graph references**, 62 well-formed breadcrumb trails, all titles
+and descriptions unique, and all six date assertions pass with the same counts as the baseline. The 13
+outbound "failures" are the egress proxy refusing all thirteen hosts (`0/13 reachable`), as on every
+cycle since 12 October, and are not findings. `npm run check` (astro check) still asks for an
+interactive install and was not run, as on every previous cycle.
+
+**The changed page was inspected in a headless browser**, served from `dist` at 375, 768 and 1280px at
+`deviceScaleFactor: 2`: **200 at all three widths, zero horizontal overflow at every width, exactly one
+`h1`, zero images without `alt`, zero uncaught page errors**, canonical
+`https://oxfordagentic.com/guides/when-ai-executive-cohorts-run/`, no `robots` meta, and the new item
+read back out of the DOM at all three widths with its `shortPitch` intact. Screenshots confirm it sits
+as the third bullet of the existing bordered "Which bootcamp this leads to" panel, in the same style as
+the other two, and that "More guides" below it is unchanged.
+
+**IndexNow blast radius, and this one is honest for once.** `node scripts/indexnow-ping.mjs --dry-run`
+on the changed content file prints **2 URLs**, `/guides/when-ai-executive-cohorts-run/` and `/guides/`,
+and both genuinely moved. The other four files in this commit - `IMPROVEMENTS.md`, `seo-data/` twice
+and `outreach/` - all fall in the no-URL regex, so they widen nothing. Compare backlog 189 and 201,
+where an event-file or event-route change submits 58 or 61 for a page or nine. Submission is not
+indexing and is not claimed as such.
+
+**Board state before anything was touched.** The checkout arrived with HEAD `2c2436f` matching
+`origin/main` and the tree clean. `Deploy to GitHub Pages` and `CI` both `completed/success` for
+`2c2436f`, **nothing queued and nothing in progress**. **Production could not be read** -
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), as on every cycle since
+12 October - so deployment state came from the Actions API and every inspection ran against a local
+preview of the same SHA. **No event fact was read or touched**: no date, venue, capacity, price or
+availability, and `luma.com` is refused the same way. The 20 January and 4 March dates used in the
+reasoning above were read from this repository's own event files, not from Luma, and nothing about them
+was changed.
+
+**Four GEO axes, four absences, and only one of the four is a new axis - which is the record worth
+keeping.** The index was read before the probes and the neighbours were found after: *"the AI model
+updated and my automation output changed"* is in the index twice already, and *"AI workshop for
+independent consultants small business owners Oxford January 2027"* is the dated Oxford commercial axis
+on a different noun. Both are written up as re-probes rather than counted as new, because a cycle that
+reports four new axes when two were not teaches the next cycle a wrong number. **The one new axis is the
+find**: *"one day hands-on AI course for consultants UK build your own agent"*, the plainest national
+version of the question the Consultants line exists to answer, came back with ten training providers
+and the engine's own sentence, *"I found no course aimed specifically at consultants"*. This site
+publishes that course, with a `serpTitle` that says *"One-day course"*, a `metaPitch` naming consultants
+and small business owners, and a day on sale 35 days out. **So the blank is reach, not copy, and no
+on-page edit closes it** - which is recorded explicitly so no later cycle reads it as a copy problem and
+rewrites a page that is already right. The Oxford re-probe said the same thing from the other side: the
+engine found no Oxford workshop in January 2027 and sent the buyer to Enspire, while two bookable Oxford
+January days are published here. The fourth axis, IT versus the people who do the work, is closed in the
+pipeline on a decline this file has not often made - the field is not owned, but the engine declared no
+blank and assembled a settled consensus, so a page here would restate it. Full tables in
+`seo-data/geo-citations.md`; the index now reproduces at **1,043 distinct strings, 1,031 `No`, 27 `Yes`,
+6 `YES`**. One new off-page host, `events.ox.ac.uk`, recorded in `outreach/review-list.md` as
+**Drummond's call rather than the loop's** because a listing on the University's own calendar touches
+the independence the Organization node asserts; one host declined by name; nothing contacted.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` carries **no `READY` row** - every
+live row is `NEEDS INPUT` and `G-35` is closed - so under the file's own gate nothing publishes. Guides
+published in the Monday-Sunday week of 14-20 December 2026 (Europe/London), counted by `publishDate`
+across `src/content/guides/*.md`: **zero**.
+
+**Search Console: unavailable from the cloud**, and this cycle has a fresh datum on why rather than the
+usual line. The `Search Console export` workflow ran at **01:27 UTC today and completed green**, 31
+minutes before this cycle started, and wrote nothing: `seo-data/` holds no `search-console-latest.json`
+or `.md`, and `origin/main` is still `2c2436f` with no export commit behind it. That is the documented
+behaviour of a missing `GSC_SERVICE_ACCOUNT_KEY` - the job succeeds and writes nothing by design - so
+**the green run is evidence the secret is still unset, not evidence of data**. No export newer than
+`seo-data/2026-12-04-search-console.md` exists. Nothing was estimated. STATE.md task 4 remains the
+blocker, and the 4 December reading was used only as context; its named next rule-4 candidate was
+already worked in `04af24b`.
 
 ### 15 Dec 2026 (20:00 UTC cycle) - SHIPPED. The page selling the nearest day on sale - 20 January 2027, 36 days out - published a search snippet with no date, no venue, no city and no format in it, because its summary overflowed the barest dated rung of the composer by **three characters** and the composer dropped the date instead. The event-side twin of the field that was built for exactly this failure on 2 November. 3 of 236 built files changed, 3 strings, 0 visible copy, 0 facts
 

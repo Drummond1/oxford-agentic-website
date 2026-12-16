@@ -11,9 +11,10 @@ capsule: >-
   understand, then build, then bring it back.
 author: drummond-gilbert
 publishDate: "2026-08-25T09:00:00+01:00"
-updatedDate: "2026-12-14T16:30:00+00:00"
+updatedDate: "2026-12-16T02:00:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
+  - agentic-bootcamp-for-consultants
   - agentic-coding-bootcamp
 ---
 

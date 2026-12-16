@@ -11,6 +11,32 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new host, and it needs Drummond's call rather than the loop's; one more declined by name.**
+  16 Dec 2026 (02:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing
+  contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+  - **`events.ox.ac.uk` - NEW, and flagged rather than recommended.** The University of Oxford's own
+    public events calendar. It surfaced on the probe *"AI workshop for independent consultants small
+    business owners Oxford January 2027"*, the most authoritative Oxford-anchored host this list has
+    turned up, and it is exactly the kind of third-party page `Organization.sameAs` has never had.
+    **The loop will not pursue it, because it runs straight into the constraint STATE.md records on
+    3 August**: we are unaffiliated, college rooms are hired and that is the whole relationship, and a
+    listing on the University's own calendar could read as the affiliation the site is deliberately
+    clean of. Whether we are eligible at all, and whether a listing there helps or muddies the
+    independence the Organization node asserts, is Drummond's decision and nobody else's.
+  - **`informaconnect.com` - declined.** It came back on the national consultants probe with its own
+    *"Building Business AI Agents"* course. It sells training, so it is a competitor on that query
+    rather than a host for us.
+  - **Already on this list, so not refiled**: Eventbrite (five of seventeen results on the Oxford
+    January probe, the fifth consecutive cycle it has dominated a field we are absent from), Oxford
+    Enspire (three), Ticket Tailor, CIM, City Lit, QA, Jellyfish, Target Internet, BrainStation, UCL
+    and TechTarget. Nothing new to add to any of them: Eventbrite is still the top item in
+    `outreach/off-page-listings.md` with copy drafted in `outreach/submission-drafts.md`, and still
+    needs only Drummond's yes. `Organization.sameAs` is still empty - backlog 2b.
+  - **Why this cycle's probes make the off-page ask sharper, in one line.** Two separate probes for the
+    line that sells the next day on sale came back with the engine saying it could find no such course
+    and no such Oxford workshop, while both pages are published, correct and on sale. That is a reach
+    problem, not a copy problem, and the remedy on this list is the only one that touches it.
+
 - **No new host this cycle, and four hosts considered and declined by name.** 15 Dec 2026 (20:00 UTC
   cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed,
   signed up for or paid for, and no account was made.**
