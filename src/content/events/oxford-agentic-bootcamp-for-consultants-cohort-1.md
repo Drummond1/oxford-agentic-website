@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-15T20:30:00+00:00"
+updatedDate: "2026-12-16T09:00:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -40,6 +40,26 @@ capsule: >-
   people who run their own practice or a small team. You leave with six skills and two
   workflows running in your own accounts - routine work off your plate, and hours back
   for the work only you can do.
+# Added 16 Dec 2026. This is the only day on sale whose booking form had nothing
+# under it: cohorts 2-5 and both Coding cohorts carry three lines each, and this
+# page - the nearest day, and the newest file - was copied without the field.
+#
+# Both lines restate an answer this page already gives, which is the whole
+# contract on this field: placement, not new terms. Line one is `summary` and the
+# "What do I need to bring?" answer; line two is "Can my organisation pay by
+# invoice?". Each sits at the foot of a long page, behind the agenda, and a
+# consultant deciding over a card field does not scroll back down for them.
+#
+# DELIBERATELY ABSENT, and not an oversight: the transfer line every sibling
+# carries ("If <date> stops working, your place moves to a future date at no
+# charge"). A transfer promise is a commercial undertaking, and this site has
+# never published one for 20 January - the Consultants programme page is also the
+# only one of four whose FAQ does not answer it. The loop does not make a
+# commercial promise on Drummond's behalf. If the terms are the same as the other
+# three programmes, say so and both surfaces can carry it.
+assurances:
+  - Bring a laptop and your real business - everything is set up in your own accounts.
+  - Paying by invoice? Email hello@oxfordagentic.com and we will arrange it.
 whoFor:
   - Independent consultants and advisers with their own practice
   - Owners of small businesses and small teams

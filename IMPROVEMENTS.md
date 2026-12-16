@@ -5309,7 +5309,134 @@ Status: `todo` · `blocked` (why) · `doing`
     - **What would settle it**: a cycle finding the sentence in the choose-the-task guide that genuinely
       wants it, or a GEO re-probe showing the answer is still not reachable after today.
 
+203. `blocked` (**needs Drummond**, one sentence from him; found 16 Dec 2026 in the 09:00 UTC cycle) -
+    **the nearest day on sale is the only one whose pages never answer "what if I cannot make the date?"**
+    Cohorts 2, 3, 4 and 5 and both Coding cohorts each open their `assurances` with *"If <date> stops
+    working, your place moves to a future date at no charge."* The Consultants day on 20 January 2027 does
+    not, and neither does its programme page: `/bootcamps/agentic-bootcamp-for-consultants/` is the only
+    one of the four programme pages whose FAQ omits the answer the other three give verbatim
+    (*"Tickets are not refundable, but your place moves to a future date at no charge - just let us know."*),
+    and the homepage FAQ and two guides publish it as this business's standing answer.
+    - **Why the loop did not simply copy it across, and this is the field's own rule rather than caution.**
+      `src/content.config.ts` on `assurances`: *"a transfer promise is a commercial undertaking, so it
+      appears where the event has actually made one and nowhere else."* No surface of this site has made
+      one for 20 January, so writing it would be the loop inventing a term on Drummond's behalf - the
+      guardrail, not an edge of it. The same reasoning blocks the programme-page FAQ.
+    - **What unblocks it:** Drummond confirming the 20 January day carries the same transfer terms as the
+      other three programmes. One sentence, and both surfaces can carry it in wording this site already
+      publishes. If the terms differ, that is the more important thing to learn, because the page is
+      taking bookings either way.
+
 ## Shipped
+
+### 16 Dec 2026 (09:00 UTC cycle) - SHIPPED. Seven on-sale and past cohort pages put three short lines under the booking form, answering the things that decide a paid booking. The nearest day on sale - 20 January 2027, 35 days out, and the newest event file - was copied without the field, so its form had nothing under it at all. Two lines, each restating an answer already on the page, and the third line every sibling carries is deliberately not among them. 1 of 236 built files changed, 0 new facts, 0 schema nodes
+
+**The change.** One frontmatter field, `assurances`, on
+`src/content/events/oxford-agentic-bootcamp-for-consultants-cohort-1.md`, plus `updatedDate`:
+
+```
+- Bring a laptop and your real business - everything is set up in your own accounts.
+- Paying by invoice? Email hello@oxfordagentic.com and we will arrange it.
+```
+
+They render as the two gold-bulleted lines directly beneath the Luma form, through the component every
+other cohort page already uses. No new copy pattern, no new design, no new link destination, and exactly
+one built file changed: `grep -rl` over `dist` finds both sentences on that page and nowhere else.
+
+**The count that found it.** Of the nine event files, seven carry `assurances` and two do not. The two are
+Cohort 1 (July 2026, written before the field existed) and the Consultants day - **the only on-sale page
+without it**, and the only one of the three days currently bookable whose booking form is followed by
+nothing. Cohort 5 and Coding Cohort 2 carry three lines each. The field was added on 15 October for a
+measured reason, recorded in `src/content.config.ts`: these answers *"were reachable only by opening the
+eleventh item of a twelve-item accordion below the form. Someone hesitating over a card field does not go
+looking."* On this page the accordion is shorter - three questions - but it is still below the agenda, two
+thirds of the way down a 5,800px phone page.
+
+**Both lines restate the page's own answers, which is the whole contract on this field.** The schema's own
+rule is *"Every line must restate a fact the same page states elsewhere - this is placement, not new
+terms."* Line one is `summary` (*"Bring your laptop and your real business"*) and FAQ 2 (*"A laptop and
+your real business. Everything is set up in your own accounts..."*). Line two is FAQ 3 (*"Can my
+organisation pay by invoice? Yes - email hello@oxfordagentic.com and we will arrange it."*). Nothing is
+claimed that this page did not already claim, and the address was already on it.
+
+**The line that is NOT there, and it is the finding worth more than the change.** Every sibling opens with
+*"If <date> stops working, your place moves to a future date at no charge."* This page does not, and the
+loop did not add it. The same config comment says *"a transfer promise is a commercial undertaking, so it
+appears where the event has actually made one and nowhere else."* No surface of this site has made one for
+20 January: the Consultants programme page is **the only one of four whose FAQ omits** the answer the
+other three give word for word, while the homepage FAQ and two guides publish it as the standing answer.
+So the nearest day on sale is the one day a buyer cannot find out what happens if the date stops working.
+That is **backlog 203, needs Drummond**, and it is one sentence from him.
+
+**Measurement first, as the 09:00 cycle always runs it: controls over all 72 built pages at 375, 768 and
+1280px, 216 page-width loads.** Zero horizontal overflow, zero images without `alt`, zero form controls
+without a label, **zero links or buttons without an accessible name**, zero page errors. The only non-200
+is `/404`, which is a 404 by construction.
+
+**Three axes, none of them in this file before.** The image axis is new because `srcset` has never
+appeared in this log, and `font-display` never has either:
+
+1. **Served pixels against rendered pixels**, every `<img>` on every page at three widths: 168 readings
+   over 25 distinct files. **All 25 carry `width` and `height`**, so no image can shift layout. 18 of 25
+   carry a `srcset`; the 7 that do not are the team headshots. Seven readings serve more than 2.2x the CSS
+   width and **every one is correct**: they are 768w candidates filling ~340px slots at 768px viewport,
+   which is the right file for a device with a 2x screen. **Measuring at `deviceScaleFactor: 1` makes
+   correct retina selection look like waste** - name it here so no cycle re-derives it as a defect.
+2. **Webfont loading.** Seven `@font-face` rules, seven self-hosted `.woff2` files, **`font-display: swap`
+   on all seven**, and four preloaded - the set cycle 34 fixed on 31 July. Nothing blocks render and no
+   face is fetched from a third party.
+3. **Headshot resolution, recorded not fixed.** The seven team photos are 320px wide and render at 176 to
+   287px CSS, so on a 2x phone the `/team/` grid asks for 570px and gets 320. It is the one image reading
+   on the site that is genuinely short rather than generous. **Not the loop's to change**: all seven were
+   approved by Drummond on 1 October, blurred and house-graded, and re-exporting them is imagery.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 72 pages, **3,806 internal links resolve**, 72
+pages schema-valid, 27 Event nodes, 26 `FAQPage` nodes, 1,736 resolving graph references, 62 breadcrumb
+trails, all six date assertions pass - including the one that matters here, *"5 source file(s) type 20
+January"*, unchanged, because the new lines name no date. `npm run check:flags` passes on the all-on and
+all-off builds. `npm run check` (astro check) still stops on an interactive install of `@astrojs/check`,
+which is not a dependency of this repo, and installing it would put `package.json` in a commit about one
+content file - not run, exactly as recorded on every previous cycle. Screenshots of the register band and
+the full page at **375, 768 and 1280px, before and after**, were read rather than merely taken. Keyboard:
+tabbing from the top of the page reaches the new `mailto:` link on **tab 15 - the same index as the
+identical link on the Cohort 5 page** - `:focus-visible` matches and the gold ring is visible against the
+dark band, confirmed in a 2x capture. No horizontal overflow at any of the three widths after the change;
+the page grows 121px on a phone and nothing else moves. All nine `data-reveal` blocks reach full opacity
+when the page is scrolled at human pace.
+
+**Board state before anything was touched.** HEAD arrived **detached at `5482a7f`** while the local `main`
+ref sat **five commits behind** at `ce97b6d`, and `git checkout main` moved the tree backwards while
+reporting "up to date with 'origin/main'", because the remote-tracking ref was stale too. A fetch confirmed
+`5482a7f` is `origin/main`'s tip and `main` was fast-forwarded onto it before anything was measured. **This
+is rule 0 and it has now caught the loop on three separate days** - and this time the drift was five
+commits, not one. Tree clean. `Deploy to GitHub Pages` and `CI` both `completed/success` for `5482a7f`,
+finished 08:09 UTC, **nothing queued and nothing in progress**, re-checked immediately before the push.
+**Production could not be read** - `oxfordagentic.com` and `drummond1.github.io` are both refused at
+CONNECT by the egress proxy (HTTP 403), as on every cycle since 12 October - so deployment state came from
+the Actions API **and the `github-pages` deployment record, which shows `5482a7f` deployed `success` at
+08:10:09 UTC against `https://oxfordagentic.com/`**, and the inspection ran against a local preview of the
+same SHA. **No event fact was read or touched**: no date, venue, capacity, price or availability, and
+`luma.com` is refused the same way, which is why the booking iframe is blank in every screenshot above.
+**Seven open pull requests, none touched** - #1 and #3 the known-stale leftovers, #5, #6, #13, #17 and #23
+Drummond's branches. #13 (DRU-16) owns the booking-form area of this template; this change adds a
+frontmatter field to one content file and touches no template, so the two do not collide.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds **no `READY` row** - every
+candidate is `NEEDS INPUT`. A queue with no `READY` row means no guide ships. Search Console is still
+unavailable from this checkout (`GSC_SERVICE_ACCOUNT_KEY` unset, no `search-console-latest.*` in the
+tree), so this cycle ran under rule 5. The one live rule-4 candidate in `seo-data/2026-12-04-search-console.md`
+- the scout playbook's human-review step - was checked rather than re-taken: it was worked on 4 December in
+`04af24b`.
+
+**Expected benefit.** A consultant or small-business owner deciding over the Luma form on the nearest day
+on sale now sees, without scrolling past the agenda, what to bring and how their business can pay. Both
+were already true and both were at the foot of the page.
+
+**For Drummond.** Backlog 203 above: does the 20 January day carry the same transfer terms as the other
+three programmes? One sentence unblocks the line every other on-sale page carries, on both the event page
+and the programme FAQ. Unchanged behind it: STATE.md task 4 (the Search Console service account) is still
+the one item that unblocks rule 4, and backlog 22 (outcomes for the recent cohorts) is still the biggest
+piece of proof the site is missing.
 
 ### 16 Dec 2026 (08:00 UTC cycle) - SHIPPED. The pilot guide tells you to scope one task, own it, define better, build the check and plan week two - and never says that the examples you built with are a sample you chose yourself. An answer engine declared the gap from the other side: nine competent sources on "it worked in the demo and failed on real data", every one of them answering an engineer. One section and one earned internal link; 5 of 236 built files changed, 1 new internal link, 0 new schema nodes, 0 facts
 
