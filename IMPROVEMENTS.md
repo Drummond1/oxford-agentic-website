@@ -5378,7 +5378,137 @@ Status: `todo` · `blocked` (why) · `doing`
       publishes. If the terms differ, that is the more important thing to learn, because the page is
       taking bookings either way.
 
+208. `todo` (**needs Drummond**, a decision about an ad page rather than a defect; found 17 Dec 2026
+    in the 09:00 UTC cycle) - **a forwarded `/ceo-roundtable/` link lands the recipient on the homepage
+    with no sign the roundtable exists.** The page admits a visitor who arrives with `utm_*`, `li_fat_id`
+    or `preview=1`, or whose tab has passed the gate once; everyone else is sent to `/` by
+    `window.location.replace`. That is right for an ad landing page, and nothing on the site links it, it
+    is out of the sitemap and out of both `llms` files. The cost is the one thing a sixteen-seat
+    invitation invites: the chief executive who forwards the link to a co-founder, a chair or an
+    assistant sends them to a page that never mentions the table, and the second person has no route back
+    to it. **The loop will not touch the gate** - it is the conversion journey of a page Drummond is
+    paying to fill, and any change to it is his. Two cheap shapes if he wants one: let the redirect carry
+    a parameter the homepage can answer, or give the applicant's own confirmation a shareable link. If he
+    is content with the current behaviour, record that here and the row closes.
+    - **Also a measurement rule, and that half is not his:** a sweep that loads `/ceo-roundtable/`
+      measures the homepage. Measure it at `?preview=1` or not at all. See the 17 Dec 09:00 entry for the
+      two readings this already cost.
+
 ## Shipped
+
+### 17 Dec 2026 (09:00 UTC cycle) - NO SITE CHANGE. Seven measurement axes over all 70 real pages at 375, 768 and 1280px, every one new to this file, and the site is clean on all seven. The cycle's finding is in the instrument rather than the site: `/ceo-roundtable/` sends a visitor with no UTM parameter to `/`, so every earlier sweep that measured that path measured the homepage, and at least two recorded readings are wrong because of it. 0 of 236 built files changed, 0 public URLs
+
+**What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked the GEO and
+content side and shipped a "Who is it not for?" answer onto the Consultants programme and event pages.
+This one worked the visual, responsive, performance and accessibility side from scratch, against a local
+server of the built tree at the same SHA.
+
+**Controls first, 213 page-width loads.** The build holds 72 HTML files, of which two are redirect stubs
+(`/home-original/`, `/team/josh-lawman/`); the remaining **70 pages were each loaded at 375, 768 and
+1280px**. **Zero horizontal overflow, zero images without `alt`, zero form controls without a label, zero
+links without an accessible name** (read off `textContent`, per the 12 December artefact note), **zero page
+errors**, and no non-200 but `/404/`.
+
+**The instrument fault, and it is not this cycle's tooling alone.** `/ceo-roundtable/` carries an inline
+gate: unless the URL holds `utm_*`, `li_fat_id` or `preview=1`, or the tab has already passed it once in
+`sessionStorage`, the page calls `window.location.replace('/')` before anything renders. It is an ad-only
+landing page - nothing on the site links it, it is out of the sitemap and out of both `llms` files - so the
+gate is the design. **The consequence for this log is that a sweep which simply loads the path measures the
+homepage and files the reading under `/ceo-roundtable/`.** Two recorded readings are demonstrably that:
+- the 12 December 09:00 card-grid candidate names *"Something running, and the pattern"* on `/` **and**
+  `/ceo-roundtable/`; that string occurs once in the whole build, on the homepage;
+- the 11 December 09:00 typography census puts `/ceo-roundtable/` in the 40 / 56px `h1` family with `/` and
+  `/home-photos/`. Loaded with `?preview=1`, **its `h1` is 31.2 / 36px**, which is the 62-page majority
+  family. The census had the right families and the wrong page in one of them.
+A third, backlog 86's 32px-default list, was re-measured rather than assumed: the real page overflows
+**89px**, not the 42px recorded beside `/` and `/home-photos/`, and those two now read 74px against the
+recorded 42px. **Backlog 86 is not re-pitched** - it is reserved behind backlog 31 and 32 - but its numbers
+have moved and a future cycle should not trust the old ones.
+**The rule this produces:** `/ceo-roundtable/` is measured at `?preview=1` or not measured at all.
+
+**The seven axes, none of which appears in the 5, 8, 9, 11, 12 or 13 December sweeps:**
+
+1. **Element-level horizontal overflow inside `<main>`** - a child whose content is wider than its own box,
+   which page-level overflow cannot see. **164 readings, four classes, all deliberate:** the guides' `#`
+   heading handles and the `.visually-hidden` headings (1px clipping boxes), the `band--dark` hero and
+   finder sections whose motif is drawn past the fold with `overflow: clip`, the four form honeypots, and
+   `.hero__photo`, 10px wider than the viewport at every width and clipped by its own section. Nothing
+   reaches the document.
+2. **Image aspect distortion** - every `<img>` not under `object-fit`, rendered box ratio against intrinsic
+   ratio: **zero above a 2% deviation on all 70 pages at three widths.** No face is stretched.
+3. **Cumulative layout shift**, 142 loads at 375 and 1280px, reveals run and 1.2s of settle after load:
+   **0.000 on every page.** Not one page records a shift above the 0.01 floor.
+4. **Forced colours (Windows High Contrast), 1280px**, `/`, `/events/oxford-agentic-bootcamp-cohort-5/`,
+   `/bootcamps/` and `/apply/`, screenshots read against their normal-colour twins. The hero over the
+   photograph keeps its scrim as a solid backplate, every button draws a border, the nav and the breadcrumb
+   stay legible, and nothing disappears. The site carries exactly one `forced-colors` rule, in
+   `Quote.astro`, and needs no more.
+5. **Tab order against visual order**, every focusable element on every page at three widths. Three
+   inversion classes, **all correct**: the footer's two column breaks (150px and 188px upward steps, which
+   is what a multi-column list does), and the fixed booking bar's "Book", whose DOM position is the end of
+   the document and whose painted position is the bottom of the viewport.
+6. **Rendered-pixel contrast** - a new instrument. Earlier contrast sweeps computed the foreground against
+   the *nearest opaque background colour*, which cannot see a photograph, a scrim or a gradient. This one
+   renders the page with every text node turned transparent, then samples the real pixels inside each text
+   run's own rectangle and takes the worst. **140 full-page renders, 1,495 sub-threshold readings, and every
+   one is backlog 21**: bronze `#9A7B23` at **3.83:1** (1,426) and **3.92:1** on card surfaces (37), and the
+   gold `#D4AF37` large-text arrows and numerals at **2.0:1** (30). The instrument agrees with the 13 October
+   CSS-level figure to the second decimal. **Not re-pitched - bronze is Drummond's token and the design
+   tokens are law.** One thing has changed and is worth recording: backlog 21 found the gold 2.0:1 reading on
+   `/home-photos/` only, and it is now also on `/`, `/testimonials/` and `/office-hours/` - the homepage
+   joined that set when the photographic hero shipped on 15 December. Same token, same decision, wider
+   footprint.
+7. **Text over the photographic hero, measured in pixels at 375, 768 and 1280px** - the case axis 6 was built
+   for, run on its own because the homepage hero is two days old. Every run of the eyebrow, headline, lede
+   and button labels on `/` and `/home-photos/` **clears its threshold against the worst pixel of the
+   photograph behind it**. The ink scrim does its job at every width.
+
+**Two further checks with nothing to report.** The phone menu was opened at 375px on both on-sale event
+pages: `.sticky-bar` takes itself below the viewport while the menu is open, so the booking bar never sits
+over the navigation. And **above-the-fold lazy images were re-measured and are the 11 December verdict
+unchanged** - `/team/`'s headshots sit at y=464 and below in an 812px viewport, below the hero, lazy by
+design. Named here only so the re-measurement is on the record rather than read as a new finding.
+
+**One instrument artefact worth naming so nobody re-derives it as a defect.** On `/office-hours/` the
+pixel-contrast axis returns 1.0:1 for "we teach." The text is gold and so is the underline that draws itself
+beneath it; with the text turned transparent, the underline's own pixels fall inside the text run's
+rectangle and the worst-pixel rule reports the colour against itself. **Mask decorative fills inside the run
+box, or invent a finding on every underlined word.**
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 70 pages built, link, external-link, schema and
+all six date assertions pass, including the standing non-blocking warning that five source files type
+"20 January" and will need sweeping the morning after that day. `npm run check:flags` passes on the all-on
+and all-off builds. `npm run check` (astro check) still asks for an interactive install of `@astrojs/check`
+and was not run, as recorded on every cycle since October. Screenshots read, not merely taken: eight 375px
+strips of `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` end to end, eight of
+`/ceo-roundtable/?preview=1`, and the four forced-colour pairs at 1280px.
+
+**The measurement.** Nothing under `src/`, `public/` or `site.config.ts` was touched, so no built page, no
+sitemap and no `llms` file changes. The only file in this commit is `IMPROVEMENTS.md`.
+
+**Board state before anything was touched.** HEAD arrived **detached at `8a843e2` while the local `main` ref
+sat four commits behind at `ce97b6d`**; a fetch confirmed `8a843e2` is `origin/main`'s tip and `main` was
+fast-forwarded onto it before anything was measured. This is the trap rule 0 exists for, and it has now
+caught the loop on most days this month. Tree clean. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `8a843e2`, finished 08:10 and 08:12 UTC, **nothing queued and nothing in progress**,
+re-checked immediately before the push. **Production could not be read** - `oxfordagentic.com` is refused at
+CONNECT by the egress proxy (HTTP 403), as on every cycle since 12 October - so deployment state came from
+the Actions API and the inspection ran against a local preview of the same SHA. **No event fact was read or
+touched**: no date, venue, capacity, price or availability. **Seven open pull requests, none blocking and
+none touched** - #1 and #3 the known-stale leftovers, #5, #6, #13, #17 and #23 Drummond's branches.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds no `READY` row. **A queue with no
+`READY` row means no guide ships.** Search Console is still unavailable from this checkout -
+`GSC_SERVICE_ACCOUNT_KEY` is unset, no `search-console-latest.*` exists, and the freshest reading in
+`seo-data/` is 4 December - so this cycle ran under rule 5.
+
+**Expected benefit.** None to the site, and saying otherwise would be dishonest about a commit that changes
+no page. The benefit is a dated confirmation that the visual, responsive, performance and accessibility
+surface is clean seven axes wider than any previous sweep, a contrast instrument that can finally see
+photographs and scrims, and one correction to this log's own record that would otherwise keep costing
+cycles their measurements. **For Drummond, unchanged:** STATE.md task 4 (the Search Console service account)
+is the one item that unblocks rule 4, and backlog 22 (outcomes for the five most recent cohorts) is still
+the biggest piece of proof the site is missing.
 
 ### 17 Dec 2026 (08:00 UTC cycle) - SHIPPED. Asked who our own nearest day on sale is for and who should not come, an engine cited no page of this site, said it could not say, answered off two passed Luma cohorts whose venues contradict each other, and closed by sending the buyer to Saïd Business School. Three of four programme pages answer "Who is it not for?"; the one selling a day in January did not, and nor did its event page. One FAQ answer on both surfaces, every clause already published, 5 of 236 built files changed
 
