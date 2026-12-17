@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-16T09:00:00+00:00"
+updatedDate: "2026-12-17T08:00:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -98,6 +98,15 @@ faqs:
   - q: Can my organisation pay by invoice?
     a: >-
       Yes - email hello@oxfordagentic.com and we will arrange it.
+  # Added 17 Dec 2026 (08:00), same answer as the programme page, which is where
+  # the facts live. Both other days on sale carry it on this surface as well as
+  # theirs, and the 12 Nov 2026 lesson on this exact field is that fixing one
+  # surface leaves the asymmetry on the other - so both move in one commit.
+  - q: Who is it not for?
+    a: >-
+      Anyone after an overview of AI - this is a build day, not a briefing. You need
+      your real business - the accounts, tasks and material you work with - and no tool
+      is being sold.
   # Added 17 Dec 2026. Both the other days on sale answer this on their own event
   # page and this one, the nearest, did not - so an engine asked who teaches it
   # answers off third-party listings instead. Probed tonight: oxfordagentic.com was

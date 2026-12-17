@@ -4315,3 +4315,41 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
   - **Nothing was contacted, submitted, claimed, signed up for or paid for, and no account was made.** The
     Eventbrite listing and the LinkedIn Company Page still need only Drummond's yes; copy for both is
     drafted in `outreach/submission-drafts.md`.
+
+- **No new host this cycle - and one genuinely new route surfaced and deliberately declined, plus a fifth
+  instance of the passed-Luma ask above** - 17 Dec 2026 (08:00 UTC cycle).
+  - **The fifth instance, and it is the same day as last night's.** The probe *"Oxford Agentic Bootcamp
+    for Consultants and Small Business Owners 20 January 2027 who is it for who should not come which
+    bootcamp should I choose"* returned **no page of this site in ten results**. The engine said it
+    *"couldn't find a page for the 20 January 2027 event that covers the audience criteria"*, answered off
+    `luma.com/oxfordagentic2` **and** `luma.com/k7c2rm5s` - Cohort 2 (16 September 2026) and Cohort 1
+    (21 July 2026), both passed - and then **noticed they contradict each other**: *"One lists Worcester
+    College and the other St Anne's College, so I can't confirm which one matches your 20 January date."*
+    Neither is 20 January's venue, which is Oxford North. Both pages are already recorded above; neither is
+    a new find. What is new is that the stale listings are now visibly confusing the engine rather than
+    merely being preferred to us. The ask for Drummond is unchanged and is above: point the passed Luma
+    cohort pages at the cohort on sale, close them, or retire them.
+  - **It then sent our buyer to a competitor's enquiry desk**, in its closing line: *"contact Oxford's
+    Lifelong Learning or Saïd Business School teams."* Seven of ten slots were institutions -
+    `sbs.ox.ac.uk` three times, `lifelong-learning.ox.ac.uk` three, `conted.ox.ac.uk`, `imperial.ac.uk`.
+    Recorded as intelligence, not as a route: these are competitors, not listing opportunities.
+  - **The new route, surfaced and declined so no later cycle spends a find on it:**
+    `applytosupply.digitalmarketplace.service.gov.uk` - the Crown Commercial Service's **G-Cloud / Digital
+    Marketplace**, which took **five of seventeen slots** on the newly-independent-consultant probe. It is a
+    real, high-authority, free listing surface and UK training suppliers are plainly using it. **Declined on
+    a standing decision, not on merit:** a G-Cloud entry lists the seller as a supplier of *services*, which
+    is the "agentic AI providers / consultants / services" cluster Drummond ruled out on 13 September, and
+    it is a public-sector procurement commitment rather than a directory entry. Not a call the loop makes.
+    If he ever wants the services line, this is where that conversation starts.
+  - **Also surfaced and deliberately not filed as finds:** `aiawareness.ai` (already recorded above),
+    `innovationvisual.com`, `globalknowledge.com`, `mentorcruise.com`, `anicca.co.uk` - all competitors
+    selling their own AI training, and `notion.com`, `clickup.com`, `asana.com`, `enterprisedna.co`,
+    `knack.com`, `teamwork.com`, `tray.ai`, `noloco.io`, `plutio.com`, `copy.ai`, `writer.com`,
+    `tallyfy.com`, `taskade.com`, `hellotars.com`, `tripledart.com` - platform vendors and content farms
+    from the three task probes, none of which is a route for a training business.
+  - **Our half of it shipped this cycle.** The Consultants programme page and its event page now both
+    answer "Who is it not for?", as the other three programmes and both other days on sale already did.
+    That does not fix the Luma listings, which only Drummond can.
+  - **Nothing was contacted, submitted, claimed, signed up for or paid for, and no account was made.** The
+    Eventbrite listing and the LinkedIn Company Page still need only Drummond's yes; copy for both is
+    drafted in `outreach/submission-drafts.md`.

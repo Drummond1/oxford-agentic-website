@@ -5340,6 +5340,26 @@ Status: `todo` · `blocked` (why) · `doing`
     - **What would settle it**: a cycle finding the sentence in the choose-the-task guide that genuinely
       wants it, or a GEO re-probe showing the answer is still not reachable after today.
 
+207. `blocked` (**needs Drummond**, one sentence from him; found 17 Dec 2026 in the 08:00 UTC cycle) -
+    **the field conflates "AI training for consultants" with "training to become an AI consultant", and
+    no page of ours separates the two.** Probing the newly-independent-consultant buyer, the engine drew
+    the distinction itself, unprompted: *"training for consultants who already advise clients is different
+    from becoming an AI consultant. If you plan to sell AI services, that's a separate decision."* The
+    20 January day is plainly the first of those - its outcomes are proposals, pipeline, invoices and
+    posting in the buyer's own voice - but nothing on this site says so, so a reader sorting the two
+    cannot tell from our pages which one they are looking at.
+    - **Why the loop did not write it this cycle.** The "Who is it not for?" answer shipped this cycle is
+      assembled entirely from clauses the site already publishes. This second clause is not: it is a
+      statement about what Drummond's product is **not**, and no surface makes it. The Coding page makes
+      exactly this shape of claim (*"Anyone who wants to leave a working developer"*), so the pattern and
+      the slot both exist - only the fact is missing.
+    - **What unblocks it:** one sentence from Drummond on whether the day is, or is not, a route into
+      selling AI consultancy. Note this sits next to his 13 September standing decision not to target the
+      services cluster, so the likely answer is "not", and saying so plainly on the page is a positioning
+      asset rather than a concession.
+    - **Where it goes:** the "Who is it not for?" answer now on
+      `src/content/programmes/agentic-bootcamp-for-consultants.md`, and its restatement on the event page.
+
 203. `blocked` (**needs Drummond**, one sentence from him; found 16 Dec 2026 in the 09:00 UTC cycle) -
     **the nearest day on sale is the only one whose pages never answer "what if I cannot make the date?"**
     Cohorts 2, 3, 4 and 5 and both Coding cohorts each open their `assurances` with *"If <date> stops
@@ -5359,6 +5379,130 @@ Status: `todo` · `blocked` (why) · `doing`
       taking bookings either way.
 
 ## Shipped
+
+### 17 Dec 2026 (08:00 UTC cycle) - SHIPPED. Asked who our own nearest day on sale is for and who should not come, an engine cited no page of this site, said it could not say, answered off two passed Luma cohorts whose venues contradict each other, and closed by sending the buyer to Saïd Business School. Three of four programme pages answer "Who is it not for?"; the one selling a day in January did not, and nor did its event page. One FAQ answer on both surfaces, every clause already published, 5 of 236 built files changed
+
+**Why this is not a Search Console cycle.** No reading newer than
+`seo-data/2026-12-04-search-console.md` exists in `seo-data/`. The `Search Console export` workflow ran
+**green at 16:14 UTC on 16 December and exported nothing**, which is what it does until
+`GSC_SERVICE_ACCOUNT_KEY` is set: `seo-data/search-console-latest.json` and `.md` are still absent from
+the repository, and the workflow's own guard prints *"No export was written"* and exits 0 in that case.
+STATE.md task 4 is still the blocker and still ten minutes of Drummond's time. **No number was estimated
+and none was invented.**
+
+**Deployment state before any edit.** `origin/main` and the local checkout were both at `470ff80`, and
+the `Deploy to GitHub Pages` run for that SHA **completed successfully** at 02:12 UTC today. Nothing was
+queued or in progress. `https://oxfordagentic.com/build.txt` could not be read - the host is refused by
+this session's egress policy - so the deploy was confirmed through the Actions API instead, as on every
+cycle since 12 October.
+
+**The probes: five axes, five absences, all five new to the 1,061-string index.** Four of the five were
+aimed deliberately at the buyer of the nearest day on sale, because 20 January is 34 days out. Three
+decline on the gate this log has produced all week - a field owned by whoever writes about their own
+product. The client case study is **fifteen of seventeen slots of platform vendors**, Notion's own
+"Case Study Writer" template in six locales alone. The Monday portfolio status update is **nineteen of
+nineteen** project-tool vendors, with one content farm taking seven of them, and it fails the converting
+gate too: the engine's own build path opens *"pick the tool holding your project data"*. Time recording
+and monthly billing is time-tracking vendors plus two UK software directories, and the honest answer is
+"buy the tool that already does this". All three task frames were genuinely new - `case study` counts
+**0** across the index - which is the week's lesson again: **a new task is not a new field.** The fourth,
+the newly independent consultant, is **winnable and blocked on a fact only Drummond holds**, so it was
+folded into `G-39` rather than opened as its own row. Full tables in `seo-data/geo-citations.md`.
+
+**The fifth axis is the one that changed a page, and it is the second cycle running to find the same hole
+from a different question.** Asked *"Oxford Agentic Bootcamp for Consultants and Small Business Owners
+20 January 2027 who is it for who should not come which bootcamp should I choose"*, the engine returned
+**oxfordagentic.com in 0 of 10 results** and said: *"I couldn't find a page for the 20 January 2027 event
+that covers the audience criteria, so I can't say who it is for or who should not attend."* It answered
+anyway, off **two passed Luma listings** - `luma.com/oxfordagentic2` (Cohort 2, ran 16 September 2026) and
+`luma.com/k7c2rm5s` (Cohort 1, ran 21 July 2026) - and then noticed they disagree with each other:
+*"One lists Worcester College and the other St Anne's College, so I can't confirm which one matches your
+20 January date."* Neither is 20 January's venue, which is Oxford North. It then ranked three competitors
+for our buyer - Saïd's online Generative and Agentic AI Programme, Imperial's seven-week £1,445 programme,
+Oxford's closed Agentic Workflows course - and **closed by telling the buyer to contact Oxford Lifelong
+Learning or Saïd Business School.** Seven of the ten slots were institutions. That last line is worse than
+absence: the engine handed the nearest-on-sale day's buyer to a competitor's enquiry desk.
+
+**The asymmetry, measured, and it runs across both surfaces.** Counted over the `faqs` of the four
+programme pages and the three days on sale:
+
+| Page | Answers "Who is it not for?" |
+|---|---|
+| `/bootcamps/oxford-agentic-bootcamp/` | yes |
+| `/bootcamps/agentic-coding-bootcamp/` | yes |
+| `/bootcamps/second-brain-bootcamp/` | yes |
+| `/bootcamps/agentic-bootcamp-for-consultants/` (**the only one selling a day in January**) | **no** |
+| `/events/oxford-agentic-bootcamp-cohort-5/` (28 Jan) | yes |
+| `/events/oxford-agentic-coding-bootcamp-cohort-2/` (4 Mar) | yes |
+| `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` (**20 Jan, the nearest**) | **no** |
+
+**Both surfaces moved in one commit, and that is the point rather than scope creep.** The 12 November
+2026 (20:00) entry records this exact field being fixed on a programme page while its booking page was
+left behind, so *"the asymmetry this entry was meant to close had simply moved to the other line"*. Both
+other days on sale carry the answer on both surfaces. Fixing one here would have reproduced the recorded
+mistake on the page that is selling.
+
+**The change, one answer, placed where each sibling places it:**
+
+> **Who is it not for?** Anyone after an overview of AI - this is a build day, not a briefing. You need
+> your real business - the accounts, tasks and material you work with - and no tool is being sold.
+
+**No new fact in any clause.** The opening and closing clauses are the Agentic and Second Brain programme
+pages' own answer, **verbatim** (*"Anyone after an overview of AI - this is a build day, not a briefing.
+... and no tool is being sold"*); the middle clause is this page's own "What do I need to bring?" answer,
+**verbatim** (*"your real business - the accounts, tasks and material you work with"*). The programme page
+is the source and the event page restates it, which is the convention both siblings' own comments state.
+
+**One thing the probe exposed and this cycle deliberately did not write.** The engine's sources conflate
+"AI training for consultants" with "training to become an AI consultant", and it drew the distinction
+itself: *"training for consultants who already advise clients is different from becoming an AI
+consultant."* The Coding page makes that shape of claim about developers, so the pattern and the slot both
+exist - but no surface of this site says it for this day, and it is a statement about what Drummond's
+product is **not**. Writing it would be inventing a fact. Filed as **backlog 207**, one sentence from him,
+and it sits next to his 13 September decision not to target the services cluster.
+
+**Checks.** `npm run build` green, exit 0. Internal links **3,806 across 72 pages all resolve**, unchanged,
+because the answer adds no link; outbound 70 self-links resolve; schema **72 pages valid, 27 Event nodes,
+26 FAQPage nodes, 1,736 resolving graph references, all titles and descriptions unique**; all five date
+assertions pass, and the 20 January 2027 forecast is unchanged at 3 windows on 3 pages and 5 source files.
+The 13 outbound warnings and 0/13 third-party reachability are the sandbox's egress policy, as on every
+cycle since 12 October.
+
+**Measured against a sha256 snapshot of all 236 built files: exactly 5 differ, none added, none removed** -
+`dist/bootcamps/agentic-bootcamp-for-consultants/index.html`,
+`dist/events/oxford-agentic-bootcamp-for-consultants-cohort-1/index.html`, `dist/llms-full.txt`, and the
+two sitemaps, whose only change is the `lastmod` of those two URLs. The programme page's `FAQPage` node
+goes from 7 questions to 8 and the event page's from 4 to 5; the site total stays at 26 nodes.
+
+**Inspected at 375px and 1280px** with headless Chromium against the built site served locally: both
+changed pages plus `/bootcamps/`. Six page loads, all **200**, **zero horizontal overflow, zero page
+errors and zero failures on our own assets**. The only blocked requests were `www.googletagmanager.com`
+and the `luma.com` booking iframe, which are the sandbox's egress policy and not page faults. The new
+answer was confirmed rendered with the accordion open at both widths - 332px wide on the phone, 702px on
+the desktop - wrapping cleanly, and it appears in the visible HTML exactly once on each page.
+
+**Off-page: no new host taken, and one genuinely new route found and declined.**
+`applytosupply.digitalmarketplace.service.gov.uk` - the Crown Commercial Service's G-Cloud marketplace -
+took **five of seventeen slots** on the newly-independent probe. It is high-authority and free, and UK
+training suppliers are using it. **Declined on a standing decision, not on merit:** a G-Cloud entry lists
+the seller as a supplier of *services*, the cluster Drummond ruled out on 13 September, and it is a
+public-sector procurement commitment rather than a directory entry. Written up in
+`outreach/review-list.md` so no later cycle spends a find on it. The two passed Luma cohort pages are a
+**fifth** instance of an ask already on that list, and the new detail is that they are now visibly
+confusing the engine rather than merely being preferred to us. **Nothing contacted, submitted, claimed,
+signed up for or paid for.**
+
+**Two standing checks could not run, as on every cycle since 12 October.** Neither `oxfordagentic.com` nor
+`luma.com` resolves from this session, so the live page could not be read and **no event fact could be
+re-verified against Luma**. Nothing shipped here asserts one: the answer names no date, venue, price or
+availability.
+
+**New guides this week: none, and the queue is why.** `seo-data/guide-pipeline.md` holds **0 `READY` rows
+and 47 `NEEDS INPUT`**, so no guide ships. Three rows were closed this cycle and one (`G-39`) was
+sharpened with a second independent probe from the opposite end of the same question - the established
+consultant asking whether agents win work, and the newly independent one asking whether the day does.
+One answer from Drummond unblocks both, which makes it the highest-value `NEEDS INPUT` in the file for
+the January buyer.
 
 ### 17 Dec 2026 (02:00 UTC cycle) - SHIPPED. Asked who teaches our own nearest day on sale, an engine cited no page of this site, said it could not confirm the facilitators, and answered off a Luma page for a cohort that ran on 16 September. Both other days on sale answer "Who runs it?" on their own event page; this one, 34 days out, did not. One FAQ, every clause already published, 2 of 236 built files changed
 
