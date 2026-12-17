@@ -11,6 +11,37 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle. One new name recorded as a possible route and two more declined by name.**
+  17 Dec 2026 (14:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing
+  contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+  - **`londonlovesbusiness.com` - NEW, recorded rather than recommended.** It came back on the
+    voice-notes probe carrying a piece about an AI note-taker for UK businesses, which means it runs
+    practical-AI content aimed at UK business readers and is a publisher rather than a regulator or a
+    product vendor. That makes it the first plausible *editorial* route on this list that is not an
+    event listing or a directory. Two cautions before anyone acts: the piece that ranked reads as
+    vendor-placed, so the route may be paid rather than editorial, and it is London rather than
+    Oxford, which weakens the geographic signal the Organization node most needs. **Drummond's call,
+    and worth nothing until someone checks whether they take contributed pieces at all.**
+  - **`rothbiz.co.uk` and `thedevondaily.co.uk` - NEW names, both declined as targets and kept as
+    evidence of a category.** Both came back on the out-of-hours probe, each running a local story
+    about small businesses in their own region adopting AI. Neither is a route for us - South
+    Yorkshire and Devon are not our catchment and a mention there carries no relevance signal - but
+    together they show that **regional business-news sites publish practical-AI-adoption stories about
+    local firms**, which is a shape of coverage this list has never named. The Oxfordshire equivalent
+    would be a real route. No outlet is named here because the loop has not verified which Oxfordshire
+    title runs that kind of piece, and inventing one would waste Drummond's time.
+  - **Nothing usable from the other two probes, and it is worth saying why.** The business-sale probe
+    returned accountancy and valuation firms selling exit advice (`menzies.co.uk`,
+    `forvismazars.com`, `williambuck.com`, `sprintlaw.co.uk`); they publish to win advisory work and
+    would not host us. The fix-or-rebuild probe returned twelve Fiverr gigs and three Upwork listings;
+    freelance marketplaces are not hosts, and a profile there would advertise us as a repair service,
+    which is the consultancy cluster Drummond ruled out on 13 September.
+  - **Already on this list, so not refiled**: `salesforce.com` (seven slots on the voice-notes probe),
+    `sage.com`, `enterprisenation.com` (on two of the four probes), `zapier.com`.
+  - **Unchanged and still Drummond's call**: the Eventbrite listing and the LinkedIn Company Page,
+    both with copy drafted in `outreach/submission-drafts.md`. `Organization.sameAs` is still empty -
+    backlog 2b, and still the one item on this list that moves the most.
+
 - **No new host this cycle, and two new names declined so no later cycle spends a find on them.**
   16 Dec 2026 (20:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing
   contacted, submitted, claimed, signed up for or paid for, and no account was made.**

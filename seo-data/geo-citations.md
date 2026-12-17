@@ -73,6 +73,47 @@ very nearly every row where the site won, and that is how "cited on one" came to
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
 
+## 2026-12-17 (14:00 UTC cycle) - FOUR AXES, FOUR ABSENCES, ALL FOUR NEW - AND THE FOURTH IS THE RAREST FIELD THIS LOG HAS RECORDED. ASKED WHETHER TO REPAIR A WORKFLOW PATCHED INTO A MESS OR START AGAIN, THE ENGINE RETURNED **TWELVE FIVERR GIGS AND THREE UPWORK LISTINGS**, SAID *"THE RESULTS ARE MOSTLY FREELANCER SALES PAGES"* AND *"I FOUND NO AUTHORITATIVE GUIDE SPECIFIC TO AI WORKFLOWS"*. NOT AN INSTITUTIONAL WALL AND NOT A PLATFORM VENDOR - PEOPLE SELLING THE REPAIR. THE OTHER THREE DECLINE
+
+Engine: web search (ranked sources), US-only index, run 17 December 2026. The index was
+rebuilt and read before the questions were chosen - **1,066 distinct strings** at that point,
+counted with the two-shape command in this file's header - and **all four strings are new to
+it**. Ten keyword families were scanned against it first and discarded as already worked
+(cancellation and substitution, in-house versus open cohort, hire versus train, funding and
+the apprenticeship levy, running cost, trades and on-site work, accessibility and fit,
+scepticism and hype, adoption stall, and the whole task-frame list).
+
+| Question | oxfordagentic.com cited? | What else ranks | Verdict |
+|---|---|---|---|
+| I want to sell my business in a few years - do the AI workflows I built myself make it worth more to a buyer or add key person risk, UK small business | **No** (0 of 17) | `menzies.co.uk` twice, `sprintlaw.co.uk` three times, `forvismazars.com`, `williambuck.com`, `feinternational.com`, `fih.com`, `ajg.com`, `clearlyacquired.com`, `yourcompanyformations.co.uk`, `prepareyourbusinessforsale.substack.com`, `open.edu`, `employmenthero.com` | **New axis** - the owner pricing an exit. `sell the business`, `succession`, `valuation` and `worth more` all count **0** across the 1,066 strings, and the nearest worked axis (`G-12`, what happens when the builder leaves) asks about absence, never about what a buyer pays. **Closed outright, and rule 7 is the binding reason rather than the wall.** The field is accountancy firms, valuation practices and a law firm, all of them selling exit advice - the engine flagged it itself (*"treat the sources above as adviser marketing as much as analysis"*). But the answer turns on earnings multiples, key-person discounts and whether IP created by a contractor was ever assigned, and this site is not a source on any of it. Same ground as the 9 December engagement-letter closure. No pipeline row: no input from Drummond would make it answerable |
+| can an AI agent answer customer enquiries out of hours and overnight for a small UK business without pretending to be a person, build it yourself no coding | **No** (0 of 17) | `profiletree.com` six times, `click4assistance.co.uk` three times, `chatbot.com`, `customgpt.ai` twice, `lilachbullock.com`, `gov.uk` twice, `thedevondaily.co.uk`, `rothbiz.co.uk` | **New axis** - `out of hours`, `24/7` and `asleep` all count **0**; the two `overnight` hits are a runaway spend cap and a hard Monday deadline, both the opposite question. **Closed outright on both gates.** Fourteen of seventeen slots are chatbot vendors and one content farm writing about the category they sell. The deeper objection is that the question names a software category rather than a task: the honest answer is "buy a chatbot and scope what it must refuse", which is a purchase, not a build day. The disclosure half the question asked about came back empty - the engine found no UK rule either way - and a page here would be guessing at ICO and CMA positions, which rule 7 forbids |
+| I record voice notes on my phone between jobs - can an AI agent turn them into emails and tasks for my small business, hands-on training UK no coding | **No** (0 of 18) | `salesforce.com` in **seven** slots, `sage.com` twice, `blogs.qub.ac.uk` twice, `microsoft.com`, `zackproser.com` (affiliate-linked), `londonlovesbusiness.com`, `thebusinessgroup.co.uk`, `enterprisenation.com` | **New axis** - `voice note`, `dictat`, `driving` and `on the road` all count **0**, and the worked capture axes are meeting notes and handwritten notes, both of which assume a desk. **Closed on conversion rather than on the wall.** The wall is there - Salesforce takes seven of eighteen slots on its own voice product - but the decisive thing is the engine's own answer, and it is right: your phone's voice notes plus a dictation app covers this, with no workflow to build. A guide arguing otherwise would be selling a day for a job an app already does. Recorded so the capture family is not re-probed from a third direction |
+| my AI workflow has been patched so many times it is a mess - do I fix it or start again from scratch, small business no developer | **No** (0 of 20) | `fiverr.com` in **twelve** slots, `upwork.com` three times, `community.make.com`, `freelancer.com`, `indiehackers.com`, `oncehub.com`, `enterprisenation.com` | **New axis, ACTED ON.** `patch` and `start again` count **0** across the 32 guides, and `rebuild it` appears three times, every one of them the recipe sense - the thing you rebuild at your own desk - never the buyer's sense of scrapping one that has gone wrong. **The field is the rarest shape this log has recorded: not one institutional publisher, not one platform vendor writing about its own product, and fifteen of twenty slots are individual freelancers and agencies selling the repair** (*"I will fix broken n8n, make.com or zapier automation fast"*, *"a Make, n8n or Airtable audit with a clear fix-or-rebuild answer"*). Winnable by this file's own test. The engine said both halves out loud: *"The results are mostly freelancer sales pages, so treat them as rules of thumb rather than independent research"* and *"I found no authoritative guide specific to AI workflows"*. **The gap is the second half of a clause this site already carried.** `how-to-notice-when-an-ai-workflow-is-wrong` says *"a workflow you cannot decompose is one you can only throw away and rebuild"* and stops there; `scout-drafter-reviewer-pattern` says *"one giant prompt fails as a blob; a pipeline fails at a step, and you fix that step"* and stops there. Neither is addressed to the person who already has the mess, and nowhere did the site say what a rebuild should change, or that rebuilding in the same shape reproduces the same fortnight |
+
+**What changed, and why this axis and not the other three.** Three decline on gates this log has
+applied all month: an adviser field this site has no standing in, a software-category question whose
+answer is a purchase, and a task an app already does. The fourth is the one the probe rule was
+written for. The field is winnable on the rule's own terms, the engine declared the blank in its own
+words, and **every clause of the answer was already published on this site** - the decomposition test
+is the fourth of this page's four checks, the dated copy of a step's wording shipped here on
+11 December, the narrow-steps shape is the pattern guide's argument, and the written standard is this
+page's first check. So it ships as one question heading on the page that already owns the test, not
+as a guide. `seo-data/guide-pipeline.md` carries **no `READY` row**, and a queue with no `READY` row
+means no guide ships.
+
+**One decline worth naming because it was available and is the loop's known failure shape.** Five
+pages carry question `h2` headings and emit no `FAQPage` node (`how-to-run-an-ai-pilot-that-survives`,
+`is-it-safe-to-put-company-documents-in-a-second-brain` with three, `second-brain-for-ai-vs-note-taking`,
+`when-ai-executive-cohorts-run`, `where-the-human-goes-in-an-agentic-workflow`). Opting one into
+`faqFromHeadings` was available again and **was declined again**, on Drummond's diagnosis of
+4 November: seven commits in five days had repeated it, and he named it as the shape a loop takes
+with no evidence. Recorded so the next cycle that counts the nodes does not read the gap as an
+opportunity.
+
+**The standing sandbox limits, unchanged.** Neither `oxfordagentic.com` nor `luma.com` resolves from
+this session, so the live site could not be read and no event fact could be re-verified against Luma.
+Nothing shipped this cycle asserts one: the section names no date, venue, price or availability.
+
 ## 2026-12-17 (08:00 UTC cycle) - FIVE AXES, FIVE ABSENCES, ALL FIVE NEW - AND THE FIFTH IS THE SAME WOUND AS THE 02:00 CYCLE'S, REACHED FROM A DIFFERENT QUESTION. ASKED WHO THE 20 JANUARY DAY IS FOR AND WHO SHOULD NOT COME, THE ENGINE CITED NOTHING OF OURS, SAID IT *"CAN'T SAY WHO IT IS FOR OR WHO SHOULD NOT ATTEND"*, ANSWERED OFF TWO **PASSED** LUMA LISTINGS WHOSE VENUES CONTRADICT EACH OTHER, AND CLOSED BY SENDING THE BUYER TO SAÏD BUSINESS SCHOOL. THE OTHER FOUR DECLINE
 
 Engine: web search (ranked sources), US-only index, run 17 December 2026. The 1,061-string

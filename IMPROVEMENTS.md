@@ -5396,6 +5396,117 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 17 Dec 2026 (14:00 UTC cycle) - SHIPPED. Asked whether to repair a workflow patched into a mess or start again, an engine returned twelve Fiverr gigs and three Upwork listings, said *"mostly freelancer sales pages"* and *"I found no authoritative guide specific to AI workflows"*. No institutional publisher and no platform vendor in the field - the rarest shape this log has recorded. The site held the test in a single clause on two pages and never the decision. One section on the page that owns the test, every clause already published, 4 of 236 built files changed
+
+**Why this is not a Search Console cycle.** No reading newer than `seo-data/2026-12-04-search-console.md`
+exists. The `Search Console export` workflow ran **green at 11:52 UTC today and exported nothing**, which
+is what it does until `GSC_SERVICE_ACCOUNT_KEY` is set: all seven of its steps report `success`, and
+`seo-data/search-console-latest.json` and `.md` are still absent from the tree. STATE.md task 4 is still
+the blocker and still ten minutes of Drummond's time. **No number was estimated and none was carried
+forward.** Rule 5.
+
+**Board state before anything was touched.** HEAD arrived at `1ac7d6a`, which a fetch confirmed is
+`origin/main`'s tip - rule 0's trap did not bite this time, the first clean arrival in some days. Tree
+clean. `Deploy to GitHub Pages` and `CI` both `completed/success` for `1ac7d6a`, the last deploy finishing
+**09:45 UTC**, nothing queued and nothing in progress. **Production could not be read** - `oxfordagentic.com`
+does not resolve from this session and is refused at CONNECT by the egress proxy (HTTP 403), as on every
+cycle since 12 October - so deployment state came from the Actions API and the inspection ran against a
+local server of the built tree at this SHA. **No event fact was read or touched**: no date, venue,
+capacity, price or availability, and `luma.com` does not resolve either. **Seven open pull requests, none
+blocking and none touched** - #1 and #3 the known-stale leftovers, #5, #6, #13, #17 and #23 Drummond's
+branches.
+
+**The four probes, and the one that is not like the others.** The axis index was rebuilt with this file's
+two-shape command and read before the questions were chosen - **1,066 distinct strings** - and ten keyword
+families were scanned against it and discarded as already worked before four new ones were settled on. All
+four came back uncited. Three decline:
+
+- **the owner pricing an exit** (do self-built workflows raise the price or add key-person risk) - a new
+  vocabulary over a field of accountancy and valuation firms, closed on **rule 7** rather than the wall,
+  because the answer runs through earnings multiples, key-person discounts and contractor IP assignment and
+  this site is not a source on any of them;
+- **out-of-hours enquiries without pretending to be a person** - fourteen of seventeen slots chatbot
+  vendors and one content farm, and the question names a software category whose honest answer is a
+  purchase;
+- **voice notes recorded between jobs** - closed on **conversion rather than the wall**, which is unusual
+  and worth the line: Salesforce does take seven of eighteen slots on its own product, but the decisive
+  thing is that the engine is right that a phone plus a dictation app covers it, and a guide arguing
+  otherwise would sell a day for a job an app already does.
+
+**The fourth is the one the probe rule was written for.** *My AI workflow has been patched so many times it
+is a mess - do I fix it or start again?* Twenty results: **twelve Fiverr gigs, three Upwork service
+listings, a Make community thread, Freelancer.com, IndieHackers and one scheduling vendor's blog.** Not one
+institutional publisher. Not one platform vendor writing about its own product. Fifteen of twenty slots are
+individual freelancers and agencies selling the repair, which is **winnable by the standing rule's own
+test**, and the engine declared the blank twice in its own words: *"The results are mostly freelancer sales
+pages, so treat them as rules of thumb rather than independent research"* and *"I found no authoritative
+guide specific to AI workflows."*
+
+**The gap was the second half of a clause this site already carried, on two pages, both times in passing.**
+`how-to-notice-when-an-ai-workflow-is-wrong` ends its fourth check with *"a workflow you cannot decompose is
+one you can only throw away and rebuild"*. `scout-drafter-reviewer-pattern` says *"one giant prompt fails as
+a blob; a pipeline fails at a step, and you fix that step"*. Both state the **test**. Neither is addressed
+to the person who already has the mess, and nowhere did the site say what a rebuild should change, or that
+rebuilding in the same shape reproduces the same fortnight. Counted before the change: `patch` and
+`start again` **0** across the 32 guides; the three `rebuild it` hits are all the recipe sense - the thing
+you rebuild at your own desk - and none is the buyer's sense of scrapping one that has gone wrong.
+
+**The change: one `h2` on `how-to-notice-when-an-ai-workflow-is-wrong`, 349 words, placed after the holiday
+section and before "What good failure looks like".** *"Do you repair a workflow that has become a mess, or
+start again?"* Its answer is the page's own fourth check turned into a decision - can you name the step that
+produced the sentence you are unhappy with? If you can, it is a repair, because that step has a written
+standard and a dated copy of the wording you replaced. If you cannot, there is no step to repair, and what
+wants rebuilding is the shape rather than the wording. It closes on the part that is actually reassuring:
+the thinking in the first build was deciding what good output looks like, and if that was written down the
+rebuild starts from a specification already tested against real work.
+
+**Nothing in it needed a fact the site does not hold, and that is the test it had to pass.** The
+decomposition test is this page's fourth check. The dated copy of a step's wording shipped on this page on
+11 December. The narrow-steps shape is the pattern guide's own argument and takes the section's only link.
+The written standard is this page's first check. **No new claim about what Drummond has seen, no number, no
+outcome, no example.** A version naming a rebuild he had watched would be better and would be an invention.
+
+**One decline worth recording because it was available and is this loop's known failure shape.** Five pages
+carry question `h2` headings and emit no `FAQPage` node: `how-to-run-an-ai-pilot-that-survives`,
+`is-it-safe-to-put-company-documents-in-a-second-brain` (three headings),
+`second-brain-for-ai-vs-note-taking`, `when-ai-executive-cohorts-run` and
+`where-the-human-goes-in-an-agentic-workflow`. Opting one into `faqFromHeadings` was available again and
+**was declined again**, on Drummond's diagnosis of 4 November: seven commits in five days had repeated it,
+and he named it as the shape a loop takes with no evidence. Recorded here so the next cycle that counts the
+nodes does not read the gap as an opportunity.
+
+**Backlog 194's last loop-actionable row is closed, and by length rather than by a decision.** The row said
+`/events/` was *"the easiest edit on this list and the least valuable"*, with 34 characters of headroom and
+a description that *"names neither the format nor the city"*. Both halves are now out of date: the derived
+date line has filled it to **160 of 160** - *"The next AI bootcamps in Oxford are on 20 January 2027,
+28 January 2027 and 4 March 2027. Every Oxford Agentic bootcamp date, upcoming and past, with its venue."* -
+and it does name the city. There is no room for "one-day" or "in person" and nothing to take out. **Of the
+four rows that item listed, `/` (fenced by the message-house comment) and
+`/bootcamps/second-brain-bootcamp/` (under the demand-not-ranking decision) are the only two left, and both
+need Drummond.**
+
+**Checks.** `npm ci` then `npm run build` green **twice**, baseline and after the change, **exit 0** both
+times: 72 pages, 3,807 internal links resolve, schema valid on all 72 with all titles and descriptions
+unique, 26 `FAQPage` nodes, and all six date assertions pass, including the standing non-blocking warning
+that five source files type "20 January". `npm run check:flags` passes on the all-on and all-off builds.
+`npm run check` (astro check) still asks for an interactive install of `@astrojs/check` and was not run, as
+recorded on every cycle since October. The new heading is in the rendered page and is the fifth entry in
+that page's derived `FAQPage` node, which the page was already opted into. **Inspected at 375 and 1280 in
+headless Chromium against a local server of the built tree, screenshots read rather than merely taken**:
+status 200 and **zero page errors** at both widths, four paragraphs, **zero element-level and zero
+document-level horizontal overflow**, the single link resolving to `/guides/scout-drafter-reviewer-pattern/`,
+and the `h2` at 31.2 / 36px, which is the 62-page majority family. Voice swept: British spelling, spaced
+hyphens and no em dash, no banned word from the standing list, no emoji, no exclamation mark.
+
+**Expected benefit, stated honestly.** One question, on one page, aimed at a field with no publisher in it.
+The upside is that an engine asked this question has nothing authoritative to cite and now has one page
+written for the person asking rather than for the freelancer selling the fix; the page it sits on already
+ranks and already emits the node that carries it. The downside risk is the one worth naming: the buyer
+asking it wants their workflow fixed today, and a day in Oxford in January is not that, so this is a
+retrieval and credibility play more than a booking one. **For Drummond, unchanged:** STATE.md task 4 (the
+Search Console service account) is the one item that unblocks rule 4, and backlog 22 (outcomes for the five
+most recent cohorts) is still the biggest piece of proof the site is missing.
+
 ### 17 Dec 2026 (09:00 UTC cycle) - NO SITE CHANGE. Seven measurement axes over all 70 real pages at 375, 768 and 1280px, every one new to this file, and the site is clean on all seven. The cycle's finding is in the instrument rather than the site: `/ceo-roundtable/` sends a visitor with no UTM parameter to `/`, so every earlier sweep that measured that path measured the homepage, and at least two recorded readings are wrong because of it. 0 of 236 built files changed, 0 public URLs
 
 **What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked the GEO and

@@ -13,7 +13,26 @@ capsule: >-
   rewrite it.
 author: drummond-gilbert
 publishDate: "2026-08-17T09:00:00+01:00"
-updatedDate: "2026-12-13T08:30:00+00:00"
+updatedDate: "2026-12-17T14:40:00+00:00"
+# 17 Dec 2026: one section added, "Do you repair a workflow that has become a
+# mess, or start again?". An answer-engine probe for whether to fix or rebuild a
+# workflow that has been patched too many times came back over a field of
+# twelve Fiverr gigs, three Upwork service listings, a Make community thread
+# and Freelancer.com - freelancers selling the repair, with no institutional
+# publisher and no platform vendor writing about its own product in it - and the
+# engine said plainly it found no authoritative guide specific to AI workflows.
+# Winnable on this site's own test. The gap is the second half of a clause this
+# page already carried: "a workflow you cannot decompose is one you can only
+# throw away and rebuild" states the test and stops there, and nothing here or
+# on the pattern guide said what the rebuild should change, or that a rebuild in
+# the same shape reproduces the same fortnight. Nothing needed a fact the site
+# does not hold: the decomposition test is this page's fourth check, the dated
+# copy of a step's wording shipped here on 11 December, the narrow-steps shape
+# is the pattern guide's own argument, and the written standard is this page's
+# first check. `patch` and `start again` counted 0 across the 32 guides before
+# this section; the three `rebuild it` hits are all the recipe sense - rebuilding
+# at your own desk the thing you built in the room - and none is the buyer's
+# sense of scrapping one that has gone wrong.
 # 13 Dec 2026: one section added, "Who notices while you are on holiday?". An
 # answer-engine probe for who watches automated workflows during two weeks of
 # annual leave came back with the engine declaring no single answer, over a field
@@ -99,6 +118,16 @@ Then name the person who can switch the rest off, and tell them where the switch
 And expect the failure you are absent for to look different from the three above. Those are all a workflow that carries on producing something, confidently and wrongly. What tends to happen while nobody is there is the opposite: it produces nothing at all, because a connection needed re-authorising, an allowance ran out, or a source moved. No output is wrong, because there is no output, and nobody downstream is waiting for it loudly enough to tell you. A short daily note saying what ran, sent somewhere a colleague also reads, catches that where no amount of checking the output can.
 
 When you are back, do not treat the quiet fortnight as a verified one. Spot-check the period you were away before you act on anything that came out of it.
+
+## Do you repair a workflow that has become a mess, or start again?
+
+Three of the cases above end in an edit, and enough edits in a row produce a fourth question. The workflow still runs. Nobody can say what any particular change will do to it. Every fix seems to cost something somewhere else, and the honest description of it is no longer a workflow but an accumulation. Go looking for an answer to that and what you will be offered is somebody's time to come and fix it. There is a cheaper question to ask first, and it is the fourth check above turned into a decision.
+
+Can you say which step produced the sentence you are unhappy with? If you can, this is a repair. That step has a standard written down, you have a dated copy of the wording you replaced, and the work is to change one thing and run it again. A local fault is worth fixing locally, however long the list of them has become.
+
+If you cannot - if the truthful answer is that the whole thing is one long instruction and the output is simply worse than it used to be - then there is nothing to repair, because there is no step to repair. What wants rebuilding is not the wording. It is the shape: [the same job split into narrow steps you can test one at a time](/guides/scout-drafter-reviewer-pattern/), each with a standard of its own. Rebuild it in the shape it already has and in a fortnight you will be reading this paragraph again.
+
+A rebuild is also less daunting than it sounds, for a reason worth saying out loud. The part of the first build that took the thinking was deciding what a good output looks like and where in the job the work actually sits, and if you wrote that down you still have it. You are not starting from nothing. You are starting from a specification you have already tested against real work for weeks, which is more than you had the first time.
 
 ## What good failure looks like
 
