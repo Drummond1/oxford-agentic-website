@@ -12,7 +12,7 @@ capsule: >-
   workflow was meant to save.
 author: drummond-gilbert
 publishDate: "2026-09-11T18:00:00+01:00"
-updatedDate: "2026-12-15T02:00:00+00:00"
+updatedDate: "2026-12-17T20:00:00+00:00"
 # The closer was repointed on 9 December 2026. The 3 December sweep put this
 # paragraph into the past tense on the evening Cohort 4 ran, correctly, but left the
 # forward half of the sentence as "the events page carries the dates currently on
@@ -47,8 +47,23 @@ updatedDate: "2026-12-15T02:00:00+00:00"
 # The three places above are where YOU put a human in advance; this is the step
 # handing over at the moment it meets something it was not told about. No new
 # fact, no new link.
+# Link added 17 December 2026 (20:00 cycle): one sentence closing "What if every
+# one of those three places is me?", pointing at the Consultants and Small
+# Business Owners day, and that programme added to `relatedProgrammes`. Backlog
+# 200 - that line sells the next day on sale of any line, and before tonight
+# was reached from 1 of 32 guides in frontmatter and 2 in prose, against 23 and 26
+# for the Agentic line - and its stated condition was a sentence in another guide
+# that genuinely wants that day behind it. This is that sentence: the section is
+# written for the one-person business, which is that day's published audience
+# ("Independent consultants and advisers who run their own practice", "Owners of
+# small businesses and small teams"). The contrast it draws is the programme
+# page's own FAQ answer, "The Oxford Agentic Bootcamp is for people inside
+# organisations bringing one real task. This one is built around proposals,
+# clients, pipeline, invoices and posting in your own voice." No new fact, and no
+# date is typed: the programme page always points at the day currently on sale.
 relatedProgrammes:
   - oxford-agentic-bootcamp
+  - agentic-bootcamp-for-consultants
 ---
 
 "Keep a human in the loop" is the most repeated advice in agentic AI, and it rarely says where. So people put themselves in the obvious place: the middle. The first tool produces something, they read it, tidy it, paste it into the next tool, and carry on.
@@ -104,6 +119,8 @@ In a one-person business all three are, and that is the fair objection to everyt
 The test earlier in this guide is also the answer to this. What sets the number of checkpoints is not how many people you employ but how many people depend on the output. A draft nobody else relies on can run end to end and be read once at the finish; [the scout, drafter, reviewer split](/guides/scout-drafter-reviewer-pattern/) starts earning its keep from the moment somebody is going to ask you which step produced a particular sentence. Working alone moves that threshold. It does not remove it.
 
 Two things follow. The standard is the part of this that never needed a second person in the room: what good looks like is written down once, and a review step can then check against it without you reading every line. And approval decay is worse on your own rather than better, because there is nobody else to notice that you have stopped reading what you are approving.
+
+If the business is wholly yours - your own practice, or a small team - there is a day built around that week rather than around one task inside an organisation: the Oxford Agentic Bootcamp [for consultants and small business owners](/bootcamps/agentic-bootcamp-for-consultants/), which builds its workflows on proposals, clients, pipeline and invoices.
 
 ## Start tight, then move the human
 

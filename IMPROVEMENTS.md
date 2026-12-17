@@ -5298,6 +5298,16 @@ Status: `todo` · `blocked` (why) · `doing`
       three was missing. One frontmatter line. `<main>` inbound links to
       `/bootcamps/agentic-bootcamp-for-consultants/` go **9 to 10, guides 2 to 3**, against 39 and 26
       for the Agentic page, so the imbalance this item measures is barely dented and the item stands.
+    - **PARTLY TAKEN AGAIN 17 Dec 2026 (20:00 UTC cycle), on the same first condition, and the item still
+      stays `todo`.** The sentence was found in `where-the-human-goes-in-an-agentic-workflow`, in its
+      section *"What if every one of those three places is me?"* - a section addressed to the one-person
+      business, which is that day's published audience word for word. A GEO probe that evening put the
+      one-person question to an engine, got fifteen Salesforce-owned pages out of nineteen and this site
+      absent, and confirmed the section answers it. One prose sentence and one `relatedProgrammes` line.
+      Pages linking `/bootcamps/agentic-bootcamp-for-consultants/` in `<main>` go **10 to 11**, guides
+      **3 to 4**, `relatedProgrammes` **1 to 2** of 32, against 23 and 26 for the Agentic line. Two
+      cycles have now found a genuine sentence on this condition, which is the evidence that the
+      condition works; the imbalance is still wide, and the item stands.
       `what-you-can-build-in-one-day-with-ai` is untouched and still needs the positioning sentence
       this item describes.
 
@@ -5395,6 +5405,97 @@ Status: `todo` · `blocked` (why) · `doing`
       two readings this already cost.
 
 ## Shipped
+
+### 17 Dec 2026 (20:00 UTC cycle) - SHIPPED. Asked whether a human in the loop is worth it when every approval step is you, an engine cited nothing of ours and answered off Salesforce-owned pages in fifteen of nineteen slots - while this site carries a section headed "What if every one of those three places is me?" that answers it better. Not a content gap, a reachability one, and it names the reader: that section is written for the audience of the line that sells the next day on sale, and pointed nowhere near it. One sentence and one frontmatter line, 2 of 236 built files changed
+
+**Why this is not a Search Console cycle.** No reading newer than `seo-data/2026-12-04-search-console.md`
+exists. The `Search Console export` workflow ran **green at 11:52 UTC today and exported nothing**, which
+is what it does until `GSC_SERVICE_ACCOUNT_KEY` is set; `seo-data/search-console-latest.json` and `.md` are
+still absent from the tree. STATE.md task 4 is still the blocker. **Rule 4 was also checked against the
+reading that does exist and is exhausted**: both candidates that 4 December named - the finance-teams
+guide and the scout playbook's human-review step - were worked on 4 December at 16:30 and 20:00, and
+`/events/` sits under a standing "leave it" at position 13.2. **No number was estimated and none was
+carried forward.** Rule 5.
+
+**Board state before anything was touched.** HEAD arrived at `77880a9`, which a fetch confirmed is
+`origin/main`'s tip - rule 0's trap did not bite. Tree clean. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `77880a9`, the deploy finishing **14:16 UTC**, nothing queued and nothing in
+progress. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy
+(HTTP 403), as on every cycle since 12 October - so deployment state came from the Actions API and the
+inspection ran against a local server of the built tree at this SHA. **No event fact was read or touched**:
+no date, venue, capacity, price or availability, and `luma.com` does not resolve either.
+
+**The four probes.** The axis index was rebuilt with the two-shape command and read before the questions
+were chosen - **1,070 distinct strings** - and six keyword families were scanned against it and discarded
+as already worked (staff fear and redundancy, hallucination control, build-versus-hire, testing before
+live, scale and the second workflow, and the whole logistics set, every item of which already carries a
+probe). All four came back uncited and all four are new strings. Three decline:
+
+- **self assessment and Making Tax Digital** - closed on both gates at once, which is rare: Sage in six
+  slots and Xero writing about their own MTD products, stacked on ACCA, Wolters Kluwer, Which? and
+  AccountingWEB, and underneath that a rule 7 problem - the answer turns on HMRC-recognised software and
+  a threshold that steps down in 2027 and 2028, and this site is not a source on any of it;
+- **the agent that deletes or overwrites something** - **winnable**, with no institutional publisher and
+  no platform vendor in the field, and deliberately **not taken**: every incident in it is a coding agent
+  on a developer's machine, and the buyer-facing half is already published here twice. It goes to the
+  queue as `G-50` with the one input that would make it ours rather than Backblaze's;
+- **building workflows from a phone with no laptop** - closed on conversion, and the honest reason is our
+  own published answer: every programme page answers "What should I bring?" with a laptop.
+
+**The fourth probe found no content gap, and that is the finding.** *I am the only person in my business
+so every approval step is me - is a human in the loop AI workflow even worth it for a one-person
+business.* Uncited over nineteen results of which **fifteen are Salesforce-owned** (ten on `salesforce.com`,
+five Trailhead locales), plus Zapier, Fast Company twice and AOL. But
+`where-the-human-goes-in-an-agentic-workflow` has carried a section headed **"What if every one of those
+three places is me?"** since before this cycle, and its answer - the number of checkpoints is set by how
+many people depend on the output, not by how many you employ - is better than the field's. Writing more
+would not fix retrieval. **What the probe did settle is who that section is written for**, and the answer
+is the Consultants and Small Business Owners line, word for word: *"Independent consultants and advisers
+who run their own practice"*, *"Owners of small businesses and small teams"*.
+
+**So the change is backlog 200, taken on the condition that item itself set.** That line sells **the next
+day on sale of any line** and before tonight was reached from **1 of 32 guides** in `relatedProgrammes`
+and **2** in prose, against 23 and 26 for the Agentic line. Backlog 200's stated condition was *"a cycle
+finding a sentence in another guide that genuinely wants that day behind it"*. The one-person section is
+that sentence's home. **One sentence closing it**, and the programme added to that guide's
+`relatedProgrammes`: *"If the business is wholly yours - your own practice, or a small team - there is a
+day built around that week rather than around one task inside an organisation: the Oxford Agentic
+Bootcamp for consultants and small business owners, which builds its workflows on proposals, clients,
+pipeline and invoices."* The contrast it draws is the programme page's **own FAQ answer** - *"The Oxford
+Agentic Bootcamp is for people inside organisations bringing one real task. This one is built around
+proposals, clients, pipeline, invoices and posting in your own voice."* **No new fact, and no date is
+typed**: the link goes to the programme page, which always points at the day currently on sale, so the
+sentence cannot go stale and the build's typed-date warning stayed at five source files rather than six.
+Pages linking `/bootcamps/agentic-bootcamp-for-consultants/` in `<main>` go **10 to 11**, guides **3 to
+4**, and `relatedProgrammes` **1 to 2** of 32. Measured off `dist`, and the eleven are `/`, `/bootcamps/`,
+its own event page, `/home-photos/`, three `/team/` pages and the four guides.
+
+**Checks.** `npm ci` then `npm run build` green **three times**, baseline and twice after the change,
+**exit 0** every time: 72 pages, **3,809** internal links resolve (3,807 at baseline, +2 from this
+change), schema valid on all 72 with all titles and descriptions unique, 26 `FAQPage` nodes, and all six
+date assertions pass. `npm run check:flags` passes on the all-on and all-off builds. `npm run check`
+(astro check) still asks for an interactive install of `@astrojs/check` and was not run, as on every cycle
+since October. **Inspected at 375 and 1280 in headless Chromium against a local server of the built tree,
+screenshots read rather than merely taken**: status 200 and **zero document-level horizontal overflow** at
+both widths, the new paragraph at 18/28.8px in the body family, 332px wide at 375 and 692px at 1280, the
+link resolving to `/bootcamps/agentic-bootcamp-for-consultants/`, and the programme now second in the
+"Which bootcamp this leads to" card with its own `shortPitch`. The only element-level overflow under
+`<main>` is the breadcrumb's current-page `span`, which clips by design and measures the same on an
+untouched guide (`scout-drafter-reviewer-pattern`, 305px against this page's 174px). The two console
+errors at both widths are `www.googletagmanager.com` refused by this session's egress proxy, not the page.
+Voice swept: British spelling, spaced hyphens and no em dash, no banned word from the standing list, no
+emoji, no exclamation mark.
+
+**Expected benefit, stated honestly.** This is an internal-linking change, so the upside is distribution
+rather than retrieval: the day that sells soonest gains a route from a guide whose reader is its published
+audience, and gains it from a section that reader is already reading. It does **not** fix the thing the
+probe exposed - an engine answering the one-person question off Salesforce will keep doing so, because
+that is authority, not copy. The downside risk is small and worth naming anyway: a second programme now
+appears in that guide's card, and a reader who wanted the Agentic day has one more thing to read past.
+**For Drummond, unchanged:** STATE.md task 4 (the Search Console service account) is the one item that
+unblocks rule 4, and backlog 22 (outcomes for the five most recent cohorts) is still the biggest piece of
+proof the site is missing. **New this cycle:** `G-50` in the guide queue needs one answer from him, and
+the queue still holds **no `READY` row**, so no guide shipped and none could have.
 
 ### 17 Dec 2026 (14:00 UTC cycle) - SHIPPED. Asked whether to repair a workflow patched into a mess or start again, an engine returned twelve Fiverr gigs and three Upwork listings, said *"mostly freelancer sales pages"* and *"I found no authoritative guide specific to AI workflows"*. No institutional publisher and no platform vendor in the field - the rarest shape this log has recorded. The site held the test in a single clause on two pages and never the decision. One section on the page that owns the test, every clause already published, 4 of 236 built files changed
 

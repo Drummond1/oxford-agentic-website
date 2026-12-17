@@ -11,6 +11,25 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle, and the reason is worth one line: three of four probes landed in fields with
+  no editorial route in them at all.** 17 Dec 2026 (20:00 UTC cycle), from the four probes in
+  `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid for, and no
+  account was made.**
+  - **Surfaced and not filed as finds, by category.** Accountancy platforms and their own content
+    (`sage.com` six slots, `xero.com`); institutional publishers that do not take outside contributions
+    on this subject (`accaglobal.com`, `wolterskluwer.com`, `which.co.uk`); product vendors writing about
+    their own tools (`salesforce.com` and `trailhead.salesforce.com` in fifteen slots between them,
+    `zapier.com`, `taskade.com`, `backblaze.com`, `mindstudio.ai`); developer-community posting surfaces
+    (`dev.to`, `forum.cursor.com`, `community.sap.com`, `itnext.io`); and trade or national press with no
+    contributed route visible from here (`techradar.com`, `fastcompany.com`, `scworld.com`,
+    `thenewstack.io`). `accountingweb.co.uk` and `enterprisenation.com` are already on this list.
+  - **One observation rather than a target.** The one field with no institutional owner - the agent that
+    deleted something - is owned by **incident write-ups**, not by guides: TechRadar reporting one
+    event, four developers posting their own post-mortem. That is a category of coverage this list has
+    not named, and the honest note is that we have no incident to write up, which is also why the
+    matching guide row (`G-50`) is `NEEDS INPUT` rather than `READY`. Not a route until there is
+    something true to tell.
+
 - **No new host this cycle. One new name recorded as a possible route and two more declined by name.**
   17 Dec 2026 (14:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing
   contacted, submitted, claimed, signed up for or paid for, and no account was made.**
