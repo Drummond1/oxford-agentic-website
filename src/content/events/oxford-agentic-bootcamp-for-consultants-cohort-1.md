@@ -98,4 +98,22 @@ faqs:
   - q: Can my organisation pay by invoice?
     a: >-
       Yes - email hello@oxfordagentic.com and we will arrange it.
+  # Added 17 Dec 2026. Both the other days on sale answer this on their own event
+  # page and this one, the nearest, did not - so an engine asked who teaches it
+  # answers off third-party listings instead. Probed tonight: oxfordagentic.com was
+  # absent from all ten sources, the engine said "I couldn't find any listing for a
+  # 20 January 2027 session ... so I can't confirm its facilitators", and it filled
+  # the gap from a passed Cohort 2 Luma page. That is backlog 16's recorded failure
+  # repeating on the day that is selling.
+  #
+  # Every clause is already published. Emine's role and company are her team file's
+  # `role` and `company`, in the form Cohort 5's own FAQ prints them; Drummond's
+  # clause is verbatim from both siblings' answers. She leads, so she leads here:
+  # the order follows this page's own `speakers`, not the siblings'. No new fact,
+  # no guest speaker named, and no link - neither sibling answer carries one.
+  - q: Who runs it?
+    a: >-
+      Emine Gokce Phillips (co-founder and CEO, Novaria), with Drummond Gilbert, who
+      tutors in AI in Management at Saïd Business School and runs Oxford’s Practical
+      AI meetup.
 ---

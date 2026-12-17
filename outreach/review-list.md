@@ -4292,3 +4292,26 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
   - **Nothing was contacted, submitted, claimed or paid for, and no account was made.** The Eventbrite
     listing and the LinkedIn Company Page still need only Drummond's yes; copy for both is drafted in
     `outreach/submission-drafts.md`.
+
+- **No new host this cycle - but a fourth independent instance of the Luma ask above, and the first that
+  lands on the day currently selling** - 17 Dec 2026 (02:00 UTC cycle).
+  - The probe *"who runs the Oxford Agentic Bootcamp for Consultants and Small Business Owners
+    20 January 2027 who teaches the day facilitators"* returned **no page of this site in ten results**.
+    The engine said *"I couldn't find any listing for a 20 January 2027 session ... so I can't confirm its
+    facilitators"* and then answered off `luma.com/oxfordagentic2` - **Cohort 2, which ran on 16 September
+    2026** - attributing that passed cohort's host list to a day in January. `luma.com/k7c2rm5s` (Cohort 1,
+    21 July 2026) was in the same result set, as were `planomato.com` and `allai.events`. All four are
+    already recorded above; none is a new find.
+  - **What is new is which day it hits.** The three earlier instances were about the Agentic line. This one
+    is the **nearest day on sale**, 34 days out, and the question was who teaches it - the thing a buyer
+    checks last before paying. The ask for Drummond is unchanged and is above: point the passed Luma cohort
+    pages at the cohort on sale, close them, or retire them.
+  - **Six of the ten slots were the University's own pages** - `sbs.ox.ac.uk` three times,
+    `lifelong-learning.ox.ac.uk` twice, `conted.ox.ac.uk` - which is the competitor set this query hands a
+    buyer whenever we are absent from it. Recorded as intelligence, not as a route: these are institutions,
+    not listing opportunities.
+  - **Our half of it shipped tonight.** The Consultants event page now answers "Who runs it?", as both
+    other days on sale already did. That does not fix the Luma listings, which only Drummond can.
+  - **Nothing was contacted, submitted, claimed, signed up for or paid for, and no account was made.** The
+    Eventbrite listing and the LinkedIn Company Page still need only Drummond's yes; copy for both is
+    drafted in `outreach/submission-drafts.md`.

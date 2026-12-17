@@ -268,6 +268,11 @@ Status: `todo` · `blocked` (why) · `doing`
     listings, and the answer named *"Josh Lawman (Founder & AI Engineer, Adder)"*. `Adder` appears on
     0 of 58 indexable pages. The removal happened here and never on the listing, so the listing is
     the version an engine repeats; the fix is on Luma and it is filed in `outreach/review-list.md`.
+    **A fourth instance, 17 Dec 2026 (02:00 cycle), and the first on a day that is selling.** Asked who
+    teaches the **20 January 2027** Consultants day, an engine returned this domain in 0 of 10 results, said
+    it could not confirm the facilitators, and answered off `luma.com/oxfordagentic2` - Cohort 2, which ran
+    on 16 September 2026. **Our half is now closed**: that event page answers "Who runs it?" as both its
+    on-sale siblings already did. The Luma half is unchanged and is still only Drummond's to fix.
 18. `answered, not published` 13 Sept 2026 — **Certificate: not yet confirmed, maybe in
     future** (Drummond). Say nothing on the site either way until he confirms. Do not write
     "no certificate", and do not imply one.
@@ -5059,6 +5064,14 @@ Status: `todo` · `blocked` (why) · `doing`
     - **What would settle it**: either a cycle finding a sentence on another page that genuinely wants the
       team page behind it, or Drummond saying the booking pages should name and link the people who run the
       day. Until then one earned link is the honest number, not eight unearned ones.
+    - **Half of that condition is answered by observation, 17 Dec 2026 (02:00 cycle), and it splits the
+      question in two.** The booking pages already **name** the people who run the day: `Who runs it?` is
+      published on both of the other days on sale, and that cycle added it to the third. What not one of
+      the three does is **link** - all three answers are plain prose, names and roles. So "should the
+      booking pages name the people" is settled yes, in Drummond's own published copy, and only the link
+      half is still open. A cycle wanting to close it should ask for the link specifically, and should not
+      read the new Consultants answer as a precedent for one: it was written without a link precisely
+      because its two siblings have none.
 
 194. `todo` (loop-actionable, **measured in the cycle that opened it and deliberately not taken in the same
     commit**; found 10 Dec 2026 in the 20:00 cycle) - **three of the six commercial pages say "one-day" in
@@ -5113,6 +5126,20 @@ Status: `todo` · `blocked` (why) · `doing`
       it is already serving the no-date fallback and has a `metaPitch` waiting for the next date; the clause
       belongs in that `metaPitch`, not in `shortPitch`, and the cycle that schedules a Coding cohort should do
       both at once. `/` is at 155 of 160 and needs a homepage copy call to make room.
+    - **The `/` row has a second fence, and it is the binding one - found 17 Dec 2026 (02:00 cycle), which
+      examined the row and declined it.** Length is not actually what stops it. The homepage description is
+      composed in `src/pages/index.astro` from two named constants, `HOME_LEAD` and `HOME_PROMISE`, and the
+      block comment above them states the rule: *"the sentences are positioning (the message house of
+      13 August) and not the loop's to rewrite"*, both being `brand.description`'s own first and second
+      sentences. "in person" cannot be added without rewriting `HOME_PROMISE` ("In one day you build and
+      run..."), which is exactly what that comment forbids. The other two rows taken on this item moved
+      `metaPitch` fields on programme pages, which carry no such fence. **So `/` is not a copy call the loop
+      can make at any length**; it needs Drummond, or an explicit release of that sentence. Any cycle
+      tempted by the 5 characters of headroom should read the comment first. (The same cycle re-measured the
+      live value: `Hands-on agentic AI training in Oxford for business leaders. Next date 28 Jan 2027. In
+      one day you build and run an agentic AI workflow on your own task.` The "Next date 28 Jan 2027" is the
+      **Agentic** line's own date and is correct by design, not the 20 January day; the comment explains
+      why at length.)
 
 
 
@@ -5332,6 +5359,123 @@ Status: `todo` · `blocked` (why) · `doing`
       taking bookings either way.
 
 ## Shipped
+
+### 17 Dec 2026 (02:00 UTC cycle) - SHIPPED. Asked who teaches our own nearest day on sale, an engine cited no page of this site, said it could not confirm the facilitators, and answered off a Luma page for a cohort that ran on 16 September. Both other days on sale answer "Who runs it?" on their own event page; this one, 34 days out, did not. One FAQ, every clause already published, 2 of 236 built files changed
+
+**Why this is not a Search Console cycle.** No reading newer than
+`seo-data/2026-12-04-search-console.md` exists in `seo-data/`. The `Search Console export` workflow ran
+**green at 16:14 UTC on 16 December and exported nothing**, which is what it does until
+`GSC_SERVICE_ACCOUNT_KEY` is set: the job log reads *"no service account key configured, so nothing was
+exported"*. STATE.md task 4 is still the blocker and it is still ten minutes of Drummond's time.
+**No number was estimated and none was invented.**
+
+**Deployment state before any edit.** `origin/main` and the local checkout were both at `9123bb9`, and the
+`Deploy to GitHub Pages` run for that SHA **completed successfully** at 20:11 UTC on 16 December. Nothing
+was queued or in progress. `https://oxfordagentic.com/build.txt` could not be read, because the host does
+not resolve from this session, so the deploy was confirmed through the Actions API instead - as on every
+cycle since 12 October.
+
+**The probes: five axes, five absences, all five new to the 1,056-string index.** Four decline, and three
+of those four on the gate this week keeps producing - a field owned by whoever writes about their own
+thing. The co-owner buy-in question is answered by **gov.uk in six of eighteen slots**, pushing its own
+free AI Skills Boost, and the engine's lead sentence was *"the biggest argument against paying may be that
+you don't have to"*; a paid provider arguing against free government training is not a page we can win.
+Customer-list de-duplication is **nine of eighteen slots of tool vendors** plus Upwork and Fiverr, and
+fails the converting gate outright - the honest answer is "install the add-on", not "take a day in
+Oxford". AI copyright is the law-firm estate and the IPO's own consultation, and the sources openly
+disagree about s9(3) CDPA, so it is the same clean decline as the ICAEW/SRA probe yesterday. The fifth
+axis - can I bring a side business or a personal project instead of my employer's work - has **no owner at
+all** and the engine declared the blank (*"The search didn't turn up anything about your specific
+situation"*), but it is **not writable**: `side project`, `side business` and `personal project` all count
+**0** across `src/`, and whether that material counts as "your real work" is a fact about how Drummond runs
+the day. It is filed as **`G-49`, `NEEDS INPUT`**. Full tables in `seo-data/geo-citations.md`.
+
+**The axis that changed a page is the fifth, and it is not a field we lost - it is a question about our own
+day that our own page did not answer.** Asked *"who runs the Oxford Agentic Bootcamp for Consultants and
+Small Business Owners 20 January 2027 who teaches the day facilitators"*, the engine returned
+**oxfordagentic.com in 0 of 10 results** and said, twice, that it could not answer: *"I couldn't find any
+listing for a 20 January 2027 session ... so I can't confirm its facilitators"* and *"The results don't say
+who teaches the day-long facilitators for the January 2027 event"*. It then answered anyway, off
+**`luma.com/oxfordagentic2` - Cohort 2, which ran on 16 September 2026** - and attributed that passed
+cohort's host list to a day in January. It closed by telling the buyer to check Luma or ask the organisers.
+**Six of the ten slots were the University's own pages** (`sbs.ox.ac.uk` three times,
+`lifelong-learning.ox.ac.uk` twice, `conted.ox.ac.uk`): the competitor set this query hands a buyer
+whenever we are absent from it.
+
+**The asymmetry, measured, and it is the same shape as the 16 December 14:00 cycle's.** Counted over the
+`faqs` of the three days on sale:
+
+| Event page | FAQs | Answers "Who runs it?" |
+|---|---|---|
+| `/events/oxford-agentic-bootcamp-cohort-5/` (28 Jan) | 8 | yes |
+| `/events/oxford-agentic-coding-bootcamp-cohort-2/` (4 Mar) | 7 | yes |
+| `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` (**20 Jan, the nearest**) | 3 | **no** |
+
+So the day that sells soonest is the one page of the three that said nothing about who stands at the front
+of the room - the thing the citation log repeatedly shows the field telling buyers to check before they
+pay, and the exact failure **backlog 16** recorded on 12 December when an engine named a facilitator off a
+passed Luma listing. Tonight is the fourth independent instance and the first to land on the day currently
+taking bookings.
+
+**The change, one FAQ on `src/content/events/oxford-agentic-bootcamp-for-consultants-cohort-1.md`**,
+placed last, where both siblings put theirs:
+
+> **Who runs it?** Emine Gokce Phillips (co-founder and CEO, Novaria), with Drummond Gilbert, who tutors in
+> AI in Management at Saïd Business School and runs Oxford's Practical AI meetup.
+
+**No new fact in any clause.** Emine's descriptor is her own team file's `role` and `company`, in the exact
+form Cohort 5's FAQ already prints it (*"Emine Gokce Phillips (co-founder and CEO, Novaria)"*); Drummond's
+clause is **verbatim** from both siblings' answers. The two names are this page's own `speakers`, and
+**she leads, so she leads here**: the order follows this page's frontmatter rather than the siblings', which
+list Drummond first because he leads those days.
+
+**Three things were deliberately left out.** Cohort 5's closing clause *"Each runs part of the day, and
+there are people in the room with you while you build"* - not published for this day, and a statement about
+how a day is staffed is not a thing to infer from a sibling. Emine's *"co-developed the Oxford Agentic
+Bootcamp"* - true, published on her profile, and about the **Agentic** day, so carrying it here would imply
+she co-developed this one. And **no link**: neither sibling answer carries one, so adding one here would be
+a new pattern and, per **backlog 193**, a conversion call on a page that takes money rather than a
+link-graph repair. That item's standing question is partly answered by observation tonight and is updated
+below.
+
+**Checks.** `npm run build` green, exit 0. Internal links **3,806 across 72 pages all resolve**, unchanged,
+because the answer adds no link; outbound 70 self-links resolve; schema **72 pages valid, 27 Event nodes,
+26 FAQPage nodes, 1,736 resolving graph references, all titles and descriptions unique**; all five date
+assertions pass, and the 20 January 2027 forecast is unchanged at 3 windows on 3 pages and 5 source files.
+The 13 outbound warnings and 0/13 third-party reachability are the sandbox's egress policy, as on every
+cycle since 12 October. A census of the 61 indexable built pages found **0 titles over 60 characters, 0
+descriptions outside 70-160, 0 pages with anything but exactly one `<h1>`, 0 missing canonicals**, and
+61 sitemap URLs against 72 built pages less 11 `noindex`.
+
+**Measured against a sha256 snapshot of all 236 built files: exactly 2 differ, none added, none removed** -
+`dist/events/oxford-agentic-bootcamp-for-consultants-cohort-1/index.html` and `dist/llms-full.txt`. The
+page's `FAQPage` node goes from 3 questions to 4; the site total stays at 26 nodes.
+
+**Inspected at 375px and 1280px** with headless Chromium against the built site served locally: the
+Consultants event page, `/events/` and `/`. Six page loads, all **200**, **zero horizontal overflow, zero
+page errors and zero failures on our own assets**. The only blocked requests were
+`www.googletagmanager.com` and the `luma.com` booking iframe, which are the sandbox's egress policy and not
+page faults. The new answer was confirmed rendered with the accordion open at both widths - 332px wide on
+the phone, 768px on the desktop - wrapping cleanly, and it is also in the visible HTML exactly once.
+
+**Off-page: no new host, and a fourth instance of an ask already on the list.** All four third parties in
+tonight's result set - `luma.com/oxfordagentic2`, `luma.com/k7c2rm5s`, `planomato.com`, `allai.events` -
+are already recorded in `outreach/review-list.md`. What is new is that the passed-Luma problem now lands on
+the **day currently selling**, which is written up there. The University's own pages are recorded as
+intelligence, not as a route. **Nothing contacted, submitted, claimed, signed up for or paid for.**
+
+**Two standing checks could not run, as on every cycle since 12 October.** Neither `oxfordagentic.com` nor
+`luma.com` resolves from this session, so the live page could not be read and **no event fact could be
+re-verified against Luma**. Nothing shipped here asserts one: the change names no date, venue, price or
+availability. Deployment was followed through the Actions API, which is reachable.
+
+**What is left of this, measured and not taken.** The Consultants event page is still at 4 FAQs against its
+siblings' 8 and 7. Of the four it still lacks, *"How do I justify this to my manager?"* is **correctly**
+absent - this day's buyer is an independent consultant or a small business owner, who has no manager -
+*"What if I cannot make the date?"* is **backlog 203**, blocked on one sentence from Drummond, and
+*"Who is it not for?"* is the one remaining loop-actionable candidate. It was not taken tonight because one
+cycle gets one of these, and because its answer is a positioning line about which of our four days a reader
+should be on, which is worth its own reading rather than riding along.
 
 ### 16 Dec 2026 (20:00 UTC cycle) - SHIPPED. A change to any one of four page templates told IndexNow that all 61 pages had moved. Measured route by route against a hash of every built file, those four templates move 9, 4, 33 and 9 pages, and nothing else. One map in `scripts/indexnow-ping.mjs`, 0 of 236 built files changed, 0 published bytes, and the submission for this commit is nothing at all
 
