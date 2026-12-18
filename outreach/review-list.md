@@ -11,6 +11,33 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, and the standing ask gets its sharpest single piece of evidence yet: two of the three days
+  on sale appear to be missing from channels that already carry us, and an engine has now said so in as many
+  words.** 18 Dec 2026 (14:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing
+  contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+  - **What happened.** Asked who runs the **20 January 2027** Consultants day, by name and by date, the
+    engine opened with *"The search doesn't support a 20 January 2027 date. Every listing I found puts the
+    Oxford Agentic Bootcamp on 28 January 2027"*, answered about 28 January instead, and named **four**
+    hosts off third-party listings, two of whom are not on our page for the 20 January day. It then cited
+    `oxfordagentic.com` **twice** - the homepage and `when-ai-executive-cohorts-run` - so it was holding a
+    page that prints *"Next Bootcamp - 20 Jan 2027"*, a dated card, an FAQ line naming the venue and a
+    footer entry, and it still took the aggregators' word for the calendar.
+  - **The ranked sources are the point.** `luma.com/oxfordagentic5` first, `allai.events` in **three**
+    slots (all Agentic-line cohorts), `experienceoxfordshire.org` twice (both Second Brain),
+    `aicentreforbusiness.co.uk` once. **All three hosts already list us**, all three are already recorded
+    on this list, and none of them surfaced the 20 January Consultants day or the 4 March Coding day.
+  - **So the ask is not "find a new directory".** It is: on the hosts we are already on, the two newest
+    days are missing, and the gap is not neutral - it is being read as evidence that those days do not
+    exist. That is a cheaper fix than any new host on this list, because the relationship, the format and
+    the precedent all already exist.
+  - **One caution, stated rather than buried.** This sandbox cannot reach `allai.events`,
+    `experienceoxfordshire.org` or `luma.com` (DNS and CONNECT both refused), so "missing" is the engine's
+    reading of its own index and not a page this cycle opened. Treat it as **check, and add if absent**,
+    not as a confirmed blank. The 26 Oct note in `IMPROVEMENTS.md` about not resting conclusions on this
+    instrument applies to the positions, not to the quoted sentence, which is the engine's own.
+  - **Nothing new filed as a find.** The three hosts above are already on this list; the other sources on
+    the probe were a Luma page and our own site.
+
 - **No new host this cycle, and the reason is worth one line: three of four probes landed in fields with
   no editorial route in them at all.** 17 Dec 2026 (20:00 UTC cycle), from the four probes in
   `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid for, and no

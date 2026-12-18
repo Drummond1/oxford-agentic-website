@@ -19,6 +19,15 @@ import { homepageCopyLastmod } from './src/lib/home.ts';
  * the reason written out there. See `aboutLastmod()` below.
  */
 import { aboutCopyLastmod } from './src/lib/about.ts';
+/**
+ * The same thing for `/privacy/`, in its own module for the same reason. It
+ * was the last of this sitemap's 61 URLs carrying no `lastmod` at all, and
+ * unlike the two above it is also the page that changes least - so the date it
+ * declares is a reason not to recrawl rather than a reason to. The page
+ * renders the same constant as its own visible "Last updated" line, so the
+ * two cannot disagree. See `src/lib/privacy.ts`.
+ */
+import { privacyCopyLastmod } from './src/lib/privacy.ts';
 
 /** Frontmatter fields this file needs, read without pulling in a parser. */
 function readRecords(dir) {
@@ -298,6 +307,9 @@ function contentLastmod() {
 
   map.set('/', homepageLastmod(events, programmes));
   map.set('/about/', aboutLastmod(team));
+  // No second term: nothing this page renders comes from a collection, so its
+  // own copy date is the whole of its lastmod.
+  map.set('/privacy/', new Date(privacyCopyLastmod));
   for (const [url, date] of listingLastmods(guides, events, programmes, team, testimonials)) map.set(url, date);
 
   return map;

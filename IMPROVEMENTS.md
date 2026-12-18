@@ -5440,7 +5440,154 @@ Status: `todo` · `blocked` (why) · `doing`
       measures the homepage. Measure it at `?preview=1` or not at all. See the 17 Dec 09:00 entry for the
       two readings this already cost.
 
+211. `todo` (loop-actionable in principle, **measured in the cycle that caused it and deliberately not
+    taken in the same commit**; found 18 Dec 2026 in the 14:00 cycle) - **a change confined to
+    `astro.config.mjs` submits all 61 sitemap URLs to IndexNow even when it moves no page.** That cycle's
+    change added a `lastmod` for `/privacy/`: the whole built tree was diffed with and without it and
+    **exactly one of 236 files differed**, `sitemap-0.xml`, which is not itself a sitemap URL - so the
+    honest submission was **zero** and the script said 61.
+    - **Why the obvious fix is the wrong one.** `scripts/indexnow-ping.mjs` maps files to URLs, and a
+      config change genuinely can move every page: integrations, markdown handling, redirects. Adding
+      `astro.config.mjs` to the exclusion list would be false in the general case, and that file's own
+      comment on `src/pages/*.ts` already records the reason not to widen a pattern: a rule loose enough
+      to catch this is one typo away from silently submitting nothing when a real page changes, which is
+      much worse than the over-submission it saves.
+    - **The only honest fix is a different mechanism**: compare the built output against the previous
+      deploy and submit the URLs whose HTML actually moved, with the file map as the fallback. That is a
+      real piece of work (it needs the previous `dist` or a stored hash per URL) and it is not worth a
+      cycle for one commit. **Open it again if a second commit hits the same shape.**
+    - Harm, stated so it is not over-read: IndexNow submission is not Google crawl budget, and an
+      over-submission is a wasted signal rather than a broken one. It is recorded because the cycle that
+      caused it argued about crawl economy, and leaving its own inconsistency unwritten would be the kind
+      of silence this ledger exists to prevent.
+
 ## Shipped
+
+### 18 Dec 2026 (14:00 UTC cycle) - SHIPPED. `/privacy/` was the last of this sitemap's 61 URLs carrying no `lastmod` at all: 60 declared their freshness and the page linked from every footer on the site said nothing. It now declares the date it already prints to readers, read from one constant so the two cannot disagree. The useful thing a lastmod does for the site's least-changing page is the opposite of what it does for the homepage - a truthful old date is a reason **not** to recrawl, which is the cheap answer on a domain whose measured constraint is crawl budget. 1 of 236 built files changed, and the only difference in it is the added field
+
+**Why this is not a Search Console cycle.** No reading newer than `seo-data/2026-12-04-search-console.md`
+exists. The `Search Console export` workflow ran **green at 11:32 UTC today on this very SHA and exported
+nothing**, which is what it does until `GSC_SERVICE_ACCOUNT_KEY` is set; the variable is unset in this
+checkout, `seo-data/search-console-latest.json` and `.md` are still absent from the tree, and the freshest
+file in `seo-data/` is 4 December. STATE.md task 4 is still the blocker. **No number was estimated and none
+was carried forward.** Rule 5.
+
+**Board state before anything was touched.** HEAD arrived at `b792dd9`, which a fetch confirmed is
+`origin/main`'s tip - rule 0's trap did not bite, unlike at 09:00 this morning. Tree clean. `Deploy to
+GitHub Pages` and `CI` both `completed/success` for `b792dd9`, the deploy finishing **09:30 UTC**, nothing
+queued and nothing in progress. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT
+by the egress proxy (HTTP 403), as on every cycle since 12 October - so deployment state came from the
+Actions API and the inspection ran against a local server of the built tree at the same SHA. **No event fact
+was read or touched**: no date, venue, capacity, price or availability. `luma.com`, `allai.events` and
+`experienceoxfordshire.org` are all refused the same way, which bears on the off-page finding below and is
+stated there rather than hidden.
+
+**The four probes.** The axis index was rebuilt with the two-shape command and read in full before the
+questions were chosen - **1,083 distinct strings** - and six keyword families were scanned against it and
+discarded as already worked. Three axes are new, one is a stated re-probe, and **one of the four came back
+cited**, which is rare enough in this log to be worth saying plainly: the file now reads 1,074 `No`, 28
+`Yes` and 6 `YES` across 1,087 strings.
+
+**The citation is the finding, and not in the direction the word suggests.** The stated re-probe asked who
+runs the **20 January 2027** Consultants day - the same axis 17 December (02:00) found uncited, and the
+reason that cycle shipped a "Who runs it?" answer onto the page. It is cited now, twice, the homepage and
+`when-ai-executive-cohorts-run`. And the engine opened with *"The search doesn't support a 20 January 2027
+date. Every listing I found puts the Oxford Agentic Bootcamp on 28 January 2027"*, answered about 28 January
+instead, and named **four** hosts off third-party listings, two of whom are not on our page for that day.
+It had our homepage, which prints *"Next Bootcamp - 20 Jan 2027"*, a dated card, an FAQ line naming the
+venue and a footer entry, **and it believed the aggregators about our own calendar**.
+
+**So the cycle spent its first hour proving there was nothing on-page to fix, and that census is the part
+worth keeping.** The 20 January day is named with its date and venue in the nav, the hero button, the
+"Next in Oxford" cards, the homepage FAQ and the footer; it has its own event page with **nine** FAQ
+answers, three of them added in the last three cycles; it is first in the Upcoming band on `/events/`,
+whose meta description names all three 2027 dates; it carries a complete `EducationEvent` node with
+`startDate`, `endDate`, `eventStatus`, `eventAttendanceMode`, `location`, `organizer`, `performer` and a
+`sameAs` to its Luma page; it appears twice in `llms.txt`; and **70 of 70 built pages link it**. Three
+candidates from this loop's own standing list were checked and are already done: the `src/lib/home.ts`
+IndexNow mapping (fixed and measured 16 Dec), the `/events/` meta description from backlog 194 (now names
+all three dates), and the stale-cohort sweep (the build's six date assertions). **There is no on-page lever
+left on that question**, which is what turns the first probe into evidence for the off-page ask rather than
+into a page edit.
+
+**The one defect that census did find, and the change.** Comparing the sitemap against the built tree -
+61 indexable pages, 11 noindex, no URL missing and none extra - turned up a single blank:
+`https://oxfordagentic.com/privacy/` was the only one of 61 `<url>` entries with no `<lastmod>`. The fix was
+already designed in this repo and written down in `src/lib/about.ts`, which names `/privacy/` by name:
+*"`SINGLE_PAGE_SOURCES` maps one file to one URL and cannot express one module serving two pages, so a
+second page wants a second module."* So: a new `src/lib/privacy.ts` holding `privacyCopyLastmod`;
+`astro.config.mjs` reads it into `lastmodByPath`; `scripts/indexnow-ping.mjs` maps the new file to
+`/privacy/` alone, following the `about.ts` precedent exactly. **The date is not a new fact and not today's**
+- it is `2026-09-29`, which the page has printed to readers as "Last updated: 29 September 2026" since the
+consent banner went in, and the page now renders that line **from the same constant**, so the sitemap and
+the visible line cannot drift apart. The one-word edit of 15 December (`cohorts` to `dates`, commit
+`3ebd0f4`) changed nothing about what the site collects or sets and did not move the date the page shows, so
+it does not move this one: the house stance on every lastmod here is to understate.
+
+**Why a lastmod on the least valuable page is worth a cycle, stated honestly.** It is small, and the
+argument is not the homepage's. A fresh lastmod invites a crawl; a **truthful old** one declines it. On a
+domain whose measured constraint is crawl budget (Search Console, 24 Aug: 23 indexed, 16 not), the page
+linked from all 61 indexable footers and changing twice a year is exactly the URL you want saying "nothing
+since September". Silence says nothing at all. This completes a sequence earlier cycles have been working
+deliberately: 15 bare URLs, then 2, then 1, now **0**.
+
+**Checks.** `npm ci` then `npm run build` green **three times** - baseline, after the change, and again for
+the before/after comparison - **exit 0** every time: 72 pages, **3,809** internal links resolve (unchanged),
+schema valid on all 72 with all titles and descriptions unique, 27 `Event` nodes, 26 `FAQPage` nodes, 62
+breadcrumb trails, and all six date assertions pass. `npm run check:flags` passes on the all-on and all-off
+builds. `npm run check` (astro check) still asks for an interactive install of `@astrojs/check` and was not
+run, as on every cycle since October. **The strongest check is the diff of the whole built tree**: built at
+this SHA with and without the change, **exactly one of 236 files differs** - `sitemap-0.xml` - and the only
+difference inside it is `<lastmod>2026-09-29T12:00:00.000Z</lastmod>` on the `/privacy/` entry. Every HTML
+page, `/privacy/index.html` included, is byte-identical. **Inspected at 375 and 1280 in headless Chromium
+against a local server of the built tree, screenshots read rather than merely taken**: status 200, zero
+document-level and zero element-level horizontal overflow under `<main>` at both widths, and the changed
+line renders "Last updated: 29 September 2026" at 13px/20.8px, unchanged. The two console errors at both
+widths are `www.googletagmanager.com` refused by this session's egress proxy, not the page. Voice swept:
+British spelling, spaced hyphens and no em dash, no banned word, no emoji, no exclamation mark.
+
+**What this commit will submit to IndexNow, measured rather than assumed, and it is the one thing about
+this change that is wrong.** Of the eight files here, six submit nothing by the script's own exclusion list
+(`IMPROVEMENTS.md`, `outreach/`, the two `seo-data/` files, and `scripts/indexnow-ping.mjs` itself), and
+`src/lib/privacy.ts` and `src/pages/privacy.astro` both map to `/privacy/` alone - which is exactly why the
+new module was added to `SINGLE_PAGE_SOURCES`. But `astro.config.mjs` falls through to the whole-site
+branch, so **all 61 sitemap URLs will be submitted**. The honest number for this commit is **zero**: the
+only built file that changed is `sitemap-0.xml`, which is not itself a sitemap URL, so this is the same
+case as the `llms.txt` exclusion. **The script is not wrong and must not be narrowed here** - a config
+change genuinely can move every page (integrations, markdown handling, redirects), and that file's own
+comment warns that a rule loose enough to catch this is one typo away from silently submitting nothing when
+a real page changes, which is the worse failure. The per-file rule cannot see that *this* config edit
+touched only the sitemap. Recorded as **backlog 211**: the only honest fix is a per-commit check against
+the built output rather than a wider pattern, and it is not worth a cycle until a second commit hits it.
+
+**The other three probes all decline, and two of them stop at the same line.** *What if I turn up and the
+day is not worth it* is a genuinely new **shape** - all eleven cancellation, transfer, substitution and
+refund axes in this index ask what happens when you **cannot attend**, and none asks what happens when you
+attend and it was not worth it. Ten of ten slots are training providers quoting their own guarantees, and
+the field's closing advice is *"get the refund terms in writing and confirm what triggers a refund"*. *Can
+I pay in instalments* is new vocabulary (`instalment`, `spread the cost`, `pay monthly` all count 0) over
+Reed in four slots offering 0% third-party credit, The Knowledge Academy, and two more providers with their
+own plans. **Both are commercial undertakings rather than content gaps**, the same class as the 20 January
+transfer terms, so both are queued (`G-52`, `G-53`) rather than written. The third, *money is tight - pay
+now or wait*, closes because the site already answers it: `ai-bootcamp-vs-course-vs-exec-education` has a
+section on free sessions **with a facilitator in them**, calls them a genuine alternative rather than a
+cheaper copy, and tells the reader to ask who is paying. Naming the specific schemes the engine named would
+be an unverifiable, perishable claim.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds no `READY` row. **A queue with no
+`READY` row means no guide ships.** No guide has been published this week.
+
+**For Drummond, four items, and the first is the one that would move something.** (1) **Off-page, sharpened
+to its cheapest form yet** and written up in `outreach/review-list.md`: the three hosts the engine ranked -
+`allai.events`, `experienceoxfordshire.org`, `aicentreforbusiness.co.uk` - **already list us**, and none of
+them surfaced the 20 January or 4 March days. This is not "find a new directory"; it is topping up listings
+that already exist, which is why an engine holding our homepage still said the January date does not exist.
+Stated as *check and add if absent*, because this sandbox cannot open any of those three. (2) **`G-52`**:
+does anything happen if someone says the day fell short - and *"nothing, and here is why"* is a complete
+answer. (3) **`G-53`**: instalments, one line. (4) Unchanged and still the two biggest: STATE.md task 4, the
+Search Console service account, which is the one item that unblocks rule 4; and backlog 22, outcomes for the
+five most recent cohorts, still the biggest piece of proof the site is missing. The **20 January transfer
+terms** remain open from the 02:00 and 08:00 cycles and are still one sentence of his.
 
 ### 18 Dec 2026 (09:00 UTC cycle) - SHIPPED. The phone menu opens as a 541px panel, and there are two ordinary ways to be looking at a window shorter than that. Held in landscape, every one of the 70 pages cuts the menu off 141px short, and the last thing under the fold is the only route a phone has to the day on sale. Raise the browser font size in portrait and the same thing happens upright. The panel now has its own scroll. One rule in `Header.astro`, inside the media query that already owns the phone header; 0 pixels move anywhere the panel already fitted
 

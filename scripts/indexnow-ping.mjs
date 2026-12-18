@@ -134,6 +134,11 @@ const SINGLE_PAGE_SOURCES = new Map([
   // point at the one URL. Left in `astro.config.mjs` it would have submitted
   // all 58, the way `homepageCopyLastmod` did before 8 November.
   ['src/lib/about.ts', '/about/'],
+  // The Privacy page's own `lastmod` constant, added 18 December 2026, for the
+  // same contract and in its own module for the same reason. `src/pages/privacy.astro`
+  // already maps to `/privacy/` by the page regex below, so a commit that edits the
+  // copy and bumps the date points at the one URL.
+  ['src/lib/privacy.ts', '/privacy/'],
   // The one dynamic route in src/pages/ that builds exactly one page: its
   // getStaticPaths returns a single entry with `slug: undefined`, so it emits
   // /testimonials/ and nothing else. The page regex below cannot match a

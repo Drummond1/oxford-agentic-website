@@ -3,7 +3,8 @@ import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
 import EmailAddress from '../components/EmailAddress.astro';
 import config from '../../site.config';
-import { createRhythm, paths } from '../lib/site';
+import { createRhythm, formatDate, paths } from '../lib/site';
+import { privacyCopyLastmod } from '../lib/privacy';
 
 /**
  * Privacy and cookies.
@@ -25,7 +26,10 @@ const bands = {
   choices: rhythm.next(),
   rights: rhythm.next(),
 };
-const updated = '29 September 2026';
+// The date this page publishes to readers, and the one the sitemap publishes
+// for this URL, read from one constant so the two cannot disagree. See
+// `src/lib/privacy.ts` for the contract and for why this URL needed it.
+const updated = formatDate(new Date(privacyCopyLastmod), { weekday: undefined });
 ---
 
 <Base
