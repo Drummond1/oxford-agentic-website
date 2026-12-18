@@ -498,6 +498,32 @@ const currentMark = (item: { href: string; section?: string }) => {
     .site-header:has(.mobile-nav.is-open) {
       background: var(--ink-dark);
     }
+
+    /* The panel is as tall as the links inside it, and those are sized in rem,
+       so there are two ordinary ways for it to open taller than the window it
+       opens in. A phone held in landscape is one: at 667x375 the header becomes
+       541px of menu in a 375px viewport, measured the same on all 70 pages, and
+       the last thing to go under the fold is the only route a phone has to the
+       day on sale. A raised browser font size in portrait is the other, and it
+       is the case the comment above `.site-header__inner` already hardened the
+       bar for: at 375x667 the panel is 795px at Chrome's "Large" and 1058px at
+       "Very large". The page behind it still scrolls, so the links below the
+       fold can be reached eventually, but the top of the menu leaves as the
+       bottom arrives, and keyboard focus lands on links the browser will not
+       scroll into view - tabbing the open menu at 667x375 puts focus on "Team",
+       "About" and the booking button while all three are entirely below the
+       viewport. So the panel gets its own scroll and is never taller than the
+       window. Not a scroll lock on the page: `overscroll-behavior` stops the
+       chain at the end of the panel, and `body` is deliberately left alone
+       (see the `overflow-x: clip` comment in global.css). The subtraction is
+       the bar's own `min-height`, in the same rem, so it tracks the font size
+       that causes the portrait case. */
+    .mobile-nav {
+      max-height: calc(100vh - 4.25rem);
+      max-height: calc(100dvh - 4.25rem);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+    }
   }
 
   @media (min-width: 62.0625rem) {

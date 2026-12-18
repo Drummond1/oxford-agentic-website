@@ -5406,6 +5406,24 @@ Status: `todo` · `blocked` (why) · `doing`
       publishes. If the terms differ, that is the more important thing to learn, because the page is
       taking bookings either way.
 
+210. `todo` (loop-actionable in principle, **pre-existing, measured in the cycle that found it and
+    deliberately not taken in the same commit**; found 18 Dec 2026 in the 09:00 UTC cycle, while fixing
+    the open menu's height) - **when focus leaves the last link of the phone menu, the panel closes behind
+    it and the element that takes focus next is off the bottom of the viewport.** Measured at 667x375 and
+    375x812 on `/`: tabbing past "Next Bootcamp" closes the drawer (the 9 November fix, working as
+    designed) and focus lands on the hero's "Book the next date" at y=944 with `window.scrollY` still 0,
+    so the focused control is invisible. Measured identically with this cycle's change and with it
+    overridden away, so it is not introduced by the panel's own scroll.
+    - **The mechanism is the one this cycle wrote up**: the browser scrolls the focused element into view
+      while the header is still 541px tall, then the panel closes and the layout moves 472px underneath
+      the scroll it just performed. It is one bug with two symptoms, and the other symptom is fixed.
+    - **Why it was not taken here**: one change per cycle, and the fix is in the script rather than the
+      stylesheet - the close handler would have to re-run `scrollIntoView` on the newly focused element
+      after the panel is hidden, which is a behaviour change to the keyboard path that deserves its own
+      commit and its own before-and-after at three widths.
+    - **What would settle it**: a cycle willing to take it as its whole change, measured at 375, 768 and
+      under `prefers-reduced-motion`, with Escape and the toggle re-verified alongside it.
+
 208. `todo` (**needs Drummond**, a decision about an ad page rather than a defect; found 17 Dec 2026
     in the 09:00 UTC cycle) - **a forwarded `/ceo-roundtable/` link lands the recipient on the homepage
     with no sign the roundtable exists.** The page admits a visitor who arrives with `utm_*`, `li_fat_id`
@@ -5423,6 +5441,105 @@ Status: `todo` · `blocked` (why) · `doing`
       two readings this already cost.
 
 ## Shipped
+
+### 18 Dec 2026 (09:00 UTC cycle) - SHIPPED. The phone menu opens as a 541px panel, and there are two ordinary ways to be looking at a window shorter than that. Held in landscape, every one of the 70 pages cuts the menu off 141px short, and the last thing under the fold is the only route a phone has to the day on sale. Raise the browser font size in portrait and the same thing happens upright. The panel now has its own scroll. One rule in `Header.astro`, inside the media query that already owns the phone header; 0 pixels move anywhere the panel already fitted
+
+**What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked the GEO and
+content side and shipped the transfer terms onto the Cohort 5 booking page. This one worked the visual,
+responsive and accessibility side from scratch, against a local server of the built tree at the same SHA.
+
+**Controls first, 210 page-width loads over 70 real pages at 375, 768 and 1280px.** Zero horizontal
+overflow, zero images without `alt`, zero form controls without a label, zero links without an accessible
+name, zero page errors, no non-200. Re-run identically after the change. `/ceo-roundtable/` was loaded at
+`?preview=1` throughout, per the rule the 17 December sweep wrote.
+
+**The three axes, none of which appears in the 5, 8, 9, 10, 11, 12, 13, 16 or 17 December sweeps:**
+
+1. **Fragment-target occlusion by the sticky header** - every same-page `#` link on every page, navigated
+   to directly and measured after the scroll settled. **624 navigations at 375 and 1280px, zero occluded.**
+   `scroll-padding-top: 5.5rem` in `global.css` clears the 69px bar on all of them. Recorded so no cycle
+   re-derives it.
+2. **Short-viewport furniture**, 740x360 and 667x375 over all 70 pages: **zero horizontal overflow**, and
+   the only reading above a third of the viewport is the consent banner's 131px under the 69px bar, which
+   is a one-time surface on a first visit and is the design. Not a defect, recorded so it is not re-pitched.
+3. **The open phone menu against the height of the window it opens in** - the axis that found the change,
+   below. Earlier sweeps opened the menu at 375px portrait and measured it clean, which it is; none had
+   opened it in a window shorter than the panel.
+
+**The finding, measured three ways.**
+- **Landscape, 667x375 (an iPhone SE on its side), all 70 pages.** The header becomes 541px of menu in a
+  375px viewport: the panel is cut off **141px short on every page**, mid-way through "Outcomes", with
+  Team, About and the "Next Bootcamp - 20 Jan 2027" button below the fold and nothing to say they are
+  there. Also at 852x320 and 740x360.
+- **It was reachable, which is why no earlier sweep caught it, and the way it was reachable is the fault.**
+  The page behind the panel still scrolls, and a sticky box taller than the scrollport rides up with it,
+  so scrolling the document eventually brings the bottom of the menu into view - and takes the top of it
+  away: at full scroll the first item sits at **y=-81**. You can see either end of this menu and never
+  the whole of it.
+- **Keyboard, same viewport.** Tabbing the open menu puts focus on "Team", "About" and the booking button
+  while all three are **entirely below the viewport**, and `window.scrollY` stays at 0 - the browser does
+  not scroll a focused child of a stuck sticky element into view. Three links take focus invisibly.
+- **Portrait, 375x667, browser font size raised.** The same failure upright, and it is the case the
+  comment above `.site-header__inner` already hardened the *bar* for in October. At Chrome's "Large"
+  (20px root) the panel is 795px and overruns by 97px; at "Very large" (24px) it is 1058px and overruns
+  by 354px, with the bar itself wrapped onto two rows.
+
+**The change.** One rule on `.mobile-nav`, inside the existing `@media (max-width: 62rem)` block:
+`max-height: calc(100dvh - 4.25rem)` with a `vh` line above it for older engines, `overflow-y: auto`,
+`overscroll-behavior: contain`. The subtraction is the bar's own `min-height` in the same rem, so it
+tracks the font size that causes the portrait case. **It is not a scroll lock and does not touch `body`** -
+backlog 196 settled that `overflow: hidden` on `body` breaks every `position: sticky` descendant, and
+that is still true; `overscroll-behavior` only stops the chain at the end of the panel.
+
+**After.** At 667x375 the header ends at y=376 against a 375px viewport, the panel carries its own scroll
+and its last item lands fully visible at the end of it. At 852x320 and 740x360 the same. At 375x667 with a
+24px root the header fits the window instead of running 354px past it. **Nothing moves where the panel
+already fitted:** at 375x812 and 768x1024 with the menu open, screenshots taken with the new rule and with
+it overridden back to the old behaviour differ by **0 pixels of 304,500 and 0 of 786,432**; above 62rem the
+rule is not in scope at all and `.mobile-nav` is `display: none`. Panel horizontal scroll checked and
+absent at every width (`scrollWidth === clientWidth`), document overflow still 0.
+
+**The menu's keyboard contract re-verified after the change**, at 375x812 and under `prefers-reduced-motion`:
+all ten links take focus in visual order with a 2px outline, Escape closes the panel and hands focus back to
+the toggle, tabbing past the last link closes it behind focus (the 9 November fix), the toggle closes it and
+restores `hidden`, and the reduced-motion panel is the same 307px scrollable box.
+
+**One pre-existing thing this measured and did not touch**, filed as backlog 210: when focus leaves the
+last menu link the panel closes behind it, and the element that takes focus next is a page-body button
+**off the bottom of the viewport with `scrollY` still 0**. Measured identically before and after this
+change, so it is not introduced here, and it is the same stuck-sticky mechanism with the layout moving
+underneath the browser's scroll-into-view rather than a second bug.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 70 pages, 3,809 internal links, schema on 72
+pages, all six date assertions, including the standing non-blocking warning that five source files type
+"20 January". `npm run check:flags` passes on the all-on and all-off builds. `npm run check` (astro check)
+still asks for an interactive install of `@astrojs/check` and was not run, as recorded on every cycle since
+October; this change adds no type surface. Screenshots read, not merely taken: the open menu at 667x375
+before and after, and at 375x667 with a 24px root before and after.
+
+**Board state before anything was touched.** HEAD arrived **detached at `20c9e98` while the local `main`
+ref sat four commits behind at `1ac7d6a`**; a fetch confirmed `20c9e98` is `origin/main`'s tip and `main`
+was fast-forwarded onto it before anything was measured. This is rule 0's trap and it bit again. Tree clean.
+`Deploy to GitHub Pages` and `CI` both `completed/success` for `20c9e98`, the deploy finishing **08:10 UTC**,
+nothing queued and nothing in progress, re-checked immediately before the push. **Production could not be
+read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), as on every cycle since
+12 October - so deployment state came from the Actions API and the inspection ran against a local server of
+the built tree at the same SHA. **No event fact was read or touched**: no date, venue, capacity, price or
+availability, and `luma.com` is refused the same way. **Seven open pull requests, none blocking and none
+touched** - #1 and #3 the known-stale leftovers, #5, #6, #13, #17 and #23 Drummond's branches. The file this
+cycle changed, `src/components/Header.astro`, is in none of them; checked file by file against the API.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds no `READY` row. **A queue with no
+`READY` row means no guide ships.** Search Console is still unavailable from this checkout -
+`GSC_SERVICE_ACCOUNT_KEY` is unset, no `search-console-latest.*` exists, and the freshest reading in
+`seo-data/` is 4 December - so this cycle ran under rule 5.
+
+**Expected benefit.** On a phone held sideways, and on an upright phone whose owner has turned the text up,
+the menu is now a menu: it ends where the window ends, it scrolls, and the button to the day on sale is at
+the end of it rather than past the edge of the screen. For keyboard and switch users in those windows,
+three links stop taking focus invisibly. **For Drummond, unchanged:** STATE.md task 4 (the Search Console
+service account) is the one item that unblocks rule 4, and backlog 22 (outcomes for the five most recent
+cohorts) is still the biggest piece of proof the site is missing.
 
 ### 18 Dec 2026 (08:00 UTC cycle) - SHIPPED. The Agentic line's booking page for 28 January carried the transfer promise without the words. Its assurance line under the form has always said "your place moves to a future date at no charge", but `refund` and `transfer` both counted 0 on the page and the published restriction appeared nowhere on it - while this line's own programme page and the Coding line's own booking page both publish the full answer. Probed the same morning, an engine said it could not find our terms and answered off Oxford departmental T&Cs. One FAQ answer, copied verbatim from the programme page, 1 of 236 built files changed
 
