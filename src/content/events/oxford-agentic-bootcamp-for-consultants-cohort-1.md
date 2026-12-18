@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-17T08:00:00+00:00"
+updatedDate: "2026-12-18T02:00:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -95,6 +95,24 @@ faqs:
     a: >-
       A laptop and your real business. Everything is set up in your own accounts, so
       what you build is what you use the next morning.
+  # Added 18 Dec 2026. The objection that gates this booking, and this page is the
+  # one taking it. The day is built around your real business, and for an
+  # independent consultant most of that material belongs to a client. The
+  # programme page has answered it since 17 Dec; this page, the one carrying the
+  # booking form for the next day on sale, answered it nowhere - `confidential`,
+  # `credentials` and `personal data` all counted 0 in its built HTML while the
+  # Agentic line's own event page carries all three. The same one-surface-only
+  # shape the "Who runs it?" note above records, on the next answer along.
+  #
+  # Verbatim from this day's own programme page, which is where the facts live.
+  # No new fact: the external-supplier test and the credentials rule come from
+  # `how-to-choose-your-first-agentic-task`, and the laptop and the own accounts
+  # are this page's own "What do I need to bring?" answer directly above.
+  - q: What if my client work is confidential?
+    a: >-
+      Bring work you would be comfortable describing to an external supplier, and leave
+      the rest out. Credentials, keys and other people’s personal data never go in. You
+      build on your own laptop, in your own accounts.
   - q: Can my organisation pay by invoice?
     a: >-
       Yes - email hello@oxfordagentic.com and we will arrange it.

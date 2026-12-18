@@ -5350,6 +5350,24 @@ Status: `todo` · `blocked` (why) · `doing`
     - **What would settle it**: a cycle finding the sentence in the choose-the-task guide that genuinely
       wants it, or a GEO re-probe showing the answer is still not reachable after today.
 
+209. `blocked` (**needs Drummond**, one sentence from him; raised 18 Dec 2026 in the 02:00 UTC cycle,
+    and it is a restatement of a decline already written into the content file rather than a new idea) -
+    **does the transfer promise apply to the 20 January day?** Every other day this site sells carries
+    *"Tickets are not refundable, but your place moves to a future date at no charge"* - three of four
+    programme pages, seven of eight event pages, the homepage FAQ and two guides. The Consultants line
+    carries it on neither surface, and the note in
+    `src/content/events/oxford-agentic-bootcamp-for-consultants-cohort-1.md` says why: a transfer promise
+    is a commercial undertaking and the loop does not make one on Drummond's behalf. **That decision is
+    right and this item does not reopen it.** What is new is what the silence costs. Probed tonight in
+    the buyer's own words, the engine said *"I couldn't find the refund or transfer terms for the
+    20 January 2027 Oxford Agentic Bootcamp"*, filled the gap with **nine University of Oxford
+    departmental terms and conditions** - *"your right to cancel will be lost and you will not receive
+    any refund"*, *"14 days or fewer: no refund"*, *"transfers and substitutions are not possible"* -
+    and closed by telling the buyer to email before booking. So the page is not read as silent on the
+    question; it is read as Oxford's strictest terms. **If the terms are the same as the other three
+    programmes, one word from Drummond and both surfaces can carry the sentence verbatim.** If they are
+    not, the honest line belongs there instead, and this item closes either way.
+
 207. `blocked` (**needs Drummond**, one sentence from him; found 17 Dec 2026 in the 08:00 UTC cycle) -
     **the field conflates "AI training for consultants" with "training to become an AI consultant", and
     no page of ours separates the two.** Probing the newly-independent-consultant buyer, the engine drew
@@ -5405,6 +5423,98 @@ Status: `todo` · `blocked` (why) · `doing`
       two readings this already cost.
 
 ## Shipped
+
+### 18 Dec 2026 (02:00 UTC cycle) - SHIPPED. The page taking the money for the next day on sale of any line answered nothing about confidentiality, while the day's own programme page has answered it since yesterday and the Agentic line carries it on both surfaces. For an independent consultant most of the material the day is built around belongs to a client, so that is the objection gating this booking. One FAQ answer, copied verbatim from this day's own programme page, 1 of 236 built files changed
+
+**Why this is not a Search Console cycle.** No reading newer than `seo-data/2026-12-04-search-console.md`
+exists. The `Search Console export` workflow last ran **green at 11:52 UTC on 17 December and exported
+nothing**, which is what it does until `GSC_SERVICE_ACCOUNT_KEY` is set; `seo-data/search-console-latest.json`
+and `.md` are still absent from the tree, and no run has fired since. STATE.md task 4 is still the blocker.
+**No number was estimated and none was carried forward.** Rule 5.
+
+**Board state before anything was touched.** HEAD arrived at `686cfaa`, which a fetch confirmed is
+`origin/main`'s tip - rule 0's trap did not bite. Tree clean. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `686cfaa`, the deploy finishing **20:14 UTC**, nothing queued and nothing in
+progress. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy
+(HTTP 403), as on every cycle since 12 October - so deployment state came from the Actions API and the
+inspection ran against a local server of the built tree at this SHA. **No event fact was read or touched**:
+no date, venue, capacity, price or availability, and `luma.com` does not resolve either.
+
+**The five probes.** The axis index was rebuilt with the two-shape command and read in full before the
+questions were chosen - **1,074 distinct strings** - and six keyword families were scanned against it and
+discarded as already worked. Four axes are new and all five came back uncited. Three decline on the vendor
+gate or close to it: the client asking what to demand of an agency using AI on their account (Google and the
+IPA own five slots between them, and the searcher is buying supervision of someone else's AI rather than a
+day building their own); the agent that emails the wrong customer or replies to the whole list (thirteen of
+twenty slots are support-desk platforms writing about their own settings); and the shared mailbox where two
+people answer the same customer (eleven of nineteen slots are one vendor's blog, and the honest answer is a
+purchase). The fourth declines on the institutional one and is recorded for its shape rather than its
+verdict: *our company has a central AI programme and told us to wait for the roadmap - should a manager
+learn to build AI workflows anyway*. **Nineteen of nineteen slots are universities and training providers
+listing their own courses** - Liverpool, Oxford Lifelong Learning, York St John, Salford, Exeter, LBS,
+Imperial, UCL, Roehampton, BPP, General Assembly, Activate Learning - so there is no publisher to beat and
+nothing to write. What it measures is **commercial reach**: this is the national course-finding query for
+exactly our buyer and we are absent from all nineteen.
+
+**The fifth probe is a stated re-probe, and it found a gap the loop is not allowed to close.** *Oxford
+Agentic Bootcamp for Consultants 20 January 2027 - what if I book and cannot make the date, can I transfer
+my place, refund policy.* Uncited over seventeen results. The engine said *"I couldn't find the refund or
+transfer terms for the 20 January 2027 Oxford Agentic Bootcamp"*, answered off **two passed Luma listings**
+(`oxfordagentic2`, 16 September; `k7c2rm5s`, 21 July) and **nine University of Oxford departmental terms
+and conditions** - Saïd, Law, Biology, IT Services, Economics, Politics, Computer Science, Oncology,
+Continuing Education - whose wording is *"your right to cancel will be lost and you will not receive any
+refund"*, *"14 days or fewer: no refund"* and *"transfers and substitutions are not possible"*, and it
+closed by telling the buyer to **email the hosts before booking**. Our own published answer - *"Tickets are
+not refundable, but your place moves to a future date at no charge"* - is more generous than every one of
+those, and it is published on three of four programme pages, seven of eight event pages, the homepage FAQ
+and two guides. It is absent from both surfaces of the 20 January day **by a recorded decision**, written
+into `oxford-agentic-bootcamp-for-consultants-cohort-1.md` by an earlier cycle: a transfer promise is a
+commercial undertaking and the loop does not make one on Drummond's behalf. **That decision stands and this
+cycle did not touch it.** What the probe adds is its price, and it is higher than the decision assumed: the
+silence is not read as silence, it is filled with Oxford's strictest terms. The file's own note already
+says what would close it - *"If the terms are the same as the other three programmes, say so and both
+surfaces can carry it"* - so this is one line from Drummond, and it is the cycle's first item for him.
+
+**The change came from measuring the page that probe landed on.** The Consultants Cohort 1 event page -
+the one carrying the booking form for the next day on sale of any line, 20 January 2027 - had **zero**
+occurrences of `confidential`, `credentials` or `personal data` in its built HTML. The Agentic line's own
+on-sale event page (Cohort 5) carries all three, and **this day's own programme page has carried the answer
+since 17 December**, added by that morning's cycle with the note that it is *"the objection that gates this
+booking"*. So the objection was answered on the surface that explains the day and not on the surface that
+takes the money - the same one-surface-only shape that page's own "Who runs it?" note records, on the next
+answer along. **One FAQ answer, copied verbatim from the programme page**, placed directly after "What do I
+need to bring?": *"Bring work you would be comfortable describing to an external supplier, and leave the
+rest out. Credentials, keys and other people's personal data never go in. You build on your own laptop, in
+your own accounts."* No new fact: the external-supplier test and the credentials rule are
+`how-to-choose-your-first-agentic-task`'s, and the laptop and the own accounts are this page's own answer
+directly above it. No typed date, so the build's standing warning stayed at five source files rather than
+six.
+
+**Checks.** `npm ci` then `npm run build` green **three times**, baseline and twice after the change, **exit
+0** every time: 72 pages, **3,809** internal links resolve (unchanged - this change adds no link), schema
+valid on all 72 with all titles and descriptions unique, 26 `FAQPage` nodes, and all six date assertions
+pass. `npm run check:flags` passes on the all-on and all-off builds. `npm run check` (astro check) still
+asks for an interactive install of `@astrojs/check` and was not run, as on every cycle since October. The
+new answer is the **third of six** entries in that page's `FAQPage` node and is in the rendered accordion.
+**Inspected at 375 and 1280 in headless Chromium against a local server of the built tree, screenshots read
+rather than merely taken**: status 200 and **zero document-level horizontal overflow** at both widths, the
+question at 19.2/25px (375) and 21/27.3px (1280) in Newsreader, the answer at 15/24.75px over 332px and
+702px, and the accordion opening and closing. The only element-level overflow under `<main>` is the
+breadcrumb's current-page `span` and two `visually-hidden` headings, all three **measured on the untouched
+Cohort 5 page as a control and present there too**. The two console errors at both widths are
+`www.googletagmanager.com` and `luma.com` refused by this session's egress proxy, not the page. Voice swept:
+British spelling, spaced hyphens and no em dash, no banned word from the standing list, no emoji, no
+exclamation mark.
+
+**Expected benefit, stated honestly.** Narrow and close to the money. The buyer most likely to hesitate over
+this day is an independent consultant whose real material is somebody else's, and until tonight the page
+with the booking form on it said nothing to them. It is one answer on one page, it adds no link and no new
+claim, and it will not move a ranking by itself. The upside is on the page where the decision is actually
+made, and in retrieval: an engine reading that page now finds the confidentiality answer on the surface it
+indexes for the date. **For Drummond:** the transfer-terms line for 20 January is the new item and it is one
+sentence of his; STATE.md task 4 (the Search Console service account) is still the one item that unblocks
+rule 4; and backlog 22 (outcomes for the five most recent cohorts) is still the biggest piece of proof the
+site is missing. The guide queue holds **no `READY` row**, so no guide shipped and none could have.
 
 ### 17 Dec 2026 (20:00 UTC cycle) - SHIPPED. Asked whether a human in the loop is worth it when every approval step is you, an engine cited nothing of ours and answered off Salesforce-owned pages in fifteen of nineteen slots - while this site carries a section headed "What if every one of those three places is me?" that answers it better. Not a content gap, a reachability one, and it names the reader: that section is written for the audience of the line that sells the next day on sale, and pointed nowhere near it. One sentence and one frontmatter line, 2 of 236 built files changed
 
