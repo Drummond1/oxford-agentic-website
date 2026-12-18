@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-15T12:00:00+00:00"
+updatedDate: "2026-12-18T08:00:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -167,6 +167,27 @@ faqs:
   # homepage FAQ. Nobody books a bootcamp from the homepage: an organisation that
   # cannot put a card through reaches this page, sees a card form and stops. The
   # wording is `src/lib/home.ts`'s own, so no new term is offered here.
+  # 18 Dec 2026: the words, not the substance. The assurance line under the form
+  # has promised since this page was authored that "your place moves to a future
+  # date at no charge", and the comment above says transfers were cut from the
+  # accordion for exactly that reason - so this is not a reinstatement of a
+  # removed answer, and it is checked against that instruction. What the page
+  # carried nowhere was the published restriction ("not refundable") or the
+  # vocabulary a buyer and an engine actually use. Measured on the built site:
+  # `refund` and `transfer` both returned 0 on this page, against 2 on this
+  # line's own programme page and 2 on the Coding line's booking page, which
+  # carries this answer AND its own assurance line - the precedent for the two
+  # sitting together. Probed the same morning, the engine said "I couldn't find
+  # the refund or transfer terms for the Oxford Agentic Bootcamp on 28 January
+  # 2027", answered off nine University of Oxford departmental terms that read
+  # "no refund" and "transfers are possible only in exceptional circumstances",
+  # and told the buyer to ask in writing before paying. Our published terms are
+  # more generous than every one of those. Wording is the programme page's own,
+  # word for word, so the two surfaces cannot drift; no new term is offered.
+  - q: What if I book but cannot make the date?
+    a: >-
+      Tickets are not refundable, but your place moves to a future date at no charge -
+      just let us know.
   - q: Can my organisation pay by invoice?
     a: >-
       Yes - email hello@oxfordagentic.com and we will arrange it.

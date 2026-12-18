@@ -5424,6 +5424,93 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 18 Dec 2026 (08:00 UTC cycle) - SHIPPED. The Agentic line's booking page for 28 January carried the transfer promise without the words. Its assurance line under the form has always said "your place moves to a future date at no charge", but `refund` and `transfer` both counted 0 on the page and the published restriction appeared nowhere on it - while this line's own programme page and the Coding line's own booking page both publish the full answer. Probed the same morning, an engine said it could not find our terms and answered off Oxford departmental T&Cs. One FAQ answer, copied verbatim from the programme page, 1 of 236 built files changed
+
+**Why this is not a Search Console cycle.** No reading newer than `seo-data/2026-12-04-search-console.md`
+exists. The `Search Console export` workflow last ran **green at 11:52 UTC on 17 December and exported
+nothing**, which is what it does until `GSC_SERVICE_ACCOUNT_KEY` is set; `seo-data/search-console-latest.json`
+and `.md` are still absent from the tree, and no run has fired since. STATE.md task 4 is still the blocker.
+**No number was estimated and none was carried forward.** Rule 5.
+
+**Board state before anything was touched.** HEAD arrived at `c51b935`, which a fetch confirmed is
+`origin/main`'s tip - rule 0's trap did not bite. Tree clean. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `c51b935`, the deploy finishing **02:10 UTC**, nothing queued and nothing in
+progress. **Production could not be read** - `oxfordagentic.com` does not resolve through this session's
+egress proxy, as on every cycle since 12 October - so deployment state came from the Actions API and the
+inspection ran against a local server of the built tree at this SHA. **No event fact was read or touched**:
+no date, venue, capacity, price or availability, and `luma.com` does not resolve either.
+
+**The four probes.** The axis index was rebuilt with the two-shape command and read in full before the
+questions were chosen - **1,079 distinct strings** - and seven keyword families were scanned against it and
+discarded as already worked. All four came back uncited; three are new strings and the fourth is a stated
+re-probe. Two decline: **qualifying a tender before bidding** is winnable (marketplace listings, freelancer
+gigs, a template library, no institutional publisher) and is queued as `G-51`, because the field's first
+move is a paid portal subscription and a guide that cannot say where the build starts would be selling a day
+for someone else's product; **repricing a price list when supplier costs move** closes outright on the vendor
+gate, Make, Oracle, ERPAG and Hostinger writing about their own products with one content library taking four
+of twelve slots.
+
+**The other two arrive at the same page from opposite directions.** The stated re-probe put the 02:00 cycle's
+transfer question to the **Agentic** line's own named day - *28 January 2027, Jesus College*. Same answer six
+hours later on a different line: uncited over seventeen results, *"I couldn't find the refund or transfer terms
+... None of the results mention that event"*, then Oxford's own estate filling the silence - *"transfers are
+possible in exceptional circumstances and at the sole discretion of the University"*, *"100% if cancelled more
+than 30 days before, 50% at 30 days, nothing at 14 days or fewer"* - and a close of *"ask the organisers in
+writing whether a transfer or substitution is allowed before you pay."* The second probe reached the same place
+from the weather: *what happens if it snows or my train is cancelled on the day of a one-day training course*,
+a winnable field with no owner (NHS trusts, councils and universities writing policy for their own staff), the
+engine declaring the blank itself - *"The search didn't turn up a general UK rule for this"* - and its only
+concrete finding an NHS trust charging the **full fee** inside 24 hours, with *"Many will accept this but may
+not say so publicly."* For a January day in Oxford the honest answer to both is the transfer policy this site
+already publishes.
+
+**The change came from measuring the page, and it corrects a miscount in the 02:00 entry.** That entry recorded
+the published answer as sitting on *"seven of eight event pages"*. Counted on the built tree this morning,
+`not refundable` appears on **1 of 9 event pages** and **3 of 4 programme pages**. Of the three days on sale:
+the Coding line's booking page carries it as an FAQ **and** as an assurance line; the Consultants day carries
+it on neither surface **by a recorded decision** - a transfer promise is a commercial undertaking and the loop
+does not make one on Drummond's behalf - which stands and was not touched again today; and the Agentic line's
+booking page for 28 January carried the promise **without the words**. Its assurance line under the form has
+said *"If 28 January stops working, your place moves to a future date at no charge"* since the page was
+authored, but `refund` and `transfer` both counted **0** on it and the published restriction, *tickets are not
+refundable*, appeared nowhere. Substance there for a reader who scrolls; absent for a buyer or an engine
+searching the words, and absent from the page's `FAQPage` node. **One FAQ answer, the programme page's own
+wording word for word** - *"Tickets are not refundable, but your place moves to a future date at no charge -
+just let us know."* - placed after "How do I justify this to my manager?", which is where the Coding line's
+booking page puts it. That page's own comment says the six answers cut in August must not be reinstated
+"without checking it answers something the page does not already answer": this one does - the restriction, and
+the vocabulary - and the Coding precedent is the two shapes sitting together. **No new fact and no new term**,
+and no typed date, so the build's standing warning stayed at five source files rather than six.
+
+**Checks.** `npm ci` then `npm run build` green **twice**, baseline and after the change, **exit 0** both
+times: 72 pages, **3,809** internal links resolve (unchanged - this change adds no link), schema valid on all
+72 with all titles and descriptions unique, 26 `FAQPage` nodes, and all six date assertions pass.
+`npm run check:flags` passes on the all-on and all-off builds. `npm run check` (astro check) still asks for an
+interactive install of `@astrojs/check` and was not run, as on every cycle since October. The new answer is the
+**sixth of nine** entries in that page's `FAQPage` node and is in the rendered accordion; `refund`/`transfer`
+occurrences on the page go **0 to 2**. **Inspected at 375 and 1280 in headless Chromium against a local server
+of the built tree, screenshots read rather than merely taken**: status 200 and **zero document-level and zero
+element-level horizontal overflow under `<main>`** at both widths, the question at 19.2/25px (375) and
+21/27.3px (1280) in Newsreader, the answer at 15/24.75px over 332px and 702px in IBM Plex Sans, and the
+`<details>` opening and closing at both widths - measured against the untouched neighbour "Can my organisation
+pay by invoice?" as a control, which behaves identically. The two console errors at both widths are
+`www.googletagmanager.com` and `luma.com` refused by this session's egress proxy, not the page. Voice swept:
+British spelling, spaced hyphens and no em dash, no banned word from the standing list, no emoji, no
+exclamation mark.
+
+**Expected benefit, stated honestly.** Narrow, close to the money, and the cheapest kind of change this loop
+makes: no new claim, no new link, one answer moved onto the surface that takes the booking for the Agentic
+line's next day. It will not move a ranking. What it changes is what an engine can find when a buyer asks the
+transfer question about 28 January - today the answer it assembles is Oxford's strictest terms and *"ask before
+you pay"*, when ours is more generous than every source it used. **For Drummond:** the transfer-terms line for
+the **20 January Consultants day** is still the open item and still one sentence of his - the file's own note
+says if the terms match the other three programmes, say so and both surfaces can carry it; STATE.md task 4 (the
+Search Console service account) is still the one item that unblocks rule 4; and backlog 22 (outcomes for the
+five most recent cohorts) is still the biggest piece of proof the site is missing. **New this cycle:** `G-51`
+in the guide queue needs one answer from him. The queue holds **no `READY` row**, so no guide shipped and none
+could have. No new off-page opportunity was added to `outreach/review-list.md`: today's fields were university
+terms pages, NHS trust policies and platform vendors, none of them a credible listing or partnership target.
+
 ### 18 Dec 2026 (02:00 UTC cycle) - SHIPPED. The page taking the money for the next day on sale of any line answered nothing about confidentiality, while the day's own programme page has answered it since yesterday and the Agentic line carries it on both surfaces. For an independent consultant most of the material the day is built around belongs to a client, so that is the objection gating this booking. One FAQ answer, copied verbatim from this day's own programme page, 1 of 236 built files changed
 
 **Why this is not a Search Console cycle.** No reading newer than `seo-data/2026-12-04-search-console.md`
