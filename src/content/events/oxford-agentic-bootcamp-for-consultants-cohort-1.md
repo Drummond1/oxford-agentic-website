@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-18T02:00:00+00:00"
+updatedDate: "2026-12-18T20:00:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -86,6 +86,31 @@ speakers:
   - emine-gokce-phillips
   - drummond-gilbert
 faqs:
+  # Added 18 Dec 2026 (20:00). The orientation question, on the surface that takes
+  # the money. This page's built HTML counted "different" 0 times and "choose" 0
+  # times, so nothing on it told a reader how 20 January differs from the Oxford
+  # Agentic Bootcamp eight days later - while this day's own programme page has
+  # answered it since the line launched, which is why the 14 Dec GEO probe
+  # ("should I book a general agentic AI bootcamp or a day aimed at consultants")
+  # was closed as answered on site. It was answered on that surface only. The third
+  # one-surface-only asymmetry recorded in this page's FAQ, after "Who runs it?"
+  # (17 Dec) and confidentiality (18 Dec, 02:00).
+  #
+  # The cost is measured, 18 Dec (14:00 cycle): an engine holding our homepage
+  # said "The search doesn't support a 20 January 2027 date. Every listing I found
+  # puts the Oxford Agentic Bootcamp on 28 January 2027" - the two January days
+  # read as one day. This is the on-page half of that finding, and the only half
+  # the loop can take; the listings half is Drummond's, in outreach/review-list.md.
+  #
+  # Verbatim from this day's own programme page, which is where the facts live.
+  # No new fact; no typed date, so it does not go stale on 28 January; and no link
+  # - neither sibling answer carries one, and backlog 193 records that a link off a
+  # booking page is a conversion call rather than a link-graph repair.
+  - q: How is this different from the Oxford Agentic Bootcamp?
+    a: >-
+      Same build-it-yourself day, a different working week. The Oxford Agentic Bootcamp
+      is for people inside organisations bringing one real task. This one is built
+      around proposals, clients, pipeline, invoices and posting in your own voice.
   - q: Do I need to be able to code?
     a: >-
       No - it assumes you use AI day to day, not that you can code. Nothing is

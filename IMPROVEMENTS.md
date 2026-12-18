@@ -5461,7 +5461,179 @@ Status: `todo` · `blocked` (why) · `doing`
       caused it argued about crawl economy, and leaving its own inconsistency unwritten would be the kind
       of silence this ledger exists to prevent.
 
+212. `todo` (loop-actionable in principle, **the second instance of 211's class, measured on this cycle's
+    own commit**; opened 18 Dec 2026 in the 20:00 cycle, and 211 said to open it again if a second commit
+    hit the same shape) - **a per-file IndexNow and `lastmod` map cannot see which *kind* of edit a file
+    received, and both halves of that showed up in one commit tonight.**
+    - **Half one, IndexNow.** `scripts/indexnow-ping.mjs` routes any `src/content/events/*.md` change to
+      the whole-site branch. Its reasoning is written out in the file and is **right**: the header CTA and
+      the footer print the next cohort's date on every page, so a date or venue change moved 61 of 63
+      pages when it was measured on 22 October, and the three-URL branch it replaced left 58 changed pages
+      unannounced. Tonight's edit was an FAQ answer. The built-tree diff says **one** page moved; 61 will
+      be submitted. **Do not narrow this branch** - under-submitting on a real date change is the worse
+      failure, which is exactly 211's argument in the other direction.
+    - **Half two, the derived `lastmod`.** The same commit moved four sitemap `lastmod` values: the event
+      page's own, and `/`, `/bootcamps/` and `/events/`, which take theirs from the newest event they
+      list. Those three are **byte-identical** in this build, so each now declares a change that did not
+      happen to it. The derivation is correct for the case it exists for - those pages do print the next
+      cohort's date - and it is wrong here for the same reason half one is.
+    - **One remedy covers both, and it is the one 211 named**: compare the built output per commit against
+      the previous deploy and act on the URLs whose bytes actually moved, with the file map as the
+      fallback. It needs the previous `dist` or a stored hash per URL, so it is a real piece of work.
+      **Two instances now, in two days, from two different rules.** A third is not needed to know the
+      shape; what is needed is a cycle willing to spend itself on the mechanism rather than on a page.
+    - Harm, stated as 211 states it: an over-submission is a wasted signal rather than a broken one, and a
+      lastmod that is too fresh invites a crawl that finds nothing new. Neither breaks anything. Both are
+      recorded because the cycles causing them argue about crawl economy, and an unwritten inconsistency
+      is the thing this ledger exists to prevent.
+
+213. (**four censuses taken in the 20:00 cycle of 18 Dec 2026 and closed with no change, recorded so no
+    later cycle re-derives them** - this is a measurement note, not an item to take) -
+    - **Open Graph is healthy.** All 61 indexable pages carry an `og:image`; every referenced file exists
+      in `dist` (0 missing of 71 pages that declare one); the only two pages with none are both `noindex`
+      (`/team/josh-lawman/`, `/home-original/`); ten pages share `og/index.png` and eight of those are
+      noindex, the others being `/` and `/privacy/`.
+    - **Person schema is already complete, and the first reading of it was wrong.** A type census that
+      printed only the first node of each `@type` showed team pages carrying a bare `Person` and suggested
+      the highest-CTR pages on the site published no entity. That stub is the Organization's `founder`
+      reference; **every** team page also publishes a full `Person` at `/team/<slug>/#person` with
+      `jobTitle`, `description`, `worksFor` and `sameAs`, and the Event nodes reference them as
+      `performer`. **Method note worth keeping: when counting JSON-LD nodes, count all of them.**
+    - **The `subEvent` asymmetry is correct by design.** Cohort 5 emits 12 nested `Event` nodes; the
+      Consultants and Coding days emit none, because their published agendas read "Morning / Late morning
+      / Afternoon / Close" rather than clock times. Emitting times nobody has published would be rule 7.
+    - **The in-body link graph has no orphans**, counted inside `<main>` across all 61 indexable pages:
+      `/` 62, `/bootcamps/oxford-agentic-bootcamp/` 39, `/guides/` 33, `/bootcamps/second-brain-bootcamp/`
+      21, down to the eight team profiles at 1 each, `/about/` at **1** (its only in-body inbound link is
+      `/team/`) and `/privacy/` at 0, which is footer-only by design. **`/about/` is the one live
+      candidate in that list** and it was not taken, under backlog 193's rule: a link has to be earned by
+      the sentence it sits in, and no sentence was found this cycle that wants `/about/` behind it.
+
 ## Shipped
+
+### 18 Dec 2026 (20:00 UTC cycle) - SHIPPED. An engine holding our homepage said, six hours ago, *"The search doesn't support a 20 January 2027 date. Every listing I found puts the Oxford Agentic Bootcamp on 28 January 2027."* The page that takes the 20 January booking contained the word "different" **zero** times and "choose" zero times: nothing on it told a reader, or a machine, how that day differs from the one eight days later. Its own programme page has answered that since the line launched. The answer now sits on both, verbatim. 4 of 236 built files changed, and the only new sentence on the site is one already published on another page of it
+
+**Board state before anything was touched.** HEAD arrived at `42d3115` and a fetch confirmed it is
+`origin/main`'s tip - rule 0's trap did not bite. Tree clean. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `42d3115`, the deploy finishing **14:18 UTC**, nothing queued and nothing in
+progress. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress
+proxy (HTTP 403), as on every cycle since 12 October - so deployment state came from the Actions API
+and the inspection ran against a local server of the built tree at the same SHA. **No event fact was
+read or touched**: no date, venue, capacity, price or availability. `luma.com` is refused the same way.
+
+**Why this is not a Search Console cycle, and why it is still an evidence cycle.** No reading newer than
+`seo-data/2026-12-04-search-console.md` exists; `GSC_SERVICE_ACCOUNT_KEY` is unset in this checkout and
+`seo-data/search-console-latest.json` is still absent. **No number was estimated and none was carried
+forward.** Rule 5. The 4 December file was re-read in full all the same, and it is what ruled rule 4 out
+rather than the absence of a feed: both pages it names as rule-4 candidates are already taken and fenced -
+`agentic-ai-for-finance-teams` on 4 Dec at 16:30 and `scout-drafter-reviewer-pattern` at 20:00 the same
+evening - and `/events/` carries a standing "leave it" at position 13.2. There was no untaken
+impressions-versus-CTR gap in the newest reading this site has.
+
+**The four probes, all four new axes, all four uncited.** The axis index was rebuilt with the two-shape
+command and read in full before the questions were chosen - **1,087 distinct strings**, matching the
+14:00 recount exactly, verdicts 1,074 / 28 / 6, so nothing had drifted. Ten keyword families were scanned
+against it and came back blank, which is what made these four worth running: `joining`, `confirmation`,
+`week before`, `day before`, `manchester`, `redundan`, `career change`, `dietar`, `discount`, `student`.
+The file now reads **1,078 / 28 / 6 across 1,091 strings**. Two probes are queued (`G-54`, what the
+organiser sends between the booking and the day; `G-55`, whether the days are Oxford-only and whether a
+private day is on offer), one is a correct decline with **no row behind it** (the buyer retraining after
+redundancy is not this day's buyer, and answering well would need a hiring-outcome claim this site does
+not have), and one closed because the site already answers it (lunch and dietary needs).
+
+**The change, and the evidence under it.** The question is the one the GEO log already closed as answered
+on 14 December: *"should I book a general agentic AI bootcamp or a day aimed at consultants"*. It was
+answered on the **programme** page - *"How is this different from the Oxford Agentic Bootcamp?"* - and on
+no other surface. Measured on the built HTML of the event page that carries the booking form for the
+nearest day on sale: `different` **0**, `choose` **0**. This is the **third** one-surface-only asymmetry
+recorded in that page's own FAQ in two days, after "Who runs it?" (17 Dec) and confidentiality (18 Dec,
+02:00), and the 12 November lesson it keeps proving is that fixing one surface leaves the other standing.
+What makes it this cycle's change rather than the next one's is the 14:00 finding above it: an engine that
+held our homepage, a dated card, an FAQ line and a footer entry for 20 January still read the two January
+days as one day and answered about the wrong one. **The on-page half of that is a page that never
+distinguishes itself from its sibling, and that is the half the loop can take.** The listings half is
+Drummond's and is in `outreach/review-list.md`.
+
+**What was deliberately not done to it.** The answer is **verbatim** from the programme page, where the
+facts live, so the two surfaces cannot drift - the same method as the previous three additions. **No typed
+date**: the distinction is by audience ("people inside organisations bringing one real task" against
+"proposals, clients, pipeline, invoices"), which does not go stale on 28 January, and the build's date
+gate still reports the same 3 windows over the same 5 source files. **No link**, because neither sibling
+answer carries one and backlog 193 records that a link off a booking page is a conversion call rather than
+a link-graph repair. It is placed **first** in the FAQ, as it is on the programme page: it is the
+orientation question, and nothing reads `faqs[0]`.
+
+**Checks.** `npm ci` then `npm run build` green **twice**, baseline and after, **exit 0** both times:
+72 pages, **3,809** internal links resolve (unchanged), schema valid on all 72 with all titles and
+descriptions unique, 27 `Event` nodes, **26** `FAQPage` nodes (unchanged - a question was added to an
+existing node, not a node to the site), 62 breadcrumb trails, 1,738 resolving graph references, and all
+six date assertions pass. `npm run check` (astro check) still asks for an interactive install of
+`@astrojs/check` and was not run, as on every cycle since October. **The whole built tree was diffed at
+this SHA with and without the change: 4 of 236 files differ** - the event page, `llms-full.txt` (where the
+new answer appears as its own `###` block, so an engine reading that file gets it too), `sitemap-0.xml`
+and `sitemap-index.xml`. Every other page is byte-identical. **Inspected at 375 and 1280 in headless
+Chromium against a local server of the built tree, screenshots read rather than merely taken**: status 200
+at both widths, zero document-level and zero element-level horizontal overflow under `<main>`, the new
+`<summary>` rendering at 19.2px/25.0px at 375 and 21px/27.3px at 1280, open by default as the first item
+in the Questions band, the answer wrapping cleanly at both. The two console errors at both widths are
+`googletagmanager.com` and `luma.com` refused by this session's egress proxy, not the page. Voice swept:
+British spelling, spaced hyphens and no em dash, no banned word, no emoji, no exclamation mark.
+
+**What this commit will submit to IndexNow, measured rather than assumed, and it is wrong in the same
+direction as the last one.** `scripts/indexnow-ping.mjs` routes any `src/content/events/*.md` change to
+the **whole-site** branch, deliberately and with its reasoning written out: a date or venue change moves
+61 of 63 pages, measured on 22 October, so submitting three URLs would leave 58 changed pages unannounced.
+That reasoning is correct and **the branch must not be narrowed here**. But this edit is an FAQ answer, not
+a date, and it moved exactly one page: the honest number for this commit is **1**, and 61 will be
+submitted. This is the second commit in two days to hit the class backlog 211 opened - a per-file rule
+cannot see which *kind* of edit a file received - and it is now recorded as **backlog 212** with the same
+remedy and a second instance behind it. Submitting more than changed costs crawl budget on a domain whose
+measured constraint is crawl budget, which is why it is written down rather than shrugged at.
+
+**One further thing the diff showed, and it is not a defect of this change.** Four sitemap `lastmod`
+values moved, not one: the event page's own, and `/`, `/bootcamps/` and `/events/`, which derive theirs
+from the newest event they list. Those three pages are **byte-identical** in this build, so their lastmod
+now declares a change that did not happen to them. Usually it would have - those pages print the next
+cohort's date - and the derivation is right for the case it was built for. Recorded as the second half of
+backlog 212, because it has the same cause and the same one honest fix: compare the built output per
+commit rather than widen or narrow a per-file pattern.
+
+**Four censuses run and closed with no change, written down so no later cycle re-derives them.**
+(1) **Open Graph**: every one of the 61 indexable pages carries an `og:image`, every referenced file
+exists in `dist` (0 missing of 71), and the only two pages with none are both `noindex`
+(`/team/josh-lawman/`, `/home-original/`). Ten pages share `og/index.png`; eight are noindex, the other
+two are `/` and `/privacy/`. Healthy, nothing to fix. (2) **Person schema**: the hypothesis that the
+highest-CTR pages on the site publish no entity was **wrong, and the first measurement of it was wrong
+too** - a type census that printed only the first node of each type hid the real one behind the
+Organization's `founder` stub. Every team page publishes a full `Person` at `/team/<slug>/#person` with
+`jobTitle`, `description`, `worksFor` and `sameAs`, and the Event nodes reference them as `performer`.
+Nothing to add. (3) **`subEvent` asymmetry**: Cohort 5 emits 12 nested `Event` nodes and the Consultants
+and Coding days emit none - because their published agendas read "Morning / Late morning / Afternoon /
+Close" rather than clock times. Correct by design; emitting times nobody has published would be rule 7.
+(4) **In-body inbound links**, counted inside `<main>` across all 61 indexable pages: no orphans, `/` at
+62, `/bootcamps/oxford-agentic-bootcamp/` at 39, `/guides/` at 33, and the thin end is `/privacy/` at 0
+(footer-only, by design), the eight team profiles at 1 each and **`/about/` at 1** - its only in-body
+inbound link is `/team/`. That last one is a real candidate and is **not** taken here, by backlog 193's
+rule: a link has to be earned by the sentence it sits in, and no sentence was found this cycle that wants
+`/about/` behind it.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` now holds **60 `NEEDS INPUT` rows and
+no `READY` row**. **A queue with no `READY` row means no guide ships.** No guide has been published this
+week.
+
+**For Drummond, and the first two are new tonight.** (1) **`G-54`**: what does a buyer receive between
+booking and the day, and how far ahead? Nothing on the site answers it, the field has no standard, and an
+engine's own advice is to chase the organiser at two weeks out. One line. (2) **`G-55`**: do the public
+days run only in Oxford, and is a private day at a buyer's own office on offer at all? Nine cohorts have
+all been in Oxford, which is a fact about the past; the loop may not turn that into a statement about
+supply. Two sentences. (3) Unchanged and still open from earlier cycles: the **20 January transfer terms**
+(backlog 209), `G-52` (what happens if someone says the day fell short - "nothing, and here is why" is a
+complete answer) and `G-53` (instalments). (4) Unchanged and still the two biggest: **STATE.md task 4**,
+the Search Console service account, the one item that unblocks rule 4; and **backlog 22**, outcomes for the
+five most recent cohorts, still the largest piece of proof the site is missing. (5) The off-page ask the
+14:00 cycle sharpened is untouched and is still the thing that would move the 20 January problem furthest:
+`allai.events`, `experienceoxfordshire.org` and `aicentreforbusiness.co.uk` already list us and none of
+them surfaced 20 January or 4 March.
 
 ### 18 Dec 2026 (14:00 UTC cycle) - SHIPPED. `/privacy/` was the last of this sitemap's 61 URLs carrying no `lastmod` at all: 60 declared their freshness and the page linked from every footer on the site said nothing. It now declares the date it already prints to readers, read from one constant so the two cannot disagree. The useful thing a lastmod does for the site's least-changing page is the opposite of what it does for the homepage - a truthful old date is a reason **not** to recrawl, which is the cheap answer on a domain whose measured constraint is crawl budget. 1 of 236 built files changed, and the only difference in it is the added field
 
