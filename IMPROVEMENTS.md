@@ -5535,6 +5535,111 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 19 Dec 2026 (20:00 UTC cycle) - SHIPPED. On a programme page the **only** node describing the cohort you can book is its `CourseInstance`, and it carried no `offers` - so three pages whose own prose and primary button say a place is available said nothing machine-readable about availability, 32 and 44 days before the days they sell. The Offer is now the identical one the cohort's own Event node and `eventListingItem` already publish, from the same helper on the same URL string. **4 of 236 built files changed**, no copy moved, no new fact asserted, and `availability` follows the cohort's own status so a sold-out day says `SoldOut` here the day it says it everywhere else
+
+**Board state before anything was touched.** HEAD arrived at `8e59573` and a fetch confirmed it is
+`origin/main`'s tip, so rule 0's trap did not bite. Tree clean on arrival. `Deploy to GitHub Pages` and
+`CI` both `completed/success` for `8e59573`, created **14:16 UTC**, roughly six hours before this cycle, so
+no deploy was in flight. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the
+egress proxy (HTTP 403), as on every cycle since 12 October - so `build.txt` could not be compared and
+deployment state came from the Actions API alone; the inspection ran against a local server of the built
+tree at the same SHA. **No event fact was read or touched**: no date, venue, capacity, price or
+availability was changed, and `luma.com` is refused the same way. The `availability` this change publishes
+is not a new reading of a Luma page - it is the value `eventOffer` already derives from the cohort's own
+`effectiveStatus`, unchanged, now also printed on a node that was silent about it.
+
+**Search Console: still unavailable, measured rather than assumed.** No `seo-data/search-console-latest.*`
+exists, so the `GSC_SERVICE_ACCOUNT_KEY` secret is still unset and the export job is still writing nothing;
+the freshest reading in `seo-data/` is **4 December**. So rule 5. **No number was estimated and none was
+carried forward.** The 4 December file rules rule 4 out on its own terms as it has since the 11th: both
+pages it names as candidates were taken and fenced that day (`agentic-ai-for-finance-teams` 16:30,
+`scout-drafter-reviewer-pattern` 20:00), and `/events/` keeps its standing "leave it" at position 13.2.
+
+**No new guide, and the gate is the queue rather than a judgement.** `seo-data/guide-pipeline.md` holds
+**59 rows and 0 `READY`**, counted. Newest guide on the site is 20 October 2026, so **0 published this
+week** (Mon 15 - Sun 21 Dec) and none for two months. The queue grew by one, `G-59`, and it is filed with
+the observation the file has been earning for a fortnight: **the sector rows do not need one answer each,
+they need one list** - which kinds of business have actually been in the room. One answer would unblock a
+dozen rows and stop a new one appearing every time a vertical is probed.
+
+**The four probes: four absences, and honestly only three new axes.** The index was rebuilt with the
+two-shape command and read in full before the questions were chosen - **1,104 distinct strings**, matching
+the 14:00 recount exactly, with verdicts matching too (**1,091 / 28 / 6**), so nothing had drifted. Twelve
+keyword families came back blank. **One probe should not have been fired**: *"we already have someone good
+with AI, do the rest of us need training"* reads as the incumbency objection applied to a person, and the
+`champion` scan was correctly 0 - but it is the **delegated-builder axis**, which the index already holds
+four times (IT will build them, IT against the people who do the work, pay a consultant against train the
+team, hire someone who knows AI against train the people you have). A keyword scan cannot see an axis; that
+is the standing warning in the citation log's header and it caught this one only on the read-back. It is
+recorded as a stated re-probe. The file now reads **1,095 / 28 / 6 across 1,108 strings** - four new
+*strings*, three new *axes*, and those are not the same count. The other three: the **farm and rural**
+vertical is a **kill**, not an input shortage, and the first vertical probed where a competitor already
+runs the exact format - a one-day, on-site, hands-on AI course for agriculture with its own certification -
+beside Farming Connect, NIAB and two agricultural colleges, which is the institutional gate in its own
+words. **Supplier and subcontractor vetting** declines on the purest vendor wall this log has recorded:
+eighteen of eighteen slots are platform vendors on their own product, eight of them one vendor's localised
+copies of one page, and the half the engine flagged as missing is UK right-to-work law, which rule 7 bars.
+**The architecture or design practice** is queued as `G-59`: winnable, converting, input-blocked.
+
+**The change, and the evidence under it.** `courseSchema`'s own `@id` note already enumerates the division
+of labour between the two nodes that share a cohort's identifier - *"`courseMode`, `courseWorkload` and
+`instructor` here, and `eventStatus`, `offers`, `image`, `sameAs`, `organizer` and `performer` there"* -
+and on `/` and `/events/` that division is sound, because both nodes sit in one graph and a consumer
+merging by `@id` holds the union. **A programme page is the surface where it is not.**
+`src/pages/bootcamps/[slug].astro` hands `eventListingItem` the *passed* cohorts only, so on
+`/bootcamps/<slug>/` the `CourseInstance` is the sole node for the cohort on sale. Measured on the built
+tree before the edit: three programme pages carrying a `Course` whose instance had no `offers`, and no
+other node for that cohort anywhere in the document. `offers` is also the property Google's course rich
+result reads, so it is the documented field rather than one of our own, which is the ground `instructor`
+beside it already stands on. **Nothing new is asserted and the two nodes cannot drift**: this is the
+identical `eventOffer` call on the identical `absoluteUrl(paths.event(slug))` string, and that was
+measured rather than assumed - on the built homepage, where both nodes appear, the two Offers are
+**byte-identical for all three cohorts**. No price (PRD section 18). `hasCourseInstance` holds only
+scheduled cohorts, so there is no passed day here for which `availability` would be the wrong claim.
+
+**What the build says.** `npm ci` then `npm run build`, green: links **3,809 internal across 72 pages all
+resolve**; schema **72 pages valid, 27 Event nodes (12 top-level, 15 nested), 26 FAQPage, 1,744 resolving
+internal graph references, 62 breadcrumb trails, all titles and descriptions unique**; all six date gates
+pass. The outbound checker reports 13 third-party warnings and every one is the sandbox's egress proxy
+refusing the host (LinkedIn, Luma, arXiv, ICO, ElevenLabs), not a broken link. **Exactly 4 of 236 built
+files differ** from the pre-change tree: the three programme pages with a day on sale and `/`.
+`/bootcamps/second-brain-bootcamp/` is unchanged because it has no cohort on sale and therefore no
+instance, and `/bootcamps/` is unchanged because its `ItemList` carries bare `Course` references - both of
+which are the mechanism confirming itself rather than a gap. Inspected at **375x812 and 1280x900** on a
+local server of the built tree: 0px horizontal overflow at both, every JSON-LD block parses in the browser,
+and the only console errors are `googletagmanager.com` refused by the same proxy. No pixel moved, which is
+expected of a graph-only change and is why it was inspected rather than assumed.
+
+**One thing deliberately not claimed, and it belongs to backlog 211 and 212.** `src/lib/schema.ts` is not a
+page source, so this commit routes to the whole-site bucket: **61 URLs submitted for 4 pages that moved.**
+Unlike the `astro.config.mjs` case in 211, that bucket is **correct here in the general case** - this file
+builds the graph on every page and an edit to it genuinely can move all of them - which sharpens rather
+than weakens those two items: no file-map rule could have known this particular edit touched 4 of 72, so
+the per-byte comparison they both name is the only mechanism that would. The mirror image is worth one line
+too: `sitemap-0.xml` is **byte-identical** in this build, because no content file was touched, so the four
+pages will be announced to IndexNow while their `lastmod` says nothing changed. That is the opposite
+asymmetry to 212's half two and it is the same root. Neither breaks anything; both are recorded because an
+unwritten inconsistency is what this ledger exists to prevent.
+
+**Off-page: nothing new, and that is a finding rather than an omission.** Every field returned today is
+already represented in `outreach/review-list.md` - Eventbrite alone appears in it 124 times - and the
+university, vendor and aggregator domains behind the four probes are the same estate the standing
+off-page ask (backlog 2b) already names. No duplicate row was added.
+
+**Two higher-value-looking candidates were examined first and correctly left alone.** Backlog **211/212**'s
+remedy - compare the built output per commit against the previous deploy and act on the URLs whose bytes
+moved - is the item those entries ask a cycle to spend itself on, and it was **declined on verifiability,
+not on effort**: the comparison logic can be tested here, the CI wiring that must supply the previous
+`dist` cannot, and 211's own warning is that a rule of this shape is *"one typo away from silently
+submitting nothing when a real page changes"*. Shipping an untestable change to the deploy path, blind,
+for a harm both items describe as a wasted signal, is the wrong trade for a headless cycle. It needs a
+session that can watch a deploy. Backlog **194**'s last loop-actionable row, `/events/`'s description, is
+by that item's own words *"the easiest edit on this list and the least valuable"* at position 13.2, and
+the other two rows are fenced. Backlog **210** (the phone menu's focus landing off-screen) is real and
+takeable, but it is an accessibility defect rather than a search one, and this cycle had a search change
+with evidence under it.
+
+
 ### 19 Dec 2026 (14:00 UTC cycle) - SHIPPED. Asked when UK executive AI programmes start in 2027, an engine built the provider-by-provider date table that `/guides/when-ai-executive-cohorts-run/` exists to be, cited us **0 of 16**, and closed on our own guide's own advice - *"check each provider's page before booking"* - without holding our page. The reach half of that is off-page and nothing on-site fixes it. The accuracy half is ours: that guide proves its central claim, that online programmes repeat, with **two competitor start dates that both passed months ago**, 16 September and 11 November 2026. The sentence now says so. **4 of 236 built files changed**, 18 words added, no fact asserted that a calendar does not already assert
 
 **Board state before anything was touched.** HEAD arrived detached at `ae524c0` and a fetch confirmed it is

@@ -664,6 +664,41 @@ export function courseSchema(
          weaker description sat on the page engines actually return. Nothing new is
          asserted: `eventPlace` reads the same `venue` fields. */
       location: eventPlace(event),
+      /*
+       * Whether this day can still be booked, added 19 Dec 2026, and the gap is
+       * on the programme page rather than on the homepage.
+       *
+       * The `@id` note above lists what each of the two nodes under this
+       * identifier contributes - "`courseMode`, `courseWorkload` and
+       * `instructor` here, and `eventStatus`, `offers`, `image`, `sameAs`,
+       * `organizer` and `performer` there" - and on `/` and `/events/` that
+       * division is sound, because both nodes are in the same graph and a
+       * consumer merging them by `@id` holds the union. **A programme page is
+       * the surface where it is not.** `src/pages/bootcamps/[slug].astro` gives
+       * `eventListingItem` the *passed* cohorts only, so on
+       * `/bootcamps/<slug>/` this `CourseInstance` is the sole node describing
+       * the cohort you can actually book, and it said nothing about whether a
+       * place is available - on a page whose own prose and primary button say a
+       * place is. Measured on the built tree before this line: four programme
+       * pages, each carrying a `Course` whose instances had no `offers`, and no
+       * other node for that cohort anywhere in the document.
+       *
+       * `offers` is also the property Google's course rich result reads for
+       * this, so it is the documented field rather than one of our own choosing,
+       * which is the same ground `instructor` above stands on.
+       *
+       * Nothing new is asserted, and the two nodes cannot drift: this is the
+       * identical `eventOffer` call the cohort's own Event node and
+       * `eventListingItem` already make, on the same `absoluteUrl(paths.event())`
+       * string, so the Offer is byte-identical wherever it appears and the rule
+       * this function is held to - two descriptions under one `@id` want to
+       * agree - is met rather than tested. No price: `eventOffer` publishes none
+       * (PRD section 18), and `availability` follows the cohort's own status, so
+       * a sold-out day says `SoldOut` here the same day it says it everywhere
+       * else. `hasCourseInstance` holds only the scheduled cohorts, so there is
+       * no passed day here for which `availability` would be the wrong claim.
+       */
+      offers: eventOffer(event, eventUrl),
     };
   });
 
