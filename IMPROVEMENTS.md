@@ -5511,7 +5511,136 @@ Status: `todo` · `blocked` (why) · `doing`
       candidate in that list** and it was not taken, under backlog 193's rule: a link has to be earned by
       the sentence it sits in, and no sentence was found this cycle that wants `/about/` behind it.
 
+214. `todo` **(needs Drummond, a commercial call on booking timing, and it is the same family as the
+    transfer promise on the 20 January page; found 19 Dec 2026 in the 14:00 cycle, by a probe)** - **the
+    buyer whose budget year starts in April has no answer anywhere on this site, and the engine confirmed
+    the field has none either.** Asked *"our financial year starts in April - should we pay for hands-on AI
+    training now or put it in next year's budget"*, the engine answered out of `gov.uk` in six slots and
+    then said plainly *"On the timing decision itself, the search didn't cover it"*. `financial year`,
+    `april` and `budget cycle` all count **0** across the 1,104 probed strings and `financial year` counts
+    0 across `src/`.
+    - **Two thirds of the honest answer are already published and were deliberately not re-stated.** The
+      cost of waiting and the busy-season version of the same question are two sections of
+      `when-ai-executive-cohorts-run`, and *"can we pay properly rather than on a card?"* is already the
+      fourth of the four questions in `getting-an-ai-bootcamp-approved`, answered with the invoice route.
+    - **The third is not the loop's, and that is the whole item.** What the buyer is actually asking is
+      whether the spend can be made to fall in the year he has budget in - an invoice dated into the new
+      year, a place held against a later date, or neither. Every version of that is a **commercial
+      undertaking on Drummond's behalf**, exactly like the transfer promise the Consultants file refuses
+      to make, and the tax half of it is barred outright by the 13 September decision never to state VAT
+      or tax treatment. **One line from Drummond settles it**, and it would become a fifth answer in that
+      guide's "four questions that come back", which is already the right home for it.
+    - **It is also timed.** The question is loudest in the quarter before April and the two days on sale
+      are 20 and 28 January, so an answer is worth more now than in May.
+
 ## Shipped
+
+### 19 Dec 2026 (14:00 UTC cycle) - SHIPPED. Asked when UK executive AI programmes start in 2027, an engine built the provider-by-provider date table that `/guides/when-ai-executive-cohorts-run/` exists to be, cited us **0 of 16**, and closed on our own guide's own advice - *"check each provider's page before booking"* - without holding our page. The reach half of that is off-page and nothing on-site fixes it. The accuracy half is ours: that guide proves its central claim, that online programmes repeat, with **two competitor start dates that both passed months ago**, 16 September and 11 November 2026. The sentence now says so. **4 of 236 built files changed**, 18 words added, no fact asserted that a calendar does not already assert
+
+**Board state before anything was touched.** HEAD arrived detached at `ae524c0` and a fetch confirmed it is
+`origin/main`'s tip, so rule 0's trap did not bite; nothing was checked out, and the commit was made on HEAD
+and pushed as `HEAD:main`. Tree clean on arrival. `Deploy to GitHub Pages` and `CI` both `completed/success`
+for `ae524c0`, created **09:19 UTC**, and the API reported **0 runs in progress and 0 queued**, re-checked
+immediately before the push. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by
+the egress proxy (HTTP 403), as on every cycle since 12 October - so deployment state came from the Actions
+API and the inspection ran against a local server of the built tree at the same SHA. **No event fact was
+read or touched**: no date, venue, capacity, price or availability, and `luma.com` is refused the same way.
+**Seven open pull requests, none blocking and none touched** - #1 and #3 the known-stale leftovers, #5, #6,
+#13, #17 and #23 Drummond's branches. The file this cycle changed is in none of them.
+
+**Search Console: still unavailable, and for once that is a measurement rather than an assumption.** The
+`Search Console export` workflow ran today at **10:56 UTC** and finished green in 13 seconds. Its log, read
+rather than inferred, prints `GSC_SERVICE_ACCOUNT_KEY:` empty and
+`No export was written - the GSC_SERVICE_ACCOUNT_KEY secret is not set up yet.` No
+`seo-data/search-console-latest.*` exists, and the freshest reading in `seo-data/` is still **4 December**.
+So rule 5. **No number was estimated and none was carried forward.** The 4 December file also still rules
+rule 4 out on its own terms: both pages it names as candidates were taken and fenced that day
+(`agentic-ai-for-finance-teams` 16:30, `scout-drafter-reviewer-pattern` 20:00), and `/events/` carries its
+standing "leave it" at position 13.2.
+
+**The four probes, all four new axes, all four uncited.** The axis index was rebuilt with the two-shape
+command and read in full before the questions were chosen - **1,100 distinct strings**, matching the 08:00
+recount exactly, and the verdict counts matched it too (**1,087 / 28 / 6**), so nothing had drifted across
+the 09:00 cycle, which added no probe row. Forty-seven keyword families came back blank and are listed in
+the GEO entry. **Six candidates were killed by the index before a probe was fired** - board pack, waiting
+list, half day (owned by the five `one day enough` rows), tender and bid, the recruitment vertical, and the
+GP/dental practice manager - which is the first time this log has recorded the index saving probes rather
+than merely counting them. The file now reads **1,091 / 28 / 6 across 1,104 strings**. One row is queued
+(`G-58`, the small museum or visitor attraction: the engine said outright it found no one-day in-person
+hands-on AI agent course for small UK heritage teams, and the only heritage fact this site holds is that the
+Second Brain Bootcamp was *hosted at* the Pitt Rivers, which says nothing about who came). Two are correct
+declines: content production on the vendor gate (fourteen of seventeen slots are platforms selling the
+writing tool), and the budget-year question on two gates at once, which went to **backlog 214** because the
+part the site cannot answer is a commercial call on invoice timing and the part it must not answer is tax
+treatment.
+
+**The change, and the evidence under it.** The 13 December 08:00 cycle found this exact sentence, called it
+a freshness candidate, and **correctly left it alone**: `www.sbs.ox.ac.uk` does not resolve from this
+sandbox, a search summary is not a check, and the sentence was explicitly date-stamped and true when
+checked. That reasoning still holds and nothing in it has been overturned - **the host was tried again today
+and still returns `getaddrinfo ENOTFOUND`**, and no 2027 date has been written down anywhere. What changed
+is that the half of the fix which needs no browser was separated from the half that does. Rule 7 offers
+three options for a claim that cannot be verified: remove it, **qualify it clearly**, or leave it unchanged.
+December took the third; today takes the second. The parenthetical now reads
+*"(checked on its own page, 31 August 2026; both dates have since passed, and that page, not this one, is
+the current list)"*. **No new fact about a third party is asserted** - only that two named 2026 dates are in
+the past, which is arithmetic - and the clause points the reader exactly where the guide's own closing
+advice already points, at the provider's page.
+
+**What was deliberately not done.** The 2027 dates the probe surfaced for four other UK providers - Oxford's
+in-person leadership programme, Cambridge Judge, Henley and LSE - were **not written in**, because every one
+of them is a third-party date read off a search summary and not a page this cycle opened, which is the exact
+error the 13 December cycle refused to make. No outbound link to a competitor was added. No `seoTitle` and
+no `description` were touched: `oxford generative and agentic ai programme` is a competitor's programme name
+under a standing decision, and the 86 impressions it carries are not ours to chase. No other guide was
+touched, and the guide's `capsule`, `relatedProgrammes` and structure are unchanged.
+
+**Two higher-value-looking candidates were examined first and correctly left alone.** Backlog **194**'s three
+remaining meta-description rows are all fenced or decided: `/` by the block comment in `index.astro` that
+makes `HOME_PROMISE` positioning rather than the loop's, `/bootcamps/second-brain-bootcamp/` by the standing
+demand-not-ranking decision, and `/events/` by this item's own words, *"the easiest edit on this list and the
+least valuable"*, at position 13.2. Backlog **200**'s Consultants link graph was re-counted and has moved on
+its own: `agentic-bootcamp-for-consultants` now appears in **3** of 32 guides' `relatedProgrammes`, not 1,
+and the one guide that is the line's topical gateway, `agentic-ai-for-consultants`, already carries an earned
+in-body link to it. No fourth guide was found whose sentence earns one, so 193's rule held.
+
+**Checks.** `npm ci` then `npm run build` green **three times**, baseline and twice after, **exit 0** every
+time: 72 pages, **3,809** internal links resolve (unchanged), schema valid on all 72 with all titles and
+descriptions unique, 27 `Event` nodes, 26 `FAQPage` nodes, 1,738 resolving graph references, and all six date
+assertions pass, including the standing non-blocking warning that five source files type "20 January".
+`npm run check` (astro check) still asks for an interactive install of `@astrojs/check` and was not run, as
+on every cycle since October; this change adds no type surface. **The whole built tree was diffed at this SHA
+with and without the change: 4 of 236 files differ** - the guide, `llms-full.txt` (where the sentence and the
+`Updated:` line both move, so an engine reading that file gets the qualification), `sitemap-0.xml` and
+`sitemap-index.xml`. Every other page is byte-identical. **Exactly two `lastmod` values moved** of 61, read
+by parsing both sitemaps and comparing URL by URL: the guide's own and `/guides/`, which takes its date from
+the newest guide. **That is backlog 212's pathology not firing**: a guide file maps to `/guides/<slug>/` and
+`/guides/`, so IndexNow will submit **2 URLs for the 2 pages whose bytes moved**, against the 61-for-1 of the
+last four content cycles. **Inspected at 375 and 1280 in headless Chromium against a local server of the
+built tree, screenshots read rather than merely taken**: status 200 at both widths, zero document-level and
+zero element-level horizontal overflow under `<main>`, the paragraph rendering at 18px/28.8px over 332px and
+692px and wrapping cleanly, and **zero console errors at either width** once `googletagmanager.com` - refused
+by this session's egress proxy, not by the page - is excluded. Voice swept: British spelling, spaced hyphen
+and no em dash, no banned word, no emoji, no exclamation mark. The first wording was rejected on reading the
+375px screenshot, where *"its own page"* appeared twice in one parenthesis; the shipped clause is the second.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds **no `READY` row** - all 56 live
+candidates are `NEEDS INPUT`. **A queue with no `READY` row means no guide ships.** New guides published this
+week (Mon 14 - Sun 20 Dec, Europe/London): **0**; the newest `publishDate` in `src/content/guides/` is still
+20 October 2026.
+
+**Off-page.** One new host added to `outreach/review-list.md`: **`learningnews.com`**, the UK
+learning-and-development news service, which is the first editorial route this list has found whose subject
+is *training providers* rather than AI. Nothing contacted, submitted, claimed or paid for, and the site does
+not resolve from this sandbox, so its terms are unread - it is filed as *check, then decide*.
+
+**Expected benefit.** The guide that answers "when do these run" no longer rests its central claim on two
+dates that expired in September and November, so a reader - or an engine quoting the sentence, which is how
+this one is being read - is told plainly that those dates are gone and sent to the list that is current.
+Small, and honest about being small. **For Drummond, unchanged and now three items:** STATE.md task 4 (the
+Search Console service account) is still the one thing that unblocks rule 4; backlog 22 (outcomes for the
+five most recent cohorts) is still the biggest piece of proof the site is missing; and backlog 2b (one
+credible third-party mention) is the only lever left on the reach problem this cycle's probe measured again.
 
 ### 19 Dec 2026 (09:00 UTC cycle) - SHIPPED. A photograph went behind the homepage headline four days ago, readable on screen because an ink scrim sits over it. The print stylesheet written in October turns every background transparent, because browsers leave backgrounds off by default, and a scrim is a background: on paper the scrim vanished and the photograph printed. Saved as a PDF this morning, sheet one of `/` was the headline, the lede and both button labels in dark ink over a lit room, with all seven text runs measuring **1.0:1** against the worst pixel behind them and the picture taking **38%** of the sheet. One selector added to a `display: none` list inside `@media print`; **0 screen pixels move on any page at any width**
 

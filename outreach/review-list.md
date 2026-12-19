@@ -11,6 +11,28 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new host: `learningnews.com`, the UK learning-and-development news service - the first editorial
+  route this list has found that covers *training providers* as its subject rather than covering AI.**
+  19 Dec 2026 (14:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing contacted,
+  submitted, claimed, signed up for or paid for, and no account was made.**
+  - **Where it came from.** It was ranked by the budget-year probe (*"should we pay for hands-on AI training
+    now or put it in next year's budget"*), in a field otherwise made of `gov.uk` in six slots, professional
+    bodies writing about their own members (`icaew.com`, `lawsociety.org.uk`, `rics.org`) and national trade
+    press with no contributed route (`computerweekly.com`). It ran a story on government AI-skills policy for
+    SMEs, which is adjacent to what this business sells and is not a vendor writing about its own product.
+  - **Why it is worth Drummond's two minutes.** `Organization.sameAs` is still empty and backlog 2b still
+    names one credible third-party mention as the cheapest remedy. A news service that exists to publish what
+    training providers are doing is a better fit for a new cohort than another aggregator listing, and it is
+    a different *kind* of citation from the Eventbrite and allai.events asks already on this list.
+  - **The caution, stated rather than buried.** `learningnews.com` **does not resolve from this sandbox**
+    (`getaddrinfo ENOTFOUND`), so its submission terms, its cost, if any, and whether it takes provider news
+    at all are **unread**. Treat this as *check whether it takes news, then decide*, not as a confirmed route.
+  - **Nothing else filed.** `startups.co.uk`, `smallbusinesscharter.org`, `enterprisenation.com` and
+    `citylit.ac.uk` all surfaced again and are already on this list. The heritage probe's hosts
+    (`theaudienceagency.org`, `groupnao.com`, `ne-mo.org`, `interpret-europe.net`) are consultancies and
+    membership bodies rather than publication routes, and the content-production probe surfaced nothing but
+    software vendors and their own blogs.
+
 - **No new host, and the standing ask gets its sharpest single piece of evidence yet: two of the three days
   on sale appear to be missing from channels that already carry us, and an engine has now said so in as many
   words.** 18 Dec 2026 (14:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing
