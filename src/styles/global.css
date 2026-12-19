@@ -958,6 +958,17 @@ img[loading='lazy'] {
     display: none !important;
   }
 
+  /* The homepage hero photograph. It is readable on screen because an ink
+     scrim sits over it, and that scrim is a background, so the rule below
+     turns it transparent while the photograph itself still prints. On paper
+     the headline, the lede and both button labels came out in dark ink over a
+     lit room, with every run measuring 1.0:1 against the worst pixel behind
+     it, and the picture took two fifths of the first sheet. Paper gets the
+     words; the room is still on the sheets below, where no text sits over it. */
+  .hero__photo {
+    display: none !important;
+  }
+
   *,
   *::before,
   *::after {

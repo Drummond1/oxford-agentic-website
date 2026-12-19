@@ -5513,6 +5513,108 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 19 Dec 2026 (09:00 UTC cycle) - SHIPPED. A photograph went behind the homepage headline four days ago, readable on screen because an ink scrim sits over it. The print stylesheet written in October turns every background transparent, because browsers leave backgrounds off by default, and a scrim is a background: on paper the scrim vanished and the photograph printed. Saved as a PDF this morning, sheet one of `/` was the headline, the lede and both button labels in dark ink over a lit room, with all seven text runs measuring **1.0:1** against the worst pixel behind them and the picture taking **38%** of the sheet. One selector added to a `display: none` list inside `@media print`; **0 screen pixels move on any page at any width**
+
+**What this cycle ran that the 08:00 cycle an hour earlier did not.** That cycle worked the GEO and content
+side and put the beyond-prompting answer on the 28 January page. This one worked the visual, responsive and
+accessibility side from scratch, against a local server of the built tree at the same SHA, and then against
+paper, which no sweep has measured since the print stylesheet was written on 19 October.
+
+**Controls first, 210 page-width loads over 70 real pages at 375, 768 and 1280px.** Zero horizontal
+overflow, zero images without `alt`, zero form controls without a label, zero links without an accessible
+name, zero page errors, no non-200. Re-run identically after the change, same six zeros.
+`/ceo-roundtable/` was loaded at `?preview=1` throughout, per the rule the 17 December sweep wrote.
+
+**The three axes, all of them print, and none of them in any sweep in this file.** The October entry that
+built the print block is the only print measurement on record, and it was taken over 61 pages with a
+typographic homepage. Nine pages and one photographic hero have landed since.
+
+1. **Text printed over a photograph** - every text run on all 70 pages under `media: print`, intersected
+   with every visible `<img>` behind it. **Two pages, 7 runs each, and they are `/` and `/home-photos/`.**
+   Nothing else on the site puts a word over a picture on paper.
+2. **Sheet census** - all 70 pages rendered through Chrome's own print pipeline with `printBackground`
+   off, which is what a reader's File > Print does. **303 sheets over 70 pages**, longest 8, no blank
+   sheet and no page that paginates absurdly. First-sheet ink coverage: `/` and `/home-photos/` at
+   **40%**, then `/team/` at 22.9% (seven headshots, which is the page) and the guides at 13 to 15%.
+   The two outliers are the two pages in axis 1.
+3. **Print-media layout and furniture**, A4 content width (794px): **zero horizontal overflow on all 70
+   pages, and zero elements still `fixed` or `sticky`**. The October block's furniture rules hold, and
+   nothing added since has reintroduced a floating element onto paper.
+
+**The finding, measured three ways.**
+- **Emulated print media.** `.hero__photo::after`, the two-gradient ink scrim, computes to
+  `background-image: none` under the block's `*, *::before, *::after { background: transparent !important }`.
+  The `<img>` beneath it is content, not a background, so it prints at full width, and every text run in the
+  hero is recoloured to `--ink-dark` by the same rule. Dark ink on a photograph of a lit room.
+- **Rendered-pixel contrast**, text turned transparent and the real pixels sampled inside each run's own
+  rectangle: on `/` the eyebrow, both headline lines, both lede lines and both button labels read **1.0:1**
+  at their worst pixel, against bests of 11 to 16:1 where the same run crosses a dark part of the picture.
+  On `/home-photos/` the same seven runs read 1.0 to 1.39:1.
+- **The actual PDF**, read rather than inferred: "agentic AI workflows", the whole lede and both button
+  labels are illegible against the chairs, the screen and the window behind them. Sheet one is the first
+  thing a manager approving the cost sees, and the October block exists because that reader exists.
+
+**The change.** `.hero__photo` joins the existing `display: none` list inside `@media print`, with the
+reasoning written above it. Minified, the whole difference in the published stylesheet is **13 characters**.
+The photograph is absolutely positioned, so nothing reflows: the hero keeps its height and sheet one keeps
+its layout, with the words now in ink on white.
+
+**After.** All seven runs on `/` read **18.27:1**, and all seven on `/home-photos/` the same. Sheet one goes
+from 38.1% ink to **7.4%** on the finer raster, the PDF from 3.05MB to 2.34MB, and the sheet count is unchanged at 8. The
+text-over-photograph axis returns **zero on all 70 pages**. **The room still prints:** counted sheet by sheet
+through the PDF, sheets 3 and 4 carry the same six images after as before, among them the Cohort 2
+photographs in "This is what the day looks like", where no text sits over them. The only images the change
+removes from the document are the two on sheet one, which are the hero photograph and its mask.
+
+**Zero screen pixels move, measured rather than asserted.** Full-page screenshots of `/`, `/home-photos/`,
+`/about/`, `/bootcamps/oxford-agentic-bootcamp/` and `/events/oxford-agentic-bootcamp-cohort-5/` at 375, 768
+and 1280px, taken against servers of the before and after builds: **0 pixels differ of 83.8 million**. Three
+readings came back non-zero on the first pass and were the instrument, not the change - a scroll-reveal that
+had not finished in one of the two runs. With the page scrolled end to end and 2.5s of settle, the same
+three read 0, and so did a control run of the after build against itself.
+
+**What was deliberately not done.** The scrim was **not** restored for print: it is a background, browsers
+do not print backgrounds by default, and a design that only works when the reader finds the "background
+graphics" checkbox is not a design. The photograph was **not** removed from the page, the hero was not
+restyled, and no screen rule was touched. No word of copy changed, no fact, no link, no schema node.
+
+**Checks.** `npm ci` then `npm run build` green **three times**, baseline and after, **exit 0** every time:
+70 pages, **3,809** internal links resolve, schema valid on 72 pages with all titles and descriptions
+unique, 27 `Event` nodes, 26 `FAQPage` nodes, and all six date assertions pass, including the standing
+non-blocking warning that five source files type "20 January". `npm run check:flags` passes on the all-on
+and all-off builds. `npm run check` (astro check) still asks for an interactive install of `@astrojs/check`
+and was not run, as recorded on every cycle since October; this change adds no type surface. Screenshots
+read rather than merely taken: sheet one of `/` before and after, and sheet four after.
+
+**The built tree, diffed at this SHA with and without the change: 71 of 236 files differ**, and the only
+substantive difference in any of them is those 13 characters. The stylesheet is content-hashed, so its
+filename changes and all 70 pages' HTML changes with it; **normalised for that hash, 0 HTML files differ**.
+IndexNow will therefore take the whole-site branch and submit 61 URLs, which is honest here rather than the
+over-submission of backlog 212: every page's served bytes really did change, even though nothing a reader
+sees on screen moved.
+
+**Board state before anything was touched.** HEAD arrived detached at `ea17388` and a fetch confirmed it is
+`origin/main`'s tip, so rule 0's trap did not bite; the commit was made on HEAD and pushed as `HEAD:main`.
+Tree clean on arrival. `Deploy to GitHub Pages` and `CI` both `completed/success` for `ea17388`, created
+**08:09 UTC**, nothing queued and nothing in progress, re-checked immediately before the push. **Production
+could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), as on every
+cycle since 12 October - so deployment state came from the Actions API and the inspection ran against a
+local server of the built tree at the same SHA. **No event fact was read or touched**: no date, venue,
+capacity, price or availability, and `luma.com` is refused the same way. **Seven open pull requests, none
+blocking and none touched** - #1 and #3 the known-stale leftovers, #5, #6, #13, #17 and #23 Drummond's
+branches. The file this cycle changed, `src/styles/global.css`, is in none of them.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds no `READY` row. **A queue with no
+`READY` row means no guide ships.** Search Console is still unavailable from this checkout -
+`GSC_SERVICE_ACCOUNT_KEY` is unset, no `search-console-latest.*` exists, and the freshest reading in
+`seo-data/` is 4 December - so this cycle ran under rule 5.
+
+**Expected benefit.** The homepage saved as a PDF, which is how the day reaches a manager who never visits
+the site, now opens with the headline, the lede and both calls to action legible in ink on white instead of
+hidden in a photograph, and the file is 23% smaller. **For Drummond, unchanged:** STATE.md task 4 (the
+Search Console service account) is the one item that unblocks rule 4, and backlog 22 (outcomes for the five
+most recent cohorts) is still the biggest piece of proof the site is missing.
+
 ### 19 Dec 2026 (08:00 UTC cycle) - SHIPPED. Asked what the 28 January day adds for someone who already uses ChatGPT every day, an engine cited this site 0 times out of 17, dated and sited the day off two Luma listings for cohorts that have already run - giving Worcester College and St Anne's, where we publish Jesus College - and answered the beyond-prompting half out of `sbs.ox.ac.uk`, `conted.ox.ac.uk` and Cambridge Judge. The distinction it borrowed from them is published on our own programme page. The page taking the booking contained the whole family zero times: `already use` **0**, `ChatGPT every day` **0**, `too basic` **0**, `beyond prompting` **0**. That answer now sits on both, verbatim. 4 of 236 built files changed
 
 **Board state before anything was touched.** HEAD arrived detached at `693d3c7` and a fetch confirmed it is
