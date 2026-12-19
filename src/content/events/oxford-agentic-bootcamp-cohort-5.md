@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-18T08:00:00+00:00"
+updatedDate: "2026-12-19T02:00:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -159,6 +159,20 @@ faqs:
       with a showcase where you describe it to the room. Credentials, keys and other
       people’s personal data stay out. You build on your own machine, and the day is not
       recorded.
+  # The showcase clause above tells a worried buyer he will describe his task to
+  # the room, and this page never said how big that room is. Its own programme page
+  # has answered that since the line launched, and the Coding sibling's answer was
+  # added after a probe in which an engine, asked for a cohort size by name,
+  # returned our Luma listings, said they do not state how many people attend and
+  # told the buyer to contact the organisers. The answer below is verbatim from
+  # /bootcamps/oxford-agentic-bootcamp/, so the two surfaces cannot drift. No claim
+  # is made about this day's capacity, which is a Luma fact: it states that a cap
+  # exists, which the programme page already publishes, and Cohort 1's attendance,
+  # which four other pages of this site already print.
+  - q: How many people are in the room?
+    a: >-
+      Not many, and it is capped - the day is facilitated, not lectured. The first bootcamp ran
+      with sixteen.
   - q: How do I justify this to my manager?
     a: >-
       Try this: a day to build one working agentic workflow on a task we already do by
