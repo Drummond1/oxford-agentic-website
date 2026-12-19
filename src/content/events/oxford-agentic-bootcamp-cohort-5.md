@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-19T02:00:00+00:00"
+updatedDate: "2026-12-19T08:30:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -134,6 +134,31 @@ faqs:
     a: >-
       No. No coding is needed, but nothing is hand-waved - we cover where these
       workflows break and how you would notice. Engineers are welcome too.
+  # The ceiling objection, and the answer above is only the floor. This page's own
+  # agenda raises it at 09:15 - "Why prompting and orchestrating are different
+  # skills" - and nothing on the page says what that step actually is. Measured on
+  # the built HTML of this page: `already use` 0, `ChatGPT every day` 0, `too basic`
+  # 0, `beyond prompting` 0, and the only two hits for `prompting` are that agenda
+  # row and its JSON-LD copy. Its own programme page has answered it since the
+  # message house landed. Probed 19 Dec 2026 against this named day: the engine
+  # cited oxfordagentic.com 0 times out of 17, answered the date and venue off two
+  # Luma listings for cohorts that have already run (giving Worcester College and
+  # St Anne's, where this page publishes Jesus College), and answered the
+  # beyond-prompting half out of sbs.ox.ac.uk, lifelong-learning.ox.ac.uk,
+  # conted.ox.ac.uk and jbs.cam.ac.uk - "other Oxford material describes the shift
+  # from single-prompt interactions to agentic systems", "a Cambridge programme
+  # makes a similar distinction". That distinction is published on our own
+  # programme page, and a competitor's page answered our buyer with it.
+  # Wording is the programme page's own, word for word, so the two surfaces cannot
+  # drift. No new claim: no price, date, count, capacity, venue, name or agenda
+  # timing. Placed third, directly after the floor answer, as it sits on the
+  # programme page.
+  - q: I already use ChatGPT every day. What does the day add?
+    a: >-
+      The step from a chatbot to a workflow. Agentic means several narrow AI steps
+      handing off to each other - a scout that gathers, a drafter that produces, a
+      reviewer that checks against a standard you write down. You build one on a real
+      task from your own work and leave with it running.
   - q: What should I bring?
     a: >-
       A laptop you can install software on, and one real task that costs you time every

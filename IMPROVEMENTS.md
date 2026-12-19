@@ -5480,8 +5480,10 @@ Status: `todo` · `blocked` (why) · `doing`
     - **One remedy covers both, and it is the one 211 named**: compare the built output per commit against
       the previous deploy and act on the URLs whose bytes actually moved, with the file map as the
       fallback. It needs the previous `dist` or a stored hash per URL, so it is a real piece of work.
-      **Two instances now, in two days, from two different rules.** A third is not needed to know the
-      shape; what is needed is a cycle willing to spend itself on the mechanism rather than on a page.
+      **Four instances now, in three days, from two different rules** (18 Dec 20:00, 19 Dec 02:00 and
+      19 Dec 08:00 all added an FAQ answer to an event file and will submit 61 URLs for 1 changed page).
+      A fifth is not needed to know the shape; what is needed is a cycle willing to spend itself on the
+      mechanism rather than on a page.
     - Harm, stated as 211 states it: an over-submission is a wasted signal rather than a broken one, and a
       lastmod that is too fresh invites a crawl that finds nothing new. Neither breaks anything. Both are
       recorded because the cycles causing them argue about crawl economy, and an unwritten inconsistency
@@ -5510,6 +5512,123 @@ Status: `todo` · `blocked` (why) · `doing`
       the sentence it sits in, and no sentence was found this cycle that wants `/about/` behind it.
 
 ## Shipped
+
+### 19 Dec 2026 (08:00 UTC cycle) - SHIPPED. Asked what the 28 January day adds for someone who already uses ChatGPT every day, an engine cited this site 0 times out of 17, dated and sited the day off two Luma listings for cohorts that have already run - giving Worcester College and St Anne's, where we publish Jesus College - and answered the beyond-prompting half out of `sbs.ox.ac.uk`, `conted.ox.ac.uk` and Cambridge Judge. The distinction it borrowed from them is published on our own programme page. The page taking the booking contained the whole family zero times: `already use` **0**, `ChatGPT every day` **0**, `too basic` **0**, `beyond prompting` **0**. That answer now sits on both, verbatim. 4 of 236 built files changed
+
+**Board state before anything was touched.** HEAD arrived detached at `693d3c7` and a fetch confirmed it is
+`origin/main`'s tip - rule 0's trap did not bite, and nothing was checked out; the commit was made on HEAD
+and pushed as `HEAD:main`. Tree clean on arrival. `Deploy to GitHub Pages` and `CI` are both
+`completed/success` for `693d3c7`, created **02:08 UTC**, nothing queued and nothing in progress.
+**Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403),
+as on every cycle since 12 October - so deployment state came from the Actions API and the inspection ran
+against a local server of the built tree at the same SHA. **No event fact was read or touched**: no date,
+venue, capacity, price or availability. `luma.com` is refused the same way.
+
+**Why this is not a Search Console cycle.** No reading newer than `seo-data/2026-12-04-search-console.md`
+exists, `GSC_SERVICE_ACCOUNT_KEY` is unset in this checkout and `seo-data/search-console-latest.json` is
+still absent. **No number was estimated and none was carried forward.** Rule 5. The 4 December file still
+rules rule 4 out rather than the absence of a feed: both pages it names as rule-4 candidates are taken and
+fenced (`agentic-ai-for-finance-teams`, 4 Dec 16:30; `scout-drafter-reviewer-pattern`, 4 Dec 20:00) and
+`/events/` carries a standing "leave it" at position 13.2.
+
+**The five probes, all five new axes, all five uncited.** The axis index was rebuilt with the two-shape
+command and read in full before the questions were chosen - **1,095 distinct strings**, matching the 02:00
+recount exactly, verdicts 1,082 / 28 / 6, so nothing had drifted. Twenty-three keyword families came back
+blank and are listed in the GEO entry, among them `finish early`, `stretch`, `second task`,
+`health and safety`, `risk assessment`, `investor`, `valuation`, `farm`, `screen reader` and `shopify`. The
+file now reads **1,087 / 28 / 6 across 1,100 strings**. One is queued (`G-57`, the early finisher - the
+engine said outright that nothing in the field answers it and told the buyer to ask the organiser, the
+third probe in three days to end in that instruction). Two are correct declines: the health-and-safety and
+training-certificate task on the vendor gate (seventeen of nineteen slots are platforms selling the agent
+or the tracker, and the honest answer is a Make recipe), and investor AI due diligence on the institutional
+gate twice over - the field is law firms on their own subject, the answer runs through IP assignment and
+UK transfer rules that rule 7 forbids this site from asserting, and the searcher is building a data room
+rather than booking a day. The fifth is **not a content gap at all**: a dated commercial probe for a one-day
+coding bootcamp in **March 2027**, which is exactly what 4 March is, returned ten providers and not us,
+and the fix for that is a listing, not a page.
+
+**The change, and the evidence under it.** The level-fit axis is the most-probed buyer family in this log -
+twelve phrasings before today (17, 52, 53, 54, 55, 56, 581, 602, 698, 768, 977, 991) - and every one of
+them was generic. Aimed for the first time at a named day of ours, the engine answered it with Oxford
+Continuing Education and Cambridge Judge: *"other Oxford material describes the shift from single-prompt
+interactions to agentic systems"*, *"a Cambridge programme makes a similar distinction"*. We publish that
+distinction. `/bootcamps/oxford-agentic-bootcamp/` has carried *"I already use ChatGPT every day. What does
+the day add?"* since the message house landed, and the page that takes the 28 January booking carried
+nothing of it. The page's **own agenda raises the question at 09:15** - "Why prompting and orchestrating
+are different skills" - and those two words in the agenda row and its JSON-LD copy were the only hits for
+`prompting` on the whole page. This is the **fifth** one-surface-only asymmetry closed in that FAQ family
+in four days, after "Who runs it?" (17 Dec), confidentiality (18 Dec, 02:00), the sibling distinction
+(18 Dec, 20:00) and group size (19 Dec, 02:00), and it keeps proving the 12 November lesson.
+
+**What was deliberately not done.** The answer is **verbatim** from the programme page, so the two surfaces
+cannot drift - the same method as the previous four additions. **No new claim**: no price, date, count,
+capacity, venue, name or agenda timing, and nothing about what a buyer who finishes early does, which is
+the one thing the day's own agenda does not publish and which went to the queue instead. **No link**,
+because none of the sibling answers carries one and backlog 193 records that a link off a booking page is
+a conversion call. Placed **third**, directly after "Do I need to be technical?", as it sits on the
+programme page: that answer is the floor and this one is the ceiling, and they belong together.
+
+**Two higher-value-looking candidates were examined first and correctly left alone.** The 20 January
+Consultants day is the nearest day on sale and is the only one of four lines with **no transfer or refund
+answer on either surface** - measured on built HTML, `refund`, `transfer`, `not refundable` and
+`at no charge` all **0** on both, against 2, 0, 2 and 3 on each of the other two pages that take a booking.
+It is also the only one of the three with no group-size answer anywhere. **Both are recorded decisions, not
+oversights**: the note in `oxford-agentic-bootcamp-for-consultants-cohort-1.md` says a transfer promise is a
+commercial undertaking and the loop does not make one on Drummond's behalf, and the 18 December 02:00 probe
+already priced that silence (nine University of Oxford departmental T&Cs filled it with *"no refund"* and
+*"transfers are not possible"*). Neither was touched. Both are in the report below, where they have been
+since 18 December, and both are one line from Drummond.
+
+**Checks.** `npm ci` then `npm run build` green **twice**, baseline and after, **exit 0** both times:
+72 pages, **3,809** internal links resolve (unchanged), schema valid on all 72 with all titles and
+descriptions unique, 27 `Event` nodes, **26** `FAQPage` nodes (unchanged - a question was added to an
+existing node, not a node to the site), 62 breadcrumb trails, 1,738 resolving graph references, and all six
+date assertions pass. The 28 January page's own `FAQPage` goes from 10 questions to **11**, with the new one
+at position 3. `npm run check` (astro check) still asks for an interactive install of `@astrojs/check` and
+was not run, as on every cycle since October. **The whole built tree was diffed at this SHA with and
+without the change: 4 of 236 files differ** - the event page, `llms-full.txt` (where the answer now appears
+as its own `###` block twice, once per surface, so an engine reading that file gets it), `sitemap-0.xml`
+and `sitemap-index.xml`. Every other page is byte-identical. **Inspected at 375 and 1280 in headless
+Chromium against a local server of the built tree, screenshots read rather than merely taken**: status 200
+at both widths, zero document-level and zero element-level horizontal overflow under `<main>`, eleven
+`<summary>` elements with the new one third, rendering at 19.2px/25.0px at 375 and 21px/27.3px at 1280 and
+wrapping cleanly at both. The two console errors at both widths are `googletagmanager.com` and `luma.com`
+refused by this session's egress proxy, not the page. Voice swept: British spelling, spaced hyphen and no
+em dash, no banned word, no emoji, no exclamation mark.
+
+**IndexNow, measured rather than assumed, and wrong in the same direction for the fourth time.**
+`scripts/indexnow-ping.mjs` routes any `src/content/events/*.md` change to the **whole-site** branch,
+deliberately: a date or venue change moves 61 of 63 pages, measured on 22 October. That reasoning is correct
+and **the branch must not be narrowed here**. This edit is an FAQ answer, not a date, and it moved exactly
+one page: the honest number is **1**, and 61 will be submitted. Fourth instance of the class
+**backlog 212** opened; recorded there, not re-opened. Submission is never a guarantee of indexing.
+
+**Off-page: nothing new, and that is a finding.** Every third-party surface this cycle's probes returned is
+already in `outreach/review-list.md` - Eventbrite (123 mentions), Meetup (11), TicketTailor (4), Codecademy
+(3), and the stale-Luma-listing class (27 mentions of "luma listing", 15 of "passed cohort"). Nothing was
+contacted, submitted, claimed, signed up for or paid for, and no account was made. The Eventbrite listing
+and the LinkedIn Company Page still need only Drummond's yes; copy for both is drafted in
+`outreach/submission-drafts.md`. **What today adds to that ask is a measured cost**: the two Luma pages for
+cohorts that have already run have now been an engine's source for the 28 January day three times in two
+days, and today one of the two venues it reported from them was simply wrong.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` now holds **62 `NEEDS INPUT` rows and
+no `READY` row**. **A queue with no `READY` row means no guide ships.** No guide has been published this
+week, and none since 20 October.
+
+**For Drummond.** (1) **The 20 January transfer line**, unchanged and now the oldest open item that costs
+money: it is the nearest day on sale, both its surfaces are silent, and an engine fills that silence with
+Oxford's strictest terms. If the terms match the other three programmes, one word puts the published answer
+on both. (2) **Group size on the Consultants line**, unchanged: "small and capped", or a cap if there is one
+to publish. (3) **`G-57`**, new tonight: what does someone do who gets their workflow running before 15:30?
+One sentence, and it is the question the strongest buyer on this line asks. (4) Unchanged: `G-56`
+(learn to build it yourself or pay a developer), `G-54` (what you send between booking and the day), `G-55`
+(Oxford-only, and whether a private day is on offer), `G-52` (what happens if someone says the day fell
+short) and `G-53` (instalments). (5) Unchanged and still the two biggest: **STATE.md task 4**, the Search
+Console service account, the one item that unblocks rule 4; and **backlog 22**, outcomes for the five most
+recent cohorts. (6) The off-page ask is untouched and would move this furthest: the 4 March Coding day does
+not appear for its own month's query, and the January days are being described to buyers off listings for
+days that have gone.
 
 ### 19 Dec 2026 (02:00 UTC cycle) - SHIPPED. A buyer reading the 28 January page is told, in its confidentiality answer, that the day closes with a showcase where he describes his task to the room. The page never said how big that room is. Both of its siblings' programme pages answer it, the Coding one *because an engine told a buyer asking for a cohort size to go and contact the organisers*, and the answer went onto the programme pages and onto neither page that takes a booking. Measured on the built HTML of the 28 January page: `how many` **0**, `group size` **0**. The Agentic programme page's answer now sits on both, verbatim. 4 of 236 built files changed
 
