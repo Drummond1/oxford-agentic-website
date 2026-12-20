@@ -11,6 +11,28 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **One new host: `thepragmaticcfo.com`, an independent practitioner finance blog - the first editorial
+  route this list has found that writes for the reader of our best-ranking guide.**
+  20 Dec 2026 (20:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing contacted,
+  submitted, claimed, signed up for or paid for, and no account was made.**
+  - **Where it came from.** It was the one non-affiliate source ranked by the tool-architecture probe
+    (*"should a business user build their first AI workflow as a Claude project, a custom GPT or an agent
+    skill"*), in a field otherwise made entirely of affiliate comparison blogs (`agentvolt.ai`,
+    `creatorskills.co`, `winstondigitalmarketing.com`). Its ranked piece compares those same three shapes
+    **for a finance workflow**, written by a practitioner rather than by a vendor about its own product.
+  - **Why it is worth Drummond's two minutes.** `/guides/agentic-ai-for-finance-teams/` is the page the
+    4 December Search Console reading picked out under rule 4, and finance directors are named in the
+    `whoFor` of the day on sale. A mention or a contributed piece on a finance practitioner's blog reaches
+    that reader directly, and `Organization.sameAs` is still empty, which backlog 2b still calls the
+    cheapest remedy on this list.
+  - **The caution, stated rather than buried.** The site was **not read from this sandbox** - outbound
+    hosts are refused by the network policy - so whether it takes contributed pieces at all, on what terms
+    and at what cost are **unread**. Treat this as *look at it and decide*, not as a confirmed route.
+  - **Nothing else filed from this cycle.** The other three probes returned platform vendors selling the
+    exact agent (`xero.com`, `activepieces.com`, `workllm.io`, `dante-ai.com`, `plinth.org.uk`-shaped) and
+    compliance publishers. Neither kind is a route for us: the first competes with the day, and the second
+    publishes legal positions this site may not take.
+
 - **One new host: `learningnews.com`, the UK learning-and-development news service - the first editorial
   route this list has found that covers *training providers* as its subject rather than covering AI.**
   19 Dec 2026 (14:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing contacted,

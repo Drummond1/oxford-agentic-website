@@ -5506,6 +5506,17 @@ Status: `todo` · `blocked` (why) · `doing`
       and putting untested logic into `deploy.yml` - the one file that can stop the site publishing - is what
       rule 8 forbids. **Whoever takes this needs either a local session or a first step that proves the fetch
       works from wherever it runs.** Nothing else about the item has changed.
+    - **Seventh instance, measured on this cycle's own commit, 20 Dec 2026 (20:00 cycle), and it is a
+      file that can *never* move a sitemap page.** The change was one line in `src/lib/llms.ts`. Hashing
+      all **236** built files before and after says **1 differs and it is `llms-full.txt`** - not a sitemap
+      URL, not a page, no `lastmod` anywhere moved. `scripts/indexnow-ping.mjs --dry-run` submits **61**.
+      `src/lib/llms.ts` is imported by exactly two files, `src/pages/llms.txt.ts` and
+      `src/pages/llms-full.txt.ts`, and neither output is in the sitemap, so **its correct submission is
+      nothing at all** - the same shape, and the same proof, as the three files the 02:00 cycle moved out
+      of the whole-site bucket. **Deliberately not taken in this commit**, on backlog 201's own rule: a
+      change to the deploy path deserves its own commit and its own measurement rather than riding along
+      with the change that exposed it. The next cycle willing to touch `ROUTE_PREFIXES` should take
+      `src/lib/llms.ts` with it, and the measurement above is the whole evidence it needs.
     - Harm, stated as 211 states it: an over-submission is a wasted signal rather than a broken one, and a
       lastmod that is too fresh invites a crawl that finds nothing new. Neither breaks anything. Both are
       recorded because the cycles causing them argue about crawl economy, and an unwritten inconsistency
@@ -5598,6 +5609,156 @@ Status: `todo` · `blocked` (why) · `doing`
       invisible to search either way, and changing it would move bytes for nothing.
 
 ## Shipped
+
+### 20 Dec 2026 (20:00 UTC cycle) - SHIPPED. `llms-full.txt` is the file written so an answer engine can read this site whole, and it ends every section with the page that section came from: **47 of its 49 sections name a URL**. One of the two that did not is the homepage FAQ, whose source is the homepage, named in the file's own header three lines in. The other is `## Outcomes and testimonials` - **the site's only named, attributed social proof, ten quotes carrying a person, a role, a company and a date, and not one page of ours to cite them to.** `/testimonials/` is listed in `llms.txt`; nothing in the 247KB of `llms-full.txt` bound the quotes to it. Three axes already on file - 112, 113 and 227 - ask for exactly this material and all three are recorded uncited. One generated line. **1 of 236 built files changed**, and it is `llms-full.txt`: no page, no sitemap entry, no `lastmod`, no new fact and no word of visible copy
+
+**Board state before anything was touched.** HEAD arrived detached at `847039d`, and the Actions API
+confirms that is `origin/main`'s tip, so rule 0's trap did not bite. Tree clean at the start.
+`Deploy to GitHub Pages` and `CI` both `completed/success` for `847039d`, started 14:14 UTC,
+**nothing queued and nothing in progress**, re-checked immediately before the push. **Production
+could not be read**: `oxfordagentic.com` is refused at CONNECT (HTTP 403) by this sandbox's egress
+proxy, as on every cycle since 12 October, and `WebFetch` reports `ENOTFOUND` for the same reason.
+So deployment state came from the Actions API and the inspection ran against a local server of the
+same SHA. **No event fact was read or touched**: no date, venue, capacity, price or availability,
+and `luma.com` is refused the same way.
+
+**Why this is not a Search Console cycle.** No reading newer than
+`seo-data/2026-12-04-search-console.md` exists in `seo-data/`. The directory holds five files and
+none of them is an export: `search-console-latest.md` and `search-console-latest.json` are still
+absent, because `GSC_SERVICE_ACCOUNT_KEY` is still unset and the `Search Console export` workflow
+goes on finishing green while writing nothing - it ran again today at 11:02 UTC and did exactly
+that, as the 14:00 cycle recorded with the run id. **STATE.md task 4 stands.** The 4 December
+reading was used only as context, and both of its rule-4 candidates are spent
+(`agentic-ai-for-finance-teams` worked on 4 December at 16:30, `scout-drafter-reviewer-pattern` at
+20:00); `/events/` keeps its standing "leave it" at position 13.2. This cycle ran under rule 5.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` now holds **62 rows and not one
+`READY`** - 60 of them `NEEDS INPUT`. A queue with no `READY` row means no guide ships.
+**Guides published in the week of Monday 15 to Sunday 21 December: zero.** The newest guide on the
+site is dated 20 October 2026 and there are 32 of them.
+
+**All three candidates this loop's own brief names were checked again and all three are still
+closed**, as the 14:00 cycle found: `src/lib/home.ts` maps to one URL (`https://oxfordagentic.com/`),
+confirmed by `--dry-run`; `check:dates` reports **61 indexable pages carry no passed cohort date
+written as upcoming** across six past cohorts; and the third, a Q&A block on an existing guide, is
+gated on an answer-engine check showing a real gap, which this cycle's four probes did not produce.
+
+**Four GEO axes, all four new against the full 1,121-string index, all four uncited, and not one
+survives the gates.** The index was rebuilt with the two-shape command in the citation file's header
+and read in full before the questions were chosen; it matched the 14:00 recount exactly at
+**1,121 strings and 1,107 / 29 / 6**, so nothing had drifted. Three keyword families were read
+rather than counted, because that header's standing warning is that a keyword is a lossy index of an
+axis: the invoice hits all ask an agent to **chase** money and never to forecast the position; the
+hiring hits are CV screening, induction and onboarding a starter, never writing the advert; and the
+consultant hits are proposals, a Monday status, meeting prep and a case study written after a
+project, never the report the consultant sells. All four openings were real openings. All four
+closed on walls:
+1. **Cash-flow forecast plus which invoices to chase** - the purest platform-vendor gate this log has
+   recorded. Xero's own JAX, Sage Copilot and Intuit Assist ship the agent inside the accounting
+   software the buyer already pays for, with affiliate listicles ranking those same products beneath
+   them. A page of ours would argue you should hand-build what your software now includes, and this
+   site holds no fact that settles that.
+2. **Job adverts and applicant replies** - nine of ten slots are the no-code builders themselves
+   (`activepieces.com`, `workllm.io`, `dante-ai.com`, `coet.so`), with the Equality Act 2010 and UK
+   GDPR behind them. Vendor gate plus rule 7.
+3. **Writing up client notes into the report a consultant delivers** - the clearest rule 7 instance
+   on file. The engine answered three quarters in data protection: processor status, Article 28
+   contracts, where processing physically happens, and a client's possible right to the transcripts.
+   The quarter that is ours is already published on `agentic-ai-for-consultants` and in the review
+   step `scout-drafter-reviewer-pattern` teaches.
+4. **Claude project against custom GPT against agent skill** - **the only one of the four that passes
+   WINNABLE**, and it is worth saying why it still earns nothing. The field is affiliate comparison
+   blogs end to end: no institutional publisher, no trade press and, unusually, not one vendor's own
+   documentation. Nobody owns it. It fails CONVERTING - the field skews to creators and content
+   marketers, the reader the probe rule tells this loop to leave alone - and it collides head-on with
+   **backlog 162**, the open positioning call about naming a vendor's product on the pages that sell
+   the days, because a guide of that shape is three product names in its own title. **Needs Drummond
+   before it can be anything.** Recorded in the citation file rather than queued, so that no later
+   cycle reads an open field as an open row.
+
+**So the change came from auditing the corpus rather than from the probes**, and the measurement is
+the argument. Run on the built `llms-full.txt` at `847039d`: **49 `##` sections, 47 `URL:` lines, and
+the two sections with none were the homepage FAQ and `## Outcomes and testimonials`.** The FAQ is not
+unbound - the file's header prints `Website: https://oxfordagentic.com/` three lines in, and the FAQ
+is the homepage's - and it was **deliberately left alone** for that reason. Outcomes was unbound in
+the strict sense: `/testimonials/` appears nowhere in the 247KB file. Every other section type names
+its page - About, all four programmes, all nine events, all eight people, all 32 guides - so this was
+not a design choice, it was the one that got missed. One `URL:` line, from `paths.testimonials()`
+through the same `absoluteUrl` helper every other section uses, so it cannot drift from the site.
+
+**What this does and does not buy, stated plainly.** It does not move a ranking and it does not make
+an engine cite us: reach is off-page, which backlog 2b has said since July and `Organization.sameAs`
+is still empty. What it changes is that the ten quotes go from quotable to **citable** - an engine
+that lifts "I left with more than ideas. I left with something I could apply the following week" now
+has a page of ours to attribute it to. Axes 112, 113 and 227 all ask for that material and all three
+are recorded uncited. The cost was one line in one generated file.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, twice - once before the change to take
+the baseline hashes and once after: 72 pages built, link, external-link, schema and all six date
+assertions pass. Schema reports **72 pages valid, 27 Event nodes, 26 FAQPage nodes, 62 well-formed
+breadcrumb trails, 1,744 resolving internal graph references, and all titles and descriptions
+unique**. The standing non-blocking date warning is unchanged and still says five source files type
+"20 January" and will need sweeping the morning after that day. `npm run check` (`astro check`) still
+asks for an interactive install of `@astrojs/check` and was not run, as on every cycle since October.
+**The headless-browser gate was satisfied rather than skipped:** Chromium launched, `/testimonials/`
+- the page the new line points at - served from the built tree and loaded at **375x812 and 1280x900
+at deviceScaleFactor 2**, status 200, **0px document overflow and 0 page errors at both widths**,
+screenshots read, breadcrumb, headline and the first attributed quote correct at both. Standing
+decision honoured: had it not run, nothing would have shipped.
+
+**Four structural censuses over the built tree, all new to this file, and the site is clean on three
+of them.** Run on the 61 indexable pages of the 236-file build.
+1. **Click depth from the homepage**, which is the measure that matters on a domain whose named
+   binding constraint is crawl budget: breadth-first over whole-page links, **1 page at depth 0, 14
+   at depth 1, 46 at depth 2, and nothing deeper and nothing unreachable.** No indexable page is more
+   than two clicks from `/`.
+2. **Inbound links inside `<main>`.** Exactly one page has none - `/privacy/`, which is reached from
+   the footer of every page by design. The 18 December census counted inbound links; this one counts
+   the pages with zero, which is the question that finds an orphan.
+3. **Sitemap `lastmod` against JSON-LD `dateModified`.** All 61 entries carry a `lastmod`; 32 pages
+   publish a `dateModified`; and in **0 cases** does the sitemap date fall outside the set of
+   `dateModified` values on its own page. The two date systems agree everywhere they overlap.
+4. **`llms.txt` and `llms-full.txt` against the sitemap.** `llms.txt` lists **all 61** sitemap URLs
+   and nothing that is not one. `llms-full.txt` names 55, and the six it does not - `/bootcamps/`,
+   `/events/`, `/guides/`, `/team/`, `/testimonials/`, `/privacy/` - are index pages whose content is
+   their children, **except `/testimonials/`, which is a content page.** That is the defect this cycle
+   shipped against, and it was found by this census rather than guessed at.
+
+**One off-page datum, and it is a new row rather than an update.** `thepragmaticcfo.com`, an
+independent practitioner finance blog, was the single non-affiliate source in the fourth probe's
+field, and its ranked piece compares the same three shapes **for a finance workflow**. That is the
+reader of `/guides/agentic-ai-for-finance-teams/`, the page the 4 December reading picked out under
+rule 4, and finance directors are named in the `whoFor` of the day on sale. Filed at the top of
+`outreach/review-list.md` with the caution stated rather than buried: **the site was not read from
+this sandbox**, so its terms, its cost and whether it takes contributed pieces at all are unread.
+**Nothing was contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+Nothing else was filed: the other three fields are platform vendors selling the exact agent and
+compliance publishers, and neither kind is a route for us.
+
+**Backlog 212 gained a seventh instance, measured on this cycle's own commit, and it is the cleanest
+one yet.** `src/lib/llms.ts` is imported by exactly two files and neither output is in the sitemap,
+so a change to it can **never** move a sitemap page - and the hash of all 236 built files before and
+after proves it: 1 differs, `llms-full.txt`. `--dry-run` submits **61**. Its correct submission is
+nothing at all, the same shape as the three files the 02:00 cycle moved out of the whole-site bucket.
+**Deliberately not taken in this commit**, on backlog 201's own rule that a deploy-path change
+deserves its own commit and its own measurement. The next cycle to touch `ROUTE_PREFIXES` should take
+it, and the measurement above is all the evidence it needs.
+
+**The submission for this commit.** `src/lib/llms.ts`, `IMPROVEMENTS.md`,
+`seo-data/geo-citations.md` and `outreach/review-list.md`. Three of the four map to no URL; the
+fourth maps to the whole-site bucket, so **61 URLs will be submitted for a commit that moved no
+page**, which is the instance recorded above.
+
+**Expected benefit.** Small and honestly bounded: ten attributed attendee quotes, in the file written
+for machines to read, now carry the page they belong to. It is a citability fix, not a ranking one,
+and nothing about it guarantees indexing or citation. The rest of the cycle's value is four axes the
+loop will not re-fire, four structural censuses nobody has to re-derive, one off-page lead and one
+measured instance that hands the next mechanism cycle its evidence. **For Drummond, unchanged and in
+order:** STATE.md task 4, the Search Console service account, is still the one item that unblocks
+rule 4 and is now the only reason fifteen-plus consecutive cycles have run on rule 5; backlog 22,
+outcomes for the cohorts that have run, is still the biggest piece of proof the site is missing; and
+backlog 162, whether a page that sells a day may name a vendor's product, is now blocking a guide
+field that passed WINNABLE on its own merits tonight.
 
 ### 20 Dec 2026 (14:00 UTC cycle) - NO SITE CHANGE. Four GEO axes, all four new, and the one that came back **cited** is the cycle's finding: asked what runs after January 2027, an engine held three of our pages, named 28 January and Jesus College correctly, quoted our own scheduling line back and sent the buyer to `oxfordagentic.com` to book - and still wrote *"I couldn't find a February or March 2027 date"*, while the guide it was quoting names **4 March 2027** in the same sentence as both January days. Nothing on this site is wrong. Separately, backlog 212's shape was **measured rather than asserted** for the first time, on this morning's own commit: **1 of 61 sitemap URLs moved and 61 were submitted, and three byte-identical pages were given a fresh `lastmod`**. 0 of 236 built files changed, 0 public URLs
 

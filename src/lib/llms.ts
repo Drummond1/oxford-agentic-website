@@ -415,10 +415,22 @@ export async function renderLlmsFullTxt(): Promise<string> {
     out.push('---', '');
   }
 
-  // Everything the Outcomes page shows, including its Outcomes-only quotes.
+  /*
+   * Everything the Outcomes page shows, including its Outcomes-only quotes.
+   *
+   * The `URL:` line was added on 20 December 2026. Measured on the built file
+   * that morning: of 49 sections, 47 name the page they come from, and the two
+   * that did not were this one and the homepage FAQ - whose source is the
+   * homepage, named in this file's own header three lines in. So this was the
+   * only section whose source page appeared nowhere in the file at all, and its
+   * content is the site's only named, attributed social proof. An engine reading
+   * this file could lift ten attributed quotes and had no page of ours to cite
+   * them to; `/testimonials/` is listed in `llms.txt` but was bound to nothing
+   * here. Three probe axes on file ask for exactly this material.
+   */
   const testimonials = await getTestimonials(undefined, { includeOutcomesOnly: true });
   if (testimonials.length > 0) {
-    out.push('## Outcomes and testimonials', '');
+    out.push('## Outcomes and testimonials', '', `URL: ${absoluteUrl(paths.testimonials())}`, '');
     for (const t of testimonials) {
       out.push(
         `"${t.data.quote}" - ${t.data.name}, ${t.data.role}${t.data.company ? `, ${t.data.company}` : ''}` +
