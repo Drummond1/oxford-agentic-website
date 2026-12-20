@@ -5406,7 +5406,9 @@ Status: `todo` · `blocked` (why) · `doing`
       publishes. If the terms differ, that is the more important thing to learn, because the page is
       taking bookings either way.
 
-210. `todo` (loop-actionable in principle, **pre-existing, measured in the cycle that found it and
+210. `done` 20 Dec 2026 (09:00 UTC cycle) - taken as that cycle's whole change, and the footprint
+    turned out to be 13 pages rather than the one it was found on. (Opened `todo`, loop-actionable in
+    principle, **pre-existing, measured in the cycle that found it and
     deliberately not taken in the same commit**; found 18 Dec 2026 in the 09:00 UTC cycle, while fixing
     the open menu's height) - **when focus leaves the last link of the phone menu, the panel closes behind
     it and the element that takes focus next is off the bottom of the viewport.** Measured at 667x375 and
@@ -5555,6 +5557,104 @@ Status: `todo` · `blocked` (why) · `doing`
       answer is that this one runs differently, that is the more useful thing to learn, because the page
       is taking bookings either way.
 ## Shipped
+
+### 20 Dec 2026 (09:00 UTC cycle) - SHIPPED. Backlog 210, taken as the whole change it asked for. Tabbing out of the phone menu closed the panel behind focus and left the control focus had landed on **off the screen**: measured over all 70 pages at 375x812 and 667x375, **20 of 140 readings** put the focused element above the top of the window - entirely, but for a 13px sliver of the orb on the two voice pages - with the menu shut and nothing to say where focus had gone. The 18 December cycle found this on `/` and recorded it as one page; it is **13**, and they are the pages that carry the booking button, the voice orb and the only button on the two ad pages. The browser's own scroll is the cause and also the reason the obvious fix fails - it is smooth, it aims while the header is still 541px of menu, and a correction issued as the panel hides is simply carried past. **1 of 236 built files changed**, no markup, no stylesheet, no copy
+
+**Board state before anything was touched.** HEAD arrived detached at `d133baa`; the local `main` ref sat
+three commits behind at `8e59573` and the remote-tracking ref was stale with it, which is rule 0's trap
+exactly. A fetch confirmed `d133baa` is `origin/main`'s tip and `main` was fast-forwarded onto it before
+anything was measured. Tree clean on arrival and re-checked immediately before the commit. `Deploy to
+GitHub Pages` and `CI` both `completed/success` for `d133baa`, created **08:14 UTC**, forty-six minutes
+before this cycle, with **0 runs in progress and 0 queued**, re-checked immediately before the push.
+**Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP
+403), as on every cycle since 12 October - so deployment state came from the Actions API alone and the
+inspection ran against a local `astro preview` of the built tree at the same SHA. **No event fact was
+read or touched**: no date, venue, capacity, price or availability, and `luma.com` is refused the same
+way. **Seven open pull requests, none blocking and none touched** - #1 and #3 the known-stale leftovers,
+#5, #6, #13, #17 and #23 Drummond's branches. Search Console is still unavailable from this checkout:
+`GSC_SERVICE_ACCOUNT_KEY` is unset, no `seo-data/search-console-latest.*` exists, the freshest reading in
+`seo-data/` is **4 December**, so this cycle ran under rule 5. `seo-data/guide-pipeline.md` holds **no
+`READY` row**, so no guide ships and none was written.
+
+**The defect, measured before the change.** All 70 real pages (72 HTML files less the two redirect stubs,
+`/ceo-roundtable/` at `?preview=1` per the 17 December rule) were loaded at 375x812, 667x375 and
+768x1024. On each, the phone menu was opened, focus put on its last link, and Tab pressed once. **20 of
+the 210 readings left the focused control outside the window**, all of them at the two phone widths:
+
+| Page | 667x375 | 375x812 | What is lost |
+|---|---|---|---|
+| `/`, `/home-photos/` | -50 | -20 | "Book the next date" |
+| `/office-hours/` | -7 | +14 (top -104) | the "Click to talk" orb |
+| `/find-your-bootcamp/` | -8 | +13 (top -104) | the "Press to talk" orb |
+| `/ceo-roundtable/?preview=1` | -50 | -19 | "Apply now" |
+| `/first-workflow-picker/` | -50 | -20 | "Send me the guide" |
+| `/first-workflow-picker/thanks/` | -50 | -20 | "Download the guide" |
+| `/404.html` | -50 | -20 | "All events" |
+| `/apply/`, `/second-brain-interest/`, `/team/mike-bailey/`, `/guides/when-ai-executive-cohorts-run/` | -67 | - | the breadcrumb |
+
+(The figure is the lower edge of the focused element relative to the top of the window, so every one is
+entirely above it except the two orbs, which leave a 13px sliver showing out of 117px of button.) The remaining 57 pages were never affected and still are not: their first
+focusable below the header sits high enough that the browser does not scroll at all.
+
+**Why the fix the backlog proposed does not work, and this is the cycle's finding.** The 18 December note
+said the close handler should re-run `scrollIntoView` after the panel is hidden. Written exactly that way
+and measured, it fixed `/` at 667x375 and left `/` at 375x812 **unchanged at -71**. Instrumenting the
+page says why: `scroll-behavior: smooth` in `global.css` means the browser's own focus scroll is an
+animation, not a jump. On `/` at 375x812 it runs from 0 towards **560** - a target computed while the
+header is still the full 496px panel - and it is still in flight 220ms later when the panel hides. The
+correction issued at that moment registered as a 20px blip in the scroll trace and was then carried
+straight past by the animation already running, which finished at 560 with the button 71px above the
+window. **A corrective scroll cannot be issued into a smooth scroll that has not landed.**
+
+**What shipped.** Two additions to the script in `src/components/Header.astro`, 1 file and 1 of 236 built
+files changed, no markup, no stylesheet and no copy anywhere:
+- `setMenu` takes an optional `onHidden`, run when the panel is actually hidden rather than when the
+  class comes off, because the panel keeps its box until then and the layout has not moved before it.
+- the focusout path waits for the page to come to rest, then puts the element back in view **only if it
+  is out of it**. Rest is three frames at the same offset, capped at 1.2s, rather than `scrollend`, which
+  Safari does not have. The threshold is the sticky bar's own measured height, so a control merely under
+  the header counts as hidden; `block: 'center'` and `behavior: 'smooth'`, or `auto` under
+  `prefers-reduced-motion`.
+
+**After, measured the same way.** The full 70-page sweep at three widths: **210 of 210 readings VISIBLE**,
+up from 190. **196 of them do not move the page at all** - the correction fires on exactly the 14 readings
+that need it, so a visitor who tabs out of the menu on a page where the next control is already on screen
+sees nothing happen. Re-run with `prefers-reduced-motion: reduce` on the eight pages that scroll: all
+clean, and the scroll is instant rather than animated. The two paths this change could have broken were
+re-verified on `/` and `/events/oxford-agentic-bootcamp-cohort-5/` at both phone widths in both motion
+modes: **the toggle still closes the panel** (`aria-expanded` false, `hidden` true), **Escape still closes
+it and hands focus back to the toggle** with the page unmoved at `scrollY` 0, and **all 10 links inside
+the open menu are still reachable with none off-screen**, which is the 18 December panel-scroll fix still
+doing its job.
+
+**Checks.** `npm ci`, then `npm run build` green, **exit 0**: 70 pages built, 3,809 internal links resolve,
+schema valid on 72 pages, all six date assertions pass including the standing non-blocking warning that
+five source files type "20 January" and will need sweeping the morning after that day. `npm run
+check:flags` passes on the all-on and all-off builds. **`npm run check` (astro check) was run for the
+first time since October** - it asks to install `@astrojs/check` interactively, and `npm i --no-save
+--package-lock=false` gets round that without touching `package.json` or the lock file, which is worth
+knowing for every future cycle. The baseline it prints is **96 errors, 0 warnings, 3 hints across 39
+files**, all of them pre-existing implicit-`any` parameters in page frontmatter, and **0 of them in
+`Header.astro`** before or after this change. Screenshots read, not merely taken: the tab-out end state on
+`/` at 375x812 and 667x375 **before and after**, built from a stash of the change so the pair is real -
+before, the page sits on "Next in Oxford" with no focus ring anywhere on screen; after, "Book the next
+date" is in the middle of the window with its gold ring on it. Plus `/` and
+`/events/oxford-agentic-bootcamp-cohort-5/` at rest at 375, 768 and 1280px in both builds: the event page
+is byte-identical, and the homepage differs only in where the hero photograph's fade had got to.
+
+**One thing recorded rather than fixed.** At 667x375 the corrected position puts the focused button's
+lower edge about 7px under the cookie banner, which is fixed to the bottom of a 375px-tall window. The
+button, its label and its focus ring are all visible and the banner is dismissed on first use, so this is
+not worth teaching the header about another component's height. Named here so nobody re-derives it as a
+defect.
+
+**Expected benefit.** A keyboard or switch user who opens the phone menu and tabs past the last link can
+see where focus went. On 13 pages they could not, and on six of those the control they could not see is
+the page's primary action - the booking button, the voice orb, the guide download. It is WCAG 2.4.11
+(Focus Not Obscured) in the plainest form: the control was not merely obscured, it was off the screen
+entirely. **For Drummond, unchanged:** STATE.md task 4 (the Search Console service account) is the one
+item that unblocks rule 4, and backlog 22 (outcomes for the five most recent cohorts) is still the biggest
+piece of proof the site is missing.
 
 ### 20 Dec 2026 (07:58 UTC cycle) - SHIPPED. The page that takes the money for **28 January** named the other January day **zero times**, while its own `whoFor` list invites "Consultants, and senior NHS, university and public-sector staff" five sections above the fold - and a whole bootcamp built around a consulting practice is on sale **eight days earlier**. The 18 December cycle answered this pair on the 20 January surface and recorded, in its own note, that it was answered **"on that surface only"**. This is the other half. Probed first: asked in a consultant's words whether 28 January suits him, an engine cited us **0 times out of 17**, said **"nothing I found says it targets consultants or small business owners specifically"**, read our venue off two **passed** Luma listings that contradict each other, and sent the buyer to **Cambridge Judge's three-day programme - which runs across the very day it could not find.** One FAQ, verbatim from the sibling answer with the subject swapped, **1 of 236 built files changed**, no new fact and no typed date
 

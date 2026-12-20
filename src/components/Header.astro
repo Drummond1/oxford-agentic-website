@@ -572,7 +572,7 @@ const currentMark = (item: { href: string; section?: string }) => {
   // transitions it in; closing removes the class and hides the panel once the
   // transition has had time to finish. The timer is cleared on every call so a
   // quick reopen can never be hidden by the close before it.
-  const setMenu = (open: boolean) => {
+  const setMenu = (open: boolean, onHidden?: () => void) => {
     if (!toggle || !panel) return;
     toggle.setAttribute('aria-expanded', String(open));
     window.clearTimeout(closeTimer);
@@ -583,6 +583,7 @@ const currentMark = (item: { href: string; section?: string }) => {
       panel.classList.remove('is-open');
       closeTimer = window.setTimeout(() => {
         panel.hidden = true;
+        onHidden?.();
       }, reducedMotion ? 0 : 220);
     }
   };
@@ -610,12 +611,64 @@ const currentMark = (item: { href: string; section?: string }) => {
   // chosen to tab out of. A null relatedTarget means focus left the document
   // altogether - another browser tab, or the address bar - which is not a
   // reason to close anything, so the menu is still there on the way back.
+  //
+  // Closing behind focus is right, and it leaves the control focus landed on
+  // somewhere the visitor cannot see. The panel keeps its box until it is
+  // hidden, so the browser works out how far to scroll while the header is
+  // still the whole menu - 541px of it in landscape - and the page then
+  // shortens underneath the scroll it has just performed. Measured over all
+  // 70 pages at 375x812 and 667x375 before this: on 13 of them the focused
+  // control ended up above the top of the window - entirely, but for a 13px
+  // sliver of the orb on the two voice pages - with the menu shut and
+  // nothing to say where focus had gone. The homepages lose "Book the next
+  // date", the voice pages lose the orb, the ad and lead-gen pages lose
+  // their only button, and four pages lose the breadcrumb. The other 57 were
+  // never affected: their first focusable below the header sits high enough
+  // that the browser does not scroll at all.
+  //
+  // So the element is put back in view, and two things decide when and
+  // whether. When: not as the panel hides, because the browser's own scroll
+  // is smooth (`scroll-behavior` in global.css) and still in flight - a
+  // correction issued then was simply carried past, the browser finishing
+  // 560px down with the button 71px above the window. So wait for the scroll
+  // to come to rest, capped so a visitor scrolling by hand is never chased.
+  // Whether: only when the control is actually out of view. One still clear
+  // of the sticky bar is left exactly where it is, so tabbing out of the
+  // menu on a short page moves nothing.
+  const keepInView = (moved: Element) => {
+    const box = moved.getBoundingClientRect();
+    const barHeight = header instanceof HTMLElement ? header.getBoundingClientRect().height : 0;
+    if (box.top >= barHeight && box.bottom <= window.innerHeight) return;
+    moved.scrollIntoView({ block: 'center', behavior: reducedMotion ? 'auto' : 'smooth' });
+  };
+
+  // Rest rather than `scrollend`, which not every browser has: three frames
+  // at the same offset, and never longer than 1.2s however the page moves.
+  const whenScrollSettles = (then: () => void) => {
+    let at = window.scrollY;
+    let still = 0;
+    const startedAt = performance.now();
+    const check = () => {
+      if (window.scrollY === at) still += 1;
+      else {
+        still = 0;
+        at = window.scrollY;
+      }
+      if (still >= 3 || performance.now() - startedAt > 1200) {
+        then();
+        return;
+      }
+      requestAnimationFrame(check);
+    };
+    requestAnimationFrame(check);
+  };
+
   if (header && toggle && panel) {
     header.addEventListener('focusout', (event) => {
       if (toggle.getAttribute('aria-expanded') !== 'true') return;
       const moved = (event as FocusEvent).relatedTarget;
       if (!(moved instanceof Node) || header.contains(moved)) return;
-      setMenu(false);
+      setMenu(false, moved instanceof Element ? () => whenScrollSettles(() => keepInView(moved)) : undefined);
     });
   }
 </script>
