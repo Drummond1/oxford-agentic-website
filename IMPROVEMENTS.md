@@ -5535,6 +5535,135 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 20 Dec 2026 (02:00 UTC cycle) - SHIPPED. Three source files that **cannot move a single sitemap URL** were submitting all **61** of them to IndexNow: the OG-image route, whose only output is PNGs that are never in a sitemap, and the microphone helper plus its component, imported by exactly two pages and both of them noindex and out of the sitemap by standing decision. Each was measured by appending a comment and rebuilding against a sha256 of all **236** built files - **0, 0 and 2, and the 2 are those same two unlisted pages**. One regex extended, **0 of 236 built files differ**, and the whole mapping regression-tested over 28 paths. `Assistant.astro` also measures 0 and was deliberately **left out**, because its zero is a feature flag rather than a shape
+
+**Board state before anything was touched.** HEAD arrived at `96454ec` and a fetch confirmed it is
+`origin/main`'s tip, so rule 0's trap did not bite. Tree clean on arrival and re-fetched immediately
+before the commit, still `96454ec`. `Deploy to GitHub Pages` and `CI` both `completed/success` for
+`96454ec`, created **20:11 UTC**, five and three-quarter hours before this cycle, and the API reported
+**0 runs in progress and 0 queued**, re-checked immediately before the push. **Production could not be
+read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), as on every cycle
+since 12 October - so `build.txt` could not be compared and deployment state came from the Actions API
+alone; the inspection ran against a local server of the built tree at the same SHA. **No event fact was
+read or touched**: no date, venue, capacity, price or availability, and `luma.com` is refused the same
+way. **Seven open pull requests, none blocking and none touched**; the file this cycle changed is in
+none of them.
+
+**Search Console: still unavailable, measured rather than assumed.** No `seo-data/search-console-latest.*`
+exists, so the `GSC_SERVICE_ACCOUNT_KEY` secret is still unset and the export job is still writing
+nothing; the freshest reading in `seo-data/` is **4 December**. So rule 5. **No number was estimated and
+none was carried forward.** The 4 December file still rules rule 4 out on its own terms: both pages it
+names as candidates were taken and fenced that day (`agentic-ai-for-finance-teams` 16:30,
+`scout-drafter-reviewer-pattern` 20:00), and `/events/` keeps its standing "leave it" at position 13.2.
+
+**No new guide, and the gate is the queue.** `seo-data/guide-pipeline.md` holds **58 `NEEDS INPUT` rows
+and 0 `READY`**, counted. Newest `publishDate` in `src/content/guides/` is **20 October 2026** across 32
+guides, so **0 published this week** (Mon 15 - Sun 21 Dec, Europe/London) and none for two months.
+
+**Four probes, four absences, all four new axes - and the queue grew by one row rather than two, on
+purpose.** The axis index was rebuilt with the two-shape command and read in full before the questions
+were chosen: **1,108 distinct strings**, matching the 20:00 recount exactly, with verdict counts matching
+too (**1,095 / 28 / 6**), so nothing had drifted. It now reads **1,099 / 28 / 6 across 1,112 strings**.
+Two rows decline on the gates, and one of them - *do we need AI literacy training under the EU AI Act* -
+returned **the most institutional field this log has recorded**: fifteen of nineteen slots are law firms,
+consultancies and the European Commission's own pages, and the engine could find **no UK obligation at
+all**, so the honest answer would be a reading of Article 4's extraterritorial reach, which rule 7 bars.
+The AML and client-onboarding probe declines on **both** gates at once, which is rare: vendors hold the
+build half, professional bodies hold the rules half, and the centre of the question is money-laundering
+regulation. The **trade-show lead follow-up** task is queued as `G-60` over the weakest field in this log
+- eleven of eighteen slots are one `dev.to` author's near-identical posts of one idea. The
+**trade-association and membership-body** vertical came back just as blank and was **deliberately not
+filed as a row of its own**: it needs the identical input `G-59` already asks for, and that row's own
+observation is that the sector rows *do not need one answer each, they need one list*. Filing a sixtieth
+row asking for the same list would have proved that observation and ignored it. A **fifth** candidate was
+killed by the index before a probe was fired - *we paid a consultancy for an AI readiness report and
+nothing has happened* scanned clean on every keyword and is three worked axes in one costume.
+
+**The change, and the evidence under it.** `scripts/indexnow-ping.mjs` keeps a list of source files that
+publish nothing a sitemap holds, so a commit touching only them submits nothing; everything else that is
+not a page or a content file falls to the whole-site bucket. **Three files belong on that list and were
+not on it**, each measured the way the `ROUTE_PREFIXES` map was measured on 16 December - append a
+comment, rebuild, diff a sha256 of all 236 built files:
+
+| file | built files that move | sitemap URLs that move | submitted before |
+| --- | --- | --- | --- |
+| `src/pages/og/[key].png.ts` | 0 | 0 | 61 |
+| `src/lib/mic.ts` | 0 | 0 | 61 |
+| `src/components/MicHelp.astro` | 2 - `find-your-bootcamp` and `office-hours` | 0 | 61 |
+
+The og route emits only `dist/og/*.png` and **0 of the 61 sitemap URLs are under `/og/`**, so no edit to
+it can ever move a sitemap page; it imports `renderOgImage` and nothing imports it. `src/lib/og.ts` is a
+different case and was deliberately **left alone** - eleven pages import `ogPathFor` from it, so
+whole-site is right there. `src/lib/mic.ts` and `src/components/MicHelp.astro` are imported by exactly
+two pages, grepped rather than assumed, and both of those pages are **noindex and out of the sitemap by
+standing decision** (STATE.md: *linked from nowhere; only Drummond promotes them*). So `MicHelp.astro`
+moves two real pages and zero submittable URLs, which is the distinction this list exists to draw.
+
+**The file deliberately not added, which is the more useful half of the change.**
+`src/components/Assistant.astro` also measures **0 of 236**, and adding it would have been wrong.
+`features.assistant` is false, so the component renders nothing today; the day Drummond turns it back on
+it would move every page while this list still said none. That is exactly the silent-submit-nothing
+failure the script's own comment forbids - *"much worse than the over-submission it would save"* - and it
+is now written next to the regex so no later cycle repeats the measurement and draws the opposite
+conclusion. **A measured zero is not on its own a reason to add a file here; a structural zero is.**
+
+**Why this and not the two higher-value-looking candidates.** Backlog **211/212** ask for the real remedy
+- compare the built output per commit against the previous deploy and submit the URLs whose bytes moved -
+and it was declined again, on the same ground the 19 December 20:00 cycle declined it and not on effort:
+the comparison logic is testable here, the CI wiring that must supply the previous `dist` is not, and
+shipping an untestable change to the deploy path blind is the wrong trade for a headless cycle. This
+change is the subset of that work which **is** verifiable from a cloud checkout, and it narrows what 211
+and 212 are left holding. Backlog **210** (the phone menu's focus landing off-screen) is real and
+takeable, but it is an accessibility defect rather than a search one, and rule 5 names technical SEO,
+on-page, internal linking, structured data and GEO. Backlog **194**'s last loop-actionable row,
+`/events/`'s description, is by that item's own words *"the easiest edit on this list and the least
+valuable"* at position 13.2, and the other two rows are fenced.
+
+**What the checks say.** `npm ci` then `npm run build`, green, **exit 0**, run four times across this
+cycle including once to confirm the tree was restored after the measurement probes: links **3,809
+internal across 72 pages all resolve**; schema **72 pages valid, 27 Event nodes (12 top-level, 15
+nested), 26 FAQPage, 1,744 resolving internal graph references, 62 breadcrumb trails, all titles and
+descriptions unique**; all six date gates pass, including the standing non-blocking warning that five
+source files type "20 January". The outbound checker reports 13 third-party warnings and every one is the
+sandbox's egress proxy refusing the host, not a broken link. **0 of 236 built files differ** from the
+pre-change tree, which is the expected and required result for a change to a script the build never
+imports. **The mapping was regression-tested over 28 paths with `--dry-run`**: the three target files went
+61 → 0, and `Assistant.astro`, `schema.ts`, `og.ts` and `Header.astro` stayed at 61, `llms.ts` and
+`rss.xml.ts` at 0, `home.ts`, `about.ts`, `privacy.ts`, `index.astro`, `about.astro` and the testimonials
+route at 1, the guides route at 33, the team and events routes at 9, the bootcamps route at 4, a guide
+file at 2, a team file at 3, a programme file at 14 and an event file at 61 - every one unchanged and
+every one matching the number its own comment claims. **Inspected in headless Chromium at 375x812 and
+1280x900** against a local server of the built tree, over six pages including both pages `MicHelp.astro`
+feeds: **status 200 at both widths on all six, 0px document-level horizontal overflow everywhere, and
+zero console errors** once `googletagmanager.com` and `luma.com` - refused by this session's proxy, not by
+the page - are excluded. The only element-level overflows are the decorative `hero__motif` and
+`finder__halo`, which the document clips and which are unchanged by this commit. Screenshots were read,
+not merely taken.
+
+**What this commit itself submits: nothing, and that is the mechanism confirming itself.**
+`scripts/indexnow-ping.mjs` is already on the allowlist it extends, and `seo-data/` and `IMPROVEMENTS.md`
+have been there since the list existed, so the dry run for this exact file set prints *no page URLs
+affected by this push*. `sitemap-0.xml` is byte-identical, which is the honest answer for a commit that
+moves no page.
+
+**Off-page: nothing new, and that is a finding rather than an omission.** Every host the four probes
+returned that could plausibly be a route is already represented in `outreach/review-list.md` -
+`accountingweb.co.uk` 7 times, `enterprisenation.com` 8, `cim.co.uk` 2, `skool.com` 2, `learningnews.com`
+2 from yesterday. The one genuinely new host, `lawgazette.co.uk`, is the Law Society's own paper: an
+institutional publisher for solicitors, not a listing route for a training provider, and any contributed
+piece there is Drummond's call rather than a directory submission. No duplicate row was added.
+
+**Expected benefit, stated at its real size.** Small and structural. It does not move a ranking; it stops
+three files from telling Bing-family engines that all 61 pages changed when none did, and it writes down,
+next to the rule, the distinction between a file confined by its shape and a file confined by a switch -
+which is the part a future cycle would otherwise get wrong, because the switch case measures identically.
+**For Drummond, unchanged and still three items:** STATE.md task 4 (the Search Console service account) is
+the one thing that unblocks rule 4; backlog 22 (outcomes for the five most recent cohorts) is the biggest
+piece of proof the site is missing; and backlog 2b (one credible third-party mention) is the only lever on
+the reach problem the probes keep measuring. A fourth is worth naming from the pipeline: **which kinds of
+business have actually been in the room** - one list would unblock a dozen `NEEDS INPUT` rows, and this
+cycle declined to add a thirteenth rather than grow the queue again.
+
 ### 19 Dec 2026 (20:00 UTC cycle) - SHIPPED. On a programme page the **only** node describing the cohort you can book is its `CourseInstance`, and it carried no `offers` - so three pages whose own prose and primary button say a place is available said nothing machine-readable about availability, 32 and 44 days before the days they sell. The Offer is now the identical one the cohort's own Event node and `eventListingItem` already publish, from the same helper on the same URL string. **4 of 236 built files changed**, no copy moved, no new fact asserted, and `availability` follows the cohort's own status so a sold-out day says `SoldOut` here the day it says it everywhere else
 
 **Board state before anything was touched.** HEAD arrived at `8e59573` and a fetch confirmed it is

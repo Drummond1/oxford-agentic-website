@@ -234,7 +234,34 @@ for (const file of changed) {
     // BaseHead.astro by static href and /logo.svg from schema.ts by a static
     // string, so none of the three can move a byte of any HTML page either.
     // Measured before the change: all six returned 55.
-    if (!/^(IMPROVEMENTS|STATE|README)\.md$|^outreach\/|^seo-data\/|^\.github\/|^scripts\/(check-[a-z-]+|indexnow-ping|fetch-search-console)\.mjs$|^src\/lib\/llms\.ts$|^src\/pages\/(rss\.xml|llms\.txt|llms-full\.txt|robots\.txt|favicon\.svg|logo\.svg|apple-touch-icon\.png)\.ts$/.test(file)) wholeSite = true;
+    //
+    // Three more added 20 December 2026, each confined by STRUCTURE rather than
+    // by a setting, and each measured by appending a comment and rebuilding
+    // against a sha256 snapshot of all 236 built files:
+    //
+    //   src/pages/og/[key].png.ts   0 files differ. The route emits only
+    //                               dist/og/*.png - 0 of the 61 sitemap URLs
+    //                               are under /og/ - so no edit to it can ever
+    //                               move a sitemap page. It imports
+    //                               `renderOgImage` from src/lib/og.ts and
+    //                               nothing imports it; src/lib/og.ts itself is
+    //                               imported by eleven pages for `ogPathFor`
+    //                               and so is deliberately NOT listed here.
+    //   src/lib/mic.ts              0 files differ. Imported by exactly two
+    //                               pages, grepped: find-your-bootcamp.astro
+    //                               and office-hours.astro.
+    //   src/components/MicHelp.astro 2 files differ, and they are those same
+    //                               two pages. Both are noindex and out of the
+    //                               sitemap by standing decision (STATE.md),
+    //                               so 2 pages moved and 0 sitemap URLs.
+    //
+    // `src/components/Assistant.astro` also measures 0 and is deliberately NOT
+    // listed. Its confinement is a flag, not a shape: `features.assistant` is
+    // false, so the component renders nothing today, and the day Drummond turns
+    // it back on it would move every page while this list still said none. That
+    // is the silent-nothing failure the paragraph above forbids, and a measured
+    // zero is not on its own a reason to add a file here.
+    if (!/^(IMPROVEMENTS|STATE|README)\.md$|^outreach\/|^seo-data\/|^\.github\/|^scripts\/(check-[a-z-]+|indexnow-ping|fetch-search-console)\.mjs$|^src\/lib\/(llms|mic)\.ts$|^src\/components\/MicHelp\.astro$|^src\/pages\/og\/\[key\]\.png\.ts$|^src\/pages\/(rss\.xml|llms\.txt|llms-full\.txt|robots\.txt|favicon\.svg|logo\.svg|apple-touch-icon\.png)\.ts$/.test(file)) wholeSite = true;
     continue;
   }
   const [, kind] = content;
