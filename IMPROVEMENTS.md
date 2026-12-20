@@ -5486,6 +5486,26 @@ Status: `todo` · `blocked` (why) · `doing`
       19 Dec 08:00 all added an FAQ answer to an event file and will submit 61 URLs for 1 changed page).
       A fifth is not needed to know the shape; what is needed is a cycle willing to spend itself on the
       mechanism rather than on a page.
+    - **Measured for the first time, and the blocker has moved, 20 Dec 2026 (14:00 cycle).** Every instance
+      above was counted from the file map and argued. This cycle built `4ed22a5` and `d133baa` in detached
+      worktrees and hashed all **236** built files of each: **4 differ, and exactly one is a sitemap URL**
+      (`events/oxford-agentic-bootcamp-cohort-5/index.html`; the rest are `llms-full.txt` and the two sitemaps).
+      IndexNow submits **61**. **Four `lastmod` values moved and three of those pages - `/`, `/bootcamps/`,
+      `/events/` - are byte-identical between the two builds.** Sixth instance, now on the record as a
+      measurement rather than an inference.
+    - **There is a cheaper remedy than the one 211 and 212 describe, and it needs no stored state at all.**
+      Both items say the fix needs the previous `dist` or a per-URL hash store. It does not: at the moment the
+      deploy job starts, **the live site is the previous deploy**. Fetch each candidate URL from
+      `https://oxfordagentic.com` before the Pages step, compare a normalised hash against the built file,
+      write the moved URLs as a job artefact, and have the IndexNow step consume that after the deploy
+      succeeds - counting any URL it cannot fetch as changed, so the fallback is explicit and fails safe in the
+      direction 211 cares about.
+    - **The item is therefore no longer blocked on design. It is blocked on a run that can reach production.**
+      `oxfordagentic.com` is refused at CONNECT by this sandbox's egress proxy (HTTP 403) on every cycle since
+      12 October, so the half of the mechanism that reads the live site cannot be exercised from a cloud cycle,
+      and putting untested logic into `deploy.yml` - the one file that can stop the site publishing - is what
+      rule 8 forbids. **Whoever takes this needs either a local session or a first step that proves the fetch
+      works from wherever it runs.** Nothing else about the item has changed.
     - Harm, stated as 211 states it: an over-submission is a wasted signal rather than a broken one, and a
       lastmod that is too fresh invites a crawl that finds nothing new. Neither breaks anything. Both are
       recorded because the cycles causing them argue about crawl economy, and an unwritten inconsistency
@@ -5556,7 +5576,183 @@ Status: `todo` · `blocked` (why) · `doing`
       "A small group" with no number is enough and matches the standing Second Brain decision; if the
       answer is that this one runs differently, that is the more useful thing to learn, because the page
       is taking bookings either way.
+
+216. (**six censuses over the built tree taken in the 14:00 cycle of 20 Dec 2026 and closed with no change,
+    recorded so no later cycle re-derives them** - this is a measurement note, not an item to take). Run on
+    the 61 indexable pages of the 236-file build at `5818d8a`.
+    - **Heading structure is clean on both axes.** Zero heading-level skips across all 61 pages, and
+      **exactly one `h1` on every one of them** - no page with none, no page with two. Scripts and inline
+      SVG were stripped before counting, which matters: an icon's `<title>` is not a heading.
+    - **Images are complete.** Inside `<main>`, **zero images with no `alt` and zero with an empty one**, and
+      **zero missing `width` and `height`**. That last is the markup half of the 0.000 layout-shift reading
+      the 17 December sweep took in the browser, and the two agree.
+    - **Ambiguous anchor text is a false positive here.** Five anchor strings resolve to more than one
+      destination site-wide - "book", "book your place", "register on luma", "linkedin" and the single
+      `hello@oxfordagentic.com` carrying a `?subject=` - and **every one is unique within its own page**:
+      one booking destination per event page, one LinkedIn per team profile. **File it as clean, not as a
+      finding**, which is the point of writing it down.
+    - **Sitemap and `noindex` agree exactly.** 72 built pages, 61 in the sitemap, **11 out of it and all 11
+      declaring `noindex`**. No indexable page is missing from the sitemap and no `noindex` page is in it.
+      One cosmetic oddity deliberately not taken: `/home-original/` is `noindex` and canonicalises to
+      `/home-photos/`, which is itself `noindex`. It is a staging artefact of the homepage photograph work,
+      invisible to search either way, and changing it would move bytes for nothing.
+
 ## Shipped
+
+### 20 Dec 2026 (14:00 UTC cycle) - NO SITE CHANGE. Four GEO axes, all four new, and the one that came back **cited** is the cycle's finding: asked what runs after January 2027, an engine held three of our pages, named 28 January and Jesus College correctly, quoted our own scheduling line back and sent the buyer to `oxfordagentic.com` to book - and still wrote *"I couldn't find a February or March 2027 date"*, while the guide it was quoting names **4 March 2027** in the same sentence as both January days. Nothing on this site is wrong. Separately, backlog 212's shape was **measured rather than asserted** for the first time, on this morning's own commit: **1 of 61 sitemap URLs moved and 61 were submitted, and three byte-identical pages were given a fresh `lastmod`**. 0 of 236 built files changed, 0 public URLs
+
+**Why this is not a Search Console cycle.** No reading newer than
+`seo-data/2026-12-04-search-console.md` exists in `seo-data/`. The `Search Console export`
+workflow ran **today at 11:02 UTC and finished green**, run `50616693876`, every step `success` -
+and wrote nothing, because `GSC_SERVICE_ACCOUNT_KEY` is still unset. The run log is unambiguous:
+`GSC_SERVICE_ACCOUNT_KEY:` empty, then *"No export was written - the GSC_SERVICE_ACCOUNT_KEY
+secret is not set up yet."* **STATE.md task 4 stands, and the workflow being green is exactly the
+failure mode its own header warns about**, which is why this entry names the run id. The
+4 December reading was used only as context: **both of its rule-4 candidates are spent** -
+`agentic-ai-for-finance-teams` was worked on 4 December at 16:30 and `scout-drafter-reviewer-pattern`
+at 20:00 - and `/events/` keeps its standing "leave it" at position 13.2. So this cycle ran under
+rule 5.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds **59 rows and not one
+`READY`**. A queue with no `READY` row means no guide ships. **Guides published in the week of
+Monday 15 to Sunday 21 December: zero.**
+
+**All three candidates this loop's own brief names were checked first, and all three are already
+done.** `src/lib/home.ts` maps to **one** URL, `https://oxfordagentic.com/`, confirmed by
+`--dry-run`, not the whole sitemap - closed by the 16 and 20 December mapping work. The stale
+Cohort 2 sentences are gone: `check:dates` reports **61 indexable pages carry no passed cohort date
+written as upcoming** across six past cohorts. And the third, a Q&A block added to an existing
+guide, is gated on an answer-engine check showing a real gap, which this cycle's probes did not
+produce. Recorded so the next run does not re-derive them.
+
+**The cited probe, and why it earns no change.** *"When is the next hands-on agentic AI bootcamp in
+Oxford after January 2027, February or March 2027 dates, one day in person, how do I book"* is the
+first probe in 1,121 to ask what runs **after** the days on sale; the dated commercial axes run
+November, December and January and stop there. The reach half is a win - `when-ai-executive-cohorts-run`,
+the homepage and `after-the-ai-executive-programme` all held, the right date, the right college
+(*"28 January at Jesus College rather than Worcester"*, where two earlier cycles watched engines read
+Worcester and St Anne's off passed Luma listings), our own sentence quoted back (*"in-person days are
+the exception... scheduled one date at a time rather than in a season"*), and the booking route named
+as our own domain. The accuracy half is the engine's: **`4 March 2027` is published on 10 built pages**
+including `/`, `/events/`, `/bootcamps/agentic-coding-bootcamp/` and the very guide it quoted, **4 times
+in `llms.txt` and 9 in `llms-full.txt`**. There is no absence here to write a page for, and this entry
+exists partly so a later cycle does not read that answer as one.
+
+**Backlog 212, measured on this morning's commit instead of argued.** 211 and 212 have been carried
+on four counted instances and the honest note that a fifth was not needed. This cycle took the
+measurement anyway, because it is cheap and because the item asks a future cycle to spend itself on a
+mechanism: two detached worktrees at `4ed22a5` and `d133baa` - the 07:58 commit either side - each
+built with `astro build`, and all **236** built files hashed with sha256 and compared.
+- **4 files of 236 differ**, and only **one is a sitemap URL**:
+  `events/oxford-agentic-bootcamp-cohort-5/index.html`. The other three are `llms-full.txt`,
+  `sitemap-0.xml` and `sitemap-index.xml`, none of which is a page.
+- `scripts/indexnow-ping.mjs --dry-run` on that commit's content file submits **61**.
+- **Four `lastmod` values moved, 2026-12-19 to 2026-12-20**: the event page's own, and `/`,
+  `/bootcamps/` and `/events/`. **All three of those are byte-identical between the two builds**, so
+  three pages now declare a change that did not happen to them. That is 212's half two, reproduced
+  exactly, on a fifth commit.
+- **Neither branch is narrowed, and 211's reasoning is why.** The event branch is right for the case
+  it exists for - a date or venue change really does move 61 of 63 pages - and under-submitting on a
+  real date change is the worse failure.
+
+**What is new, and it changes who can do the work rather than what the work is.** 211 and 212 both
+name the same remedy: compare the built output against the previous deploy and act on the URLs whose
+bytes actually moved, with the file map as the fallback. Both call it a real piece of work because it
+needs the previous `dist` or a stored hash per URL. **There is a cheaper implementation than either,
+and this sandbox cannot build it.** No store is needed, because at the moment the deploy job starts,
+**the live site is the previous deploy**: fetch each candidate URL from `https://oxfordagentic.com`
+before the Pages step, compare a normalised hash against the built file, write the moved URLs as a
+job artefact, and let the IndexNow step consume that after the deploy succeeds, counting any URL it
+could not fetch as changed. That is state-free and its fallback is explicit. **It cannot be written or
+tested from a cloud cycle:** `oxfordagentic.com` is refused at CONNECT by the egress proxy with HTTP
+403, as it has been on every cycle since 12 October, so the half of the mechanism that reads
+production cannot be exercised here at all - and shipping untested logic into `deploy.yml`, the one
+file that can stop the site publishing, is exactly what rule 8 forbids. **So this item is not blocked
+on design any more, it is blocked on a run that can reach production.** It belongs to a local session
+of Drummond's, or to a cycle that first proves the fetch works from wherever it runs.
+
+**Six censuses over the built tree, all new to this file, and the site is clean on all six.** Run on
+the 61 indexable pages of the 236-file build at `5818d8a`.
+1. **Heading hierarchy.** Every `<h1>`-`<h6>` in document order, scripts and inline SVG stripped:
+   **zero heading-level skips** across all 61 pages. No page jumps `h2` to `h4`.
+2. **`h1` uniqueness.** **Exactly one `h1` on every one of the 61 pages**, no page with none and no
+   page with two.
+3. **Image alternative text inside `<main>`.** **Zero images with no `alt` attribute and zero with an
+   empty one.** The site has no decorative-image exception to audit.
+4. **Image dimensions.** **Zero images missing `width` and `height`**, which is the markup half of the
+   0.000 layout-shift reading the 17 December sweep recorded.
+5. **Ambiguous anchor text.** Five anchor strings resolve to more than one destination across the
+   site - "book", "book your place", "register on luma →", "linkedin →" and the one
+   `hello@oxfordagentic.com` that carries a `?subject=` - and **every one is per-page unique**: each
+   event page has one booking destination and each team profile one LinkedIn. Not a defect, recorded
+   so the next cycle to run this census does not file it as one.
+6. **Sitemap against `noindex`.** 72 built pages, 61 in the sitemap, **11 out of it, and all 11 declare
+   `noindex`** - `/apply/`, `/ceo-roundtable/`, `/find-your-bootcamp/`, both `/first-workflow-picker/`
+   pages, `/home-original/`, `/home-photos/`, `/office-hours/`, `/second-brain-interest/`,
+   `/team/josh-lawman/` and `/404.html`. **No indexable page is missing from the sitemap and no
+   `noindex` page is in it.** One cosmetic oddity, deliberately not taken: `/home-original/` is
+   `noindex` and canonicalises to `/home-photos/`, which is itself `noindex`. It is a staging artefact
+   of the homepage photograph work and costs nothing.
+
+**The three uncited probes.** One is queued as `G-62` in the guide pipeline - an inspection or audit
+evidence workflow, the one field in this cycle with **no institutional owner and no trade publisher**,
+five of nine slots being arXiv papers, needing one account of a day where somebody built it. The other
+two decline on the same wall from two directions: the FOI and subject-access probe returned **six NHS
+and public-body sources plus the ICO**, the bodies that answer the requests publishing their own
+procedures, and the charity impact-report probe returned the charity-AI estate - two sector publishers,
+a sector CRM selling the exact agent, and a free recipes site. Behind both sits rule 7: the honest
+answer to each runs through statutory clocks, exemption decisions, special-category data and a Data
+Protection Impact Assessment, none of which this site may state. Full rows and sources in
+`seo-data/geo-citations.md`.
+
+**One off-page datum, and it updates an existing ask rather than adding a row.** The top of
+`outreach/review-list.md` records that *"on the hosts we are already on, the two newest days are
+missing"*, and the 07:58 cycle reproduced that six hours ago. This cycle's first probe returned
+`allai.events` **five times, one of them "The Oxford Agentic, Oxford, Jan 28, 2027, 09:00 - 17:00, in
+person"** - the day on sale, dated correctly, 39 days out - and `experienceoxfordshire.org` carrying
+the Second Brain day. So that half of the ask appears to have closed itself on at least one host and
+at least the Agentic line. **Nothing was contacted, submitted, claimed, signed up for or paid for, and
+no account was made.** No new review-list entry, because both hosts are already on it, and **this
+sandbox cannot reach either to confirm what the listing says**: `allai.events`,
+`experienceoxfordshire.org`, `luma.com` and `oxfordagentic.com` are all refused by the network policy.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**: 72 pages built, link, external-link,
+schema and all six date assertions pass - schema reports 72 pages valid, 27 Event nodes, 26 FAQPage
+nodes and 1,744 resolving internal graph references - including the standing non-blocking warning that
+five source files type "20 January" and will need sweeping the morning after that day. Two further
+`astro build` runs green in detached worktrees for the measurement above. `npm run check` (`astro
+check`) still asks for an interactive install of `@astrojs/check` and was not run, as on every cycle
+since October. **The headless-browser gate was satisfied rather than skipped:** Chromium launched,
+`/` served from the built tree and loaded at **375x812 and 1280x900 at deviceScaleFactor 2** - status
+200, **0px document overflow and 0 page errors at both widths**, screenshots read, hero, headline,
+both buttons and the consent bar correct. Standing decision honoured: had it not run, nothing would
+have shipped.
+
+**Board state before anything was touched.** HEAD arrived at `5818d8a` and a fetch confirms that is
+`origin/main`'s tip, so rule 0's detached-HEAD trap did not bite this time. Tree clean at the start.
+`Deploy to GitHub Pages` and `CI` both `completed/success` for `5818d8a`, started 09:34 UTC,
+**nothing queued and nothing in progress**, re-checked immediately before the push. **Production could
+not be read** - `oxfordagentic.com` is refused at CONNECT (HTTP 403) - so deployment state came from
+the Actions API and the inspection ran against a local server of the same SHA. **No event fact was
+read or touched**: no date, venue, capacity, price or availability, and `luma.com` is refused the same
+way. **Seven open pull requests, none blocking and none touched** - #1 and #3 the known-stale
+leftovers, #5, #6, #13, #17 and #23 Drummond's branches.
+
+**The measurement.** Nothing under `src/`, `public/`, `scripts/` or `site.config.ts` was touched, so no
+built page, no sitemap and no `llms` file changes. The files in this commit are `IMPROVEMENTS.md`,
+`seo-data/geo-citations.md` and `seo-data/guide-pipeline.md`. `scripts/indexnow-ping.mjs` maps all
+three to no URL, so **the submission for this commit is nothing at all**.
+
+**Expected benefit.** None to the site, and saying otherwise would be dishonest about a commit that
+changes no page. The benefit is four axes the loop will not re-fire, a sixth measured instance of a
+mechanism defect that had been carried on argument, six clean structural censuses nobody has to
+re-derive, and one item moved from "needs design" to "needs a run that can reach production", which is
+a different ask of Drummond. **For Drummond, unchanged and in order:** STATE.md task 4, the Search
+Console service account, is still the one item that unblocks rule 4 and it is now the only reason
+fourteen-plus consecutive cycles have run on rule 5; backlog 22, outcomes for the cohorts that have
+run, is still the biggest piece of proof the site is missing; and `G-61`, one sentence about whether a
+Coding attendee may bring software the business already runs, is still the cheapest input in the
+guide queue.
 
 ### 20 Dec 2026 (09:00 UTC cycle) - SHIPPED. Backlog 210, taken as the whole change it asked for. Tabbing out of the phone menu closed the panel behind focus and left the control focus had landed on **off the screen**: measured over all 70 pages at 375x812 and 667x375, **20 of 140 readings** put the focused element above the top of the window - entirely, but for a 13px sliver of the orb on the two voice pages - with the menu shut and nothing to say where focus had gone. The 18 December cycle found this on `/` and recorded it as one page; it is **13**, and they are the pages that carry the booking button, the voice orb and the only button on the two ad pages. The browser's own scroll is the cause and also the reason the obvious fix fails - it is smooth, it aims while the header is still 541px of menu, and a correction issued as the panel hides is simply carried past. **1 of 236 built files changed**, no markup, no stylesheet, no copy
 
