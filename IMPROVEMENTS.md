@@ -5533,7 +5533,172 @@ Status: `todo` · `blocked` (why) · `doing`
     - **It is also timed.** The question is loudest in the quarter before April and the two days on sale
       are 20 and 28 January, so an answer is worth more now than in May.
 
+
+215. `todo` (**needs Drummond**, one sentence from him; found 20 Dec 2026 in the 07:58 UTC cycle while
+    taking a different asymmetry on the same pair of days) - **the Consultants line is the only one of
+    four programmes that does not answer "how big is the group?", on either of its surfaces.** The
+    Agentic page answers it ("Not many, and it is capped - the day is facilitated, not lectured. The
+    first bootcamp ran with sixteen"), the Coding page answers it without a number ("A small group, so
+    the day stays facilitated rather than lectured"), Second Brain answers it in four words ("Small, and
+    capped"), and `/bootcamps/agentic-bootcamp-for-consultants/` and its event page answer it nowhere.
+    It is one of the most-probed objections in `seo-data/geo-citations.md` - eight distinct phrasings
+    ask it - and 20 January is the nearest day on sale.
+    - **Why the loop did not just take it.** That file's own header records a group size as
+      **deliberately absent**, "for the same reasons as the other programmes: the booking page carries
+      both and they drift" (8 Dec 2026). And unlike the Coding line, "a small group" is not published
+      anywhere on this line to restate: `smallGroupBand` in `src/pages/events/[slug].astro` is set for
+      Cohorts 4 and 5 only, and its comment gives the source - *both open "In a small group" on Luma*.
+      Writing it for 20 January would rest on the homepage FAQ's "each in a small room" plus an
+      inference, on a commercial page, against a recorded decision. The loop does not do that.
+    - **What unblocks it:** Drummond saying whether the 20 January day may say what the other three say.
+      "A small group" with no number is enough and matches the standing Second Brain decision; if the
+      answer is that this one runs differently, that is the more useful thing to learn, because the page
+      is taking bookings either way.
 ## Shipped
+
+### 20 Dec 2026 (07:58 UTC cycle) - SHIPPED. The page that takes the money for **28 January** named the other January day **zero times**, while its own `whoFor` list invites "Consultants, and senior NHS, university and public-sector staff" five sections above the fold - and a whole bootcamp built around a consulting practice is on sale **eight days earlier**. The 18 December cycle answered this pair on the 20 January surface and recorded, in its own note, that it was answered **"on that surface only"**. This is the other half. Probed first: asked in a consultant's words whether 28 January suits him, an engine cited us **0 times out of 17**, said **"nothing I found says it targets consultants or small business owners specifically"**, read our venue off two **passed** Luma listings that contradict each other, and sent the buyer to **Cambridge Judge's three-day programme - which runs across the very day it could not find.** One FAQ, verbatim from the sibling answer with the subject swapped, **1 of 236 built files changed**, no new fact and no typed date
+
+**Board state before anything was touched.** HEAD arrived at `4ed22a5` and a fetch confirmed it is
+`origin/main`'s tip, so rule 0's trap did not bite; the checkout is a detached HEAD, as always. Tree
+clean on arrival and re-checked immediately before the commit. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `4ed22a5`, created **02:13 UTC**, five and three-quarter hours before this
+cycle, and the API reported **0 runs in progress and 0 queued**, re-checked immediately before the
+push. **Production could not be read** - `oxfordagentic.com` is refused at CONNECT by the egress proxy
+(HTTP 403), as on every cycle since 12 October - so `build.txt` could not be compared and deployment
+state came from the Actions API alone; the inspection ran against a local server of the built tree at
+the same SHA. **No event fact was read or touched**: no date, venue, capacity, price or availability,
+and `luma.com` is refused the same way.
+
+**Search Console: still unavailable, measured rather than assumed.** No `seo-data/search-console-latest.*`
+exists, so the `GSC_SERVICE_ACCOUNT_KEY` secret is still unset and the export job is still writing
+nothing - its scheduled run on 19 December went `completed/success` and committed no file, which is the
+designed behaviour of a job with no key. The freshest reading in `seo-data/` is **4 December**. So rule
+5. **No number was estimated and none was carried forward.** The 4 December file still rules rule 4 out
+on its own terms: both pages it names as candidates were taken and fenced that day
+(`agentic-ai-for-finance-teams` 16:30, `scout-drafter-reviewer-pattern` 20:00), and `/events/` keeps its
+standing "leave it" at position 13.2.
+
+**No new guide, and the gate is the queue.** `seo-data/guide-pipeline.md` held **60 rows and 0 `READY`**,
+counted - every `READY` string in it is prose about the status, not a row carrying it. Newest
+`publishDate` in `src/content/guides/` is **20 October 2026** across 32 guides, so **0 published this
+week** (Mon 15 - Sun 21 Dec, Europe/London) and none for two months. The queue grew by one, `G-61`,
+and it is the first row in a fortnight whose missing input is **not** the sector list the last three
+rows all wait on.
+
+**Five probes, five absences - and the honest count is four new axes, because the fifth was fired at a
+page of ours on purpose.** The axis index was rebuilt with the two-shape command and read in full
+before the questions were chosen: **1,112 distinct strings**, matching the 02:00 recount exactly, with
+verdict counts matching too (**1,099 / 28 / 6**), so nothing had drifted. It now reads **1,104 / 28 / 6
+across 1,117 strings**. Three of the four new axes decline on the gates and the pattern is worth one
+line each: the **project manager and PMO** role is the cleanest institutional gate this log has recorded
+on a *role* rather than a sector - **the profession's own body sells the course**, PMI holding four of
+eighteen slots with its own live classes beside QA's four, and the rest of the field is
+certification-led, which is the one subject this site says nothing about by standing decision. The
+**van-fleet compliance** task fails both gates at once: a vendor wall on the build half, several slots
+openly marked advertisement features, and DVLA licence checking, driver consent and Driver CPC on the
+rules half, all of which rule 7 bars. **Agent memory between runs** is a purer vendor wall than the
+Salesforce one on 19 December, because sixteen of nineteen slots are agent platforms writing the
+definition itself - and it fails the converting gate too, since a buyer asking it is reading
+documentation rather than booking a weekday in Oxford. The fourth is queued as **`G-61`** and is the
+most winnable field this log holds on the Coding line: **no institutional publisher and no platform
+vendor at all**, just other small providers running our own format, and the engine conceded the
+specific half is unanswered by anyone - *"the listings I found don't say"* whether the exercises use an
+existing codebase or only new projects.
+
+**The change, and the evidence under it.** The fifth probe is the one that produced it, and it was
+fired because a change was already drafted and this log's standing rule is that the gate is a probe.
+Measured on the built tree before the edit, inside `<main>` only: `/events/oxford-agentic-bootcamp-cohort-5/`
+counted the Consultants day's date **0 times** and `choose` **0 times**; its only two hits for
+`consultant` are its own `whoFor` row inviting consultants to this day and a facilitator's job title.
+The Agentic line's **programme** page has answered the orientation question since the Consultants line
+launched - *"Which of the bootcamps should I do first?"* names all four and says the Consultants day is
+*"for running your own practice"* - so this is the one-surface-only asymmetry the 17 and 18 December
+entries record, in reverse: programme answered, booking page silent. The new answer is the 20 January
+pages' own, with the subject swapped, so the two cannot drift:
+
+> **How is this different from the bootcamp for consultants and small business owners?**
+> Same build-it-yourself day, a different working week. This one is for people inside organisations
+> bringing one real task. The Oxford Agentic Bootcamp for Consultants and Small Business Owners is
+> built around proposals, clients, pipeline, invoices and posting in your own voice.
+
+**No new fact, no date, no link.** The other day is named and never dated, so the answer does not go
+stale on 20 January - and the date was kept out of the YAML comment too, after a first build showed the
+comment had pushed `check:dates` from **5 typed source files to 6**. That gate's list exists to tell a
+sweep where a typed date lives; a comment that renders nowhere does not belong on it, and the rewrite
+put the count back to 5. No link either, because neither sibling answer carries one and backlog 193
+records that a link off a booking page is a conversion call rather than a link-graph repair.
+
+**What the checks say.** `npm ci` then `npm run build`, green, **exit 0**, run three times across this
+cycle: links **3,809 internal across 72 pages all resolve**; schema **72 pages valid, 27 Event nodes
+(12 top-level, 15 nested), 26 FAQPage, 1,744 resolving internal graph references, 62 breadcrumb trails,
+all titles and descriptions unique**; all six date gates pass, including the standing non-blocking
+warning, back at five source files. The outbound checker reports 13 third-party warnings and every one
+is the sandbox's egress proxy refusing the host, not a broken link. **Exactly 1 of 236 built HTML files
+differs** from the pre-change tree - the page itself - and the FAQPage node on it went from 11
+questions to 12 with the new one fourth, parsed out of the built document rather than assumed.
+`llms-full.txt` also moved, which is the mechanism confirming itself: that file is what the voice
+agents read, so the answer reaches them the moment it reaches the page. **Inspected in headless
+Chromium at 375x812 and 1280x900** against a local server of the built tree, over three pages: status
+200 at both widths on all three, **0px document-level horizontal overflow everywhere**, zero console
+errors once `googletagmanager.com` and `luma.com` - refused by this session's proxy, not by the page -
+are excluded, and the accordion opens to the full answer on click at both widths. Screenshots were
+read, not merely taken.
+
+**Two asymmetries this commit creates, both recorded rather than fixed.** `sitemap-0.xml` gives a fresh
+`lastmod` to **four** URLs - the page, `/`, `/bootcamps/` and `/events/` - because those hubs derive
+theirs from the newest content date, while **only one of their four HTML files actually changed**. And
+the IndexNow dry run for this file set submits **61 URLs for 1 page that moved**, because an event
+content file routes to the whole-site bucket. That bucket is right in the general case (an event edit
+genuinely can move every card on the site) and wrong on this particular edit, which is exactly the
+argument backlog **211/212** make: no file-map rule could know, and only the per-byte comparison they
+both name would. Both are the same root, both were measured here, and neither is taken in this commit
+for the reason the 19 and 20 December cycles both gave - the comparison logic is testable from a cloud
+checkout and the CI wiring that must supply the previous `dist` is not.
+
+**Candidates examined first and left alone, with the reasons.** The **Consultants line is the only one
+of four programmes whose FAQ does not answer group size** - the Agentic, Coding and Second Brain pages
+all do, none of them with a number. That looks like the same asymmetry and is not takeable: that file's
+own header records a group size as **deliberately absent**, "for the same reasons as the other
+programmes: the booking page carries both and they drift", and "a small group" is not published
+anywhere on that line - `smallGroupBand` in `src/pages/events/[slug].astro` is set for Cohorts 4 and 5
+alone, and its comment says why: *both open "In a small group" on Luma*. Writing it for 20 January
+would rest on the homepage FAQ's "each in a small room" and an inference, on a commercial page, against
+a recorded decision. **Filed as backlog 215 for Drummond**, not shipped. Backlog **210** (the phone
+menu's focus landing off-screen) is real and takeable but is an accessibility defect rather than a
+search one, and rule 5 names technical SEO, on-page, internal linking, structured data and GEO.
+Internal linking was measured and is not the lever: all three commercial pages checked are linked from
+**70 of 70** built pages, which is the saturation the 24 August coverage reading already diagnosed.
+Meta lengths were swept across all 61 indexable pages and **every title is 59 characters or fewer and
+every description 160 or fewer**, so there is nothing to fix there; `BreadcrumbList` is present on every
+indexable page but `/`, where it belongs absent.
+
+**One thing deliberately not re-litigated.** The homepage description reads "Next date 28 Jan 2027"
+while the next date is 20 January, which looks like the same defect from outside. It is not: the
+comment in `src/pages/index.astro` argues at length that the date there must come from **the Agentic
+line**, because both prose sentences around it are the Agentic Bootcamp's own promise, and that pairing
+a different line's date with them is the error - the one made and fixed when Cohort 3 passed on
+19 November. The reasoning holds and this cycle left it untouched.
+
+**Off-page: nothing new, and the fifth probe corroborated the ask already at the top of the list.**
+`allai.events` surfaced exactly one listing, *"The Oxford Agentic Bootcamp"*, and all three `luma.com`
+slots were cohorts that have passed - which reproduces, from a different question on a different day,
+the ask `outreach/review-list.md` already carries in its own words: *"on the hosts we are already on,
+the two newest days are missing"*. The only two domains across five probes not already represented
+there are `fleetnews.co.uk` and `knowledgetrain.co.uk`, trade press for fleet managers and a competing
+training provider, neither a listing route for us. **No duplicate row was added.**
+
+**Expected benefit, stated at its real size.** Modest and specific. It does not move a ranking. It puts
+the one sentence that separates the two January days on the page that takes the money for the later
+one, in the FAQPage schema an engine lifts, and in `llms-full.txt`, so a consultant who lands on
+28 January - and the page's own audience list invites him - is told the other day exists instead of
+being sent to Cambridge. **For Drummond, now four items:** STATE.md task 4 (the Search Console service
+account) is the one thing that unblocks rule 4; backlog 22 (outcomes for the five most recent cohorts)
+is the biggest piece of proof the site is missing; backlog 2b (one credible third-party mention, or the
+two newest days added to the hosts that already list us) is the only lever on the reach problem every
+probe keeps measuring; and new backlog 215, whether the 20 January day may say what the other three say
+about the size of the room. One more is worth naming from the pipeline: `G-61` needs a single sentence
+about whether a Coding attendee may bring software the business already runs - the cheapest input in
+that file, and useful either way, because a no closes the axis outright.
 
 ### 20 Dec 2026 (02:00 UTC cycle) - SHIPPED. Three source files that **cannot move a single sitemap URL** were submitting all **61** of them to IndexNow: the OG-image route, whose only output is PNGs that are never in a sitemap, and the microphone helper plus its component, imported by exactly two pages and both of them noindex and out of the sitemap by standing decision. Each was measured by appending a comment and rebuilding against a sha256 of all **236** built files - **0, 0 and 2, and the 2 are those same two unlisted pages**. One regex extended, **0 of 236 built files differ**, and the whole mapping regression-tested over 28 paths. `Assistant.astro` also measures 0 and was deliberately **left out**, because its zero is a feature flag rather than a shape
 

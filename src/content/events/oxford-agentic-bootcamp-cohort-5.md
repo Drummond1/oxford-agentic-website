@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-19T08:30:00+00:00"
+updatedDate: "2026-12-20T07:58:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -159,6 +159,42 @@ faqs:
       handing off to each other - a scout that gathers, a drafter that produces, a
       reviewer that checks against a standard you write down. You build one on a real
       task from your own work and leave with it running.
+  # Added 20 Dec 2026. The orientation question, on the surface that takes the
+  # money, and the mirror of the answer the Consultants event page was given on
+  # 18 Dec. That entry recorded its own half as answered "on that surface only";
+  # this is the other half. This page's own `whoFor` list invites "Consultants, and
+  # senior NHS, university and public-sector staff" five sections above, while a
+  # whole bootcamp built around a consulting practice runs eight days earlier - and
+  # the built HTML of this page counted that day's date 0 times and "choose" 0
+  # times, its only two hits for "consultant" being this page's own `whoFor` row
+  # and a facilitator's job title. So nothing on it told that reader the other day
+  # exists. The Agentic line's own programme page has answered it since the
+  # Consultants line launched, in "Which of the bootcamps should I do first?", so
+  # this is the one-surface-only asymmetry the 17 and 18 December entries record,
+  # in reverse.
+  #
+  # The cost is measured, 20 Dec 2026 (07:58 cycle): asked in a consultant's own
+  # words whether 28 January at Jesus College is his day or whether one is aimed
+  # at consultants, an engine cited oxfordagentic.com 0 times out of 17, said
+  # "nothing I found says it targets consultants or small business owners
+  # specifically", answered the venue off two passed Luma listings (Worcester
+  # College and St Anne's, where this page publishes Jesus College), and closed by
+  # sending the buyer to Cambridge Judge's three-day programme - which runs on
+  # 20 to 22 January 2027, across the very day it could not find.
+  #
+  # Verbatim from the Consultants pages' own answer, with the subject swapped, so
+  # the surfaces cannot drift. No new fact. The other day is named, never dated -
+  # deliberately, and the date is kept out of this comment too, because
+  # `check:dates` counts the source files that type it and a sweep should not be
+  # sent to a YAML comment that renders nowhere. No link either: neither sibling
+  # answer carries one, and backlog 193 records that a link off a booking page is a
+  # conversion call rather than a link-graph repair.
+  - q: How is this different from the bootcamp for consultants and small business owners?
+    a: >-
+      Same build-it-yourself day, a different working week. This one is for people inside
+      organisations bringing one real task. The Oxford Agentic Bootcamp for Consultants
+      and Small Business Owners is built around proposals, clients, pipeline, invoices
+      and posting in your own voice.
   - q: What should I bring?
     a: >-
       A laptop you can install software on, and one real task that costs you time every
