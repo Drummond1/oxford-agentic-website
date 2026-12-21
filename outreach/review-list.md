@@ -11,6 +11,31 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, and the standing Luma ask is now corroborated twice in one day - the second time by an
+  engine that filled the gap with an inference that contradicts what the day publishes.** 21 Dec 2026
+  (14:00 UTC cycle), from a stated re-probe in `seo-data/geo-citations.md` of the 07:58 finding, in a
+  different phrasing. **Nothing contacted, submitted, claimed, signed up for or paid for, and no account was
+  made.** `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's egress proxy, so
+  nothing was read on either; this is what one search returned.
+  - **The same two passed listings, first and second again.** `luma.com/oxfordagentic2` (Cohort 2, ran
+    16 September 2026) and `luma.com/k7c2rm5s` (Cohort 1, ran 21 July 2026). The engine described our
+    **Agentic** day off the September one, venue and all - *"Worcester College, Oxford OX1 2JL"*.
+  - **What is new, and it is worse than being absent.** Having found no source for 4 March, the engine did
+    not stop at saying so. It reasoned to an answer: ***"A coding-focused course would likely expect some
+    programming background."*** The day it was describing publishes the opposite in its first FAQ. An
+    absent listing is a missed booking; an absent listing next to a live one that is twelve weeks out of
+    date is a wrong answer given confidently about a day we are selling.
+  - **The rest of the field was Oxford's own catalogue again** - `lifelong-learning.ox.ac.uk` in eight
+    slots, `conted.ox.ac.uk` three, `sbs.ox.ac.uk` twice, `oerc.ox.ac.uk` twice - plus `nobleprog.co.uk`.
+    All previously declined here, and no new host.
+  - **What is being asked for, unchanged:** unpublish or clearly mark the passed Luma listings, Cohort 1 and
+    Cohort 2 first. Drummond's to do; nothing here can reach them.
+  - **No new host from this cycle's other four axes either**, recorded so none is re-derived:
+    `innovationvisual.com`, `brainstation.io` and `jellyfish.com` are competitors selling the same week;
+    `bytestart.co.uk` is already declined above on its own grounds; the security field was professional
+    bodies and law firms (`icaew.com`, `thomsonreuters.com`, `cms.law`) publishing positions this site may
+    not take; and the accessibility field was twelve university pages, Jisc and AbilityNet.
+
 - **No new host, and the standing Luma ask reaches the worst outcome it has produced so far: an engine
   told a non-coding buyer to *"skip"* the day on sale, on a prerequisite that day's own page answers in its
   first FAQ.** 21 Dec 2026 (07:58 UTC cycle), from two commercial reach probes in `seo-data/geo-citations.md`

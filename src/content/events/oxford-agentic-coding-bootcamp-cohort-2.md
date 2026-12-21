@@ -12,7 +12,7 @@ status: upcoming
 # 4 March is GMT, hence +00:00.
 startDate: "2027-03-04T09:00:00+00:00"
 endDate: "2027-03-04T17:00:00+00:00"
-updatedDate: "2026-12-21T08:00:00+00:00"
+updatedDate: "2026-12-21T14:10:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -82,6 +82,28 @@ faqs:
       Anyone who wants to leave a working developer - the day teaches the workflow around
       the code, not how to write it. For a task you do by hand every week, the Oxford
       Agentic Bootcamp is the better day.
+  # Orientation between the two lines, 21 Dec 2026 (14:00). Both sibling booking
+  # pages answer a "how is this different" question - Cohort 5 against the Consultants
+  # day, the Consultants day against the Agentic Bootcamp - and this one answered none:
+  # measured on its built HTML, "how is this different" 0 and "different from" 0,
+  # against 2 and 2 on each sibling. The 07:58 cycle measured the same gap and chose
+  # group size over it as the stronger buy; group size shipped, so this is next, and it
+  # is the one objection an answer engine has now got wrong twice in a day. Asked on
+  # 21 December at 07:58 which of our two days a non-coder should book, an engine could
+  # not confirm 4 March exists and closed "if the 'Coding' bootcamp turns out to require
+  # programming, skip it"; asked again at 14:00 in a different phrasing, it answered off
+  # luma.com/oxfordagentic2 - the cohort that ran on 16 September - and said "a
+  # coding-focused course would likely expect some programming background". Copied
+  # verbatim from src/content/programmes/agentic-coding-bootcamp.md, in that page's own
+  # position, so the two surfaces cannot drift and no new claim is made. One clause of
+  # this steer already sits inside "Who is it not for?" above; this gives it a heading of
+  # its own, which is the form a quoting engine can lift.
+  - q: How is this different from the Oxford Agentic Bootcamp?
+    a: >-
+      The Agentic Bootcamp builds workflows that do a task you already do by hand. This
+      day is about software: you build a website and see how software gets built. For a
+      recurring task, start with the Agentic Bootcamp; for an idea you want to see
+      running, start here.
   # Group size, 21 Dec 2026 (07:58). The Coding line answered this on its programme
   # page on 12 Nov and on the page that takes the booking nowhere: measured on this
   # page's built HTML, "how many" 0 and "in the room" 0, while the Agentic line has

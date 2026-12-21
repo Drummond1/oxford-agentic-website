@@ -5680,6 +5680,127 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 21 Dec 2026 (14:00 UTC cycle) - SHIPPED. Three booking pages are on sale and two of them answer a *"how is this different"* question - Cohort 5 against the Consultants day, the Consultants day against the Agentic Bootcamp. The third answered none: `how is this different` **0** and `different from` **0** on the built HTML of `/events/oxford-agentic-coding-bootcamp-cohort-2/`, against **2 and 2** on each sibling. The 07:58 cycle measured that same gap, chose group size over it as the stronger buy, and wrote the measurement down for whoever came next. This is whoever came next, and the evidence for it is **this cycle's own probe, not the inherited one**: asked a second time, in a different phrasing, which of our two days a non-coder should book, an engine again could not find 4 March, again answered off `luma.com/oxfordagentic2` - the cohort that ran on 16 September - and this time **inferred** the missing fact: ***"A coding-focused course would likely expect some programming background."*** That day's own page says *"Do I need to be able to code?" - "No - the agents do the typing."* The orientation answer its programme page has carried since 12 November now has a heading of its own on the page that takes the booking. **Copied verbatim, 0 new facts, 4 of 236 built files changed and exactly one is a sitemap page.** Separately five probes, four of them new axes, all five uncited
+
+**Board state before anything was touched.** HEAD arrived detached at `a2ee64d`, and the Actions API
+confirms that is `origin/main`'s tip, so rule 0's trap did not bite. Tree clean on arrival and re-checked
+immediately before the commit. **Deployment state is read from the Actions API, because production cannot
+be read**: `oxfordagentic.com` is refused at CONNECT (HTTP 403) by this sandbox's egress proxy, as on every
+cycle since 12 October, and `WebFetch` fails the same host at DNS for the same reason. The API is
+unambiguous. The push-triggered `Deploy to GitHub Pages` run for `a2ee64d` finished **success at 09:30 UTC**
+with all three jobs green - build, deploy **and indexnow** - and that third job is the proof production is
+serving this SHA, because its own step polls `https://oxfordagentic.com/build.txt` and refuses to ping
+until the live build matches. It pinged, and its log shows it: *"indexnow: submitted 61 URL(s), status
+200"*. A scheduled rebuild of the same SHA then ran green at **10:29 UTC**. Nothing queued, nothing in
+progress. **No event fact was read or touched**: no date, venue, capacity, price or availability, and
+`luma.com` is refused the same way, which is why the booking iframe is blank in every screenshot.
+
+**Search Console: unavailable, and this cycle can say why with the log rather than by assumption.** The
+daily export workflow ran at **13:26 UTC today** and went green having written nothing: its own step
+output reads *"search-console: no service account key configured, so nothing was exported"*, and
+`GSC_SERVICE_ACCOUNT_KEY` is empty in the job environment. No `seo-data/search-console-latest.*` exists.
+The freshest reading in `seo-data/` is still **4 December**, and **both** of the rule-4 candidates that
+reading named were worked that same evening (`agentic-ai-for-finance-teams` at 16:30,
+`scout-drafter-reviewer-pattern` at 20:00), so there is no unworked console evidence in this repository.
+This cycle ran under rule 5. No number was estimated. **STATE.md task 4 is still the one item that
+unblocks rule 4**, and it is ten minutes of Drummond's time, once.
+
+#### What was censused before anything was chosen, so the next cycle does not re-derive it
+
+A sweep of the obvious rule-5 ground came back clean, and the clean results are the useful part:
+
+| census | reading |
+|---|---|
+| Titles over 60 characters, descriptions outside 70-160 | **0 of 62** indexable pages |
+| `EducationEvent` nodes on the three days on sale | all three complete - `offers`, `eventStatus`, `location` with postcode, `organizer`, `performer`, `superEvent`; Cohort 5 also carries 12 `subEvent`s |
+| `CollectionPage` item list on `/bootcamps/` | **4 of 4** programmes, each with a resolving `Course` `@id` - the Consultants line was added correctly in December |
+| Inbound internal links to each programme and on-sale event page | every one is linked from **all 70** built pages; there is no internal-linking gap left to close |
+| `llms.txt` | three on-sale days listed first with dates and venues; all six passed cohorts prefixed *"Took place on"* |
+| IndexNow collection map | five of six content collections mapped; `src/content/photos/` is the deliberate remainder, for the reason its own comment gives |
+| Travel and arrival copy (`station`, `parking`, `getting there`) | **0 on all six** programme and event pages - a uniform absence, not an inconsistency, and Oxford North is not a college. Not taken: it would need venue facts this sandbox cannot verify |
+| `seo-data/guide-pipeline.md` | **63 rows, 0 `READY`.** No guide ships, and none was written |
+
+#### The change
+
+One FAQ on `src/content/events/oxford-agentic-coding-bootcamp-cohort-2.md`, copied **verbatim** from
+`src/content/programmes/agentic-coding-bootcamp.md` and placed in that page's own position, so the
+booking page's first four questions now run in the same order as the programme page's:
+
+> **How is this different from the Oxford Agentic Bootcamp?** The Agentic Bootcamp builds workflows that
+> do a task you already do by hand. This day is about software: you build a website and see how software
+> gets built. For a recurring task, start with the Agentic Bootcamp; for an idea you want to see running,
+> start here.
+
+**One clause of this steer was already on the page**, inside *"Who is it not for?"* - *"For a task you do
+by hand every week, the Oxford Agentic Bootcamp is the better day."* That is the 07:58 cycle's reason for
+ranking it second, and it is right as far as it goes. What it does not give is a **heading**, and a
+heading is the unit a `FAQPage` node publishes, an answer engine lifts and a buyer scanning a long page
+actually sees. The `FAQPage` went from 8 questions to 9, the new one in position 3.
+
+#### Footprint, measured rather than asserted
+
+Both trees built and all **236** built files of each hashed: the file set is identical and **4 differ** -
+`events/oxford-agentic-coding-bootcamp-cohort-2/index.html`, `llms-full.txt`, `sitemap-0.xml` and
+`sitemap-index.xml`. **Exactly one is a sitemap URL.**
+
+**Ninth instance of backlog 212, half two, measured on this cycle's own commit.** Four sitemap `lastmod`
+values moved: the event page's own, and `/`, `/bootcamps/` and `/events/`, which derive theirs from the
+newest event they list. Those three were compared byte for byte against the baseline build and are
+**identical**, so each declares a change that did not happen to it. `scripts/indexnow-ping.mjs --dry-run`
+on this commit's paths submits **61** URLs for the 1 page that moved, because `src/content/events/*.md`
+routes to the whole-site branch - which is right for a date or venue change and wrong for an FAQ answer,
+and narrowing it is the failure 211 forbids. The remedy is still the one 212 describes, and it is still
+blocked on a run that can reach production, which this one is not.
+
+#### Checks
+
+`npm ci` then `npm run build`, **exit 0**: 70 pages built, **3,809 internal links across 72 pages
+resolve**, schema **72 pages valid** - 27 Event nodes (12 top-level, 15 nested), **26 `FAQPage` nodes**,
+1,744 resolving graph references, 62 well-formed breadcrumb trails, all titles and descriptions unique -
+and all six date assertions pass, including *"61 indexable pages carry no passed cohort date written as
+upcoming"*. Every figure is identical to the baseline build except the one FAQ question. The one standing
+warning is unchanged and not this cycle's: five source files type "20 January" and need sweeping the
+morning after that day. `npm run check:flags` passes on both the all-on and all-off builds. Outbound
+third-party links warn only, as designed; this sandbox reaches none of them.
+
+**Inspected in a real browser**, headless Chromium at 375x812 and 1280x900, `deviceScaleFactor: 2`,
+reduced motion, against the built tree served locally by `astro preview`. Status **200** at both widths,
+**horizontal overflow 0px**, exactly one `h1`, and the new item is third in "Questions", opens on click
+and reads in full at both sizes. Screenshots were read, not merely taken. The only console errors are
+`ERR_TUNNEL_CONNECTION_FAILED` on `luma.com` and `googletagmanager.com`, which are this sandbox's network
+policy and not the site.
+
+#### What this cycle deliberately did not do
+
+- **Did not publish a guide.** 21 December is a Monday, so this week's count is **0 of 3**; the pipeline
+  holds 63 rows and **not one is `READY`**, and a new row was added as `NEEDS INPUT` rather than promoted
+  by inventing the material.
+- **Did not write travel or arrival copy**, though the census found it absent on all six commercial pages
+  and two of the three days on sale are at a venue that is not a walkable college address. Parking, the
+  nearest station and the room inside Oxford North are venue facts, `luma.com` is unreachable from here,
+  and rule 7 says leave an unverifiable claim out. Recorded as a measurement for Drummond, not as a row:
+  **one line from him about getting to Oxford North would close it for both of those days.**
+- **Did not touch a quote, a consent flag, a date, a venue, a capacity or a price**, and did not touch
+  `scripts/indexnow-ping.mjs`, `astro.config.mjs` or `deploy.yml`.
+- **Did not file the accessibility probe as a new question for Drummond.** It is the same family as
+  backlog 182(d), where the access half is already his open item from 13 September; filing it again would
+  be noise on his list rather than a new ask.
+
+**Expected benefit.** A buyer on the page that takes the money for 4 March can now answer *"is this the
+right one of your two days for me?"* without leaving it, and an engine or an llms file that reaches the
+page has a quotable heading for the question that has twice been answered wrongly about this day. **Stated
+honestly: this does not fix the row that produced it.** An engine that never reaches the page cannot read
+a new FAQ on it. The reach half is off-page and is Drummond's Luma ask.
+
+**For Drummond, in priority order:** STATE.md task 4 (the Search Console service account) is still the one
+item that unblocks rule 4 and it has now run green and empty about forty times. The Luma ask in
+`outreach/review-list.md` is corroborated twice in one day and has gone from *untidy* to *an engine telling
+a buyer the wrong thing about a day on sale*. Backlog 22 (outcomes for the recent cohorts) is still the
+biggest piece of proof the site is missing. Newest on his list: `G-65` (is a sales team's pipeline an
+audience this business serves?) and the Oxford North travel line above, alongside 217 (lunch at Oxford
+North on 20 January and 4 March) and 215 (may the 20 January day say what the other three say about group
+size?).
+
 ### 21 Dec 2026 (09:00 UTC cycle) - SHIPPED. Ten cleared quotes come from seven people, and the Outcomes page is the only surface that shows all ten. Two of them share a timestamp to the minute - both of Fei Gan's, `2026-08-14T11:29` - so a sort by date alone put them next to each other, and the page printed **FEI GAN / July 2026 attendee, Serambi Alam** twice in a row: side by side in one row at 1280px, stacked one above the other at 375px. On the one page whose whole job is evidence, that reads as a card rendered twice rather than as two things one person said. The grid is now spread so that no two quotes by one person sit within two positions of each other, lead quote included. **1 of 236 built files changed and it is `/testimonials/index.html`**: no sitemap entry, no `lastmod`, no `llms` file, no other page, no word of any quote, no attribution, no consent flag and no new fact. Separately, six measurement axes over all 70 pages at three widths, five of them new to this file, and the site is clean on all six
 
 **Board state before anything was touched.** HEAD arrived detached at `7b24eb7`, which a fetch confirmed is
