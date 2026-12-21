@@ -11,6 +11,43 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, and the standing Luma ask is now corroborated three times in one day - the third time on
+  the day that is nearest to taking money, and on the question that decides a booking.** 21 Dec 2026
+  (19:58 UTC cycle), from a stated targeted probe in `seo-data/geo-citations.md`. **Nothing contacted,
+  submitted, claimed, signed up for or paid for, and no account was made.** `oxfordagentic.com` and
+  `luma.com` are both refused at CONNECT by this sandbox's egress proxy, so nothing was read on either;
+  this is what one search returned.
+  - **The same two passed listings, first and second, for the third time today.** `luma.com/oxfordagentic2`
+    (Cohort 2, ran 16 September 2026) and `luma.com/k7c2rm5s` (Cohort 1, ran 21 July 2026). Asked whether
+    the **20 January 2027 Consultants day** still has places - 30 days out, the nearest day on sale - the
+    engine answered *"I couldn't find any information on remaining places, and the results don't confirm a
+    20 January 2027 date."*
+  - **What is new.** The two passed listings gave it **Worcester College** and **St Anne's College**. That
+    day is at **Oxford North**. So the only venue information an engine could offer about a day we are
+    selling was wrong twice over, and both wrong answers are our own listings. The earlier corroborations
+    today were about a day twelve weeks out; this one is about the booking 30 days away.
+  - **Where this entity is being read, stated plainly.** The engine reproduced Drummond's biography
+    accurately - *"tutors in AI in Management at Saïd Business School, runs Oxford's Practical AI meetup"* -
+    and it took it **off Luma, not off this site**. The passed listings are not merely outranking the
+    bookable day; they are the source of record for who we are.
+  - **What is being asked for, unchanged:** unpublish or clearly mark the passed Luma listings, Cohort 1 and
+    Cohort 2 first. Drummond's to do; nothing here can reach them.
+  - **A second, smaller finding from the same cycle, and it is a name collision rather than a host.** Asked
+    whether it is safe to pay for a UK course **through Luma**, an engine could say nothing about the
+    platform: the name resolves to **Luma AI, an unrelated text-to-3D and video company**
+    (`academy.smarterx.ai`, `paacademy.com`), and to **two other organisers' "Practical AI Bootcamp" pages**
+    on `luma.com`. It then listed what a buyer should check before paying: a named company, a UK address,
+    Companies House, the refund terms and the payment route. This site already publishes the no-refunds
+    position, the invoice route and who runs the day. The legal-entity question is **already on this list
+    below** and unchanged: still Drummond's call, and still a weaker identity signal than a LinkedIn
+    Company Page.
+  - **No new host from this cycle's other two axes either**, recorded so neither is re-derived: the
+    credential field was accreditors and the training majors (`qa.com`, `reed.co.uk`, `westminster.ac.uk`,
+    `firebrand.training`, `e-careers.com`, `shortcourses.lsbu.ac.uk`), all institutional and none a
+    contributor route; and the model-selection field was platform vendors writing about their own routing
+    products (`fireworks.ai`, `openrouter.ai`, `vercel.com`, `mindstudio.ai`, `latenode`), which is a
+    competitor set rather than a placement list.
+
 - **No new host, and the standing Luma ask is now corroborated twice in one day - the second time by an
   engine that filled the gap with an inference that contradicts what the day publishes.** 21 Dec 2026
   (14:00 UTC cycle), from a stated re-probe in `seo-data/geo-citations.md` of the 07:58 finding, in a

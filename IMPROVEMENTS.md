@@ -5680,6 +5680,91 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 21 Dec 2026 (19:58 UTC cycle) - NO SITE CHANGE. Four GEO axes, three new in kind, all four uncited, and the targeted one reproduces for the **third time today** what the other two found - two passed Luma cohorts outrank the day a buyer can book - now on the **nearest day on sale** and on the question that decides a booking. Asked whether the 20 January Consultants day still has places, 30 days out, an engine said *"the results don't confirm a 20 January 2027 date"*, and the venue it did offer came off two of our own passed listings that disagree with each other: **Worcester College** and **St Anne's College**, for a day at **Oxford North**. Separately a six-axis census over the built tree came back clean on all six, including two axes new to this file. **0 of 236 built files changed, 0 public URLs, 0 IndexNow submissions**
+
+**Board state before anything was touched.** HEAD arrived detached at `7d87f07`, and a `git fetch` confirms
+that is `origin/main`'s tip - rule 0's trap did not bite. Tree clean on arrival and re-checked immediately
+before the commit. **Deployment state is read from the Actions API, because production cannot be read**:
+`oxfordagentic.com` is refused at CONNECT (HTTP 403) by this sandbox's egress proxy, as on every cycle
+since 12 October. `Deploy to GitHub Pages` and `CI` are both `completed/success` for `7d87f07`, created
+**14:16 UTC**, five and a half hours before this cycle, with nothing queued and nothing in progress. **No
+event fact was read or touched**: no date, venue, capacity, price or availability, and `luma.com` is
+refused the same way, which is why the booking iframe is blank in every screenshot.
+
+**Search Console: unavailable, and this cycle can say why from the log rather than by assumption.** The
+daily export workflow ran at **13:25 UTC today** and went green having written nothing; no
+`seo-data/search-console-latest.*` exists, so `GSC_SERVICE_ACCOUNT_KEY` is still unset. The freshest
+reading in `seo-data/` is still **4 December**, and **both** rule-4 candidates that reading named were
+worked that same evening (`agentic-ai-for-finance-teams` at 16:30, `scout-drafter-reviewer-pattern` at
+20:00), so there is no unworked console evidence in this repository. This cycle ran under **rule 5**. No
+number was estimated. **STATE.md task 4 is still the one item that unblocks rule 4.**
+
+#### The census, taken before anything was chosen, so the next cycle does not re-derive it
+
+Six axes over the built tree. **Clean on all six**, and two of the six are new to this file:
+
+| census | reading |
+|---|---|
+| `alt` text and intrinsic dimensions on every `<img>` | **36 images across 71 pages: 0 missing `alt`, 0 missing `width`/`height`.** New axis |
+| Canonical, `og:title`, `og:image`, `twitter:card`, exactly one `h1` | clean on all **61** indexable pages; the only two exceptions are `/home-original/` and `/team/josh-lawman/`, both `noindex` redirect stubs, which is correct |
+| Sitemap integrity | **61 sitemap URLs: 0 `noindex` pages in the sitemap, 0 indexable pages missing from it** |
+| `image` on the on-sale `EducationEvent` nodes | present on all three, pointing at each day's own OG render. Not the gap the 14:00 census left open |
+| Booking target per on-sale page | all three embed and link **their own** Luma id - `oxfordagentic5`, `oxfordagenticconsultants`, `agenticcoding2` - no crossed wires, no shared id. New axis, and the one with real money on it |
+| Word-boundary `VAT` in rendered copy | **0.** The 70 case-insensitive hits are substrings of *private* and *innovative*. Drummond's "never state it" holds |
+
+#### Why nothing shipped, stated as a decision rather than an absence
+
+Every lever this cycle's evidence points at is **off-page, already decided, or already on file**:
+
+- **The targeted probe's finding is reach, and reach is not on this website.** The 20 January page publishes
+  its date, its 09:00-17:00 times, its venue and an `offers` node carrying `availability`, all verified on
+  its built HTML this cycle. An engine that never reaches the page cannot read any of it. The remedy is the
+  standing Luma ask, now corroborated **three times in one day**, and it is Drummond's.
+- **The certificate axis is foreclosed by a standing decision**, not by a missing page: 13 September, say
+  nothing either way. Worth recording that **no engine invented a certificate for us** - it reached nothing
+  of ours to invent from.
+- **The company-identity question raised by the Luma-trust probe is already on `outreach/review-list.md`**,
+  judged there a weaker signal than a LinkedIn Company Page. Re-filing it would be noise on his list.
+- **`Organization.sameAs` is still empty and was deliberately left alone.** It is backlog 2b, the mechanism
+  is already wired in `schema.ts`, and `site.config.ts` records why it is empty: the only candidate URL
+  404'd, and **a broken `sameAs` is worse than none**. Both named fixes - a LinkedIn Company Page or a real
+  Luma calendar URL - need a URL this sandbox cannot resolve, so adding one would be asserting a fact the
+  cycle cannot check. Rule 7.
+- **No guide.** 21 December is a Monday, so this week's count is **0 of 3**; `seo-data/guide-pipeline.md`
+  holds **71 `NEEDS INPUT` rows and 0 `READY`** - the twelve `READY` strings in that file are all prose
+  about the status, checked one by one, not one is a status cell. A queue with no `READY` row means no
+  guide ships.
+- **No fifth FAQ copied between sibling pages.** Three shipped today already. The ledger's own warning
+  about this loop - that it *"narrowed towards re-publishing existing prose as FAQ schema, because that was
+  the only move left that needed no evidence"* - is the reason, and a fourth would have been shipping to
+  have shipped.
+
+#### Checks
+
+`npm ci` then `npm run build`, **exit 0**: 70 pages built, internal links resolve, schema valid, and all
+six date assertions pass, including *"61 indexable pages carry no passed cohort date written as upcoming"*.
+The one standing warning is unchanged and not this cycle's: five source files type "20 January" and need
+sweeping the morning after that day. **Inspected in a real browser** anyway, headless Chromium at 375x812
+and 1280x900, `deviceScaleFactor: 2`, reduced motion, against the built tree served locally by
+`astro preview`: the two January days on sale return **200** at both widths, **horizontal overflow 0px**,
+exactly one `h1`, and the Consultants page renders its date, its 09:00-17:00 times, its Oxford North venue
+and its booking button correctly. Screenshots were read, not merely taken. The only console errors are
+`ERR_TUNNEL_CONNECTION_FAILED` on `luma.com` and `googletagmanager.com`, which are this sandbox's network
+policy and not the site. **This inspection is of an unchanged page**: the commit touches only
+`IMPROVEMENTS.md`, `seo-data/geo-citations.md` and `outreach/review-list.md`, every one of which
+`scripts/indexnow-ping.mjs` maps to no URL, so the honest submission for this commit is **nothing at all**.
+
+**Expected benefit.** None to a page, by design. What this cycle adds is evidence: four axes the next cycle
+need not re-probe, two censuses it need not re-take, a third corroboration that moves the Luma ask from
+untidy to *an engine cannot confirm the date of the day we are 30 days from selling*, and a written reason
+why a site change would have been the wrong move rather than an unfound one.
+
+**For Drummond, in priority order:** STATE.md task 4 (the Search Console service account) is still the one
+item that unblocks rule 4. The Luma ask in `outreach/review-list.md` is now corroborated **three times in a
+single day** and has reached the nearest day on sale. Backlog 22 (outcomes for the recent cohorts) is still
+the biggest piece of proof the site is missing. Unchanged on his list: `G-65`, the Oxford North travel line,
+217 (lunch at Oxford North) and 215 (group size on the 20 January day).
+
 ### 21 Dec 2026 (14:00 UTC cycle) - SHIPPED. Three booking pages are on sale and two of them answer a *"how is this different"* question - Cohort 5 against the Consultants day, the Consultants day against the Agentic Bootcamp. The third answered none: `how is this different` **0** and `different from` **0** on the built HTML of `/events/oxford-agentic-coding-bootcamp-cohort-2/`, against **2 and 2** on each sibling. The 07:58 cycle measured that same gap, chose group size over it as the stronger buy, and wrote the measurement down for whoever came next. This is whoever came next, and the evidence for it is **this cycle's own probe, not the inherited one**: asked a second time, in a different phrasing, which of our two days a non-coder should book, an engine again could not find 4 March, again answered off `luma.com/oxfordagentic2` - the cohort that ran on 16 September - and this time **inferred** the missing fact: ***"A coding-focused course would likely expect some programming background."*** That day's own page says *"Do I need to be able to code?" - "No - the agents do the typing."* The orientation answer its programme page has carried since 12 November now has a heading of its own on the page that takes the booking. **Copied verbatim, 0 new facts, 4 of 236 built files changed and exactly one is a sitemap page.** Separately five probes, four of them new axes, all five uncited
 
 **Board state before anything was touched.** HEAD arrived detached at `a2ee64d`, and the Actions API
