@@ -204,6 +204,51 @@ export async function getTestimonials(programmeId?: string, { includeOutcomesOnl
   return filtered.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 
+/**
+ * The same quotes, in the same order, except that one person's two quotes are
+ * never shown next to each other.
+ *
+ * Ten cleared quotes come from seven people, and two of the pairs share a
+ * date: a sort by date alone therefore puts both of Fei Gan's one after the
+ * other, and the Outcomes grid printed her name, role and company twice in a
+ * row - side by side at 1280px, stacked at 375px. On the one page whose whole
+ * job is evidence, that reads as a card rendered twice rather than as two
+ * things one person said.
+ *
+ * So each quote is placed in date order unless the two placed before it carry
+ * the same name, in which case the next different name goes first and the
+ * deferred quote follows it. Two, not one, because the grid is two columns
+ * wide: the card below a card is as adjacent as the card beside it, and only a
+ * gap of two clears both. The rule never reorders anything else - with every
+ * name distinct, which is the normal case, this returns its input untouched -
+ * and where it cannot be satisfied the date order wins rather than the rule.
+ *
+ * `shownBefore` is for a page that has already printed a quote above the list,
+ * so the first card is measured against the lead quote rather than against
+ * nothing.
+ */
+export function spreadByPerson<T extends { data: { name: string } }>(
+  quotes: T[],
+  shownBefore: string[] = [],
+): T[] {
+  const remaining = [...quotes];
+  const placed: T[] = [];
+  const recent = (count: number) =>
+    [...shownBefore, ...placed.map((q) => q.data.name)].slice(-count);
+
+  while (remaining.length > 0) {
+    const near = recent(2);
+    let index = remaining.findIndex((q) => !near.includes(q.data.name));
+    if (index === -1) {
+      const last = recent(1);
+      index = remaining.findIndex((q) => !last.includes(q.data.name));
+    }
+    placed.push(...remaining.splice(index === -1 ? 0 : index, 1));
+  }
+
+  return placed;
+}
+
 /** A facilitator of one cohort, as the schema layer needs them: name and profile slug. */
 export type Facilitator = { name: string; slug: string };
 

@@ -4,7 +4,7 @@ import Hero from '../../components/Hero.astro';
 import Quote from '../../components/Quote.astro';
 import config from '../../../site.config';
 import { ogPathFor } from '../../lib/og';
-import { getProgrammes, getTestimonials, paths } from '../../lib/site';
+import { getProgrammes, getTestimonials, paths, spreadByPerson } from '../../lib/site';
 
 /**
  * Outcomes — a flagged section (PRD §11), and a consent-gated one (PRD §21):
@@ -23,7 +23,14 @@ const programmes = await getProgrammes();
 // The featured quote leads the page in the pull-quote weight; the rest follow
 // in the grid. With no featured quote the page is all grid, as before.
 const leadQuote = testimonials.find((t) => t.data.featured);
-const gridQuotes = testimonials.filter((t) => t !== leadQuote);
+// Newest first, then spread so that one person's two quotes never land next to
+// each other - the lead quote counts as the card above the first of them. This
+// page is the only one that shows every cleared quote, so it is the only one
+// where a person appears twice at all.
+const gridQuotes = spreadByPerson(
+  testimonials.filter((t) => t !== leadQuote),
+  leadQuote ? [leadQuote.data.name] : [],
+);
 const byId = new Map(programmes.map((p) => [p.id, p]));
 
 // Filtering is CSS-driven off a radio group, so it works without JavaScript.

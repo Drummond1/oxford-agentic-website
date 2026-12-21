@@ -5632,7 +5632,137 @@ Status: `todo` · `blocked` (why) · `doing`
       saying so plainly is the more useful fact, because the buyer is arranging a day out of the office
       either way.
 
+218. (**six measurement axes over all 70 real pages at 375, 768 and 1280px in the 09:00 cycle of
+    21 Dec 2026, five of them new to this file, closed with no change - this is a measurement note,
+    not an item to take**). Run against a local server of the built tree at `7b24eb7`.
+    - **Controls clean on 210 page-width loads.** Zero horizontal overflow, zero images without `alt`,
+      zero form controls without a label, zero links or buttons without an accessible name, zero page
+      errors, and no non-200 but `/404/`.
+    - **Broken ARIA and label references: zero.** Every `aria-labelledby`, `aria-describedby`,
+      `aria-controls`, `aria-owns`, `aria-details` and `label[for]` token on all 70 pages resolves to an
+      element that exists. New axis; nothing to fix.
+    - **`target="_blank"`: six readings, two pages, one link.** The ElevenLabs credit on
+      `/find-your-bootcamp/` and `/office-hours/`, `rel="noopener"`, both unlisted by standing decision.
+      No other page opens a new tab.
+    - **One accessible name resolves to two destinations within a single page, and it is a recorded
+      decision rather than a defect.** "Bootcamps" is `/bootcamps/oxford-agentic-bootcamp/` in the header
+      and `/bootcamps/` in the footer, on all 70 pages. `getNav` in `src/lib/site.ts` says why in its own
+      comment - the header is the booking path and the footer is the site map, and that difference is the
+      only thing linking `/bootcamps/` at all - and it closes *"where Bootcamps lands in the header is a
+      funnel decision rather than a cleanup, and it belongs to Drummond"*. **This widens backlog 216's
+      anchor-text census, which found five ambiguous strings and recorded all five as unique within their
+      own page: this one is not, and it still is not a defect.** The other reading is
+      `hello@oxfordagentic.com` with and without `?subject=New%20dates`, which 216 already holds.
+    - **Clipped text: 137 page-width readings, three classes, all deliberate.** The breadcrumb's current crumb
+      (`text-overflow: ellipsis` by design, with the `<h1>` naming the page in full directly below), the
+      four form honeypots, and the dark hero bands whose motif is drawn past the fold under
+      `overflow: clip`.
+    - **Method note, and it cost this cycle a reading.** A sweep that scrolls to the document end to ask
+      what a fixed element covers **must scroll instantly**. `scroll-behavior: smooth` in `global.css`
+      means `window.scrollTo` is an animation, and five sticky-bar "occlusion" readings on the three
+      on-sale event pages were the page still in flight, not content under the bar. The bar is correct:
+      `body.has-sticky-bar` carries `padding-block-end: 4.25rem` against a 67px bar, and the bar parks
+      itself off-screen whenever the booking form or the final CTA is 20% visible - measured true at
+      768x1024, where the register section fills half the window, and correctly false at 375x812, where
+      it fills 16%.
+    - **The consent banner covers the phone booking bar on a first visit, and it is not a broken control.**
+      At 375x812 the banner is 173px and the bar's 67px sits entirely behind it; at 667x375 the banner is
+      131px over a 67px bar. Hit-tested at the centre of "Book" both times, the banner wins - but the bar
+      is not visible under it either, so nothing invites a tap that does not land. Recorded because the
+      pair is a question the consent surface raises and backlog 165 already records that surface as
+      Drummond's.
+    - **Backlog 188's premise is closed and should not be re-opened.** It asked where the passed Coding
+      Cohort 1 page routes a reader with no second cohort to point at. 4 March 2027 went on sale on
+      14 December, and that page now carries "This event has run", the sentence *"The next date runs the
+      same format, at Oxford North"*, a **Next date - 4 March 2027** button and an FAQ naming the date and
+      the venue. It is the only passed cohort page without a standalone *"Can I still book this date?"*
+      question and it needs none: it answers that question four times over in plainer words.
+
 ## Shipped
+
+### 21 Dec 2026 (09:00 UTC cycle) - SHIPPED. Ten cleared quotes come from seven people, and the Outcomes page is the only surface that shows all ten. Two of them share a timestamp to the minute - both of Fei Gan's, `2026-08-14T11:29` - so a sort by date alone put them next to each other, and the page printed **FEI GAN / July 2026 attendee, Serambi Alam** twice in a row: side by side in one row at 1280px, stacked one above the other at 375px. On the one page whose whole job is evidence, that reads as a card rendered twice rather than as two things one person said. The grid is now spread so that no two quotes by one person sit within two positions of each other, lead quote included. **1 of 236 built files changed and it is `/testimonials/index.html`**: no sitemap entry, no `lastmod`, no `llms` file, no other page, no word of any quote, no attribution, no consent flag and no new fact. Separately, six measurement axes over all 70 pages at three widths, five of them new to this file, and the site is clean on all six
+
+**Board state before anything was touched.** HEAD arrived detached at `7b24eb7`, which a fetch confirmed is
+`origin/main`'s tip - no drift this time, which is rule 0's trap not firing rather than rule 0 not applying.
+Tree clean on arrival and re-checked immediately before the commit. `Deploy to GitHub Pages` and `CI` both
+`completed/success` for `7b24eb7`, created **08:12 UTC**, forty-eight minutes before this cycle, with **0 runs
+in progress and 0 queued**, re-checked immediately before the push. **Production could not be read** -
+`oxfordagentic.com` is refused at CONNECT by the egress proxy (HTTP 403), as on every cycle since 12 October -
+so deployment state came from the Actions API alone and the inspection ran against a local `astro preview` of
+the built tree at the same SHA. **No event fact was read or touched**: no date, venue, capacity, price or
+availability, and `luma.com` is refused the same way, which is why the booking iframe is blank in every
+screenshot. **Seven open pull requests, none blocking and none touched** - #1 and #3 the known-stale
+leftovers, #5, #6, #13, #17 and #23 Drummond's branches; none of them touches `src/lib/site.ts` or the
+Outcomes page. Search Console is still unavailable from this checkout: `GSC_SERVICE_ACCOUNT_KEY` is unset, no
+`seo-data/search-console-latest.*` exists, the freshest reading in `seo-data/` is **4 December**, so this cycle
+ran under rule 5. `seo-data/guide-pipeline.md` holds **no `READY` row** - every candidate is `NEEDS INPUT` -
+so no guide ships and none was written.
+
+#### The defect, measured before the change
+
+Ten quotes are consent-cleared; one is `featured` and leads the page, nine fill the grid. `getTestimonials`
+sorts newest first and nothing else, and two pairs carry the same date: Dr Zeynep Hizir's two are both
+`2026-08-02` and Fei Gan's two are both `2026-08-14T11:29`. The Zeynep pair is separated for free, because one
+of the two is the lead quote. The Fei Gan pair was not, and `Array.prototype.sort` being stable meant the tie
+resolved to collection order every build, so the duplicate-looking row was not intermittent - it was every
+page view since the second quote was cleared.
+
+| | before | after |
+|---|---|---|
+| Grid positions of Fei Gan's two quotes | **3 and 4** | **3 and 6** |
+| At 1280px (two columns) | row 2 left **and** row 2 right | row 2 left, row 3 right - diagonal |
+| At 375px (one column) | cards 3 **and** 4, touching | cards 3 and 6, two cards between |
+| Lu Yan's two (dated 20 Aug and 21 Jul) | 2 and 9 | 2 and 9, unmoved |
+
+#### What shipped
+
+- `spreadByPerson` in `src/lib/site.ts`: places each quote in the order it was given unless the **two**
+  placed before it carry the same name, in which case the next different name goes first and the deferred
+  quote follows it. Two rather than one because the grid is two columns wide - the card below a card is as
+  adjacent as the card beside it, and only a gap of two clears both. It is a **no-op when every name is
+  distinct**, which is the normal case and every other surface, and where the rule cannot be satisfied the
+  date order wins rather than the rule.
+- The Outcomes page calls it on the grid only, seeded with the lead quote's name so the first card is
+  measured against the card above it. **`getTestimonials` is untouched**, deliberately: the homepage,
+  programme and event bands take the first N of its result, and changing the order there would move quotes
+  on seven pages to fix a problem that exists on one.
+
+#### Checks
+
+`npm ci`, then `npm run build` green, **exit 0**: 70 pages built, **3,809 internal links across 72 pages
+resolve**, schema **72 pages valid** with 27 Event nodes, 26 `FAQPage` nodes and 1,744 resolving graph
+references, all titles and descriptions unique, and all six date assertions pass - including the standing
+non-blocking warning that five source files type "20 January" and will need sweeping the morning after that
+day. `npm run check:flags` passes on the all-on and all-off builds. **`npm run check` (astro check) was run
+on both trees**, installed with `npm i --no-save --package-lock=false` so neither `package.json` nor the lock
+file moves: **96 errors before, 95 after**, all of them the pre-existing implicit-`any` parameters in page
+frontmatter, **none in `src/lib/site.ts`**, and the one that went is a lambda this change gave a type through
+the helper's generic. **Footprint measured, not asserted**: both trees built and all 236 files hashed -
+**1 differs**, `testimonials/index.html`. Screenshots read rather than merely taken: `/testimonials/` at 375,
+768 and 1280px **before and after**, plus the control sweep re-run on `/`, `/testimonials/`,
+`/events/oxford-agentic-bootcamp-cohort-5/` and `/bootcamps/oxford-agentic-bootcamp/` at three widths - zero
+overflow, zero missing `alt`, zero unlabelled controls, zero nameless links, zero page errors. The page holds
+no interactive element inside the grid, so the tab order is unchanged: skip link, wordmark, six nav links, the
+header CTA, the breadcrumb, then the footer, same as before.
+
+#### What this cycle deliberately did not do
+
+- **Did not reorder quotes anywhere else.** The same-person pair only shows on `/testimonials/`, because
+  `outcomesOnly` keeps six of the ten off every other surface.
+- **Did not touch a quote, an attribution, a date or a consent flag.** Nothing in `src/content/testimonials/`
+  is in this commit, and no `updatedDate` moved, because no content entry was edited.
+- **Did not add a closing call to action to `/testimonials/`.** It is the one page that ends on a card and
+  goes straight to the footer, where `/about/` and the event pages close on a gold band. That is a new
+  call-to-action decision and it is Drummond's, filed with the rest of that family rather than taken here.
+- **Did not publish a guide**, because the queue holds no `READY` row.
+
+**Expected benefit.** A buyer who opens the site's only proof page stops seeing what looks like the same card
+twice. Ten quotes now read as seven voices, which is what they are.
+
+**For Drummond, unchanged:** STATE.md task 4 (the Search Console service account) is the one item that
+unblocks rule 4, and backlog 22 (outcomes for the recent cohorts) is still the biggest piece of proof the site
+is missing. Newest on his list: backlog 217 (is lunch provided at Oxford North on 20 January and 4 March?) and
+215 (may the 20 January day say what the other three say about group size?).
 
 ### 21 Dec 2026 (07:58 UTC cycle) - SHIPPED. The Coding line has **one** day on sale, 4 March 2027, and the page that takes its money answered *"how many people are in the room?"* nowhere: `how many` **0** and `in the room` **0** on its built HTML, while its own programme page has answered it since 12 November and the Agentic line has carried that answer on **both** of its surfaces since 19 December. It is the most-asked objection in `seo-data/geo-citations.md` - eight distinct phrasings - and this was the last booking page on the site silent on it. One FAQ, copied verbatim from this line's own programme page: no number, no cap, **0 new facts**. **4 of 236 built files changed.** Separately, five probes, four of them new in kind, and the targeted fifth is the worst reading this log holds: asked by a non-coder which of our two days to book, an engine said it **could not confirm the 4 March day exists** and closed *"If the 'Coding' bootcamp turns out to require programming, **skip it**"* - over a page whose first FAQ is *"Do I need to be able to code?" - "No"*
 
