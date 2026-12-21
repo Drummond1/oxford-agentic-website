@@ -5610,6 +5610,156 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 21 Dec 2026 (02:00 UTC cycle) - SHIPPED. The IndexNow mapping names **four** content collections and this site has **six**. `src/content/testimonials/` is the fifth, so every edit to an attendee quote fell through to the whole-site bucket and submitted **all 61 sitemap URLs for a change that moves 4**. Measured on both shapes of quote by rebuilding against a sha256 snapshot of all 236 built files, not argued: a `featured` quote moves 6 files and 4 sitemap pages, an `outcomesOnly` one moves 4 files and 1. Now **12 of 61**, a measured superset that stays right when the next cohort goes on sale. **0 of 236 built files changed**: no page, no sitemap entry, no `lastmod`, no new fact and no word of visible copy. The 20:00 cycle's handoff was **wrong and is corrected here**
+
+**Board state before anything was touched.** HEAD arrived detached at `66294c2`, and the Actions API
+confirms that is `origin/main`'s tip, so rule 0's trap did not bite. Tree clean at the start.
+`Deploy to GitHub Pages` and `CI` both `completed/success` for `66294c2`, started 20:11 UTC, and the
+deploy's three jobs - build, deploy, indexnow - all `success`. **Nothing queued and nothing in
+progress.** **Production could not be read**: `oxfordagentic.com` is refused at CONNECT (HTTP 403) by
+this sandbox's egress proxy, as on every cycle since 12 October, so deployment state came from the
+Actions API and the inspection ran against a local server of the same SHA. **No event fact was read
+or touched**: no date, venue, capacity, price or availability, and `luma.com` is refused the same way.
+
+**The 20:00 cycle handed this one a candidate that was already closed, and the correction matters more
+than the candidate.** That entry recorded a seventh instance of backlog 212 in `src/lib/llms.ts`,
+said `--dry-run` submits **61** for it, and told the next cycle to take it. It submits **0**:
+`src/lib/llms.ts` has been in the no-URL regex since commit `4ed22a5`, that morning's own 02:00
+cycle, and the live proof is the deploy log for `66294c2` itself - job `indexnow`, *"no page URLs
+affected by this push; nothing to submit"*. The instance was real when it was first noticed and was
+fixed six hours before it was written up; the write-up did not re-run the command. **Recorded plainly
+rather than quietly dropped**, because a ledger that hands forward a closed item is the same failure
+as one that re-derives a solved one.
+
+**Why this is not a Search Console cycle.** No reading newer than
+`seo-data/2026-12-04-search-console.md` exists in `seo-data/`. The directory holds five files and
+none is an export: `search-console-latest.md` and `search-console-latest.json` are still absent,
+because `GSC_SERVICE_ACCOUNT_KEY` is still unset. The `Search Console export` workflow last ran at
+11:02 UTC on 20 December, run `50616693876`, green, and wrote nothing; it has not run since and no
+commit from it is in the tree. **STATE.md task 4 stands**, and this is the sixteenth-plus consecutive
+cycle to run under rule 5 for that one reason. The 4 December reading was used only as context and
+both of its rule-4 candidates are spent (`agentic-ai-for-finance-teams` 4 Dec 16:30,
+`scout-drafter-reviewer-pattern` 4 Dec 20:00); `/events/` keeps its standing "leave it" at 13.2.
+
+**No new guide, and the queue is why.** `seo-data/guide-pipeline.md` holds **no `READY` row**. A queue
+with no `READY` row means no guide ships. **Guides published in the week of Monday 15 to Sunday 21
+December: zero.** The newest guide on the site is dated 20 October 2026 and there are 32.
+
+**All three candidates this loop's brief names were re-checked and all three are closed**, each by
+running the command rather than reading the last entry: `src/lib/home.ts` maps to one URL
+(`https://oxfordagentic.com/`), confirmed by `--dry-run`; `check:dates` reports **61 indexable pages
+carry no passed cohort date written as upcoming** across six past cohorts; and the third, a Q&A block
+on an existing guide, is gated on an answer-engine check showing a real gap, which this cycle's four
+probes did not produce.
+
+**Four GEO axes, all four new against the full 1,125-string index, all four uncited, and not one earns
+a page.** The index was rebuilt with the two-shape command and read in full before the questions were
+chosen; it matched the 20:00 recount exactly at **1,125 strings and 1,111 / 29 / 6**, so nothing had
+drifted. The set was chosen **against** firing four more sector verticals, on `G-59`'s own words that
+those rows *"do not need one answer each, they need one list"*. Three of the four are new in **kind**:
+1. **Anonymising or redacting the real work you bring** - every confidentiality axis on file asks
+   *whether* you may bring real material and none asks *how to prepare it*. Declined twice over:
+   eleven of eighteen slots are `ico.org.uk`, and the honest answer is entirely legal (pseudonymised
+   data stays personal data; anonymisation is a higher bar than redaction; contractual duties survive
+   it), which rule 7 bars this site from stating.
+2. **A provider's track record in numbers** - the engine conceded no source gives a cohort count, but
+   the field it reaches is apprenticeship procurement: nine of fourteen slots are the government's
+   Find apprenticeship training register, and that buyer commissions funded training over months
+   rather than booking one day in Oxford. Declined on CONVERTING.
+3. **Grant funding** - the last clearly blank task family (`grant` and `funding bid` both 0 across
+   1,125 strings) and it closes on the wall that killed the charity axis on 16 October, worse: the
+   sector's own bodies ship the finished tool free. Charity Excellence's grant finder and bid writer,
+   Localgiving's Bid Writer, Plinth's AI Grant Writer, DBT's matcher on business.gov.uk.
+4. **Seeing what other attendees built** - **CLOSED, not declined, and the only uncomfortable one.**
+   The field passes WINNABLE cleanly and the engine declared the blank (*"Sharing with other attendees
+   is not a standard feature... the pages I found don't say"*) before telling the buyer to email the
+   organiser - the fifth probe in four days to end on that instruction, and the two before it each
+   became an on-site answer. This one does not, because `what-is-an-agentic-bootcamp` has answered it
+   since August in two paragraphs, and Cohort 5's FAQ carries the clause from the confidentiality
+   side. Closed in the pipeline's own table so nobody re-pitches it. **One asymmetry left as an
+   observation and deliberately not as a row:** `showcase` counts 0 on
+   `/bootcamps/oxford-agentic-bootcamp/`, the commercial hub carrying the `Course` node. The probe
+   does not prove that a defect, and writing copy to a gap the evidence does not show is the thing
+   this loop is supposed to refuse.
+
+**So the change came from the deploy path, and the measurement is the whole argument.** Six content
+collections exist under `src/content/` - events, guides, photos, programmes, team, testimonials - and
+the mapping's regex names four. A testimonial edit therefore matched nothing, fell to
+`wholeSite = true`, and submitted every URL in the sitemap. What it actually moves, measured on this
+cycle's own tree by editing one frontmatter field and rebuilding against a sha256 snapshot of all 236
+built files:
+
+| File edited | Built files that differ | Of which sitemap URLs |
+|---|---|---|
+| `zeynep-hizir.md` (`featured: true`, no `outcomesOnly`) | 6 | **4** - `/`, `/bootcamps/oxford-agentic-bootcamp/`, `/events/oxford-agentic-bootcamp-cohort-5/`, `/testimonials/` |
+| `gareth-english.md` (`outcomesOnly: true`) | 4 | **1** - `/testimonials/` |
+
+`/home-photos/` is noindex and out of the sitemap, and `llms-full.txt` and the two sitemaps are not
+sitemap URLs, which is why 6 built files are 4 submittable pages. The split is `getTestimonials`
+doing its job: an `outcomesOnly` quote is left out unless the caller asks, and only the Outcomes page
+asks. Seven of the ten quote files carry that flag.
+
+**Three decisions inside the fix, each taken in the safe direction and written into the file so the
+next cycle does not re-litigate them.**
+- **The event pages are taken as a prefix over the live sitemap, not named.** Only Cohort 5's page
+  moved, because only an upcoming cohort renders the band - naming it would go wrong the day the next
+  cohort goes on sale. The prefix is nine pages today and right tomorrow.
+- **`outcomesOnly` is deliberately NOT read at ping time**, though doing so would cut seven of the ten
+  files from 12 URLs to 1. A regex that read it wrongly would submit one URL where four pages moved,
+  and silent under-submission is precisely the failure this script's own comments forbid. Twelve of
+  61 is the over-submitting direction.
+- **A quote whose programme cannot be resolved falls back to the whole site**, the same safe default
+  as a route renamed without touching `ROUTE_PREFIXES`.
+
+Result, by `--dry-run` against the live sitemap: both shapes now submit **12 of 61**, a superset of
+the measured 4. A deleted testimonial file returns **61**. Guides still return 2, programmes 14, the
+host's team file 3, events 61, and a ledger-only commit still submits nothing - five regressions run,
+all unchanged.
+
+**The sixth collection is measured and deliberately left for its own commit.** `src/content/photos/`
+is in the same whole-site bucket. Measured the same way on one `alt` string in `photos.json`: **3
+built files differ and 2 are sitemap URLs** (`/events/oxford-agentic-bootcamp-cohort-1/` and
+`.../cohort-5/`). It is not taken here because which pages a photo moves depends on its `tags`, one
+entry is one data point, and backlog 201's own rule says a deploy-path change deserves its own commit
+and its own measurement. The next cycle to work this file should take it, and that measurement is its
+starting point - but it needs two or three more entries measured first, not one.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**, run six times across the cycle - once for
+the baseline snapshot, four times for the measurements, once after the change. 72 pages built; link,
+external-link, schema and all six date assertions pass. Schema reports **72 pages valid, 27 Event
+nodes, 26 FAQPage nodes, 62 well-formed breadcrumb trails, 1,744 resolving internal graph references,
+and all titles and descriptions unique**; links reports **3,809 internal links across 72 pages all
+resolve**. The standing non-blocking date warning is unchanged and still says five source files type
+"20 January" and will need sweeping the morning after that day. `npm run check` (`astro check`) still
+asks for an interactive install of `@astrojs/check` and was not run, as on every cycle since October.
+**The built tree after the change is byte-identical to the baseline: 0 of 236 files differ**, which is
+the correct result for a change to a script the build never imports, and is itself the evidence that
+no page moved. `node --check` passes on the edited script. **The headless-browser gate was satisfied
+rather than skipped:** Chromium launched, `/testimonials/` - the page at the centre of the new mapping
+- served from the built tree and loaded at **375x812 and 1280x900 at deviceScaleFactor 2**, status
+200, **0px document overflow and 0 page errors at both widths**, screenshots read, breadcrumb,
+headline ("What came out of the room") and all ten attributed quotes correct at both. The only network
+failures were four blocked calls to `googletagmanager.com`, which is this sandbox's proxy and not the
+page. Standing decision honoured: had the browser not run, nothing would have shipped.
+
+**The submission for this commit.** `scripts/indexnow-ping.mjs`, `IMPROVEMENTS.md`,
+`seo-data/geo-citations.md` and `seo-data/guide-pipeline.md`. All four map to no URL, so **0 URLs will
+be submitted for a commit that moved no page** - which is the right answer and, unlike the 20:00
+entry's claim about its own commit, one that was checked with `--dry-run` before being written down.
+
+**Expected benefit, honestly bounded.** It changes nothing today, because nobody edited a testimonial
+today. It changes the next time a quote is cleared or corrected: instead of telling Bing-family
+engines that all 61 pages moved - which is the noise that makes a freshness hint worth less - it names
+the four that did, inside a superset of twelve. Nothing about an IndexNow submission guarantees
+indexing. The rest of the cycle's value is four axes the loop will not re-fire, one closed axis that
+was winnable and already won on-site, one measured instance ready for the next mechanism cycle, and
+one corrected handoff. **For Drummond, unchanged and in order:** STATE.md task 4, the Search Console
+service account, is still the single item that unblocks rule 4; backlog 2b, one external link so
+`Organization.sameAs` is not empty, is still the named binding constraint; backlog 22, outcomes for
+the cohorts that have run, is still the biggest piece of proof the site is missing; and backlog 162,
+whether a page that sells a day may name a vendor's product, still blocks a guide field that passed
+WINNABLE on its own merits last night.
+
 ### 20 Dec 2026 (20:00 UTC cycle) - SHIPPED. `llms-full.txt` is the file written so an answer engine can read this site whole, and it ends every section with the page that section came from: **47 of its 49 sections name a URL**. One of the two that did not is the homepage FAQ, whose source is the homepage, named in the file's own header three lines in. The other is `## Outcomes and testimonials` - **the site's only named, attributed social proof, ten quotes carrying a person, a role, a company and a date, and not one page of ours to cite them to.** `/testimonials/` is listed in `llms.txt`; nothing in the 247KB of `llms-full.txt` bound the quotes to it. Three axes already on file - 112, 113 and 227 - ask for exactly this material and all three are recorded uncited. One generated line. **1 of 236 built files changed**, and it is `llms-full.txt`: no page, no sitemap entry, no `lastmod`, no new fact and no word of visible copy
 
 **Board state before anything was touched.** HEAD arrived detached at `847039d`, and the Actions API

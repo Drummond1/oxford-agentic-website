@@ -14,6 +14,8 @@
  *                                   guide naming it in `relatedProgrammes`
  *   src/content/team/x.md        -> /team/<slug>/ and /team/, plus /about/ if
  *                                   that file is the host's
+ *   src/content/testimonials/x.md -> /testimonials/, /, the quote's programme
+ *                                   page, and every event page in the sitemap
  *   src/pages/a/b.astro (static) -> /a/b/, if it is in the sitemap
  *   src/pages/x/[slug].astro     -> every /x/... URL in the sitemap, for the four
  *                                   routes whose output is confined to one prefix
@@ -66,6 +68,21 @@ function isHostFile(file) {
     return /^isHost:\s*true\s*$/m.test(fs.readFileSync(file, 'utf8'));
   } catch {
     return false;
+  }
+}
+
+/**
+ * The programme a testimonial names, as a collection id. Read the same way as
+ * `slugOf` and `isHostFile` above - a regex over the frontmatter, tolerant of a
+ * file the commit deleted - because this script deliberately has no
+ * dependencies. A testimonial carries no `slug` of its own, so `slugOf` returns
+ * null on one and cannot stand in for this.
+ */
+function programmeOf(file) {
+  try {
+    return fs.readFileSync(file, 'utf8').match(/^programme:[ \t]*"?([a-z0-9-]+)"?[ \t]*$/m)?.[1] ?? null;
+  } catch {
+    return null;
   }
 }
 
@@ -201,7 +218,7 @@ for (const file of changed) {
     pageCandidates.add(`https://${HOST}/${name === 'index' ? dir : `${dir}${name}/`}`);
     continue;
   }
-  const content = file.match(/^src\/content\/(guides|events|programmes|team)\/([^/]+)\.md$/);
+  const content = file.match(/^src\/content\/(guides|events|programmes|team|testimonials)\/([^/]+)\.md$/);
   if (!content) {
     // Docs, outreach, CI and the scripts that only read or check things never
     // change a page; anything else rebuilt the site. `fetch-search-console` is
@@ -314,6 +331,52 @@ for (const file of changed) {
     // the branch submitted two URLs, one of which had not moved, and omitted
     // the one that had. `/team/` stays for the reason given above.
     if (isHostFile(file)) urls.add(`https://${HOST}/about/`);
+  } else if (kind === 'testimonials') {
+    // A quote renders in up to four places, and which ones depends both on its
+    // own `outcomesOnly` flag and on which cohorts are still upcoming. This maps
+    // to the measured superset of those places rather than to a flag read at
+    // ping time, for the reason given at the end of this comment.
+    //
+    // Measured 21 December 2026 by editing one frontmatter field and rebuilding
+    // against a sha256 snapshot of all 236 built files:
+    //
+    //   zeynep-hizir.md (`outcomesOnly` absent)   6 files differ, 4 of them
+    //       sitemap URLs: `/`, `/bootcamps/oxford-agentic-bootcamp/`,
+    //       `/events/oxford-agentic-bootcamp-cohort-5/` and `/testimonials/`.
+    //       `/home-photos/` is noindex and out of the sitemap, and llms-full.txt
+    //       is not a sitemap URL, so neither is submitted.
+    //   gareth-english.md (`outcomesOnly: true`)  4 files differ, 1 of them a
+    //       sitemap URL: `/testimonials/`. `getTestimonials` leaves those quotes
+    //       out unless the caller asks for them, and only the Outcomes page does.
+    //
+    // Before this branch both returned all 61, because the content regex above
+    // named four collections and `testimonials` is the fifth. `src/content/photos/`
+    // is the sixth and is still in the whole-site bucket: measured the same way on
+    // one `alt` in photos.json, it moves 3 files and 2 sitemap URLs
+    // (`/events/oxford-agentic-bootcamp-cohort-1/` and `.../cohort-5/`). It is
+    // left for its own commit and its own measurement, because which pages a photo
+    // moves depends on its `tags` and one entry is one data point.
+    //
+    // Only Cohort 5's event page moved, because only an upcoming cohort renders the
+    // testimonial band, so the event pages are taken as a prefix over the live
+    // sitemap rather than named one by one - the set then stays right when the next
+    // cohort goes on sale. Reading `outcomesOnly` here would cut seven of the ten
+    // files from 12 URLs to 1, and is deliberately NOT done: a regex that read it
+    // wrongly would submit one URL where four pages moved, and silent
+    // under-submission is the failure this file's own comments forbid. Twelve of 61
+    // is the safe direction.
+    urls.add(`https://${HOST}/testimonials/`);
+    urls.add(`https://${HOST}/`);
+    const programmeId = programmeOf(file);
+    const programmeSlug = programmeId
+      ? slugOf(path.join('src', 'content', 'programmes', `${programmeId}.md`))
+      : null;
+    // A quote whose programme cannot be resolved - a renamed or deleted programme
+    // file - falls back to the whole site rather than to a guess, which is the same
+    // safe direction as a route renamed without touching `ROUTE_PREFIXES`.
+    if (programmeSlug) urls.add(`https://${HOST}/bootcamps/${programmeSlug}/`);
+    else wholeSite = true;
+    prefixCandidates.push({ prefix: '/events/', withIndex: false });
   }
 }
 
