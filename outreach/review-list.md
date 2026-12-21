@@ -11,6 +11,32 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, and the standing Luma ask reaches the worst outcome it has produced so far: an engine
+  told a non-coding buyer to *"skip"* the day on sale, on a prerequisite that day's own page answers in its
+  first FAQ.** 21 Dec 2026 (07:58 UTC cycle), from two commercial reach probes in `seo-data/geo-citations.md`
+  on the Coding line's only day on sale (4 March 2027, Oxford North). **Nothing contacted, submitted,
+  claimed, signed up for or paid for, and no account was made.** `oxfordagentic.com` and `luma.com` are both
+  refused at CONNECT by this sandbox's egress proxy, so nothing was read on either page; everything below is
+  what two searches returned.
+  - **Both probes returned the same two passed listings and no page of this domain.** `luma.com/k7c2rm5s`
+    (Cohort 1, ran 21 July 2026) and `luma.com/oxfordagentic2` (Cohort 2, ran 16 September 2026) - the same
+    pair this list has named since 14 December. The engine again flagged their contradiction itself:
+    *"The two listings give different venues (Worcester College and St Anne's College), so confirm the
+    location."* Neither is any day on sale.
+  - **What is new, and it is a lost booking rather than an untidy fact.** Asked by a named non-coder which
+    of our two days to book, the engine said *"I couldn't find any listing for an 'Oxford Agentic Coding
+    Bootcamp' on 4 March 2027, so I can't confirm that event exists"*, recommended the **Agentic** day off
+    the passed listing, and closed: ***"If the 'Coding' bootcamp turns out to require programming, skip
+    it."*** The page selling 4 March opens its FAQ with *"Do I need to be able to code?" - "No - the agents
+    do the typing."* The engine never reached it, so a buyer we had the right answer for was advised away
+    from the day.
+  - **The rest of the field was Oxford's own catalogue**, which this list has repeatedly declined to
+    approach for the brand reason: `lifelong-learning.ox.ac.uk` (six slots), `conted.ox.ac.uk`,
+    `sbs.ox.ac.uk`, `oerc.ox.ac.uk`, `enspire.ox.ac.uk` and `business-school.ed.ac.uk`. No new host.
+  - **What is being asked for, unchanged:** unpublish or clearly mark the passed Luma listings, Cohort 1 and
+    Cohort 2 first. Drummond's to do; nothing here can reach them. **Our own half stays closed** - no page
+    on this site names a passed venue as current, re-checked this cycle on all six passed event pages.
+
 - **One new host: `thepragmaticcfo.com`, an independent practitioner finance blog - the first editorial
   route this list has found that writes for the reader of our best-ranking guide.**
   20 Dec 2026 (20:00 UTC cycle), from the four probes in `seo-data/geo-citations.md`. **Nothing contacted,

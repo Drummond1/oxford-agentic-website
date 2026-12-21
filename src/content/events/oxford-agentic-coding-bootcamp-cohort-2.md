@@ -12,7 +12,7 @@ status: upcoming
 # 4 March is GMT, hence +00:00.
 startDate: "2027-03-04T09:00:00+00:00"
 endDate: "2027-03-04T17:00:00+00:00"
-updatedDate: "2026-12-15T12:00:00+00:00"
+updatedDate: "2026-12-21T08:00:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -82,6 +82,22 @@ faqs:
       Anyone who wants to leave a working developer - the day teaches the workflow around
       the code, not how to write it. For a task you do by hand every week, the Oxford
       Agentic Bootcamp is the better day.
+  # Group size, 21 Dec 2026 (07:58). The Coding line answered this on its programme
+  # page on 12 Nov and on the page that takes the booking nowhere: measured on this
+  # page's built HTML, "how many" 0 and "in the room" 0, while the Agentic line has
+  # carried the same answer on both of its surfaces since 19 Dec. It is the most-asked
+  # objection in seo-data/geo-citations.md - eight distinct phrasings ask it - and
+  # 4 March is this line's only day on sale. Copied verbatim from
+  # src/content/programmes/agentic-coding-bootcamp.md, so the two cannot drift and no
+  # new claim is made: no number, because sixteen is Agentic Cohort 1's figure and
+  # belongs to a different day, and no cap, because `capacity` is deliberately unset
+  # here and none is published anywhere on this line.
+  - q: How many people are in the room?
+    a: >-
+      A small group, so the day stays facilitated rather than lectured. Every session is
+      show, then do: a facilitator builds each step in front of the room, then you build
+      it on your own laptop, with facilitators moving between tables so nobody spends the
+      day stuck on setup. A large room would stop that working.
   - q: What should I bring?
     a: >-
       A laptop you can install software on. You set up a code editor, a terminal and a

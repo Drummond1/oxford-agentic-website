@@ -5608,7 +5608,154 @@ Status: `todo` · `blocked` (why) · `doing`
       `/home-photos/`, which is itself `noindex`. It is a staging artefact of the homepage photograph work,
       invisible to search either way, and changing it would move bytes for nothing.
 
+217. `todo` (**needs Drummond**, one line from him for two days on sale; found 21 Dec 2026 in the 07:58 UTC
+    cycle while censusing the three booking surfaces for a different asymmetry) - **"Is lunch included?" is
+    answered on one of four programme pages and one of nine event pages, and both of the days it is NOT
+    answered for are on sale.** Counted on the built HTML: `lunch` reads 5 on
+    `/bootcamps/oxford-agentic-bootcamp/` and 3 on `/events/oxford-agentic-bootcamp-cohort-5/`, and **0** on
+    the Consultants programme page, the Coding programme page and all three of their event pages. `dietary`
+    reads 2 on the Agentic programme page and **0 everywhere else on the site** - which is the published
+    half of the 13 September standing decision that dietary and access needs are asked in advance.
+    - **Why the loop did not just copy it across, and this one is not close.** The Agentic answer is "Yes,
+      lunch and refreshments are provided" and it is a **venue and catering fact**. Cohort 5 is at Jesus
+      College; 20 January and 4 March are at Oxford North, a different building with different catering, and
+      nothing in this repo says what is laid on there. Neither of those two agendas publishes a break at all:
+      the Consultants day runs "Morning / Late morning / Afternoon / Close" and the Coding day runs six
+      topics with no times. Writing "lunch is included" for either would be inventing an event detail, which
+      is rule 7.
+    - **Why it is worth his line rather than a shrug.** It is a published question on this site already, it
+      is on the axis index (`is lunch included one-day paid business AI training workshop UK what time does
+      it finish`), and a day that runs 09:00 to 17:00 and says nothing about food reads to a buyer as
+      "bring your own". Both days are inside 75 days.
+    - **What unblocks it:** whether lunch and refreshments are provided at Oxford North on 20 January and
+      4 March. If they are, the Agentic answer copies across verbatim onto four surfaces. If they are not,
+      saying so plainly is the more useful fact, because the buyer is arranging a day out of the office
+      either way.
+
 ## Shipped
+
+### 21 Dec 2026 (07:58 UTC cycle) - SHIPPED. The Coding line has **one** day on sale, 4 March 2027, and the page that takes its money answered *"how many people are in the room?"* nowhere: `how many` **0** and `in the room` **0** on its built HTML, while its own programme page has answered it since 12 November and the Agentic line has carried that answer on **both** of its surfaces since 19 December. It is the most-asked objection in `seo-data/geo-citations.md` - eight distinct phrasings - and this was the last booking page on the site silent on it. One FAQ, copied verbatim from this line's own programme page: no number, no cap, **0 new facts**. **4 of 236 built files changed.** Separately, five probes, four of them new in kind, and the targeted fifth is the worst reading this log holds: asked by a non-coder which of our two days to book, an engine said it **could not confirm the 4 March day exists** and closed *"If the 'Coding' bootcamp turns out to require programming, **skip it**"* - over a page whose first FAQ is *"Do I need to be able to code?" - "No"*
+
+**Search Console: unavailable from the cloud, as on every cycle since the browser-attached reading of
+4 December.** `seo-data/` holds nothing newer than `2026-12-04-search-console.md`, the export workflow still
+writes nothing because `GSC_SERVICE_ACCOUNT_KEY` is unset (STATE.md task 4), and no estimate was made.
+
+**State checked before anything was touched.** `origin/main` is `2b1e331`; the working tree was clean; the
+Deploy to GitHub Pages run for that SHA **completed successfully at 02:13 UTC**, about six hours ago, and no
+run was in progress. `https://oxfordagentic.com/build.txt` could not be read - the sandbox's egress proxy has
+refused `oxfordagentic.com` at CONNECT since 12 October - so the deploy run's own success is what production
+state rests on, as on every cloud cycle since.
+
+#### The finding, and why it is the last of its family
+
+Three days are on sale: 20 January (Consultants, Oxford North), 28 January (Agentic Cohort 5, Jesus College)
+and 4 March (Coding Cohort 2, Oxford North). Censused on the built HTML of all three:
+
+| | `how many` | `in the room` | `capped` |
+|---|---|---|---|
+| `/events/oxford-agentic-bootcamp-cohort-5/` | 2 | 4 | 2 |
+| `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` | 0 | 0 | 0 |
+| `/events/oxford-agentic-coding-bootcamp-cohort-2/` | **0** | **0** | 0 |
+| `/bootcamps/agentic-coding-bootcamp/` | 2 | 4 | 0 |
+
+The Consultants row is **blocked, not missed**: backlog 215 records that this line publishes no group size
+on any surface and that writing one would rest on an inference against a recorded decision. The Coding row is
+different, and that is the whole item - **the answer is already published on this line's own programme page**,
+written on 12 November by the cycle that found an engine telling a buyer asking for this bootcamp's cohort
+size to go and contact the organisers. The 19 December 02:00 cycle moved the Agentic line's answer onto its
+booking page for exactly this reason and left the Coding one where it was. This closes it.
+
+What went on the page, verbatim from `src/content/programmes/agentic-coding-bootcamp.md`:
+
+> **How many people are in the room?** A small group, so the day stays facilitated rather than lectured.
+> Every session is show, then do: a facilitator builds each step in front of the room, then you build it on
+> your own laptop, with facilitators moving between tables so nobody spends the day stuck on setup. A large
+> room would stop that working.
+
+**No number and no cap, deliberately and for the reasons the programme page already records.** Sixteen is
+Agentic Cohort 1's figure and belongs to a different day; `capacity` is unset on this event on purpose,
+because Luma is the source of truth for places left; and no cap is published anywhere on this line. "A small
+group" with no number is the standing Second Brain wording (13 September) and is what this line's own
+programme page and the site footer already say.
+
+#### Footprint, measured rather than asserted
+
+Built `2b1e331` and this change in turn and hashed all **236** built files of each. **4 differ, and exactly
+one is a sitemap URL**: `events/oxford-agentic-coding-bootcamp-cohort-2/index.html`, plus `llms-full.txt` and
+the two sitemaps. The page's `FAQPage` node went from 7 questions to 8, in position 3, matching its programme
+page's order. 0 words of body copy moved, 0 internal links were added, 0 schema nodes beyond that one
+`Question`, and no fact was asserted that another page of this site does not already assert.
+
+**Eighth instance of backlog 212, half two, recorded as a measurement.** Four sitemap `lastmod` values moved -
+the event page's own, and `/`, `/bootcamps/` and `/events/`, which derive theirs from the newest event they
+list. Those three are **byte-identical between the two builds**, so each declares a change that did not
+happen to it. IndexNow will submit all 61 for a change that moves 1, because `src/content/events/*.md` routes
+to the whole-site branch - which is right for a date or venue change and wrong for an FAQ answer, and
+narrowing it is the failure 211 forbids. The remedy is still the one 212 describes, and it is still blocked on
+a run that can reach production.
+
+#### The probes - five axes, four new in kind, all five uncited
+
+The axis index was rebuilt with the two-shape command in `geo-citations.md`'s header and **read in full**
+before the questions were chosen: **1,129 distinct strings**, matching the 02:00 recount exactly, with
+verdict counts **1,115 / 29 / 6**. Nothing had drifted. Full tables are in that file; the short version:
+
+1. **The teacher's own practice** - *does the person teaching this run their own business on AI agents, can I
+   see what they built?* 0 of 10. New in kind: every credibility axis on file asks what to **check about** the
+   teacher, none asks the teacher to **show a working system**. Gates passable, material absent - **filed as
+   `G-64 NEEDS INPUT`**.
+2. **Whose task may be brought** - *the process I want automated is my colleague's and he is not coming.*
+   0 of 17. `colleague's` counts **0** across the built site. The engine said *"I couldn't find a policy on
+   swapping in a colleague's task"* and sent the buyer to email the organiser, the sixth probe in five days to
+   end that way. It is a rule about what the day permits, so it is Drummond's - **filed as `G-63 NEEDS INPUT`**.
+3. **The first non-college venue** - *Oxford North, Thomas White Street, 4 March 2027.* 0 of 18. Every
+   venue-anchored probe on this file until today named a college; two of the three days on sale are not at one.
+4. **Events and webinars as a task family** - 0 of 19, and **eighteen of nineteen slots are automation vendors
+   writing about their own product** (`zapier.com` eleven times across five locales). Declined on the
+   platform-vendor gate; the engine conceded the field is *"almost all vendor marketing pages"*.
+5. **The targeted one, and the cycle's finding.** *Oxford Agentic Coding Bootcamp 4 March 2027 - I cannot
+   code, should I book this or the Oxford Agentic Bootcamp?* 0 of 18. First and second results were
+   `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s` - **cohorts that ran on 16 September and 21 July 2026** -
+   and the engine flagged their own contradiction (*"different venues (Worcester College and St Anne's
+   College)"*). It then said *"I couldn't find any listing for an 'Oxford Agentic Coding Bootcamp' on
+   4 March 2027, so I can't confirm that event exists"*, recommended the Agentic day off the passed listing,
+   and closed ***"If the 'Coding' bootcamp turns out to require programming, skip it."***
+
+**Read that fifth one honestly: it is not an argument for the change shipped.** The page it could not reach
+answers the prerequisite in its first FAQ and names its venue and date. The gap is reach, and reach is
+off-page - recorded in `outreach/review-list.md` as the sharpest corroboration yet of the standing ask to
+unpublish or mark the passed Luma listings. **Nothing was contacted, submitted or signed up for.** The change
+shipped came from the census above, not from a probe, and saying otherwise would be dressing a cleanup up as a
+discovery.
+
+#### Checks
+
+`npm ci` then `npm run build`, clean: **3,809 internal links across 72 pages resolve**; schema **72 pages
+valid, 26 FAQPage nodes**, all titles and descriptions unique; all six date checks pass, including *"61
+indexable pages carry no passed cohort date written as upcoming"*. The one standing warning is unchanged and
+not this cycle's - the 20 January day goes stale when it passes, and five source files type that date.
+Outbound third-party links warn only, as designed, and the sandbox reaches none of them.
+
+**Inspected in a real browser**, Chromium at 375x812 and 1280x900 at `deviceScaleFactor: 2`, against the built
+tree served locally. The new item sits third in "Questions" on both, opens and closes, wraps cleanly, and
+reads in full at both widths. **Horizontal overflow 0px and page errors 0 at both sizes.**
+
+#### What this cycle deliberately did not do
+
+- **Did not add the differentiation FAQ** (*"How is this different from the Oxford Agentic Bootcamp?"*),
+  which the Coding programme page also answers and the booking page also lacks by heading. One clause of that
+  steer is **already on the booking page**, inside its "Who is it not for?" answer - *"For a task you do by
+  hand every week, the Oxford Agentic Bootcamp is the better day."* A second question restating it is a
+  weaker buy than the group-size one, which was absent in every sense. Recorded here so the next cycle has
+  the measurement rather than the impulse: `how is this different` **0** and `different from` **0** on that
+  page, against 2 and 2 on both sibling booking pages.
+- **Did not touch `scripts/indexnow-ping.mjs`.** Both candidates standing against it are already done -
+  `src/lib/home.ts` maps to `/` and `src/lib/llms.ts` submits nothing, verified by dry run this cycle. The
+  one left in that file's own notes is `src/content/photos/`, and its comment says why it waits: which pages
+  a photo moves depends on its `tags`, and one entry is one data point.
+- **Did not publish a guide.** 21 December is a Monday, so this week's count is **0 of 3**; no row in
+  `seo-data/guide-pipeline.md` is `READY`, and two more were added to it as `NEEDS INPUT` rather than
+  promoted by inventing the material.
 
 ### 21 Dec 2026 (02:00 UTC cycle) - SHIPPED. The IndexNow mapping names **four** content collections and this site has **six**. `src/content/testimonials/` is the fifth, so every edit to an attendee quote fell through to the whole-site bucket and submitted **all 61 sitemap URLs for a change that moves 4**. Measured on both shapes of quote by rebuilding against a sha256 snapshot of all 236 built files, not argued: a `featured` quote moves 6 files and 4 sitemap pages, an `outcomesOnly` one moves 4 files and 1. Now **12 of 61**, a measured superset that stays right when the next cohort goes on sale. **0 of 236 built files changed**: no page, no sitemap entry, no `lastmod`, no new fact and no word of visible copy. The 20:00 cycle's handoff was **wrong and is corrected here**
 
