@@ -27,12 +27,11 @@ import config from '../../site.config';
  * cannot express one module serving two pages, so a second page wants a second
  * module, not a second constant here.
  *
- * Current value: commit 49aced1, 24 Nov 2026 08:10:36 UTC, which added the
- * prose link to `/guides/`. Deliberately not today's date - adding a sitemap
- * field changes nothing a reader sees, and the `team` and `testimonials`
- * precedents both recorded the prior content-change date.
+ * Current value: 22 Dec 2026, the cycle that named the consultants day in the
+ * origin story. A reader sees that change, so unlike the earlier bump for a
+ * sitemap field this one is the day the copy itself moved.
  */
-export const aboutCopyLastmod = '2026-12-15T12:00:00Z';
+export const aboutCopyLastmod = '2026-12-22T09:00:00Z';
 
 /**
  * The About page's prose, held here so the page and `llms-full.txt` share one
@@ -63,15 +62,30 @@ export const aboutCopyLastmod = '2026-12-15T12:00:00Z';
 export const aboutStory = [
   /*
    * Cut on 15 Dec 2026 at Drummond's request ("reduce unnecessary text, use my
-   * tone of voice"). Five paragraphs became four. The three gaps stay - the
-   * first day, the second brain and the coding day - because this is the one
-   * page that says why the organisation exists, and `llms-full.txt` reads it.
-   * "No coding" stays paired with what replaces it, per the message house.
+   * tone of voice"). Five paragraphs became four. The gaps stay - the first
+   * day, the second brain, the coding day and, since 22 Dec 2026, the
+   * consultants day - because this is the one page that says why the
+   * organisation exists, and `llms-full.txt` reads it. "No coding" stays
+   * paired with what replaces it, per the message house.
+   *
+   * The consultants line went on sale on 14 Dec 2026 and this paragraph still
+   * counted "two more days" eight days later, on the page whose own footer
+   * lists that day and whose sibling `/bootcamps/` calls them four. That is
+   * backlog 14 exactly - the About origin story is one of the surfaces that
+   * keeps describing the old product when a line launches, and it was last
+   * swept for the Coding Bootcamp on 17 Oct 2026. Every clause of the new one
+   * comes from that programme's own file: "consultants and small business
+   * owners" is its name and its `whoFor`, and "the systems that run your week"
+   * is its `description` and `shortPitch`. No new fact, and no count that
+   * claims a day has run: the verb is deliberately not "followed", because the
+   * consultants day is still upcoming. Its date is deliberately not typed
+   * here - `check-dates.mjs` forecasts the files that type it, and a code
+   * comment in that list is a false lead.
    */
   'Oxford has plenty of people who understand AI. What it lacked was a day where you actually build something.',
   'Most senior people have read widely and still never chained three AI steps together on a task they own.',
   'So the format is narrow - one day, one real task each, a small room. You leave with something running, and the pattern to build the next one.',
-  'Two more days followed: one to build a second brain of your own context, and one to build and ship software with coding agents doing the typing. None of them expects you to arrive able to code.',
+  'Three more days came out of that: one to build a second brain of your own context, one to build and ship software with coding agents doing the typing, and one for consultants and small business owners, built around the systems that run your week. None of them expects you to arrive able to code.',
 ];
 
 /*

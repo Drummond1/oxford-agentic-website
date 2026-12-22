@@ -5655,6 +5655,19 @@ Status: `todo` · `blocked` (why) · `doing`
       offset on every `dateModified` and prints the count, now **149**. A cycle that takes this should
       expect **157** and should say so in its own entry.
 
+220. `todo` (loop-actionable, small, **found 22 Dec 2026 in the 09:00 UTC cycle while sweeping backlog 14's
+    surfaces for the consultants launch, and deliberately not taken in the same commit**) - **the glossary's
+    `relatedProgrammes` edge still names three lines of four.** `src/content/guides/agentic-ai-glossary.md`
+    lists `oxford-agentic-bootcamp`, `second-brain-bootcamp` and `agentic-coding-bootcamp`, and
+    `agentic-bootcamp-for-consultants` is absent. Backlog 14 names this edge as the second of its six
+    surfaces and it was last swept on 16 Oct 2026 for the Coding launch, in the same round as the About
+    story this cycle fixed. **Measure before taking it**: unlike the About paragraph, this edge moves a
+    link graph and a guide's own schema rather than a sentence, so a cycle that takes it should hash the
+    built tree and say how many files and how many sitemap URLs move, and should check the other guides
+    that enumerate what we run at the same time - backlog 14's sixth surface - rather than finding them a
+    cycle at a time. `/guides/questions-to-ask-before-booking-ai-training/` already names the consultants
+    line, so that one is done.
+
 218. (**six measurement axes over all 70 real pages at 375, 768 and 1280px in the 09:00 cycle of
     21 Dec 2026, five of them new to this file, closed with no change - this is a measurement note,
     not an item to take**). Run against a local server of the built tree at `7b24eb7`.
@@ -5702,6 +5715,113 @@ Status: `todo` · `blocked` (why) · `doing`
       question and it needs none: it answers that question four times over in plainer words.
 
 ## Shipped
+
+### 22 Dec 2026 (09:00 UTC cycle) - SHIPPED. The page that says why the organisation exists counted **"Two more days followed"**, eight days after the fourth day went on sale. `/about/` carried **0** mentions of the consultants line anywhere in its `<main>`, while the footer of that same page lists it under Upcoming, `/bootcamps/` opens *"Four one-day, in-person bootcamps in Oxford"*, the homepage FAQ answers *"four one-day bootcamps"* and `llms.txt` says *"all four bootcamps"*. This is **backlog 14** by name - the About origin story is one of the six surfaces that keep describing the old product when a line launches, it was last swept on 17 Oct 2026 for the Coding Bootcamp, and the 14 Dec commit that put four bootcamps across the site touched this module for its `lastmod` and its setting line and left the story at three. One paragraph, every clause taken from the consultants programme's own file. **4 of 236 built files changed, exactly one is a page**, and the file set is identical
+
+**Board state before anything was touched.** Rule 0's trap bit and was cleared: HEAD arrived **detached at
+`2b93d00`** while the local `main` ref sat two commits behind at `990ccc9`, and `git status` on that stale
+branch would have reported itself up to date. A `fetch` moved `origin/main` to `2b93d00`, which is HEAD, and
+the branch was fast-forwarded onto it before anything was measured. Tree clean on arrival and re-checked
+immediately before the commit. **Deployment state is read from the Actions API, because production cannot be
+read**: `oxfordagentic.com` is refused at CONNECT (HTTP 403) by this sandbox's egress proxy, as on every cycle
+since 12 October, and so are `luma.com` and `googletagmanager.com`. The push-triggered `Deploy to GitHub Pages`
+run for `2b93d00` finished **success at 08:13 UTC**, 47 minutes before this cycle, with all three jobs green -
+build, deploy **and indexnow** - and that third job is the proof production serves this SHA, because its own
+step polls `https://oxfordagentic.com/build.txt` and refuses to ping until the live build matches. `CI` is
+green on the same SHA. Nothing queued, nothing in progress. **Seven open pull requests, none blocking and none
+touched**; the file this cycle changed is in none of them. **No event fact was read or touched**: no date,
+venue, capacity, price or availability.
+
+**Search Console: unavailable, and unchanged from the 07:58 reading.** No `seo-data/search-console-latest.*`
+exists, so `GSC_SERVICE_ACCOUNT_KEY` is still unset and **STATE.md task 4 is still the one item that unblocks
+rule 4.** The freshest reading in `seo-data/` is 4 December and both of its rule-4 candidates were worked that
+evening. This cycle ran under **rule 5**. No number was estimated.
+
+#### Eight censuses first, and seven of them are clean
+
+Run against a local server of the built tree, all 69 real pages (70 routes less the two redirects and `404`),
+at 375, 768 and 1280px where width applies.
+
+| census | reading |
+|---|---|
+| Controls: overflow, `alt`, labels, accessible names, page errors, one `<h1>` in `<main>`, empty headings | **0 findings on 207 page-width loads** |
+| Duplicate `id`, positive `tabindex`, dead in-page anchors, `target="_blank"` without `rel`, missing `<main>` | **0 on all 69.** New axis in this combination |
+| **WCAG 2.2 target size (2.5.8) including header, footer and breadcrumb** | **1,112 targets under 24px and 1 fails the spacing exception**, and that one is two inline prose links in a sentence, which 2.5.8 exempts. New axis: the 1 Dec reading measured `main` only and recorded "all 214 are the guides' `#` handles" - **the footer's 721 and the breadcrumb's 116 were never in that count, and they pass** |
+| **Rendering with JavaScript disabled**, 69 pages at 375px | **0 pages lose text, 0 overflow, 0 element left under 10% opacity.** The reveal states are gated on the `js-motion` class, so nothing depends on the observer. New axis |
+| Phone menu by keyboard at 375px | `aria-expanded` tracks, Escape closes, focus returns to the toggle, panel links take focus in order. Clean |
+| In-page anchors against the sticky header | 3 live anchors, **0 occluded**; `scroll-padding-top: 5.5rem` clears a 68px header |
+| Clipped text and ambiguous anchor text | Same three deliberate classes and the same two recorded readings 218 holds. Nothing new |
+| **The About page against the rest of the site** | **The defect** |
+
+**Two candidates were killed by checking rather than by taste**, recorded so no later cycle re-derives them:
+
+- **The homepage's "What we run" cards carry no date and that is not this cycle's fix.** `/bootcamps/` gives
+  each card a status line and argues for it in its own comment - *"this is the page where someone picks a
+  programme, and 'can I make it?' is half of that decision"*. The homepage card has none. It also sits two
+  bands under "Next in Oxford", which already names all three dates on sale, so the only line it would add
+  that is not already on the page is the Second Brain's *"Next dates being confirmed"* - and that programme
+  page handles its own no-date state with a **Register your interest** panel rather than a dead end. Adding
+  a date row to the homepage is a layout call on the conversion surface and belongs to Drummond.
+- **The dark proof band on the Consultants and Coding booking pages is not a defect.** `getPredecessorEvent`
+  argues it out in `src/lib/site.ts`: a band needs the predecessor's own `outcomes` or a consent-cleared
+  photograph, those two lines' single past cohorts have neither, and consent is not the loop's to flip.
+
+#### The change
+
+One paragraph in `src/lib/about.ts`, which both `/about/` and `llms-full.txt` read, so one edit keeps the two
+in step by construction.
+
+> Before: *"Two more days followed: one to build a second brain of your own context, and one to build and ship
+> software with coding agents doing the typing. None of them expects you to arrive able to code."*
+>
+> After: *"Three more days came out of that: one to build a second brain of your own context, one to build and
+> ship software with coding agents doing the typing, and one for consultants and small business owners, built
+> around the systems that run your week. None of them expects you to arrive able to code."*
+
+**Every clause comes from the consultants programme's own file**, which is how the same sweep was done for the
+Coding line on 17 Oct: *"consultants and small business owners"* is its `name` and its `whoFor`, and *"the
+systems that run your week"* is its `description` and its `shortPitch`. **No new fact, no date, no price, no
+capacity, no group size, no claim about a day that has not run.** The verb is deliberately **not** "followed":
+two of the three have run and the consultants day has not, so a tense that asserts otherwise would have traded
+a wrong count for a wrong claim. "No coding" still stands paired with what replaces it, per the message house.
+
+**Why the comment above it does not type that day's date.** `check-dates.mjs` forecasts the source files that
+type "20 January" so the morning after can sweep them, and a code comment in that list is a false lead -
+`getPredecessorEvent` records the same rule for the same reason. The build still reports **5 source files**,
+not 6.
+
+**15 words of prose added to a 216-word page.** Drummond's 15 Dec instruction was to reduce unnecessary text,
+and this does not reopen it: a count that is wrong is not length worth keeping, and the page is still well
+inside half the 393 words it carried before that cut.
+
+#### Checks
+
+`npm ci`, then `npm run build` green, **exit 0**: 70 pages built, **3,809 internal links across 72 pages
+resolve**, schema **72 pages valid** with 27 Event nodes, 26 `FAQPage` nodes, 149 offset-bearing publication
+dates and 1,744 resolving graph references, all titles and descriptions unique, and all six date assertions
+pass - including the standing non-blocking warning that **5** source files type "20 January". `npm run
+check:flags` passes on the all-on and all-off builds. **`npm run check` (astro check) was run on both trees**,
+installed with `npm i --no-save --package-lock=false` so neither `package.json` nor the lock file moves and
+both were confirmed unchanged afterwards: **11 errors before, 11 after**, every one pre-existing and none in
+`src/lib/about.ts`.
+
+**Footprint measured, not asserted.** Both trees built and all 236 files hashed: **the file set is identical
+and 4 differ** - `about/index.html`, `llms-full.txt`, `sitemap-0.xml` and `sitemap-index.xml`. **Exactly one
+sitemap URL moves**, `/about/`, whose `lastmod` goes from `2026-12-15T12:00:00.000Z` to
+`2026-12-22T09:00:00.000Z` from the one constant in `aboutCopyLastmod` that the page and the sitemap share.
+`scripts/indexnow-ping.mjs` maps this module to `/about/` alone, so the submission for this commit is that one
+URL.
+
+**Screenshots read rather than merely taken**: `/about/` at 375, 768 and 1280px **before and after**, from the
+two builds, and the growth was **measured in the browser rather than eyeballed**, by swapping the old string
+back into the live node at each width: **5 rendered lines to 8 at 375px (+86px)** and **3 to 4 at 768 and
+1280px (+29px)**, against a 28.8px line height. Nothing else on the page moves; the band below it starts lower
+by exactly that much, on a page that is ~8,400px tall at 375px. Control sweep re-run on
+`/about/`, `/`, `/bootcamps/` and `/events/oxford-agentic-bootcamp-cohort-5/` at three widths - **zero
+overflow, zero missing `alt`, zero unlabelled controls, zero nameless links, zero page errors**. The page gains
+no interactive element, so the tab order is unchanged and no focus check was needed. Rendered sentence checked
+for house style: **no em dash, no exclamation mark, no emoji, no double space, no American spelling**.
+
 
 ### 22 Dec 2026 (07:58 UTC cycle) - SHIPPED. Every one of the 61 indexable pages declares a freshness date to the sitemap. **Only the 32 guides declared one on the page**, because the single route to `WebPage.dateModified` ran through the `article` prop, which also switches `og:type` and draws a byline - so a brochure page could not have the date without pretending to be an article. The 9 event pages, 4 programme pages and 8 team profiles each hold an authored `updatedDate` that `src/content.config.ts` makes **required**, publish it as their sitemap `lastmod`, and said nothing about it on the page itself. One optional prop threaded through one layout closes it: **53 of 61 pages now carry a `dateModified`, all 53 agreeing exactly with their own sitemap `lastmod`, 0 mismatches.** No new fact, no visible copy change: **21 of 236 built files differ, the file set is identical, the only key added anywhere is `dateModified`, and 0 files change outside their JSON-LD.** Separately five probes, four of them new axes, all five uncited
 
