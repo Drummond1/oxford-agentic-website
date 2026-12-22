@@ -5632,6 +5632,29 @@ Status: `todo` · `blocked` (why) · `doing`
       saying so plainly is the more useful fact, because the buyer is arranging a day out of the office
       either way.
 
+219. `todo` (loop-actionable, small, **measured in the cycle that opened it and deliberately not taken in
+    the same commit**; found 22 Dec 2026 in the 07:58 UTC cycle, which took the other 21 pages) -
+    **the eight composed and hub pages still publish no `WebPage.dateModified`.** That cycle threaded a
+    `modifiedTime` prop through `Base.astro` and passed it from the three `[slug]` templates whose
+    collections make `updatedDate` required, taking the site from **32 of 61** pages carrying a
+    `dateModified` to **53 of 61**, every one agreeing exactly with its own sitemap `lastmod`. The
+    remainder is `/`, `/about/`, `/privacy/`, `/bootcamps/`, `/events/`, `/guides/`, `/team/` and
+    `/testimonials/`.
+    - **Why they were left, and it is a real line rather than fatigue.** None of them is backed by a
+      single content entry, so none has an `updatedDate` to pass. Their sitemap dates are *derived* in
+      `astro.config.mjs` - `contentLastmod()` builds a path-to-date map from `src/lib/home.ts`,
+      `src/lib/about.ts`, `src/lib/privacy.ts` and max-of-children rules over the collections, each with
+      its own written argument for understating rather than overstating. Every one of those arguments
+      would have to be re-read before the value is published a second time, in a second place, under a
+      property that means something slightly different.
+    - **What taking it looks like**: lift that map out of `astro.config.mjs` into a module both it and
+      the pages can import, so the two date systems keep one source rather than two, then pass it. A
+      cycle that instead hardcodes eight dates into eight templates has created the drift this item
+      exists to avoid.
+    - **The guard is already in place** and needs nothing: `check-schema.mjs` requires a numeric timezone
+      offset on every `dateModified` and prints the count, now **149**. A cycle that takes this should
+      expect **157** and should say so in its own entry.
+
 218. (**six measurement axes over all 70 real pages at 375, 768 and 1280px in the 09:00 cycle of
     21 Dec 2026, five of them new to this file, closed with no change - this is a measurement note,
     not an item to take**). Run against a local server of the built tree at `7b24eb7`.
@@ -5679,6 +5702,151 @@ Status: `todo` · `blocked` (why) · `doing`
       question and it needs none: it answers that question four times over in plainer words.
 
 ## Shipped
+
+### 22 Dec 2026 (07:58 UTC cycle) - SHIPPED. Every one of the 61 indexable pages declares a freshness date to the sitemap. **Only the 32 guides declared one on the page**, because the single route to `WebPage.dateModified` ran through the `article` prop, which also switches `og:type` and draws a byline - so a brochure page could not have the date without pretending to be an article. The 9 event pages, 4 programme pages and 8 team profiles each hold an authored `updatedDate` that `src/content.config.ts` makes **required**, publish it as their sitemap `lastmod`, and said nothing about it on the page itself. One optional prop threaded through one layout closes it: **53 of 61 pages now carry a `dateModified`, all 53 agreeing exactly with their own sitemap `lastmod`, 0 mismatches.** No new fact, no visible copy change: **21 of 236 built files differ, the file set is identical, the only key added anywhere is `dateModified`, and 0 files change outside their JSON-LD.** Separately five probes, four of them new axes, all five uncited
+
+**Board state before anything was touched.** HEAD arrived at `0f1ac4a` and a `git fetch` confirms that is
+`origin/main`'s tip - rule 0's trap did not bite. Tree clean on arrival and re-checked immediately before
+the commit. **Deployment state is read from the Actions API, because production cannot be read**:
+`oxfordagentic.com` is refused at CONNECT (HTTP 403) by this sandbox's egress proxy, as on every cycle
+since 12 October. The push-triggered `Deploy to GitHub Pages` run for `0f1ac4a` finished **success at
+02:11 UTC**, five and three-quarter hours before this cycle, with all three jobs green - build, deploy
+**and indexnow** - and that third job is the proof production is serving this SHA, because its own step
+polls `https://oxfordagentic.com/build.txt` and refuses to ping until the live build matches. `CI` is
+green on the same SHA. Nothing queued, nothing in progress. **No event fact was read or touched**: no
+date, venue, capacity, price or availability, and `luma.com` is refused the same way.
+
+**Search Console: unavailable, and this cycle can say why from the log rather than by assumption.** The
+daily export workflow ran at **13:25 UTC on 21 December** and went green having written nothing; no
+`seo-data/search-console-latest.*` exists, so `GSC_SERVICE_ACCOUNT_KEY` is still unset. The freshest
+reading in `seo-data/` is still **4 December**, and **both** rule-4 candidates it named were worked that
+same evening, so there is no unworked console evidence in this repository. This cycle ran under **rule 5**.
+No number was estimated. **STATE.md task 4 is still the one item that unblocks rule 4.**
+
+#### How this cycle found its change, which was by measuring rather than by choosing
+
+Four structural censuses over the 61 indexable pages of the 236-file build, before anything was edited.
+**Clean on three, and the fourth is the change:**
+
+| census | reading |
+|---|---|
+| Heading hierarchy inside `<main>` | **0 pages skip a level.** New axis |
+| Inbound `<main>` links | exactly **1** page has none - `/privacy/`, reached from every footer by design. Matches the 18 Dec census |
+| `<title>` against `og:title` | **0 divergences** across all 61. New axis |
+| `llms.txt` against the sitemap | lists **all 61** sitemap URLs and nothing that is not one, bar `/llms-full.txt` itself |
+| **`WebPage.dateModified` against the sitemap** | **61 pages carry a `lastmod`; 32 publish a `dateModified`.** The defect |
+
+**Two candidates were killed by checking rather than by taste**, recorded so no later cycle re-derives them:
+
+- **The `Offer` node on the six passed event pages is not a defect**, though it looks like one: each
+  publishes `category: "Paid"` and a URL with no `availability`, which reads as something still for sale.
+  `src/lib/schema.ts` already argues this out at length - `availability` is asserted only from an authored
+  fact, `SoldOut` would be a claim two of those days never made, and schema.org has no term for *this has
+  run*. Settled. Leave it.
+- **`oxford generative and agentic ai programme`** (86 impressions, position 9.9, zero clicks) is the
+  largest unworked query in the 4 December reading and is **Saïd Business School's own programme name**,
+  with a standing decision against it recorded a dozen times in this file. Not reopened.
+
+#### The change
+
+One optional `modifiedTime?: Date` prop, added to `BaseHead.astro`, threaded through `Base.astro`, and
+passed from the three `[slug]` templates whose collections make `updatedDate` required - events,
+bootcamps and team. `src/lib/schema.ts` needed nothing: `webPageSchema` has accepted a `modifiedTime`
+since it was written, and only the `article` prop ever supplied one.
+
+**Why a second prop rather than reusing `article`.** `article` is not a date carrier, it is a page-kind
+switch: it sets `og:type: article`, adds `article:modified_time`, draws a byline and turns on the
+reading-progress bar. Passing it from an event page to get a date would have made the booking page
+claim to be a piece of long-form writing. **Verified in a real browser on all three templates after the
+change: `og:type` is still `website` and `article:modified_time` is still absent.** Where both are given,
+`article` wins, so a guide's byline and its `dateModified` cannot come to disagree.
+
+**No new fact is asserted anywhere.** Every value published is the same authored `updatedDate` that
+`astro.config.mjs` already sends out as that URL's sitemap `lastmod` - checked pair by pair, **53 nodes,
+0 mismatches**. Nothing was bumped: this commit touches no content file, so no `updatedDate` moved and
+**the sitemap is byte-identical**. The 24 August entry's rule is the one being followed here, not broken -
+*"bumping `dateModified` would claim a freshness signal that did not happen"*. Publishing a date that
+already exists is the opposite move, and the doc comment on the new prop says in as many words never to
+pass a build time, with the reason and the two places it is already written down.
+
+#### Footprint, measured rather than asserted
+
+Both trees built and all **236** built files of each hashed: **the file set is identical and 21 differ** -
+9 event pages, 4 programme pages, 8 team profiles. Then the JSON-LD graph of all 21 was parsed node by
+node against the baseline: **the node count is unchanged on every page, exactly one node differs on each,
+the only key added anywhere in the set is `dateModified`, and no existing key changed value.** Outside
+the JSON-LD, **0 of 21 files differ by a single byte**. No sitemap, no `llms.txt`, no `llms-full.txt`, no
+OG image, no stylesheet, no new or removed file.
+
+**Eleventh instance of backlog 212's class, and this one is the bucket being right rather than lazy.**
+`scripts/indexnow-ping.mjs --dry-run` on this commit's content path submits **61** URLs for 21 changed
+pages, because `BaseHead.astro` and `Base.astro` are in the whole-site bucket. **That is correct and must
+not be narrowed**: a change to the sitewide head component genuinely can move any page, and narrowing it
+on the strength of what *this* change happened to touch is exactly the failure backlog 211 forbids. The
+over-submission is 40 URLs, recorded as the price of a true rule rather than as a defect to fix.
+
+#### Checks
+
+`npm ci` then `npm run build`, **exit 0**: 70 pages built, **3,809 internal links across 72 pages resolve**,
+schema **72 pages valid** - 27 Event nodes, 26 `FAQPage` nodes, 1,744 resolving graph references, 62
+well-formed breadcrumb trails, all titles and descriptions unique - and all six date assertions pass.
+Every figure is identical to the baseline build **except one, and it is the one that should move**:
+offset-bearing publication dates go **128 to 149**, exactly +21. The detector the 14 November cycle built
+is doing its job without being touched - it already requires a numeric timezone offset on every
+`dateModified`, so all 21 new dates were validated on the way in, and a later cycle reads a drop below 149
+as a regression. The one standing warning is unchanged and not this cycle's: five source files type
+"20 January" and need sweeping the morning after that day. Outbound third-party links warn only, as
+designed; this sandbox reaches none of them.
+
+**Inspected in a real browser**, headless Chromium at 375x812 and 1280x900, `deviceScaleFactor: 2`,
+reduced motion, against the built tree served locally by `astro preview`. One page from each of the three
+changed templates - `/events/oxford-agentic-bootcamp-cohort-5/`, `/bootcamps/agentic-bootcamp-for-consultants/`
+and `/team/drummond-gilbert/`. Status **200** at both widths on all three, **horizontal overflow 0px**,
+exactly one `h1`, and the `dateModified` read back out of the live DOM matched the authored frontmatter
+value on each. Screenshots were read, not merely taken: the Cohort 5 page renders its 28 January date, its
+09:00-17:00 times, **Jesus College** and its booking button; the Consultants page and Drummond's profile
+render correctly at both sizes. The only console errors are `ERR_TUNNEL_CONNECTION_FAILED` on `luma.com`
+and `googletagmanager.com`, which are this sandbox's network policy and not the site.
+
+#### What this cycle deliberately did not do
+
+- **Did not publish a guide.** `seo-data/guide-pipeline.md` holds **63 `NEEDS INPUT` status cells and
+  0 `READY`** (counted on the status column, not on the 70 lines that mention the phrase in prose).
+  The newest `publishDate` in `src/content/guides/` is 20 October 2026, so the week of 21-27 December
+  stands at **0 of 3**, and a budget is not a reason to write one.
+- **Did not take the remaining 8 pages**, and the line is a real one rather than fatigue. `/`, `/about/`,
+  `/privacy/`, `/bootcamps/`, `/events/`, `/guides/`, `/team/` and `/testimonials/` are composed or hub
+  pages with no collection entry of their own; their `lastmod` is derived in `astro.config.mjs` from
+  `src/lib/home.ts`, `about.ts`, `privacy.ts` and max-of-children rules. Threading that map into a
+  component is a different change with a different risk, and it belongs in its own commit. Filed as
+  backlog 219, with the number the next cycle should expect from the schema check.
+- **Did not add a review-list entry**, on the 02:00 cycle's own reasoning. The targeted probe reproduced
+  the passed-Luma pattern for a **fourth** day - this time giving **Worcester College** as the venue for
+  the 28 January day, which is at **Jesus College** - and every part of that ask is already filed. Of the
+  other four fields, `lilachbullock.com` is already on the list eleven times, and the rest are platform
+  vendors (`blog.xero.com` ten slots of fifteen) or institutional publishers (`cambridge.org`, Harvard
+  DCE, SHRM, the GitLab handbook). No new host.
+- **Did not write the durability guide the first probe suggests.** The question is real and the site
+  answers it nowhere, but the field is `salesforce.com` six times plus Udacity, Coursera, O'Reilly and
+  LinkedIn Learning - vendors writing about their own products, which the topic-probe rule calls not
+  winnable. What the field *did* hand over was its own buyer heuristic, *"check a course's last-updated
+  date"*, and that became this cycle's change instead.
+- **Did not touch a quote, a consent flag, a date, a venue, a capacity or a price**, and did not touch
+  `scripts/indexnow-ping.mjs`, `astro.config.mjs`, `src/lib/schema.ts`, `deploy.yml` or any content file.
+
+**Expected benefit.** The 13 pages that take the money, and the 8 that carry the people behind them, now
+tell an engine in machine-readable form when they were last checked - the single thing the durability
+field tells a buyer to look for, and the thing every one of them was already declaring to the sitemap and
+nowhere else. Modest and honest: this is a freshness signal on brochure pages, not a position change, and
+on a domain whose named constraint is crawl budget it is the kind of signal that helps a crawler decide
+what to re-fetch rather than one that wins a ranking.
+
+**For Drummond, in priority order:** STATE.md task 4 (the Search Console service account) is still the one
+item that unblocks rule 4, and the export has now run green and empty about forty-six times. The Luma ask
+in `outreach/review-list.md` is now corroborated a fifth time, on a fifth day, and has produced a **wrong
+venue for a second day on sale**. Backlog 22 (outcomes for the recent cohorts) is still the biggest piece
+of proof the site is missing. Unchanged on his list: `G-65`, the Oxford North travel line, 217 (lunch at
+Oxford North), 215 (group size on the 20 January day) and 209 (the transfer promise on the Consultants day).
 
 ### 22 Dec 2026 (02:00 UTC cycle) - SHIPPED. A `choosing` guide whose `updatedDate` read **14 December 2026** still opened by telling its reader, in its second sentence, that its product facts were *"as the tools stand in **September 2026**"* - on a page whose very next clause is *"they change monthly"* and whose closing section says *"the tools will look different by next spring"*. A page that dates its own facts three months behind its own `updatedDate` hands every reader and every engine a reason to discount it, and it was the one real finding in a freshness census over all 32 guides. **The facts were re-checked before the date was moved, not instead of it**: Anthropic's own support documentation now puts Cowork on the Claude desktop app for **macOS, Windows and Linux (beta)** on every paid plan, so the one clause this page's own audience - non-developers choosing a first agent - most needed and did not have went in alongside the new date. **4 of 236 built files changed, exactly one is a sitemap URL, 2 URLs submitted.** Separately five probes, four of them new axes, all five uncited
 

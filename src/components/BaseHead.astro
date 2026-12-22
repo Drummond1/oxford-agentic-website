@@ -14,6 +14,28 @@ interface Props {
   schemaNodes?: Array<Record<string, unknown> | null>;
   /** Present on long-form pages; switches og:type and adds the article dates. */
   article?: { publishedTime: Date; modifiedTime: Date; author?: string };
+  /**
+   * The date this page's own content last changed, for pages that are not
+   * articles. Publishes `WebPage.dateModified` without any of `article`'s other
+   * effects - no `og:type: article`, no byline, no reading-progress bar.
+   *
+   * Measured on the built site, 22 Dec 2026. All 61 indexable pages carried a
+   * sitemap `lastmod`; only the 32 guides published a `dateModified`, because
+   * the only route to one ran through `article`. So the 9 event pages, the 4
+   * programme pages and the 8 team profiles each held an authored `updatedDate`
+   * in their own frontmatter - required by `src/content.config.ts`, not
+   * optional - declared it to the sitemap, and said nothing about it on the page
+   * itself. The two date systems agreed everywhere they overlapped (18 Dec
+   * census) and simply did not overlap here.
+   *
+   * No new fact: this is the same authored value `astro.config.mjs` already
+   * publishes as that URL's `lastmod`. Never pass a build time or `new Date()` -
+   * a `dateModified` that is always now is the pattern that gets the signal
+   * discarded, which is the reason written against `updatedDate` in
+   * `src/content.config.ts` and against every derived `lastmod` in
+   * `astro.config.mjs`.
+   */
+  modifiedTime?: Date;
   noindex?: boolean;
   /**
    * Ad-only page: robots "noindex, nofollow" and no JSON-LD at all, so the page
@@ -22,7 +44,17 @@ interface Props {
   hidden?: boolean;
 }
 
-const { title, description, path, ogImage, schemaNodes = [], article, noindex = false, hidden = false } = Astro.props;
+const {
+  title,
+  description,
+  path,
+  ogImage,
+  schemaNodes = [],
+  article,
+  modifiedTime,
+  noindex = false,
+  hidden = false,
+} = Astro.props;
 
 const canonical = absoluteUrl(path);
 const ogUrl = ogImage ? absoluteUrl(ogImage) : absoluteUrl('/og/index.png');
@@ -44,7 +76,9 @@ const pageNode = noindex || hidden
       path,
       ogImage: ogUrl,
       publishedTime: article?.publishedTime,
-      modifiedTime: article?.modifiedTime,
+      /* `article` wins where both are given, because a long-form page's own
+         byline is drawn from it and the two must not disagree. */
+      modifiedTime: article?.modifiedTime ?? modifiedTime,
     });
 const jsonLd = graph([organizationSchema(founder), websiteSchema(), pageNode, ...schemaNodes]);
 ---

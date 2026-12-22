@@ -220,6 +220,9 @@ function profileDescription(name: string, role: string, company: string | undefi
       )}
       path={paths.teamMember(speaker.data.slug)}
       ogImage={ogPathFor(paths.teamMember(speaker.data.slug))}
+      {/* This profile's own `updatedDate`, published as `WebPage.dateModified`,
+          from the same value this URL's sitemap `lastmod` already carries. */}
+      modifiedTime={speaker.data.updatedDate}
       schemaNodes={[
         personSchema({
           name: speaker.data.name,

@@ -498,6 +498,10 @@ const metaDescription = (() => {
     { name: 'Events', path: paths.events() },
     { name: data.title, path },
   ]}
+  {/* This day's own `updatedDate`, published as `WebPage.dateModified`. The
+      same value already leaves as this URL's sitemap `lastmod`; until 22 Dec
+      2026 the page itself said nothing about it. */}
+  modifiedTime={data.updatedDate}
   footerSignup={footerSignup}
   bodyClass={!isPast ? 'has-sticky-bar' : ''}
 >

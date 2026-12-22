@@ -22,6 +22,11 @@ interface Props {
   breadcrumbs?: Array<{ name: string; path: string }>;
   /** Set on long-form pages so crawlers read them as articles, not brochure pages. */
   article?: { publishedTime: Date; modifiedTime: Date; author?: string };
+  /**
+   * A non-article page's own `updatedDate`, published as `WebPage.dateModified`.
+   * Pass the frontmatter value, never a build time. See BaseHead.
+   */
+  modifiedTime?: Date;
   noindex?: boolean;
   /** Ad-only page: noindex, nofollow, no schema. See BaseHead. */
   hidden?: boolean;
@@ -39,6 +44,7 @@ const {
   schemaNodes = [],
   breadcrumbs = [],
   article,
+  modifiedTime,
   noindex = false,
   hidden = false,
   footerSignup = true,
@@ -63,6 +69,7 @@ const nodes = hidden ? [] : [...schemaNodes, trail.length > 1 ? breadcrumbSchema
       ogImage={ogImage}
       schemaNodes={nodes}
       article={article}
+      modifiedTime={modifiedTime}
       noindex={noindex}
       hidden={hidden}
     />
