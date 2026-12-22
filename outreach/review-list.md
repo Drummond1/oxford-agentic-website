@@ -40,6 +40,15 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
     this is the first time it has been recorded listing something that does not exist.
   - **What is being asked for:** Drummond's call on whether to ask `allai.events` to remove or correct
     that entry. Not contacted.
+  - **Reproduced 22 Dec 2026 (19:58 UTC cycle), on a question sharing almost no words with the one above,
+    and this is the only thing added here today.** A consultant's question about whether a day in a room
+    beats the online courses he has already taken returned the same
+    `allai.events/event/the-oxford-agentic-bootcamp---online`, **Jan 23, 2027**, alongside a correct listing
+    of our 28 January day at `allai.events/event/the-oxford-agentic-bootcamp-6`. Six hours apart, two
+    unrelated buyer questions, the same phantom date and format. **The ask is unchanged and no new ask is
+    being made**: it moves this from something an engine said once to something it will keep saying while the
+    entry stands. Nothing contacted, submitted, claimed or paid for, and `allai.events` is still refused at
+    CONNECT by this sandbox, so the listing itself was not read.
 
 
 - **No new host, and the standing Luma ask is now corroborated three times in one day - the third time on

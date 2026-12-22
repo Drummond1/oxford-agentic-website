@@ -10,16 +10,25 @@ capsule: >-
   stuck on setup with no one to unstick them, and a facilitated small room removes that.
 author: drummond-gilbert
 publishDate: "2026-07-23T09:00:00+01:00"
-updatedDate: "2026-10-27T08:00:00+00:00"
+updatedDate: "2026-12-22T20:00:00+00:00"
 # The Coding Bootcamp was linked from here on 27 Oct 2026. This guide predates that line, so
 # the one argument it makes - a room removes the setup tax - reached two of the three
 # in-person days the site sells and not the third, where the tax is highest. Two
 # probes, 26 and 27 Oct, returned an agentic-coding field that is almost entirely
 # online: Udemy, Coursera, CBT Nuggets, a $1,500 day on Zoom. See seo-data/geo-citations.md.
+# The Consultants line was linked from here on 22 Dec 2026, for the same reason and in the
+# same shape: this page argues the room one paragraph per line, and the fourth line - on
+# sale since 15 November, selling the day 29 days out - was in neither the body nor the
+# `about` edge. Backlog 221. Every clause of that paragraph is the consultants programme's
+# own file (capsule, "What do I need to bring?", "What you build is what you use the
+# following week"); no fact about a day that has not yet run. Probed the same evening: a
+# consultant who had done two online courses and built nothing was answered with 28 January,
+# not the day built for him. See seo-data/geo-citations.md.
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - second-brain-bootcamp
   - agentic-coding-bootcamp
+  - agentic-bootcamp-for-consultants
 ---
 
 There is no shortage of ways to learn about AI online, and many of them are excellent. But most people who have taken them will admit the same thing: they understand more than before, and they have still not built anything. That gap is worth taking seriously, because it is not about the content.
@@ -55,5 +64,7 @@ That is the whole design of the [Oxford Agentic Bootcamp](/bootcamps/oxford-agen
 The [Oxford Second Brain Bootcamp](/bootcamps/second-brain-bootcamp/) is built on the same principle and points it at a different problem. You spend the day populating a second brain with your own documents and notes rather than a worked example, and leave with it organised and running.
 
 The [Oxford Agentic Coding Bootcamp](/bootcamps/agentic-coding-bootcamp/) is the sharpest case of the setup tax this page opened with. What it asks you to bring is a laptop you can install software on, because the day involves setting up a code editor, a terminal and a GitHub account on your own machine, and corporate or government devices often block that. Most of what exists for agentic coding is online - recorded courses, platform listings, live sessions over video - and Claude Code and Codex do the typing in any of them. What a room adds is a senior engineer sitting next to you at the point where the machine says no.
+
+The [Oxford Agentic Bootcamp for Consultants and Small Business Owners](/bootcamps/agentic-bootcamp-for-consultants/) points the same argument at people who run their own practice or a small team. The day is spent connecting Claude to your own email, calendar, documents and pipeline, and you leave with six working skills and two workflows running in your own accounts. Connecting an assistant to live accounts is exactly the kind of step that stalls at a desk, and someone who runs their own business has nobody down the corridor to ask whether it looks right. You bring a laptop and your real business, and what you build is what you use the following week.
 
 None of the argument above is really about agentic workflows. It is about the difference between being told how something works and having it working by the time you go home.

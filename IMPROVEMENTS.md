@@ -5632,7 +5632,12 @@ Status: `todo` · `blocked` (why) · `doing`
       saying so plainly is the more useful fact, because the buyer is arranging a day out of the office
       either way.
 
-221. `todo` (loop-actionable, **but it needs a paragraph of copy rather than a line of front matter**;
+221. `done` 22 Dec 2026 (19:58 UTC cycle) - taken as that cycle's whole change, in the shape the item
+    specified: the paragraph first, then the edge. **`why-in-person-beats-online-for-learning-ai` is now the
+    first guide on this site whose `about` array names all four lines.** 5 of 236 built files moved, exactly
+    2 sitemap URLs, and no other guide's "More guides" block was disturbed. The original entry follows.
+
+    (loop-actionable, **but it needs a paragraph of copy rather than a line of front matter**;
     found 22 Dec 2026 in the 14:00 UTC cycle, in the census that closed 220) -
     **`/guides/why-in-person-beats-online-for-learning-ai/` argues the room for three of the four lines.**
     Its `relatedProgrammes` names `oxford-agentic-bootcamp`, `second-brain-bootcamp` and
@@ -5738,6 +5743,123 @@ Status: `todo` · `blocked` (why) · `doing`
       question and it needs none: it answers that question four times over in plainer words.
 
 ## Shipped
+
+### 22 Dec 2026 (19:58 UTC cycle) - SHIPPED. Backlog 221, taken as the whole change it asked for, and **a probe fired before the change was chosen said why it was worth a cycle.** Asked by a consultant who had taken two online AI courses and built nothing whether a day in a room in Oxford would get his workflows running, an engine **cited us** - the homepage and `when-ai-executive-cohorts-run` - recommended a one-day Oxford bootcamp, quoted this site's own argument back (*"you leave with something running on your own process"*) and named **28 January**. It never surfaced the **20 January** day built for exactly that buyer, eight days earlier and 29 days out. The page carrying the in-person argument it was citing, `/guides/why-in-person-beats-online-for-learning-ai/`, argued the room **one paragraph per line for three of four lines** and left the consultants line out of both its body and its `about` edge. One paragraph, every clause from that programme's own file, then the edge: **this is now the first guide on the site whose `about` array names all four `Course` nodes.** **5 of 236 built files changed, the file set is identical, and exactly 2 sitemap URLs move** - precisely what `indexnow-ping.mjs` maps this one file to. Four probes, three new axes, and the GEO log's own lead count was found one cycle stale
+
+**Board state before anything was touched.** HEAD arrived at `fb5ca76` and a `git fetch` confirms that is
+`origin/main`'s tip - rule 0's trap did not bite. Tree clean on arrival and re-checked immediately before
+the commit. **Deployment state is read from the Actions API, because production cannot be read**:
+`oxfordagentic.com` is refused at CONNECT (HTTP 403) by this sandbox's egress proxy, as on every cycle since
+12 October, and so are `luma.com`, `googletagmanager.com` and `allai.events`. The push-triggered
+`Deploy to GitHub Pages` run for `fb5ca76` finished **success at 14:14 UTC** with all three jobs green -
+build, deploy **and indexnow** - and that third job is the proof production serves this SHA, because its own
+step polls `https://oxfordagentic.com/build.txt` and refuses to ping until the live build matches. `CI` is
+green on the same SHA. Nothing queued, nothing in progress. **No event fact was read or touched**: no date,
+venue, capacity, price or availability, and no typed date was added, so the build's standing warning stayed
+at **5** source files typing "20 January".
+
+**Search Console: unavailable, and unchanged.** The `Search Console export` workflow last ran **green at
+12:54 UTC today and exported nothing** - which is what it does until `GSC_SERVICE_ACCOUNT_KEY` is set.
+`seo-data/search-console-latest.json` and `.md` are still absent from the tree. The freshest reading in
+`seo-data/` is **4 December**, and both of its rule-4 candidates were worked that evening. **STATE.md task 4
+is still the one item that unblocks rule 4.** This cycle ran under rule 5. **No number was estimated or
+carried forward.**
+
+**No guide shipped, and the gate is the reason rather than the clock.** `seo-data/guide-pipeline.md` holds
+**71 rows after this cycle's addition and not one is `READY`**; every row is `NEEDS INPUT`. A queue with no
+`READY` row means no guide ships. Guides published in the Monday-Sunday week of 21-27 December, by
+`publishDate`: **0**. The newest guide on the site still dates from **20 October**.
+
+#### What was taken, and why this one
+
+Backlog 221 was opened by the 14:00 cycle's census and deliberately left for a later one, because unlike the
+two guides that cycle took, here the **edge would have run ahead of the page**: the block at the foot of the
+guide would have offered a fourth day that the body never argues for. The item said what taking it looks
+like - one paragraph in the same shape as the other three, built only from the consultants programme's own
+file - and that is what was done, in that order.
+
+**Every clause of the new paragraph is already published**, and it was written from
+`src/content/programmes/agentic-bootcamp-for-consultants.md` with nothing added:
+
+| clause on the page | where it comes from |
+|---|---|
+| "people who run their own practice or a small team" | that file's `capsule`, verbatim |
+| "connecting Claude to your own email, calendar, documents and pipeline" | `capsule` |
+| "six working skills and two workflows running in your own accounts" | `capsule` and `outcomes` |
+| "You bring a laptop and your real business" | its FAQ, *"What do I need to bring?"* |
+| "what you build is what you use the following week" | the same FAQ, verbatim |
+
+The two sentences that are not restatement are the page's **own argument** applied to a fourth line, in the
+shape the other three paragraphs already use - that connecting an assistant to live accounts is the kind of
+step that stalls at a desk, and that someone running their own business has nobody down the corridor to ask.
+**No fact is asserted about a day that has not yet run**, no date is typed, and the Coding paragraph's claim
+to be "the sharpest case of the setup tax" was deliberately not competed with: this one argues the live
+accounts and the absence of a colleague, not the install.
+
+#### Checks
+
+`npm ci`, then `npm run build` green on the baseline and green again on the change - **exit 0** both times.
+At the final state: **70 pages built**, **3,813 internal links across 72 pages resolve** (3,811 before:
+**+2**, the card link and the body link), schema **72 pages valid** with 27 `Event` nodes, **26 `FAQPage`
+nodes (unchanged** - no node was added), **149** offset-bearing publication dates (unchanged), **1,750**
+resolving graph references (1,748 before: **+2**), 62 breadcrumb trails, all titles and descriptions unique,
+and **all six date assertions pass**. Internal and outbound link checks green.
+
+**Footprint measured, not asserted.** Both trees built and all 236 files hashed: **the file set is identical
+and 5 differ** - the guide page, `guides/index.html` (its eyebrow for this guide moves from "Updated October
+2026" to "Updated December 2026"), `llms-full.txt` (one `Updated:` line), `sitemap-0.xml` and
+`sitemap-index.xml`. The two sitemaps were parsed and compared URL by URL: **61 URLs before and after, the
+set identical, and exactly 2 move** - `/guides/why-in-person-beats-online-for-learning-ai/` (27 Oct → 22 Dec)
+and `/guides/` (max-of-children, 14:00 → 20:00). `scripts/indexnow-ping.mjs` maps `src/content/guides/x.md`
+to `/guides/<slug>/` and `/guides/`, so the submission for this commit is **those two URLs and no others**.
+**No other guide moved**, which was checked rather than assumed: the global "More guides" ranking loop is
+order-dependent and a new `relatedProgrammes` entry could have rippled across all 32.
+
+**Screenshots read rather than merely taken.** Headless Chromium against a local server of the built tree,
+**9 page-width loads** - the guide, `/bootcamps/agentic-bootcamp-for-consultants/` and `/guides/` at 375,
+768 and 1280px: **status 200 everywhere, zero document-level and zero element-level horizontal overflow
+under `<main>`, zero images without `alt`, zero links without an accessible name, exactly one `<h1>` in
+`<main>` on each**. The only console errors at any width are `googletagmanager.com` refused by this
+session's egress proxy, not the pages. Read at 2x: the paragraph sets cleanly at 375px with no orphaned
+link text, and the new card renders as the **fourth** item of "Which bootcamp this leads to" in programme
+`order` (Agentic, Second Brain, Coding, Consultants), carrying that programme's own `shortPitch` exactly as
+the other three cards carry theirs.
+
+#### Four probes, three new axes - and the first targeted row in a fortnight to come back cited
+
+The axis index was rebuilt with the two-shape command and **read in full** before the questions were
+chosen: **1,157 distinct strings**, verdicts **1,141 / 29 / 6**, reproducing the 14:00 cycle's correction of
+the counting expression exactly. It now reads **1,161**, verdicts **1,144 / 30 / 6**.
+
+- **The targeted row is cited, and the finding is what it was cited *for*** - described above. It is the
+  clearest evidence this log holds for why 221 was worth a cycle: the page doing the citing was the page
+  that did not mention the line.
+- **Three new axes, all three uncited, all three declined on the gates.** Asking clients for a review
+  (eight vendor pages and one platform's docs; the honest UK answer is a PECR and review-platform-rules
+  account, not a build account). Platform-first against people-first (nine UK SME IT consultancies, each
+  selling what it recommends - **including `theoxfordaischool.com`**, an Oxford-named competitor, in slot
+  nine; a page of ours would be the tenth vendor in that list). And a small life-science business bringing
+  its own process, where the engine opened *"I found no provider offering this exact package"* and then
+  described our format from someone else's site. That last one is **reach, not content**, and the only part
+  of it a page could fix needs an input nobody here can supply: it went to the pipeline as **G-66**.
+- **The phantom `allai.events` listing reproduced.** *"The Oxford Agentic Bootcamp - Online, Jan 23, 2027"*
+  came back on a question sharing almost no words with the 14:00 probe that first found it, six hours later.
+  We run no 23 January day and no online day. The ask is unchanged and Drummond's; a reproduction note went
+  on the existing `outreach/review-list.md` entry rather than a duplicate entry.
+
+**And the GEO log's lead count was one cycle stale.** The file's header instructs every cycle to recount
+rather than carry a figure forward, and its own lead figure still read **1,153** because the 14:00 cycle
+wrote its recount of 1,157 into its entry and never carried it up. Both the lead figure and the verdict
+record are corrected in that file, with the omission named rather than quietly overwritten.
+
+#### Backlog movement
+
+**221 is done.** **219 remains open** and was not taken: it wants the derived-lastmod map lifted out of
+`astro.config.mjs` into a shared module, which is a build-config change and a poor fit for the same commit as
+a copy edit. With 220 and 221 both closed, **backlog 14's guide surfaces are swept for the consultants
+launch**: all four of the guides that enumerate what we run now name four lines, and the only one that
+needed new prose to do it honestly has it.
+
 
 ### 22 Dec 2026 (14:00 UTC cycle) - SHIPPED. **No guide on this site named all four bootcamps in its machine-readable `about` edge, and the line selling the nearest day on sale was the one missing from all of them.** Four of 32 guides carry three programmes in `relatedProgrammes`; three of those four omit `agentic-bootcamp-for-consultants`. Two were taken: the **glossary**, whose subject is the vocabulary every one of the four days uses and whose own no-code entry already closes *"None of our days expects you to arrive able to code"*; and **`questions-to-ask-before-booking-ai-training`**, which says in prose *"We run four one-day bootcamps in Oxford"* and **links the consultants page in `<main>`** while its `about` schema named three. This is **backlog 220** by name, and backlog 14's second surface. **6 of 236 built files changed, the file set is identical, and exactly 3 sitemap URLs move** - the two guides and `/guides/`, which is precisely what `indexnow-ping.mjs` maps these two files to. Separately four probes, three new axes, all four uncited, and the GEO log's own counting expression was found to be inflating by two
 
