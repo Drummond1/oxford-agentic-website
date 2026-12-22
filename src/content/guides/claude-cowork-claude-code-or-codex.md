@@ -12,7 +12,7 @@ capsule: >-
   workflow, not learning the app.
 author: drummond-gilbert
 publishDate: "2026-09-11T18:10:00+01:00"
-updatedDate: "2026-12-14T16:30:00+00:00"
+updatedDate: "2026-12-22T02:40:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - agentic-coding-bootcamp
@@ -20,7 +20,7 @@ relatedProgrammes:
 
 Four tools, two companies, and names that seem designed to be confused. Most comparisons of them are written by developers for developers, which is not much use if your working day is documents, spreadsheets and email rather than code.
 
-This is the plain version, as the tools stand in September 2026. They change monthly, so treat anything about specific features as a snapshot and check each product's own page before you commit.
+This is the plain version, as the tools stand in December 2026. They change monthly, so treat anything about specific features as a snapshot and check each product's own page before you commit.
 
 ## The question that decides it
 
@@ -36,7 +36,7 @@ Almost every confusion between these tools comes from skipping that question and
 
 **Claude** is Anthropic's chat assistant, in a browser, a desktop app or on your phone. You ask, it answers, and you carry the result wherever it needs to go. Good for thinking, drafting and one-off tasks. It is not where multi-step work gets done on your behalf.
 
-**Cowork** is Anthropic's agent for people who do not write code. It lives in the Claude desktop app and works on the files and folders on your own computer: give it a task, and it goes off and produces the finished document, deck or spreadsheet rather than a reply in a chat window. If your work is documents rather than code, this is the one to learn first.
+**Cowork** is Anthropic's agent for people who do not write code. It lives in the Claude desktop app, on Mac and on Windows, and works on the files and folders on your own computer: give it a task, and it goes off and produces the finished document, deck or spreadsheet rather than a reply in a chat window. If your work is documents rather than code, this is the one to learn first.
 
 **Claude Code** is Anthropic's agentic coding tool. It works across a whole codebase, reading files, making changes and running commands, and it began in the terminal before spreading into code editors and the desktop app. It is the developer's tool. Some non-developers use it anyway, because the same approach that builds software also builds quite serious automation, but it assumes you are comfortable working in a codebase.
 

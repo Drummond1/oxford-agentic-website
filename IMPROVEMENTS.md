@@ -5680,6 +5680,127 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 22 Dec 2026 (02:00 UTC cycle) - SHIPPED. A `choosing` guide whose `updatedDate` read **14 December 2026** still opened by telling its reader, in its second sentence, that its product facts were *"as the tools stand in **September 2026**"* - on a page whose very next clause is *"they change monthly"* and whose closing section says *"the tools will look different by next spring"*. A page that dates its own facts three months behind its own `updatedDate` hands every reader and every engine a reason to discount it, and it was the one real finding in a freshness census over all 32 guides. **The facts were re-checked before the date was moved, not instead of it**: Anthropic's own support documentation now puts Cowork on the Claude desktop app for **macOS, Windows and Linux (beta)** on every paid plan, so the one clause this page's own audience - non-developers choosing a first agent - most needed and did not have went in alongside the new date. **4 of 236 built files changed, exactly one is a sitemap URL, 2 URLs submitted.** Separately five probes, four of them new axes, all five uncited
+
+**Board state before anything was touched.** HEAD arrived at `990ccc9` and a `git fetch` confirms that is
+`origin/main`'s tip - rule 0's trap did not bite. Tree clean on arrival and re-checked immediately before
+the commit. **Deployment state is read from the Actions API, because production cannot be read**:
+`oxfordagentic.com` is refused at CONNECT (HTTP 403) by this sandbox's egress proxy, as on every cycle
+since 12 October, and `WebFetch` fails the same host at DNS for the same reason. `Deploy to GitHub Pages`
+and `CI` are both `completed/success` for `990ccc9`, created **20:12 UTC**, five and three-quarter hours
+before this cycle, with nothing queued and nothing in progress. **No event fact was read or touched**: no
+date, venue, capacity, price or availability, and `luma.com` is refused the same way.
+
+**Search Console: unavailable, and this cycle can say why from the log rather than by assumption.** The
+daily export workflow ran at **13:25 UTC on 21 December** and went green having written nothing; no
+`seo-data/search-console-latest.*` exists, so `GSC_SERVICE_ACCOUNT_KEY` is still unset. The freshest
+reading in `seo-data/` is still **4 December**, and **both** rule-4 candidates it named were worked that
+same evening, so there is no unworked console evidence in this repository. This cycle ran under **rule 5**.
+No number was estimated. **STATE.md task 4 is still the one item that unblocks rule 4.**
+
+#### The census that produced the change, and the one before it that closed a candidate
+
+- **Freshness census over all 32 guides, new to this file.** Every `(Month) (Year)` string in guide bodies,
+  with `publishDate` and `updatedDate` excluded: **36 hits across 15 files**. Read one by one rather than
+  counted. Most are HTML editorial comments, which are not published. Four are substantive and three of
+  those are sound - a dated arXiv citation (May 2026), an illustrative *"as of March 2026"* inside a quoted
+  example, and the competitor start dates in `when-ai-executive-cohorts-run`, which the 19 December cycle
+  already repaired to *"both dates have since passed"*. **The fourth is the defect**, and it is the only
+  self-declared staleness notice on the site.
+- **The deploy-path candidate on the backlog is already closed, checked rather than assumed.** Backlog 212
+  handed `src/lib/llms.ts` to *"the next cycle willing to touch `ROUTE_PREFIXES`"*. It is already in the
+  exclusion regex in `scripts/indexnow-ping.mjs` (`^src\/lib\/(llms|mic)\.ts$`), taken by the 21 December
+  02:00 cycle. Recorded so no later cycle re-derives it from 212's text, which still reads as though it is open.
+- **`seo-data/guide-pipeline.md`: 63 rows, `READY` 0.** No guide ships, and none was written. The newest
+  `publishDate` in `src/content/guides/` is 20 October 2026, so the week of 21-27 December stands at
+  **0 of 3** and nothing in this cycle changes that.
+
+#### The change, and why the date was not simply bumped
+
+Three lines in `src/content/guides/claude-cowork-claude-code-or-codex.md`:
+
+- *"as the tools stand in **September 2026**"* becomes *"as the tools stand in **December 2026**"*.
+- **Cowork gains one clause**: *"It lives in the Claude desktop app, **on Mac and on Windows**, and works on
+  the files and folders on your own computer"*.
+- `updatedDate` moves to this cycle.
+
+**Moving a snapshot date without re-checking the snapshot would be the bad version of this change**, so the
+facts were verified first, against Anthropic's own support documentation rather than against coverage:
+Cowork runs in the Claude desktop app on **macOS, Windows and Linux (beta)**, is available on **Pro, Max,
+Ultra, Team and Enterprise** and **not on the free plan**, and reached general availability on macOS and
+Windows. Nothing else on the page contradicted that, so nothing else moved.
+
+**Why that one clause and not more.** This guide's audience is stated in its own opening - people whose
+working day *"is documents, spreadsheets and email rather than code"* - and its advice to them is *"start
+with whichever agent comes with the subscription you already pay for"*. The paid-plan half was already on
+the page. **Which computer it runs on was not**, and for a UK business readership that is the half that
+decides. The web and mobile surfaces were deliberately left out: they exist, but this page's whole framing
+of Cowork is *files on your own computer*, and adding a surface that is not that would blur the one
+distinction the page is built to draw.
+
+**What was deliberately not touched.** The Claude Code sentence - *"it began in the terminal before spreading
+into code editors and the desktop app"* - omits the web and mobile surfaces. It is **not false**, and no
+first-party source for the current surface list was verified in this cycle, so rule 7 says leave it. Noted
+here so a later cycle with a source to hand can take it rather than re-finding it.
+
+#### Footprint, measured rather than asserted
+
+Both trees built and all **236** built files of each hashed: the file set is identical and **4 differ** -
+`guides/claude-cowork-claude-code-or-codex/index.html`, `llms-full.txt`, `sitemap-0.xml` and
+`sitemap-index.xml`. **Exactly one is a sitemap URL.** `scripts/indexnow-ping.mjs --dry-run` on this
+commit's content path submits **2** URLs, the guide and `/guides/`.
+
+**Tenth instance of backlog 212, half two, and it is the smallest yet by two orders of magnitude.** Two
+sitemap `lastmod` values moved: the guide's own, which is correct, and `/guides/`, which is **byte-identical**
+between the two builds and so declares a change that did not happen to it. The guides branch is right to
+include `/guides/` - a title or capsule edit does move that index - and narrowing it is the failure 211
+forbids. Worth recording only for the contrast: every earlier instance in this class submitted **61** URLs
+for one changed page, and this one submits **2**, because the route map the December cycles built is doing
+its job. The remaining over-submission is one URL.
+
+#### Checks
+
+`npm ci` then `npm run build`, **exit 0**: 70 pages built, **3,809 internal links across 72 pages resolve**,
+schema **72 pages valid** - 27 Event nodes, 26 `FAQPage` nodes, 1,744 resolving graph references, 62
+well-formed breadcrumb trails, all titles and descriptions unique - and all six date assertions pass. Every
+figure is identical to the baseline build. The one standing warning is unchanged and not this cycle's: five
+source files type "20 January" and need sweeping the morning after that day. Outbound third-party links warn
+only, as designed; this sandbox reaches none of them.
+
+**Inspected in a real browser**, headless Chromium at 375x812 and 1280x900, `deviceScaleFactor: 2`, reduced
+motion, against the built tree served locally by `astro preview`. Status **200** at both widths, **horizontal
+overflow 0px**, exactly one `h1`, `September 2026` absent from the rendered text at both sizes, and both
+changed paragraphs read in full and wrap cleanly. Screenshots were read, not merely taken. The only console
+errors are `ERR_TUNNEL_CONNECTION_FAILED` on `googletagmanager.com`, which is this sandbox's network policy
+and not the site.
+
+#### What this cycle deliberately did not do
+
+- **Did not publish a guide.** 0 `READY` rows, 0 guides this week, and the budget is not a reason to write one.
+- **Did not add a review-list entry.** The targeted probe returned `allai.events` with the **21 July 2026**
+  date and the two passed Luma listings. **All of it is already filed** - `allai.events` on 8 December with
+  that same date, the passed-Luma ask as the standing item since 8 December and corroborated three times on
+  21 December. A fifth reproduction of a filed finding is noise on Drummond's list, not a new ask.
+- **Did not write what happens if we move a date or a venue**, though the first probe measured its absence:
+  every day we sell publishes the no-refunds position and the buyer-side transfer promise, and nothing says
+  what happens if the provider moves the day. That is a **commercial undertaking**, which is backlog 209's
+  decision in a second costume, and the loop does not make one on Drummond's behalf.
+- **Did not touch a quote, a consent flag, a date, a venue, a capacity or a price**, and did not touch
+  `scripts/indexnow-ping.mjs`, `astro.config.mjs` or `deploy.yml`.
+
+**Expected benefit.** A reader or an engine landing on the four-tool comparison no longer meets a sentence
+telling them the facts are three months old, and a Windows user - most of this readership - can now see from
+the page that the agent it tells them to learn first runs on their machine. Modest and honest: this is one
+guide, it is not in the 4 December top-ten by impressions, and the benefit is trust on a `choosing` page
+rather than a position change.
+
+**For Drummond, in priority order:** STATE.md task 4 (the Search Console service account) is still the one
+item that unblocks rule 4, and the export has now run green and empty about forty-five times. The Luma ask
+in `outreach/review-list.md` is now corroborated a fourth time, on a fourth day and a fourth question.
+Backlog 22 (outcomes for the recent cohorts) is still the biggest piece of proof the site is missing.
+Unchanged on his list: `G-65`, the Oxford North travel line, 217 (lunch at Oxford North), 215 (group size
+on the 20 January day) and 209 (the transfer promise on the Consultants day).
+
 ### 21 Dec 2026 (19:58 UTC cycle) - NO SITE CHANGE. Four GEO axes, three new in kind, all four uncited, and the targeted one reproduces for the **third time today** what the other two found - two passed Luma cohorts outrank the day a buyer can book - now on the **nearest day on sale** and on the question that decides a booking. Asked whether the 20 January Consultants day still has places, 30 days out, an engine said *"the results don't confirm a 20 January 2027 date"*, and the venue it did offer came off two of our own passed listings that disagree with each other: **Worcester College** and **St Anne's College**, for a day at **Oxford North**. Separately a six-axis census over the built tree came back clean on all six, including two axes new to this file. **0 of 236 built files changed, 0 public URLs, 0 IndexNow submissions**
 
 **Board state before anything was touched.** HEAD arrived detached at `7d87f07`, and a `git fetch` confirms
