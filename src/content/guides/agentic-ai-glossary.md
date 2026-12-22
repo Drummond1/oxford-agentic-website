@@ -10,11 +10,17 @@ capsule: >-
   business leaders who want to build rather than translate.
 author: drummond-gilbert
 publishDate: "2026-07-25T09:00:00+01:00"
-updatedDate: "2026-10-16T19:30:00+01:00"
+updatedDate: "2026-12-22T14:00:00+00:00"
+# All four lines, because this guide's subject is the vocabulary every one of
+# them uses: the no-code entry below already closes "None of our days expects
+# you to arrive able to code". The consultants line was missing here from its
+# 15 November launch until 22 December 2026, which is the glossary edge named
+# as the second of backlog 14's six two-product surfaces.
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - second-brain-bootcamp
   - agentic-coding-bootcamp
+  - agentic-bootcamp-for-consultants
 ---
 
 Most of the vocabulary around agentic AI describes simple ideas. Here are the terms worth knowing, defined the way we use them in the room.

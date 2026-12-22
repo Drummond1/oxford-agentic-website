@@ -11,11 +11,16 @@ capsule: >-
   worth the day. Vagueness on the first two is the warning sign.
 author: drummond-gilbert
 publishDate: "2026-07-26T09:00:00+01:00"
-updatedDate: "2026-12-14T16:30:00+00:00"
+updatedDate: "2026-12-22T14:00:00+00:00"
+# All four lines, because the answer below says "We run four one-day bootcamps
+# in Oxford" and links the consultants line in prose. This edge said three
+# until 22 December 2026, so the page named that day in words and not in its
+# `about` schema.
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - second-brain-bootcamp
   - agentic-coding-bootcamp
+  - agentic-bootcamp-for-consultants
 # The ten headings below are the ten questions, so they go out as an FAQPage
 # node too, read off the rendered page rather than copied into frontmatter.
 # `faqsFromQuestionHeadings` takes everything under a heading as its answer, so

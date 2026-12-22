@@ -11,6 +11,37 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **Two new findings, both about a source that is not ours to correct from here, and one of them is a
+  surface this loop itself writes to.** 22 Dec 2026 (14:00 UTC cycle), from a stated targeted probe in
+  `seo-data/geo-citations.md` on the **20 January 2027 Consultants day** - 29 days out, the nearest day on
+  sale. **Nothing contacted, submitted, claimed, signed up for or paid for, and no account was made.**
+  `oxfordagentic.com`, `luma.com` and `allai.events` are all refused at CONNECT by this sandbox's egress
+  proxy, so nothing was read on any of them; this is what one search returned.
+  - **An engine answered about our own day off our own public pull requests.** Asked what to bring and
+    prepare for 20 January, the two top sources were
+    `github.com/Drummond1/oxford-agentic-website/pull/11` and `/pull/16`, ahead of every page of ours. It
+    read a **superseded** line out of PR #11 - *"the room was still a tentative hold until the venue
+    confirmed the booking by email on 10 December 2026"* - and reported it as the current state of a
+    booking the site publishes as settled, adding *"that is a development page, not a public event page,
+    so treat its details as provisional"*. **This is new in kind.** Every previous instance of this
+    pattern in the GEO log is a passed Luma listing; this one is a repository the improvement loop commits
+    to every six hours, and its pull requests carry working notes that were never written to be read by a
+    buyer.
+  - **What is being asked for:** a decision from Drummond on whether the repository stays public, or
+    whether the PR bodies the loop and the other sessions write should stop carrying provisional venue,
+    date and capacity working. The loop cannot make this call and would not be allowed to: it is the
+    repository the instruction itself names. Nothing here has been changed.
+  - **`allai.events` is carrying a day we do not run, in a format we do not run.** The same search
+    returned *"The Oxford Agentic Bootcamp - Online, Jan 23, 2027"* at
+    `allai.events/event/the-oxford-agentic-bootcamp---online`, and the engine passed it to the buyer as
+    *"the organiser's site also lists a 23 January online session"*. **We have no 23 January date and no
+    online format.** `llms.txt` already says *"All events are in person in Oxford"*, so there is nothing
+    to fix on site. `allai.events` is already on this list as a host that lists us without being asked;
+    this is the first time it has been recorded listing something that does not exist.
+  - **What is being asked for:** Drummond's call on whether to ask `allai.events` to remove or correct
+    that entry. Not contacted.
+
+
 - **No new host, and the standing Luma ask is now corroborated three times in one day - the third time on
   the day that is nearest to taking money, and on the question that decides a booking.** 21 Dec 2026
   (19:58 UTC cycle), from a stated targeted probe in `seo-data/geo-citations.md`. **Nothing contacted,

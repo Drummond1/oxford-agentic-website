@@ -39,6 +39,19 @@ rows.
 Grep the prose afterwards for the *verdict* on an axis - that is where the declines and their reasons are
 written - but never to choose one. Background: backlog 136 in `IMPROVEMENTS.md`.
 
+**The counting expression was corrected a third time on 22 December 2026 (14:00 cycle), and this one
+inflated rather than hid.** `\*\*(No|Yes|YES)` matches the first two letters of any bolded word that
+starts the same way, so a verdict cell opening *"**Nothing on this site is wrong..."* or *"**Not an
+institutional wall..."* was counted as an absence. Two such cells were already in the file. Require the
+verdict word to end there:
+
+    grep -oE '\| *\*\*(No|Yes|YES)([^A-Za-z]|$)' seo-data/geo-citations.md
+
+The **string** index above is unaffected - its arm is anchored at `^\|`, so it only ever reads the first
+cell of a row - and the 1,157 figure stands. **The verdict figures do move: the count of 1,139 `No`
+recorded before this cycle was 1,137.** Do not open a verdict cell with a bolded word beginning "No" or
+"Yes" unless it is the verdict.
+
 **A decline is not the end of an axis.** From 7 December 2026, an axis declined because
 answering it would need material the site does not hold goes to `seo-data/guide-pipeline.md`
 as a `NEEDS INPUT` row naming that one input. Only an axis a live page already answers is
@@ -72,6 +85,33 @@ which is still not a coincidence worth passing over: the instrument used to summ
 very nearly every row where the site won, and that is how "cited on one" came to be written and believed. The honest shape of the record is that the site is
 absent from broad national buyer questions and frequently **first** on Oxford-anchored, branded and
 its own guide-topic queries.
+
+## 2026-12-22 (14:00 UTC cycle) - FOUR AXES, THREE NEW IN KIND AND ONE A TARGETED ASK ON THE NEAREST DAY ON SALE, ALL FOUR UNCITED. **THE TARGETED ROW IS A SHAPE THIS LOG HAS NOT RECORDED: THE ENGINE ANSWERED ABOUT OUR OWN DAY OFF OUR OWN GITHUB PULL REQUESTS**, READING A *PROVISIONAL* VENUE HOLD OUT OF PR #11 AS THE STATE OF THE BOOKING, AND SURFACED AN AGGREGATOR LISTING FOR *"THE OXFORD AGENTIC BOOTCAMP - **ONLINE**, JAN 23, 2027"* - A DATE AND A FORMAT WE DO NOT RUN. **NO PROBE PRODUCED THIS CYCLE'S CHANGE, WHICH CAME OUT OF A CENSUS OF THE GUIDES' `relatedProgrammes` EDGES**
+
+Engine: WebSearch (US-only; see the 24 Aug 2026 note on why that is not a like-for-like
+position reading). Country not selectable.
+
+The axis index was rebuilt with the two-shape command and **read in full** before the questions
+were chosen - **1,153 distinct strings**, matching this file's header exactly, verdicts
+1,139 / 29 / 6. Keyword families scanned and discarded as already worked before firing:
+`exception`, `negotiat`, `explain the decision`, `hearing`, `chargeback`, `subscription renewal`,
+`seasonal shutdown`. The hearing-access axis was written and **not fired**: it is new in kind, but
+the standing decision is that access at either venue is unconfirmed, so a probe could only produce
+a finding the loop is barred from answering, and it goes to Drummond rather than into a row.
+
+| question | oxfordagentic.com cited? | what else ranks | verdict |
+|---|---|---|---|
+| we have one customer we always handle differently - can an AI agent cope with the exceptions in our process or only the standard case, small business UK no coding | **No** | `bespokeworks.ai`, `heybrb.ai`, `nocode.mba`, `callmissed.com`, `britishweb.co.uk`, `aristral.com`, `zapplon.com`, `smeautomate.com`, `vydexatechnologies.com`, `worksbuddy.ai` - **ten of ten are vendors writing about their own product** | **Declines on the vendor gate**, and the honest answer is already ours. The engine's own conclusion - *"write the customer's exception as an explicit rule, with a named approver for anything sensitive"*, and *"the agent should not invent the handling for your special customer"* - is `where-the-human-goes-in-an-agentic-workflow` and `how-to-notice-when-an-ai-workflow-is-wrong` in other people's words. New in kind against 504 (which steps should be AI and which a fixed rule) and 467 (the unseen case), but not a content gap |
+| Targeted, stated: Oxford Agentic Bootcamp for Consultants and Small Business Owners 20 January 2027 - what do I need to bring and prepare before the day, laptop, pre-work | **No** | **`github.com/Drummond1/oxford-agentic-website` PR #11 and PR #16 first**, then `luma.com/oxfordagentic5`, `experienceoxfordshire.org`, `allai.events` twice, `aicentreforbusiness.co.uk`, and two pages of ours (`/guides/when-ai-executive-cohorts-run/`, `/`) ranked but not used for the answer | **This site says nothing wrong here and no page change is earned - the answer is published and was not found.** All four programme pages and all three on-sale event pages carry *"What do I need to bring?"*; the 20 January event page answers *"A laptop and your real business. Everything is set up in your own accounts."* The engine said *"I couldn't find a packing list, laptop requirements, or pre-work"* and sent the buyer to `hello@oxfordagentic.com`. **Two findings go to the review list instead.** First: the only source it used for that day was **our own public pull requests**, and it read a superseded line out of PR #11 - *"the room was still a tentative hold until the venue confirmed the booking by email on 10 December 2026"* - as the current state of a booking we publish as settled. Second: it reported *"the organiser's site also lists a 23 January online session"*, traceable to `allai.events/event/the-oxford-agentic-bootcamp---online`, **Jan 23, 2027**. We run no 23 January day and no online day, and `llms.txt` says *"All events are in person in Oxford"* |
+| our AI agent made a decision about a customer and nobody can say why - do I need to be able to explain an AI agent's decision to a customer or regulator, UK small business | **No** | `aiuptrend.co.uk`, `aiagents.org.uk`, `airiskaware.com`, `aifusionautomations.com`, `replyintelligencegroup.co.uk`, `halotechlab.com`, `thindglobalservices.com`, `businessforever.co.uk`, `drdaveheath.com` - a wall of UK AI-compliance commentary | **Declines on both gates.** The honest answer runs through UK GDPR as amended by the Data (Use and Access) Act 2025, the ICO's draft automated-decision guidance and, for regulated firms, the FCA's Consumer Duty - the institutional gate, and the engine itself closes *"this is general information, not legal advice"*. The searcher is managing a live incident, not booking a build day. **New in kind**: 459 and 460 ask how to explain *what an agent is*, never how to explain *what one decided* |
+| can an AI agent chase suppliers for better prices and handle the back and forth of a negotiation for a small UK business, build the workflow yourself no coding | **No** | `agenticaicommerce.substack.com`, `tinycommand.com`, `dropified.com`, `ivalua.com`, `virtualworkforce.ai`, `flowops.digital`, `dev.to`, `anovisai.com`, `worldngayon.com` - vendor templates and one code-only developer tutorial | **Declines, and the field's own answer is ours.** The engine's finding is that full autonomy is an enterprise pattern and that a small firm should run *"AI-prepared human negotiation"* with the agent doing research, drafting and follow-up - which is this site's published position on where the human goes. It also said outright *"I didn't find any UK-specific sources"*, so the field is winnable, but answering it well needs an account of someone building it on a day, and **negotiation is a conversation rather than a repeated task**, which is the opposite of the test `how-to-choose-your-first-agentic-task` publishes. Not queued |
+
+**Reading.** Three of the four fields are vendors or compliance commentators and the fourth is
+our own repository. The pattern that keeps repeating in this file - an engine answering about a
+day of ours off a source of ours that is not the page taking the booking - **reproduced for the
+fifth day running, and this time the stale source is not a passed Luma listing but a pull
+request.** That is a new class, because unlike Luma it is a surface the loop itself writes to
+every six hours.
 
 ## 2026-12-22 (07:58 UTC cycle) - FIVE AXES, FOUR NEW IN KIND AND ONE A TARGETED ASK ON THE 28 JANUARY DAY, ALL FIVE UNCITED. **THE TARGETED ROW PUTS A WRONG VENUE ON A SECOND DAY ON SALE**: ASKED WHO TEACHES THE 28 JANUARY BOOTCAMP AND WHAT YOU BUILD, AN ENGINE ANSWERED OFF `luma.com/oxfordagentic2` AND `luma.com/k7c2rm5s` - BOTH PASSED - SAID *"THE RESULTS DON'T CONFIRM 28 JANUARY 2027"*, AND GAVE THE VENUE AS **WORCESTER COLLEGE** FOR A DAY AT **JESUS COLLEGE**. **ONE NEW AXIS PRODUCED THIS CYCLE'S CHANGE, AND NOT AS A PAGE**: THE DURABILITY FIELD'S OWN STATED BUYER HEURISTIC IS *"CHECK A COURSE'S LAST-UPDATED DATE"*, AND MEASURED ON THE BUILT SITE ONLY THE 32 GUIDES PUBLISHED ONE IN MACHINE-READABLE FORM
 
