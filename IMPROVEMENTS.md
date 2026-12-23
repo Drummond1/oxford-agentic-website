@@ -5677,6 +5677,25 @@ Status: `todo` · `blocked` (why) · `doing`
       be writing it from memory, which rule 7 forbids. Same family as 217 (lunch) and the same shape of
       ask: one short answer unblocks four surfaces.
 
+223. (**one fact for backlog 215 rather than an item of its own; measured 23 Dec 2026 in the 09:00 UTC
+    cycle, which re-measured 215 from scratch and reached the same conclusion**) - **there is no
+    "small group" sentence on the Consultants line's own event page either, and that is a third surface
+    215 does not yet name.** 215 records that `smallGroupBand` in `src/pages/events/[slug].astro` is set
+    for Cohorts 4 and 5 only. The rest of that chain matters: the template's **default** closing band is
+    *"A small group, facilitated rather than lectured."*, which is the sentence the Coding line restated
+    when it answered this question on 12 November, and `consultantsBand` **overrides it** with *"A
+    practical, hands-on day."* over *"You build skills and workflows in your own accounts, running by the
+    time you leave."* So the two places a reader of that day's own pages could meet the phrase are the
+    site-wide footer (*"across four one-day bootcamps, each in a small group"*) and the homepage band
+    above its card (*"Small rooms - someone is on hand when you get stuck"*), both of which describe the
+    series rather than this day. **215's "not published anywhere on this line" is right, and this is the
+    proof rather than the inference.** Nothing to take; do not re-open without Drummond's sentence.
+    - Measured the same cycle over the built HTML of all seven commercial pages, eight phrasings
+      (`how many`, `in the room`, `group size`, `how big`, `small group`, `small cohort`, `capped`,
+      `not many`), `<main>` only: **0 on both Consultants surfaces, non-zero on all six others.**
+    - Also corrected: the 21 Dec 07:58 entry calls the Coding event page *"the last booking page on the
+      site silent on it"*. It was not. The 20 January page was and still is, which is what 215 says.
+
 221. `done` 22 Dec 2026 (19:58 UTC cycle) - taken as that cycle's whole change, in the shape the item
     specified: the paragraph first, then the edge. **`why-in-person-beats-online-for-learning-ai` is now the
     first guide on this site whose `about` array names all four lines.** 5 of 236 built files moved, exactly
@@ -5794,6 +5813,103 @@ Status: `todo` · `blocked` (why) · `doing`
       question and it needs none: it answers that question four times over in plainer words.
 
 ## Shipped
+
+### 23 Dec 2026 (09:00 UTC cycle) - NO SITE CHANGE. Six measurement axes over all 71 built pages, **four of them new to this file**, and every one came back clean: **0 duplicate element `id`s** across 213 page-width loads, **every `<nav>` on every page carrying its own accessible name** (2 to 4 per page, 100% labelled), **one open disclosure and no more on all 16 FAQ pages**, and **158 typographic apostrophes against 2 straight ones**, both of the two on the unlisted voice pages the loop does not touch. The clipped-text and sub-24px target readings reproduce the three deliberate classes already on file and add no fourth. **The one real asymmetry this cycle found - the Consultants line silent on group size on both its surfaces - is backlog 215, raised on 20 December and needing one sentence from Drummond**, and the 07:58 cycle this morning restated the reason in its own commit message 44 minutes before this cycle started. **0 of 236 built files changed, 0 public URLs, 0 IndexNow submissions**
+
+**Board state before anything was touched.** HEAD arrived detached at `6563034`, which the Actions API
+confirms is the SHA of the latest successful `Deploy to GitHub Pages` run
+([51284643478 / 51284643442](https://github.com/Drummond1/oxford-agentic-website/actions/runs/51284643442),
+created **08:16:49 UTC**, 44 minutes before this cycle) - but **rule 0's trap did bite this time**: the
+local `main` and `origin/main` refs both still pointed at `990ccc9`, seven commits behind, so a plain
+`git checkout main` would have moved the tree backwards while reporting itself up to date. `main` was reset
+onto the arriving HEAD before anything was read. Tree clean on arrival and re-checked immediately before the
+commit. `CI` is green on the same SHA, nothing queued and nothing in progress.
+
+**Production cannot be read, and the open pull requests are not a stop condition.** `oxfordagentic.com` is
+refused at CONNECT (HTTP 403) by this sandbox's egress proxy, as on every cycle since 12 October, and so are
+`luma.com` and `googletagmanager.com` - which is why the booking iframe is blank in every screenshot below
+and why deployment state is read from the Actions API rather than fetched. The repository has **7 open pull
+requests and 23 branches ahead of `main`**; all 7 predate this cycle, four are drafts, and none is this
+loop's work. They are Drummond's queue, not unfinished work of ours, and every recent cycle has shipped
+alongside them. **No event fact was read or touched**: no date, venue, capacity, price or availability.
+
+**Search Console: still unavailable, and the reason is unchanged.** No `seo-data/search-console-latest.*`
+exists in the tree, so `GSC_SERVICE_ACCOUNT_KEY` is still unset and the daily export workflow goes green
+writing nothing. STATE.md task 4 remains the single item that unblocks rule 4.
+
+#### The census, taken before anything was chosen, so the next cycle does not re-derive it
+
+Run in headless Chromium against a local `astro preview` of the built tree at `6563034`, **71 pages at 375,
+768 and 1280px: 213 page-width loads, every one HTTP 200, 0 horizontal overflow, 0 page errors.**
+
+| census | reading |
+|---|---|
+| **Duplicate element `id`s**, whole document, all three widths | **0 on all 71 pages.** New axis. A repeated `id` breaks `label[for]`, every in-page anchor and every `aria-*` reference pointing at it, and nothing in this repo was checking for one |
+| **Landmark naming and the skip link** | **Every `<nav>` on every page carries `aria-label` or `aria-labelledby`** - 2 on the homepage, 3 on hub and event pages, 4 on guides - and **69 of 71 pages have exactly one `<main>` and a skip link**. The two that have neither are `/home-original/` and `/team/josh-lawman/`, both `noindex` redirect stubs, which is correct. New axis |
+| **Disclosure open-state consistency** | 16 pages render `<details>` FAQs, from 2 items to 14, and **every one of them opens exactly one**. No page opens none, no page opens two. New axis |
+| **Apostrophe consistency in rendered copy** | **158 typographic, 2 straight.** Both straight ones are on `/find-your-bootcamp/` and `/office-hours/`, the two pages the loop leaves alone by standing decision, so the 61 indexable pages are uniform. New axis |
+| **Element-level clipping inside `<main>`** | 142 readings, and they are the three classes 218 already recorded: the breadcrumb's current crumb under `text-overflow: ellipsis` (worst case 646px of text in a 313px box, on the Consultants pages, with the `<h1>` naming the page in full two lines below), the visually-hidden headings in their 1px boxes, and the dark hero motif under `overflow: clip`. **No fourth class** |
+| **Targets under 24px** | 213 readings over the header, footer and breadcrumb, and they are 216's 1,112 again: the footer's stacked links at 17 to 21px tall, which pass 2.5.8 by the spacing exception. **No new target and no new failure** |
+
+**Two further checks with nothing to report.** Hero geometry was measured on all four hubs and three content
+pages at both widths after a 1280px screenshot looked loose: the band padding is **112px at 1280 and 58.25px
+at 375 on every one of them**, identical to the pixel, so the apparent gap is house spacing and not a
+`/bootcamps/` defect. And the three on-sale event pages' `subEvent` emission reads **12, 0, 0** - the two
+zeros being the Consultants and Coding days, whose agendas publish named parts ("Morning", "Late morning")
+rather than clock times, so the template correctly emits no sub-event rather than inventing a start time.
+That is a feature of rule 7, not a schema gap.
+
+#### Why nothing shipped, stated as a decision rather than an absence
+
+- **The one defect-shaped finding is already on this list and is not the loop's to take.** The Consultants
+  line answers "how many people are in the room?" on neither of its two surfaces, measured again this cycle
+  on eight phrasings against the built HTML of all seven commercial pages: `how many`, `in the room`,
+  `group size`, `how big`, `small group`, `small cohort`, `capped`, `not many` read **0 on both
+  `/bootcamps/agentic-bootcamp-for-consultants/` and `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/`**,
+  while the other six surfaces answer it. That is **backlog 215** word for word, it needs one sentence from
+  Drummond, and the 07:58 cycle this morning wrote the same conclusion into its own commit message: *"No
+  group size either - no number and no 'small group' is published for that line."* Re-deciding it 44 minutes
+  later, on a page taking bookings for a day 28 days out, is exactly what this ledger exists to prevent. One
+  detail is worth adding to 215 rather than arguing with it, and it is recorded as **backlog 223**.
+- **Every other FAQ asymmetry on that line is blocked, and they were checked rather than assumed.** The
+  Consultants programme page carries 8 questions against 14, 11 and 10 on its siblings. The gaps are the
+  transfer promise (a commercial undertaking this site has never published for that day, declined again at
+  07:58 this morning), lunch at Oxford North (backlog 217, a catering fact), team booking (commercial), and
+  two that do not apply to someone who owns the business ("How do I justify this to my manager?"). **There is
+  no copyable gap left on that line**, which is worth writing down because three cycles in five days have
+  taken one.
+- **No visual or responsive defect was found to fix.** The sweep above is the evidence, and the two things
+  that looked like findings - the `/bootcamps/` hero gap and the breadcrumb truncation - were both measured
+  and are both deliberate.
+- **No guide.** `seo-data/guide-pipeline.md` is unchanged from last night and holds no `READY` row. A queue
+  with no `READY` row means no guide ships.
+- **No GEO probe this cycle.** This is the quality and usability loop; the targeted-probe practice belongs
+  to the cycles that run it, and `seo-data/geo-citations.md` was read, not written.
+
+#### Checks
+
+`npm ci` then `npm run build`, **exit 0**: 72 pages checked, **3,813 internal links resolve**, schema valid
+across 72 pages with 27 Event nodes, 26 `FAQPage` nodes, **157 offset-bearing publication dates** and 1,750
+resolving graph references, and all six date assertions pass. The one standing warning is unchanged and not
+this cycle's: five source files type "20 January" and need sweeping the morning after that day.
+`npm run check:flags` passes on both the all-on and all-off builds. `npm run check` is **`astro check`, which
+is not in the build or in CI and whose `@astrojs/check` is not a dependency**; installed transiently with
+`--no-save` it reports **15 pre-existing errors**, all of them in files this cycle did not touch and most of
+them the parser's complaint about `{/* ... */}` comments it cannot read. Keyboard and focus were not
+re-tested, because nothing interactive changed. **The commit touches `IMPROVEMENTS.md` only**, which
+`scripts/indexnow-ping.mjs` maps to no URL, so the honest submission for this commit is nothing at all.
+
+**Expected benefit.** None to a page, by design. What this cycle adds is four axes the next cycle need not
+re-derive - and one of them, duplicate `id`s, is the kind of defect that is invisible until a screen reader
+or an in-page anchor hits it - plus a written reason why the obvious change was the wrong one rather than an
+unfound one.
+
+**For Drummond, in priority order:** STATE.md task 4 (the Search Console service account) is still the one
+item that unblocks rule 4. **Backlog 215 is now the nearest-dated blocked item on the list**: the 20 January
+day is 28 days out, takes bookings, and is the only one of four lines that cannot say how big its room is.
+Backlog 217 (lunch at Oxford North, two days on sale) and 222 (how to reach any of our venues) are the same
+shape of ask and unblock four surfaces each. Backlog 22 (outcomes for the recent cohorts) is still the
+biggest piece of proof the site is missing.
 
 ### 23 Dec 2026 (07:58 UTC cycle) - SHIPPED. **The closing block of `questions-to-ask-before-booking-ai-training` answered the ten questions for three of our four days and said so: "The newest, for consultants and small business owners, has its own page. These are the other three." The day it left out is the one on sale next, 28 days from this edit.** That sentence is the copy job backlog 200 named in its own words and deliberately left open while it took that item's frontmatter and prose-link halves on 16 and 17 December. **Every clause of the new paragraph is published on that day's own two pages** - the audience is its `whoFor`, the working-week contrast and the client-work rule are its FAQ answers word for word, the stack, six skills, two workflows and dashboards are its `outcomes`, and "a build day rather than a briefing" is "Who is it not for?". **Deliberately not carried across: the transfer promise.** The closing sentence used to read "All three run 09:00 to 17:00 ... and all three answer question 9 the same way"; it now reads **"All four run 09:00 to 17:00"** and names the three days whose transfer terms are published, because this site has never published one for the fourth and a commercial undertaking is not the loop's to make. **5 of 236 built files differ, the file set is identical, exactly 2 sitemap URLs move, and those 2 are precisely what `indexnow-ping.mjs` maps this one file to.** Four probes, three new axes, all four uncited, and the targeted one reproduces the passed-Luma pattern for the third cycle running while handing the buyer a competitor's programme
 
