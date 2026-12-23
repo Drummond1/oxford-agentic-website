@@ -11,11 +11,37 @@ capsule: >-
   worth the day. Vagueness on the first two is the warning sign.
 author: drummond-gilbert
 publishDate: "2026-07-26T09:00:00+01:00"
-updatedDate: "2026-12-22T14:00:00+00:00"
+updatedDate: "2026-12-23T08:00:00+00:00"
 # All four lines, because the answer below says "We run four one-day bootcamps
 # in Oxford" and links the consultants line in prose. This edge said three
 # until 22 December 2026, so the page named that day in words and not in its
 # `about` schema.
+#
+# 23 December 2026 (07:58 cycle): the closing block now answers the ten
+# questions for all four days. Until today it answered three and said "The
+# newest, for consultants and small business owners, has its own page. These
+# are the other three" - which is the copy job backlog 200 named and left open
+# while it took that item's frontmatter and prose-link halves. The day it left
+# out is the next one on sale, 28 days from this edit.
+#
+# Every clause of the new paragraph is published on that day's own two pages:
+# the audience is its `whoFor`, the working-week contrast and the client-work
+# rule are its FAQ answers word for word, the laptop and the own accounts are
+# "What do I need to bring?", the connected stack, six skills, two workflows
+# and dashboards are its `outcomes`, and "a build day, not a briefing" is "Who
+# is it not for?".
+#
+# DELIBERATELY ABSENT, and the reason the closing sentence now names three
+# days instead of saying "all three": the transfer promise. This site has
+# never published one for the consultants day - see the note in that day's own
+# content file - and a commercial undertaking is not the loop's to make. The
+# times half of that sentence does move to four, because 09:00 to 17:00 is
+# published for that day in its capsule and on its event page.
+#
+# This comment deliberately does not type that day's date. `check-dates.mjs`
+# lists every source file that does, so a sweeper knows where the prose to
+# rewrite lives, and a comment that can never render would send them to a file
+# with nothing in it to fix. The count stays at 5.
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - second-brain-bootcamp
@@ -111,7 +137,7 @@ A provider who says the day ends on the day has given you a fair answer, and an 
 
 You do not need perfect answers to all ten. You need answers that are consistent with each other: a room capped small enough for the help promised, a build ratio consistent with the result claimed, a scope narrow enough to be delivered in the time. Most mismatches show up when you put two answers side by side.
 
-For the record, here are ours. We run four one-day bootcamps in Oxford, and several of the ten answers differ between them. The newest, for [consultants and small business owners](/bootcamps/agentic-bootcamp-for-consultants/), has its own page. These are the other three.
+For the record, here are ours. We run four one-day bootcamps in Oxford, and several of the ten answers differ between them. Here are all four.
 
 The [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) is one day in Oxford, capped at a small room, built around build cycles rather than talks, with no block longer than twenty-five minutes of anyone talking at you. You bring one real task from your own work and a laptop, and you leave with a working agentic workflow running against that task, plus the pattern behind it. No coding is required. A paid AI plan helps but is not essential. The day is not recorded, because the value is in the room. If you cannot make the date, your place transfers to a future date at no charge: let us know and we will move you. After the day you keep the workflow and a written recipe for rebuilding and extending it, and you leave with the group: everyone in the room has built the same thing, you go away with their contact details, and you hear first when the next one is on.
 
@@ -121,4 +147,6 @@ The [Oxford Second Brain Bootcamp](/bootcamps/second-brain-bootcamp/) runs in a 
 
 The [Oxford Agentic Coding Bootcamp](/bootcamps/agentic-coding-bootcamp/) is for people who understand the concepts but have not yet built and shipped something of their own. It does not assume you can code - Claude Code and Codex do the typing - and what it teaches is everything around the code: the brief the agent reads first, the terminal, version control, deployment, databases and testing, and how to check what the agent wrote rather than trusting it. You leave with a website you built in guided sessions, and a real understanding of how software gets built. Question 6 is the one that matters most here: bring a laptop you can install software on, because it involves setting up a code editor, a terminal and a GitHub account on your own machine, and corporate or government devices often block that. If yours is locked down, email hello@oxfordagentic.com before you book and we will work out what you need.
 
-All three run 09:00 to 17:00, in person in Oxford, and all three answer question 9 the same way: places are not refundable, but if the date stops working your place transfers to a future date at no charge. The second half of question 3 is answered on the [team page](/team/), which groups the people who run these days by bootcamp and says what each of them does the rest of the time.
+The [Oxford Agentic Bootcamp for Consultants and Small Business Owners](/bootcamps/agentic-bootcamp-for-consultants/) is the newest of the four, and the one for people who run the business rather than work inside one: independent consultants and advisers with their own practice, and owners of small businesses and small teams who already use AI day to day. Where the Oxford Agentic Bootcamp takes one real task, this day is built around proposals, clients, pipeline, invoices and posting in your own voice. You bring a laptop and your real business - the accounts, tasks and material you work with - and it is all set up in your own accounts, so what you build is what you use the following week. You leave with Claude connected to your email, calendar, documents and pipeline, six working skills including one that writes like you, two workflows of your choice, and dashboards for engagements, sales and competitors. No coding is required. On question 2, the part worth settling before you book is client work: bring what you would be comfortable describing to an external supplier, and leave out credentials, keys and other people's personal data. What it deliberately does not cover is an overview of AI, because it is a build day rather than a briefing.
+
+All four run 09:00 to 17:00, in person in Oxford. The Agentic, Second Brain and Coding days answer question 9 the same way: places are not refundable, but if the date stops working your place transfers to a future date at no charge. The second half of question 3 is answered on the [team page](/team/), which groups the people who run these days by bootcamp and says what each of them does the rest of the time.

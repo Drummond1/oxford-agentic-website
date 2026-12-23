@@ -11,6 +11,35 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle. The standing Luma ask reaches its third consecutive reproduction and a new
+  kind of outcome: an engine put a *competitor's* programme in front of a buyer who had named ours. And
+  one question only Drummond can answer: nothing on this site says how to reach any of our venues.**
+  23 Dec 2026 (07:58 UTC cycle), from this cycle's probes in `seo-data/geo-citations.md`. **Nothing
+  contacted, submitted, claimed, signed up for or paid for, and no account was made.** `oxfordagentic.com`
+  and `luma.com` are both refused at CONNECT by this sandbox's egress proxy, so nothing was read on either;
+  this is what one search returned.
+  - **What is new.** Asked for the start and finish times of the **20 January** day at Oxford North and how
+    to get there from London, an engine returned not one URL of ours. It reached the same two passed Luma
+    pages as every reproduction before it, gave **Worcester College** and **St Anne's College** as the
+    venues, said *"neither mentions Oxford North or the 20 January 2027 date, so check the event page for
+    the current venue"* - and then flagged a *"possible mix-up"* with **Cambridge Judge Business School's
+    Agentic AI: Design, Build, Govern, 20-22 January 2027**, a three-day Cambridge programme that opens on
+    our date. A buyer who typed our name was handed a competitor's programme as the likelier match.
+  - **Half of that is not ours to fix and the loop has checked the other half.** The times and the venue
+    are published: measured on the built page this cycle, the 20 January event page carries 09:00 to 17:00
+    in its capsule, on its card, beside the venue, and as `startDate`/`endDate` in its `Event` node, with
+    the street address and postcode. The engine found none of it.
+  - **What is being asked for, unchanged:** unpublish or clearly mark the passed Luma listings, Cohort 1 and
+    Cohort 2 (`luma.com/oxfordagentic2` and `luma.com/k7c2rm5s`), or point them at the day on sale. Only
+    Drummond can do it; the loop has no access and would not use it if it had.
+  - **The new question, and it is small.** The same probe asked how to get to Oxford North and found nothing
+    anywhere. Measured over all 70 built pages: **12 name Oxford North and 0 say how to reach it** -
+    `nearest station` 0, `train station` 0, `by train` 0, `parking` 0, `walk from` 0, `getting here` 0. The
+    same is true of Jesus College for 28 January. Three or four lines from Drummond per venue - nearest
+    station, roughly how long the walk is, whether there is parking and whether it must be booked - would
+    let the loop publish it. It is not written from memory, because every one of those is a venue fact and
+    this sandbox can reach neither the venue nor the live site. Logged as backlog 222.
+
 - **No new host this cycle. The standing Luma ask reaches a worse outcome than "untidy": an engine now
   *volunteers* a passed venue and a passed seat count to a buyer who asked about neither, and tells him to
   book against them. One new name recorded as a possible speaking route.** 23 Dec 2026 (02:00 UTC cycle),
