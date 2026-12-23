@@ -11,6 +11,36 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle. The standing Luma ask reaches a worse outcome than "untidy": an engine now
+  *volunteers* a passed venue and a passed seat count to a buyer who asked about neither, and tells him to
+  book against them. One new name recorded as a possible speaking route.** 23 Dec 2026 (02:00 UTC cycle),
+  from this cycle's probes in `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed
+  up for or paid for, and no account was made.** `oxfordagentic.com` and `luma.com` are both refused at
+  CONNECT by this sandbox's egress proxy, so nothing was read on either; this is what two searches returned.
+  - **What is new, and it is the part worth a minute of Drummond's time.** Every previous reproduction on
+    this list has an engine answering a question that *named a venue or a cohort*, and getting it from a
+    passed Luma listing. This probe named no college at all. It asked only which of two January days to
+    book - 20 January and 28 January, eight days apart. The engine answered *"I couldn't confirm the 20 and
+    28 January 2027 dates"*, then offered **St Anne's College** and ***"5 Spots Remaining"*** unprompted,
+    and closed: *"given the second listing's low availability, book it early."* **St Anne's held Cohort 1
+    on 21 July 2026.** So a buyer with money out in January is being pointed at a day that ran five months
+    ago, and given a false scarcity signal to hurry him.
+  - **Nothing on the site is wrong, which is why this cannot be fixed here.** Both days publish their own
+    date, venue and booking link; `/events/` carries them side by side; `/bootcamps/` and `llms.txt` carry
+    both. The engine found none of it and reached two stale Luma pages instead.
+  - **What is being asked for, unchanged:** unpublish or clearly mark the passed Luma listings, Cohort 1 and
+    Cohort 2 (`luma.com/oxfordagentic2` and `luma.com/k7c2rm5s`), or point them at the day on sale. Only
+    Drummond can do it; the loop has no access and would not use it if it had.
+  - **One new name, offered as a speaking or partnership route rather than a listing: the Independent
+    Publishers Guild (`independentpublishersguild.com`, booking through `tickettailor.com`).** Found in a
+    separate probe on hands-on AI training for publishers. IPG runs *"AI in Publishing: Your Competitive
+    Edge"*, a half-day at ExCeL London before the London Book Fair, listed at £199 for UK members. **It is
+    a competing event host, so this is not a listing target** - the honest route is a contributed session
+    or a speaker approach, and the distinction is that its half-day is tools-and-techniques while this
+    business sells a build day. Same family as the membership-body routes already on this list. Oxford's
+    publishing cluster is on the doorstep, which is the only reason it is recorded rather than discarded.
+    **Needs Drummond's call on whether publishing is an audience at all** before anyone is approached.
+
 - **Two new findings, both about a source that is not ours to correct from here, and one of them is a
   surface this loop itself writes to.** 22 Dec 2026 (14:00 UTC cycle), from a stated targeted probe in
   `seo-data/geo-citations.md` on the **20 January 2027 Consultants day** - 29 days out, the nearest day on

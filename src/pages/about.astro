@@ -9,6 +9,7 @@ import { createRhythm, getPhotos, paths } from '../lib/site';
 import { aboutSetting, aboutStory, aboutSubline } from '../lib/about';
 import { personSchema } from '../lib/schema';
 import { ogPathFor } from '../lib/og';
+import { lastmodFor } from '../lib/lastmod';
 
 /**
  * The entity page — PRD §7.4, §13. This is the canonical document describing
@@ -68,6 +69,11 @@ const bands = {
   pageTitle="About"
   description={`Who is behind ${config.brand.name}, why it exists, and where in Oxford the bootcamps happen.`}
   path={paths.about()}
+  {/* `WebPage.dateModified`, from the same derivation as this page's sitemap
+      `lastmod` - `src/lib/lastmod.ts`, backlog 219. No content entry backs this
+      page, so there is no `updatedDate` to pass; both signals read one map, so
+      they cannot disagree. */}
+  modifiedTime={lastmodFor(paths.about())}
   ogImage={ogPathFor(paths.about())}
   schemaNodes={[
     host

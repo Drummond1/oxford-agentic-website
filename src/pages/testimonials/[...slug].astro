@@ -5,6 +5,7 @@ import Quote from '../../components/Quote.astro';
 import config from '../../../site.config';
 import { ogPathFor } from '../../lib/og';
 import { getProgrammes, getTestimonials, paths, spreadByPerson } from '../../lib/site';
+import { lastmodFor } from '../../lib/lastmod';
 
 /**
  * Outcomes — a flagged section (PRD §11), and a consent-gated one (PRD §21):
@@ -63,6 +64,11 @@ const usedProgrammes = programmes.filter((p) => testimonials.some((t) => t.data.
   pageTitle="What attendees said"
   description={`What people who attended ${config.brand.name} events in Oxford said afterwards - named and attributed, never anonymous.`}
   path={paths.testimonials()}
+  {/* `WebPage.dateModified`, from the same derivation as this page's sitemap
+      `lastmod` - `src/lib/lastmod.ts`, backlog 219. No content entry backs this
+      page, so there is no `updatedDate` to pass; both signals read one map, so
+      they cannot disagree. */}
+  modifiedTime={lastmodFor(paths.testimonials())}
   ogImage={ogPathFor(paths.testimonials())}
   breadcrumbs={[{ name: 'Outcomes', path: paths.testimonials() }]}
 >

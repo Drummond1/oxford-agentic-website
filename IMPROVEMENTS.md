@@ -5517,6 +5517,16 @@ Status: `todo` · `blocked` (why) · `doing`
       change to the deploy path deserves its own commit and its own measurement rather than riding along
       with the change that exposed it. The next cycle willing to touch `ROUTE_PREFIXES` should take
       `src/lib/llms.ts` with it, and the measurement above is the whole evidence it needs.
+    - **Eighth instance, measured on this cycle's own commit, 23 Dec 2026 (02:00 cycle), and it is the
+      first one where most of the submission is honest.** The change was backlog 219: a new
+      `src/lib/lastmod.ts`, an import swap in `astro.config.mjs`, and `modifiedTime` on eight pages.
+      Hashing all **236** built files before and after says **8 differ and all 8 are sitemap URLs** -
+      `/`, `/about/`, `/privacy/`, `/bootcamps/`, `/events/`, `/guides/`, `/team/`, `/testimonials/` -
+      with `llms-full.txt` and both sitemaps **byte-identical**, so no `lastmod` moved at all.
+      `scripts/indexnow-ping.mjs --dry-run` submits **61**, because `astro.config.mjs` is in the set and
+      is whole-site by rule. **Do not narrow that rule on this instance**: a config change genuinely can
+      move every page, which is 211's own argument, and here 8 of the 61 really did move - the first
+      instance in the eight where the over-submission is 53 rather than 60 or 61.
     - Harm, stated as 211 states it: an over-submission is a wasted signal rather than a broken one, and a
       lastmod that is too fresh invites a crawl that finds nothing new. Neither breaks anything. Both are
       recorded because the cycles causing them argue about crawl economy, and an unwritten inconsistency
@@ -5655,8 +5665,14 @@ Status: `todo` · `blocked` (why) · `doing`
       files and how many sitemap URLs move, and check that the global "More guides" ranking does not
       ripple.
 
-219. `todo` (loop-actionable, small, **measured in the cycle that opened it and deliberately not taken in
-    the same commit**; found 22 Dec 2026 in the 07:58 UTC cycle, which took the other 21 pages) -
+219. `done` 23 Dec 2026 (02:00 UTC cycle) - taken as that cycle's whole change, in the shape this item
+    specified and avoiding the wrong fix it named. The derivation moved out of `astro.config.mjs` into
+    `src/lib/lastmod.ts`; the config and the eight pages now read one map; `check-schema.mjs` reads
+    **157**, exactly the figure predicted below; and **61 of 61 indexable pages carry a
+    `WebPage.dateModified` agreeing with their sitemap `lastmod` to the second**. Two comments were
+    corrected in the move rather than carried across untrue - one that described the config's
+    responsibilities, and one that still called `/privacy/` the sitemap's only bare URL five days after
+    backlog 139 closed. Original item below. -
     **the eight composed and hub pages still publish no `WebPage.dateModified`.** That cycle threaded a
     `modifiedTime` prop through `Base.astro` and passed it from the three `[slug]` templates whose
     collections make `updatedDate` required, taking the site from **32 of 61** pages carrying a
@@ -5743,6 +5759,150 @@ Status: `todo` · `blocked` (why) · `doing`
       question and it needs none: it answers that question four times over in plainer words.
 
 ## Shipped
+
+### 23 Dec 2026 (02:00 UTC cycle) - SHIPPED. Backlog 219, taken as the whole change it asked for and in the shape it specified. **Eight pages of this site published a sitemap `lastmod` and no `WebPage.dateModified`, and they are the eight that matter most: `/`, `/about/`, `/privacy/`, `/bootcamps/`, `/events/`, `/guides/`, `/team/`, `/testimonials/`.** The 07:58 cycle of 22 December took the site from 32 of 61 pages carrying one to 53 and stopped there for a stated reason - the remaining eight have no content entry behind them, so their dates are *derived* in `astro.config.mjs`, and publishing a derived date in a second place from a second source is how two date systems drift. **So the derivation moved rather than being copied**: `src/lib/lastmod.ts` is now the one source, the config imports it and the eight pages import it, and **every one of the 61 indexable pages now carries a `dateModified` that agrees with its sitemap `lastmod` to the second**. The schema guard reads **157**, which is exactly the number backlog 219 told the cycle taking it to expect. **8 of 236 built files differ, all 8 are sitemap URLs, the file set is identical and neither sitemap moved.** Four probes, three new axes, all four uncited, and the targeted one is the worst form of the passed-Luma finding yet recorded
+
+**Board state before anything was touched.** HEAD arrived at `01fdbf7` and a `git fetch` confirms that is
+`origin/main`'s tip - rule 0's trap did not bite. Tree clean on arrival and re-checked immediately before
+the commit. **Deployment state is read from the Actions API, because production cannot be read**:
+`oxfordagentic.com` is refused at CONNECT (HTTP 403) by this sandbox's egress proxy, as on every cycle
+since 12 October, and so are `luma.com` and `googletagmanager.com`. The push-triggered `Deploy to GitHub
+Pages` run for `01fdbf7` finished **success at 20:10 UTC** with all three jobs green - build, deploy **and
+indexnow** - and that third job is the proof production serves this SHA, because its own step polls
+`https://oxfordagentic.com/build.txt` and refuses to ping until the live build matches. `CI` is green on
+the same SHA. Nothing queued, nothing in progress. **No event fact was read or touched**: no date, venue,
+capacity, price or availability, and no typed date was added, so the build's standing warning stayed at
+**5** source files typing "20 January".
+
+**Search Console: unavailable, and unchanged.** The `Search Console export` workflow last ran **green at
+12:54 UTC on 22 December and exported nothing** - which is what it does until `GSC_SERVICE_ACCOUNT_KEY` is
+set. `seo-data/search-console-latest.json` and `.md` are still absent from the tree. The freshest reading
+in `seo-data/` is **4 December**, and both of its rule-4 candidates were worked that evening. **STATE.md
+task 4 is still the one item that unblocks rule 4.** This cycle ran under rule 5. **No number was estimated
+or carried forward.**
+
+**No guide shipped, and the gate is the reason rather than the clock.** `seo-data/guide-pipeline.md` holds
+**73 rows after this cycle's two additions and not one is `READY`**; every row is `NEEDS INPUT`. A queue
+with no `READY` row means no guide ships. Guides published in the Monday-Sunday week of 21-27 December, by
+`publishDate`: **0**. The newest guide on the site still dates from **20 October**.
+
+#### What was taken, and why the obvious version of it would have been wrong
+
+Backlog 219 is unusual in this ledger: it names the defect, names the fix, names the *wrong* fix, and names
+the number the cycle taking it should expect. All four were followed.
+
+- **The defect.** Those eight pages are the homepage, the three listing hubs an engine is asked for by
+  name, the entity page, the legal page and the two consent-gated hubs. Each declares a `lastmod` in the
+  sitemap and said nothing in its JSON-LD, where an answer engine reading a single page rather than the
+  sitemap has no freshness signal at all.
+- **The wrong fix, in the item's own words:** *"A cycle that instead hardcodes eight dates into eight
+  templates has created the drift this item exists to avoid."* Those dates are not constants. `/guides/` is
+  the newest guide `updatedDate`; `/events/` takes every cohort's `updatedDate` **and** the `endDate` of any
+  that has passed, because a cohort dropping out of the Upcoming band changes the page on a day no commit
+  touches; `/` and `/bootcamps/` share a derivation written around that same trap; `/testimonials/` is
+  gated on consent. Eight hardcoded dates would have been wrong within a week and silently.
+- **What was done instead.** The whole block - `readRecords`, `toDate`, `programmeCardDates`,
+  `homepageLastmod`, `aboutLastmod`, `listingLastmods`, `contentLastmod` - moved out of `astro.config.mjs`
+  into **`src/lib/lastmod.ts`**, with every argument that justifies each derivation moved with it, and the
+  config now imports `contentLastmod` from there. The module exports `lastmodFor(path)`, and the eight
+  pages pass it as `modifiedTime` to `Base.astro`, which already knew what to do with it: the
+  `article?.modifiedTime ?? modifiedTime` line in `BaseHead.astro` was threaded on 22 December for the 21
+  content-backed pages and needed no change. **No new mechanism, no new date, no copy.**
+
+**Two comments were corrected in the move rather than carried across untrue.** Moving prose into a new file
+republishes it, so both were read rather than pasted. The homepage-constant comment said this code
+*"also holds the sitemap filter"*, which was true of `astro.config.mjs` and is not true of the new module -
+rewritten, and the reason for keeping `homepageCopyLastmod` out of here is now the stronger one, because
+this module is imported by the config **and** eight pages. The second is a live staleness: the
+`listingLastmods` comment called `/privacy/` *"the one bare URL in this sitemap"*, which it stopped being on
+**18 December 2026** when `privacyCopyLastmod` landed and closed backlog 139. That paragraph now records
+what actually happened, and says plainly that it had been wrong for five days.
+
+#### Checks
+
+`npm ci`, then `npm run build` green on the baseline and green again on the change - **exit 0** both times,
+plus a third green build after `npm run check:flags` rebuilt the tree from the restored config. At the final
+state: **70 pages built**, **3,813 internal links across 72 pages resolve** (unchanged - this change adds no
+link), schema **72 pages valid** with 27 `Event` nodes, **26 `FAQPage` nodes (unchanged)**, **1,750**
+resolving graph references (unchanged), 62 breadcrumb trails, all titles and descriptions unique, and
+**all six date assertions pass**. `npm run check:flags` passes. Internal and outbound link checks green.
+
+**The one number that moves is the one the backlog item predicted.** `check-schema.mjs` counts
+offset-bearing publication dates and read **149** before and **157** after - eight, one per page, and
+backlog 219 said in advance that *"a cycle that takes this should expect 157 and should say so in its own
+entry"*. Measured separately over the built tree: **61 of 61 sitemap URLs now carry a
+`WebPage.dateModified`, and 0 do not.**
+
+**Each of the eight was checked against its own sitemap entry rather than assumed.** Parsed out of the
+built HTML and `sitemap-0.xml` and compared as instants: `/` 2026-12-21T14:10, `/about/` 22 Dec 09:00,
+`/bootcamps/` and `/events/` 21 Dec 14:10, `/guides/` 22 Dec 20:00, `/team/` 15 Dec 12:00, `/testimonials/`
+15 Dec 09:00, `/privacy/` 29 Sep - **all eight the same instant as their `lastmod`**, the page in London
+wall clock with the offset spelled out and the sitemap in UTC, which is the house convention. `/privacy/`
+is the one worth naming: it publishes `2026-09-29T13:00:00+01:00`, British Summer Time, and the page's own
+visible line still reads *"Last updated: 29 September 2026"*, so the machine-readable date and the one a
+reader sees cannot disagree.
+
+**Footprint measured, not asserted.** Both trees built and all 236 files hashed: **the file set is
+identical and 8 differ** - and they are exactly the eight pages, with `llms-full.txt`, `sitemap-0.xml` and
+`sitemap-index.xml` all **byte-identical**. That last part is the proof the refactor is date-neutral: the
+derivation moved file without changing a single value it produces. The sitemap was also diffed line by line
+after the config change alone, before the pages were touched, and came back identical.
+
+**An existing IndexNow mapping was re-measured rather than trusted, because this change could have broken
+it.** `SINGLE_PAGE_SOURCES` maps `src/lib/home.ts` to `/` alone, and after this change that file is
+imported by `src/lib/lastmod.ts`, which eight pages import - so the mapping could have become false. Tested
+by bumping `homepageCopyLastmod` and rebuilding against the hashed tree: **3 files differ, `/index.html`
+and the two sitemaps, and no other page moved.** The mapping holds. `src/lib/about.ts` and
+`src/lib/privacy.ts` have the same shape - each constant feeds exactly one key of the map - and were
+reasoned rather than rebuilt.
+
+**Screenshots read rather than merely taken.** Headless Chromium against a local server of the built tree,
+**24 page-width loads** - all eight changed pages at 375, 768 and 1280px: **status 200 everywhere, zero
+document-level horizontal overflow, zero images without `alt`, zero links without an accessible name,
+exactly one `<h1>` in `<main>` on each, and the new `dateModified` present in the live JSON-LD at every
+width.** The only console errors at any width are `googletagmanager.com` refused by this session's egress
+proxy, not the pages. Two elements under `<main>` on `/` extend past the viewport at all three widths -
+the full-bleed hero photograph and `div.hero__motif` - and **that was checked against the baseline build
+rather than reported as a finding: both are present, identical, in the tree before the change**, both are
+clipped, and the document does not scroll horizontally. Deliberate full-bleed design, not a regression.
+
+**The IndexNow submission for this commit will be 61 URLs for 8 moved pages, and that is the eighth
+instance of backlog 211/212's class.** `astro.config.mjs` is in the change set and the script maps it to
+the whole site - correctly in the general case, because a config change genuinely can move every page.
+Recorded under 212 with the measurement, not argued about: an over-submission is a wasted signal rather
+than a broken one, and this is the first instance where a majority-sized share of the submission (8 of 61)
+did move.
+
+#### Four probes, three new axes, all four uncited - and the passed-Luma finding gets worse
+
+The axis index was rebuilt with the two-shape command and **read in full** before the questions were
+chosen: **1,161 distinct strings**, verdicts **1,144 / 30 / 6**, reproducing that file's header exactly -
+**the first cycle in several that owed it no correction**. It now reads **1,165**, verdicts **1,148 / 30 / 6**.
+
+- **The targeted row is the sharpest version of a standing finding.** Asked only which of our two January
+  days to book - 20 and 28 January, eight days apart - an engine returned **not one URL of ours**, said
+  *"I couldn't confirm the 20 and 28 January 2027 dates"*, then **volunteered St Anne's College and "5
+  Spots Remaining" to a question that named no college**, and told the buyer to book early on that
+  scarcity. St Anne's held Cohort 1 in July. Both days publish date, venue and booking link, and
+  `/events/` carries them side by side, so **nothing on this site is wrong and there is no page fix**.
+  Every prior reproduction had the engine answering a venue it was *asked* for; this one introduced a
+  stale venue and a stale seat count on its own initiative. Logged on the standing `review-list.md` ask.
+- **Three new axes, all three uncited, all three declined on the gates.** Taking the AI workflows you
+  built at work to a new job (fourteen of sixteen sources are UK law firms, the British Library and the
+  National Archives on their own subject; the honest answer is *read your contract*, which this site must
+  not give - **closed outright, not pipelined**). Checking supplier invoices against agreed terms (fifteen
+  of sixteen are accounts-payable vendors describing their own product, several leading with a recovery
+  percentage, and the engine's own no-code sketch is this site's published shape including the human
+  approval step - **queued as `G-67`**). And a small publisher bringing its own process, where the engine
+  returned **three competitors' Luma listings and none of ours** - reach rather than content, **queued as
+  `G-68`**, with the Independent Publishers Guild recorded on the review list as a possible speaking route
+  rather than a listing, and needing Drummond's call on whether publishing is an audience at all.
+
+#### Backlog movement
+
+**219 is done.** **212 gains its eighth instance**, measured on this cycle's own commit and with the
+unusual note that this is the first one where most of the submission was honest. Nothing else moved.
+
 
 ### 22 Dec 2026 (19:58 UTC cycle) - SHIPPED. Backlog 221, taken as the whole change it asked for, and **a probe fired before the change was chosen said why it was worth a cycle.** Asked by a consultant who had taken two online AI courses and built nothing whether a day in a room in Oxford would get his workflows running, an engine **cited us** - the homepage and `when-ai-executive-cohorts-run` - recommended a one-day Oxford bootcamp, quoted this site's own argument back (*"you leave with something running on your own process"*) and named **28 January**. It never surfaced the **20 January** day built for exactly that buyer, eight days earlier and 29 days out. The page carrying the in-person argument it was citing, `/guides/why-in-person-beats-online-for-learning-ai/`, argued the room **one paragraph per line for three of four lines** and left the consultants line out of both its body and its `about` edge. One paragraph, every clause from that programme's own file, then the edge: **this is now the first guide on the site whose `about` array names all four `Course` nodes.** **5 of 236 built files changed, the file set is identical, and exactly 2 sitemap URLs move** - precisely what `indexnow-ping.mjs` maps this one file to. Four probes, three new axes, and the GEO log's own lead count was found one cycle stale
 

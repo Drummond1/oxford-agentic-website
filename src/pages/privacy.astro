@@ -5,6 +5,7 @@ import EmailAddress from '../components/EmailAddress.astro';
 import config from '../../site.config';
 import { createRhythm, formatDate, paths } from '../lib/site';
 import { privacyCopyLastmod } from '../lib/privacy';
+import { lastmodFor } from '../lib/lastmod';
 
 /**
  * Privacy and cookies.
@@ -36,6 +37,11 @@ const updated = formatDate(new Date(privacyCopyLastmod), { weekday: undefined })
   pageTitle="Privacy and cookies"
   description={`What ${config.brand.name} collects on this website, what sets a cookie, and how to change your choice.`}
   path="/privacy/"
+  {/* `WebPage.dateModified`, from the same derivation as this page's sitemap
+      `lastmod` - `src/lib/lastmod.ts`, backlog 219. No content entry backs this
+      page, so there is no `updatedDate` to pass; both signals read one map, so
+      they cannot disagree. */}
+  modifiedTime={lastmodFor('/privacy/')}
   breadcrumbs={[{ name: 'Privacy and cookies', path: '/privacy/' }]}
 >
   <Hero

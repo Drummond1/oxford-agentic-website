@@ -10,6 +10,7 @@ import { articleSchema, collectionPageSchema, faqSchema } from '../../lib/schema
 import { faqsFromQuestionHeadings } from '../../lib/faq';
 import { absoluteUrl } from '../../lib/site';
 import { ogPathFor } from '../../lib/og';
+import { lastmodFor } from '../../lib/lastmod';
 
 /** Guides — a flagged section (PRD §11). */
 export async function getStaticPaths() {
@@ -317,6 +318,12 @@ const guideFaqNode = guide ? faqSchema(guideFaqs, paths.guide(guide.data.slug)) 
       pageTitle="Practical AI guides for business leaders"
       description={GUIDES_INDEX_DESCRIPTION}
       path={paths.guides()}
+      {/* `WebPage.dateModified` for the hub only, from the same derivation as its
+          sitemap `lastmod` - `src/lib/lastmod.ts`, backlog 219. The detail branch
+          above passes the entry's own `updatedDate` and does not read this map.
+          No content entry backs the hub, so both of its signals read one map and
+          cannot disagree. */}
+      modifiedTime={lastmodFor(paths.guides())}
       ogImage={ogPathFor(paths.guides())}
       schemaNodes={[
         /*
