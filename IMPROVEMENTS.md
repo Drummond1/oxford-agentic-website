@@ -5696,6 +5696,35 @@ Status: `todo` · `blocked` (why) · `doing`
     - Also corrected: the 21 Dec 07:58 entry calls the Coding event page *"the last booking page on the
       site silent on it"*. It was not. The 20 January page was and still is, which is what 215 says.
 
+224. (**a brand-confusion record and a measurement note, not a page to write; found 23 Dec 2026 in the
+    19:58 UTC cycle, by a targeted probe**) - **an engine asked how a company pays for our 20 January day
+    sent the buyer to the University of Oxford's continuing-education team to request the invoice.** Asked
+    *"Oxford Agentic Bootcamp for Consultants 20 January 2027 - can my company pay by invoice or purchase
+    order instead of a card, who do I contact"*, it never reached `oxfordagentic.com`, answered off
+    `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s` - **both passed days** - said *"I didn't find a
+    confirmed email address for the bootcamp, so I haven't given one"*, inferred our terms from Oxford's
+    Lifelong Learning pages, and named `lifelong-learning.ox.ac.uk` / `conted.ox.ac.uk` as who to email.
+    - **There is nothing to write, and that was checked rather than assumed.** *"Can my organisation pay
+      by invoice? Yes - email hello@oxfordagentic.com and we will arrange it"* is published verbatim in
+      the FAQ of **both** `src/content/programmes/agentic-bootcamp-for-consultants.md` and
+      `src/content/events/oxford-agentic-bootcamp-for-consultants-cohort-1.md`, so it is inside a
+      `FAQPage` node on both built pages; the event page also prints it as an `assurance`; and
+      `email: hello@oxfordagentic.com` sits on the `Organization` node of every one of the 61 indexable
+      pages. The independence statement is on every page too. **The failure is reach, not copy.**
+    - **Why it is recorded as its own row.** It is the **fifth consecutive cycle** in which an engine
+      answers about a day of ours off a passed Luma listing (22 Dec 07:58, 22 Dec 19:58, 23 Dec 02:00,
+      23 Dec 07:58, 23 Dec 19:58), and the first in which the substitute authority is the institution
+      this site states on every page it is not affiliated with - on a **payment** question, which is the
+      last step before a booking. That is a sharper version of backlog 2b's argument than any position
+      reading: with no third-party route to the domain, the entity an engine reaches for is the one whose
+      name we share.
+    - **It does not reopen the `Organization.sameAs` remedy, it reprices it.** 2b is unchanged and still
+      needs Drummond: a LinkedIn Company Page or a real Luma **calendar** URL in `brand.social`. What this
+      row adds is that the cheapest version is now also the one that would stop a buyer being pointed at
+      the University of Oxford to pay us.
+    - **Deliberately not attempted:** nothing on the Luma side. Those listings are Drummond's and the loop
+      neither edits nor verifies them, and this sandbox's proxy refuses `luma.com` anyway.
+
 221. `done` 22 Dec 2026 (19:58 UTC cycle) - taken as that cycle's whole change, in the shape the item
     specified: the paragraph first, then the edge. **`why-in-person-beats-online-for-learning-ai` is now the
     first guide on this site whose `about` array names all four lines.** 5 of 236 built files moved, exactly
@@ -5813,6 +5842,108 @@ Status: `todo` · `blocked` (why) · `doing`
       question and it needs none: it answers that question four times over in plainer words.
 
 ## Shipped
+
+### 23 Dec 2026 (19:58 UTC cycle) - **NO SITE CHANGE SHIPPED, AND THE RECORD IS THE DELIVERABLE.** Four GEO axes, **all four new in kind** against an index rebuilt to 1,174 strings and read in full *before* the questions were chosen - which is the step the 14:00 cycle skipped and then recorded as its own process failure. All four uncited. **The targeted row is the finding: asked how a company pays for our 20 January day by invoice or purchase order, an engine never reached `oxfordagentic.com`, answered off `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s` - both passed - said *"I didn't find a confirmed email address for the bootcamp"*, and sent the buyer to the University of Oxford's continuing-education team to request the invoice.** That answer is published verbatim on **both** surfaces of that day, sits in a `FAQPage` node on both, is printed as an `assurance`, and `email: hello@oxfordagentic.com` is on the `Organization` node of all 61 indexable pages - **checked, not assumed, which is why no probe produced a change**. Recorded as backlog **224**: the fifth consecutive cycle of the passed-Luma pattern, and the first where the substitute authority is the institution every page of this site states it is not affiliated with. **Six structured-data censuses taken and all six closed with no change**, which is the other half of why nothing shipped
+
+**Board state.** HEAD arrived detached at `1445f1e`, which `git fetch` confirms is `origin/main`'s tip -
+and **rule 0's trap bit again, for the second cycle running**: the local `main` ref pointed at `990ccc9`,
+**eight** commits behind, so a plain `git checkout main` would have moved the tree backwards while
+reporting itself up to date. `main` was reset onto the arriving HEAD before anything was read. Tree clean
+on arrival and re-checked before the commit. **Deployment state read from the Actions API, because
+production cannot be read**: `oxfordagentic.com` is refused at CONNECT (HTTP 403) by this sandbox's egress
+proxy, as on every cycle since 12 October, and so are `luma.com` and `googletagmanager.com`. `Deploy to
+GitHub Pages` for `1445f1e` finished **success at 14:14:11 UTC**, `CI` green on the same SHA at 14:16:07,
+nothing queued and nothing in progress - five and a half hours clear of this cycle. **No event fact was
+read or touched**: no date, venue, capacity, price or availability.
+
+**Search Console: unavailable, and unchanged.** `seo-data/search-console-latest.json` and `.md` are absent
+from the tree; the freshest reading in `seo-data/` is still **4 December**. The export workflow stays green
+and exports nothing until `GSC_SERVICE_ACCOUNT_KEY` is set - STATE.md task 4 is the one item that unblocks
+rule 4. This cycle ran under rule 5. **No number was estimated or carried forward.**
+
+**No guide shipped, and the gate is the reason, measured rather than recalled.**
+`seo-data/guide-pipeline.md` holds **71 rows** (`grep -cE '^\| ?G-[0-9]+'`) and **not one is `READY`**:
+counting statuses directly, `grep -oE '\| (READY|NEEDS INPUT|CLOSED|DECLINED|KILLED)[ |]'` returns
+**68 `NEEDS INPUT` and nothing else**. Every queued row is waiting on a fact only Drummond holds. Guides
+published in the Monday-Sunday week of 21-27 December, by `publishDate`: **0**. The newest guide on the
+site still dates from **20 October**.
+
+#### Why nothing was taken, item by item, rather than as a shrug
+
+- **The two small-business task probes fail the winnability gate on the same shape.** Subscription-spend
+  auditing is held by no-code agent *vendors* writing about their own builders (MindStudio twice,
+  Taskade, Wordware, twin.so, two agent directories) plus UK SME trade press recycling one Fasthosts
+  figure. Credit-checking a new customer is held by **the bureaux themselves** - Creditsafe, Experian,
+  Equifax, Red Flag Alert - whose data is the thing the workflow would have to buy, which is also the
+  objection that killed the monthly-running-cost and paid-subscription rows: the honest answer runs
+  through a price this site does not publish.
+- **The public-sector probe is the one worth writing down and is still a decline, now closed in the
+  pipeline.** Its field is `gov.uk` twice (an algorithmic-transparency record, and the Redbox release
+  naming 5,330 officials at peak), `mojdigital.blog.gov.uk`, the Cabinet Office NDX catalogue, Cambridge
+  City Council on Liverpool's PlanAI, and the published AI guidance of Liverpool, Reading, Northampton
+  and Lancaster - institutional publishers on their own subject, which is the textbook decline. And the
+  field's own answer (*"use the assistant your organisation has approved, usually Copilot, and check what
+  you may upload"*) is axis 236's subject and is already answered on
+  `/guides/agentic-ai-for-public-sector-and-nhs-leaders/`. **No pipeline row**, because nothing is short
+  of our material.
+- **Six structured-data censuses, all six closed with no change, recorded so no later cycle re-derives
+  them.** Taken over the built tree because the payment probe suggested the booking path might be thin
+  machine-readably, and it is not:
+  1. **`eventStatus` across all nine event pages reads `EventScheduled`, including the five passed days,
+     and that is correct - do not "fix" it.** schema.org has no completed value; the vocabulary's four
+     alternatives are cancelled, postponed, rescheduled and moved-online, so `EventScheduled` means *went
+     ahead as planned*. `src/lib/schema.ts` says so in one line and the line is right.
+  2. **`offers.availability` is asserted only from an authored fact and the split is exactly right**:
+     `InStock` on the three days on sale (20 Jan, 28 Jan, 4 Mar) and **absent** on all five passed days.
+     A prior cycle removed a `SoldOut` fallback from past days for a written reason; nothing here
+     reopens it, and **`validThrough` was considered and declined** on the same file's rule - `validFrom`
+     was removed with the instruction to add it back only from a real Luma `valid_start_at`, and
+     stamping an end date on a past offer is the same shape of derivation.
+  3. **Every event page carries `sameAs` to its own Luma listing**, passed days included, so the graph
+     already connects `luma.com/oxfordagentic2` to a page of ours whose prose opens *"Took place on
+     Wednesday, 16 September 2026"*. There is no missing edge to add.
+  4. **The `Event` node on the nearest day on sale is complete**: `organizer` referencing the
+     Organization, `performer` resolving to real `Person` nodes, a full `PostalAddress` for Oxford North,
+     `startDate`/`endDate` with offsets, `superEvent` to the series, and `offers`.
+  5. **`Course` and `CourseInstance` on the Consultants programme page are complete too** - `provider`,
+     `teaches`, `audience`, `coursePrerequisites`, `courseMode`, and a `CourseInstance` carrying
+     `courseWorkload: PT8H`, both instructors, the venue and **its own `offers`**. An engine reading that
+     page for a "one-day course in Oxford" query is not short of a node.
+  6. **`llms.txt` and `llms-full.txt` are current and unambiguous.** All three on-sale days appear with
+     date, time and venue; all five passed days read *"Took place on …"*; the contact address and the
+     independence statement are both in the preamble. Nothing stale, nothing to correct.
+- **Two candidates from the standing prompt were checked and are already done.** `src/lib/home.ts` maps
+  to `/` alone in `scripts/indexnow-ping.mjs` (line 145), and `src/lib/llms.ts` is already in that
+  script's no-URL exclusion list (line 281) - which closes the seventh instance under backlog 212
+  without a cycle spending itself on it.
+- **Backlog 200 was the strongest live alternative and was left alone on its own rule.** The Consultants
+  line is now in the `relatedProgrammes` of **7 of 32** guides, having been worked in each of the last
+  two cycles. A third consecutive cycle of the same shape would have meant manufacturing the sentence
+  rather than finding one, and 193's rule is that a link is earned by the sentence it sits in.
+- **Nothing new for `outreach/review-list.md`.** The payment probe's field is Oxford's own departmental
+  pages and a Crown Commercial listing - neither is a route for us. The standing off-page asks under
+  backlog 2b (LinkedIn Company Page, a real Luma calendar URL, aggregator listings) are unchanged and
+  still the highest-value item on the whole list; **224 reprices them rather than adding to them**.
+
+#### Checks
+
+`npm ci` clean, then `npm run build` **exit 0** on the baseline: **70 pages**, internal link check,
+outbound link check and the JSON-LD/SEO schema checker all green, and all six date assertions pass. No
+second build was needed, because **no file under `src/` was touched**: the whole change set is
+`seo-data/geo-citations.md`, `seo-data/guide-pipeline.md` and this file. **No mobile and desktop
+inspection was run, and under rule 8 none was required** - a cycle that ships no page has no affected
+page to inspect. `scripts/indexnow-ping.mjs` maps all three touched files to **no URL**, so the deploy's
+IndexNow job will correctly skip, as it did for `4fbffdc`.
+
+#### For Drummond
+
+Five items now wait on one sentence each, and **four of the five are about the two days in January**:
+**203/209** (transfer and refund terms for 20 January - an engine filled that silence with nine Oxford
+departmental no-refund clauses), **215** (whether 20 January may say "a small group" like the other
+three), **222** (how to reach Oxford North and Jesus College - 12 pages name Oxford North and none says
+how to get there), **214** (the April budget-year buyer) and **207** (whether the Consultants day is, or
+is not, a route into selling AI consultancy). **224 is new tonight and is not a sentence - it is the
+off-page ask again**, now with a payment-stage failure behind it.
 
 ### 23 Dec 2026 (14:00 UTC cycle) - SHIPPED. **`who-should-take-the-seat` asks its question in its own title - "you, or someone in your team?" - and runs three tests that compare two candidates. For somebody who runs their own practice, or owns the small team, all three return the same name and the procedure ends without deciding anything, and the guide never said so.** That reader is the published audience of the day this site sells next, 28 days out. The new leaf `h2`, **"What if there is nobody else to send?"**, says the tests have finished early rather than failed, and that what is left to settle is not who goes but which day you book - then names the two days and the difference between them. **Every clause is already published**: "the same build-it-yourself day, a different working week", the proposals-clients-pipeline-invoices list and "people who run their own practice or a small team" are the Consultants page's own answer and capsule; "what you build is what you use the following week" is its "What do I need to bring?"; the date, venue and hours are typed on its event file. **Deliberately absent: a group size (backlog 215) and any transfer or cancellation promise, neither of which this site publishes for that line.** The `FAQPage` node goes **4 items to 5**, asserted on the built node, so the answer is reachable by an engine and not only by a reader. `relatedProgrammes` **2 to 3 of 32**; `<main>` inbound to the Consultants page **13 pages to 14, 6 guides to 7**. **5 of 236 built files differ, the file set is identical, exactly 2 sitemap URLs move, and those 2 are precisely what `indexnow-ping.mjs` maps this one file to.** Five probes, **none of them a new axis**, because this cycle fired before it rebuilt the index - recorded as the process failure it is
 
