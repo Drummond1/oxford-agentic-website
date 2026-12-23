@@ -11,7 +11,7 @@ capsule: >-
   build the next one. If all three point at you, go yourself.
 author: drummond-gilbert
 publishDate: "2026-10-19T14:15:00+01:00"
-updatedDate: "2026-12-09T20:00:00+00:00"
+updatedDate: "2026-12-23T14:00:00+00:00"
 # The closer was repointed on 9 December 2026. The 3 December sweep put this
 # paragraph into the past tense on the evening Cohort 4 ran, correctly, but left the
 # forward half of the sentence as "the events page carries the dates currently on
@@ -23,6 +23,7 @@ updatedDate: "2026-12-09T20:00:00+00:00"
 # programme page and two other guides.
 relatedProgrammes:
   - oxford-agentic-bootcamp
+  - agentic-bootcamp-for-consultants
 # The three bold paragraph leads under `## Three questions that settle most cases` were
 # promoted to `h3` here. They were already questions in everything but markup, the section's
 # own `h2` calls them "three questions", and a reader gets three scannable headings with
@@ -52,6 +53,28 @@ relatedProgrammes:
 # the self-funded axis probed on 16 November, whose field was training providers and universities:
 # this one is about whether you can act on the day, not about who pays for it. It is a leaf question
 # heading, so it publishes as a fourth `acceptedAnswer` through the mechanism documented above.
+# Added 23 December 2026: the `h2` "What if there is nobody else to send?", and the
+# `relatedProgrammes` line above it. This guide poses its question as "you, or someone in
+# your team", and its three tests compare two candidates. For somebody who runs their own
+# practice, or owns the small team, all three return the same name and the procedure ends
+# without deciding anything, which the guide never said. Evidence: the probe "I run a
+# one-person consultancy - should I take a day out of the business for AI training, there
+# is nobody else to send" returned 0 of 18 for this domain and the engine closed with "The
+# search didn't turn up anything written about your exact situation." The field is firms
+# selling AI help to consultants - one site holds three of the eighteen slots and another
+# three - and not one source is written for the person deciding whether to spend their own
+# working day. That reader is the published audience of the day this site is selling next.
+# Every clause of the new section is already published: "the same build-it-yourself day,
+# a different working week", the proposals-clients-pipeline-invoices list and "people who
+# run their own practice or a small team" are the Consultants programme page's own answer
+# and capsule; "what you build is what you use the following week" is its "What do I need
+# to bring?"; the date, venue and hours are typed on its event file. DELIBERATELY ABSENT:
+# a group size (backlog 215 - no number and no "small group" is published for that line)
+# and any transfer or cancellation promise, which this site has never published for it.
+# It is a leaf question heading, so it publishes as a fifth `acceptedAnswer` through the
+# mechanism documented above. Assert that on the built node, do not assume it.
+# Note for the date sweeper: this file now types "20 January", which is why `check-dates`
+# counts six source files rather than five.
 faqFromHeadings: true
 ---
 
@@ -110,6 +133,15 @@ The order is worth saying plainly, because it is the reverse of how this is usua
 If you can send two people, the programme page's own advice is to bring the same task, so the same workflow goes back to work with both of you - and teams do get more out of the day than individuals. Email hello@oxfordagentic.com and that can be arranged. It is also a better answer than sending one person this year and another next: two people who have built the same thing can keep it working between them.
 
 With one seat, the owner of the task goes, and you book an hour in the same week to be *shown the thing running*. Not a summary, not slides. If it cannot be demonstrated, it was not finished, and you want to know that in week one rather than in the quarter when you assumed it had been adopted.
+
+## What if there is nobody else to send?
+
+Then the three questions above stop being a comparison and turn into a description. Whose morning does the task eat, who can change how it is done on Monday, who will build the next one: in a practice you run on your own, or a small team you own, all three answer *you*, and they answer without an argument. That is not the test failing. It is the test finishing early, and what is left to settle is not who goes but which day you book.
+
+That is a real difference rather than a label. [The Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) is built for people inside organisations bringing one real task, which is why most of this guide is about choosing the right person to carry it. [The Oxford Agentic Bootcamp for Consultants and Small Business Owners](/bootcamps/agentic-bootcamp-for-consultants/) is the same build-it-yourself day arranged around a different working week - proposals, clients, pipeline, invoices and posting in your own voice - for people who run their own practice or a small team and already use AI day to day. The next one is on [Wednesday 20 January 2027 at Oxford North](/events/oxford-agentic-bootcamp-for-consultants-cohort-1/), 09:00 to 17:00.
+
+One thing does get harder on your own, and it is the check in the section above. With one seat in an organisation, the owner of the task goes and somebody books an hour in the same week to be shown the thing running. With nobody to show it to, that falls to you, and the published expectation for that day is the standard worth holding yourself to: what you build is what you use the following week. If it is not running by the Friday after, you want to know in week one rather than next quarter.
+
 
 ## The two ways this goes wrong
 

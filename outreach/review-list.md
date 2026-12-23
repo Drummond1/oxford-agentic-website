@@ -11,6 +11,35 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle. The standing Luma ask reaches its fourth consecutive reproduction, and this
+  one is the plainest yet: on an *unbranded* query, two listings for cohorts that ran three months ago are
+  the top two results and this site is nowhere.** 23 Dec 2026 (14:00 UTC cycle), from this cycle's probes in
+  `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid for, and no
+  account was made.** `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's
+  egress proxy, so nothing was read on either; this is what one search returned.
+  - **What is new.** Every earlier reproduction was a targeted ask that named our day. This one named
+    nobody: *"one day hands-on AI bootcamp for small business owners Oxford January 2027"*. The top two
+    results were `luma.com/oxfordagentic2` (Cohort 2, 16 September 2026) and `luma.com/k7c2rm5s`
+    (Cohort 1) - **both passed** - and no URL of this site appeared in eighteen slots. The engine then
+    described the day accurately off those listings (the format, Claude and Claude Code, the use-case
+    exercise, Drummond and the co-presenters) and said *"the search results don't show a January 2027 date
+    for it, so you'll need to check the event page for dates"*. It had the entity, described it correctly,
+    and never reached the entity's own site. It also offered Saïd's **AI Strategy and Leadership Programme,
+    starting 18 January 2027 at £10,000**, as the Oxford alternative.
+  - **What is being asked for, unchanged from the 07:58 entry below:** unpublish or clearly mark the passed
+    Luma listings, Cohort 1 and Cohort 2 (`luma.com/k7c2rm5s` and `luma.com/oxfordagentic2`), or point them
+    at the day on sale. Only Drummond can do it; the loop has no access and would not use it if it had.
+    Four reproductions in four cycles is the evidence, and the fourth shows it is not confined to buyers who
+    already know our name.
+  - **Nothing on our side is broken here and that was checked rather than assumed.** The 20 January date,
+    the Oxford North venue and the 09:00 to 17:00 hours are published on the event page, the programme page,
+    `/events/` and `/bootcamps/`, and the homepage and footer carry the next dates.
+  - **Surfaced and deliberately not filed as finds:** `lifelong-learning.ox.ac.uk` (six slots),
+    `conted.ox.ac.uk`, `enspire.ox.ac.uk`, `sbs.ox.ac.uk`, `oerc.ox.ac.uk` - Oxford's own competing
+    programmes, recorded as intelligence rather than as routes; and `score.org`, a US small-business
+    body with no UK listing surface. **`eventbrite.co.uk` appeared twice**, which is the listing route
+    already drafted in `outreach/submission-drafts.md` and still waiting only on Drummond's yes.
+
 - **No new host this cycle. The standing Luma ask reaches its third consecutive reproduction and a new
   kind of outcome: an engine put a *competitor's* programme in front of a buyer who had named ours. And
   one question only Drummond can answer: nothing on this site says how to reach any of our venues.**

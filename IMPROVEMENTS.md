@@ -5814,6 +5814,165 @@ Status: `todo` · `blocked` (why) · `doing`
 
 ## Shipped
 
+### 23 Dec 2026 (14:00 UTC cycle) - SHIPPED. **`who-should-take-the-seat` asks its question in its own title - "you, or someone in your team?" - and runs three tests that compare two candidates. For somebody who runs their own practice, or owns the small team, all three return the same name and the procedure ends without deciding anything, and the guide never said so.** That reader is the published audience of the day this site sells next, 28 days out. The new leaf `h2`, **"What if there is nobody else to send?"**, says the tests have finished early rather than failed, and that what is left to settle is not who goes but which day you book - then names the two days and the difference between them. **Every clause is already published**: "the same build-it-yourself day, a different working week", the proposals-clients-pipeline-invoices list and "people who run their own practice or a small team" are the Consultants page's own answer and capsule; "what you build is what you use the following week" is its "What do I need to bring?"; the date, venue and hours are typed on its event file. **Deliberately absent: a group size (backlog 215) and any transfer or cancellation promise, neither of which this site publishes for that line.** The `FAQPage` node goes **4 items to 5**, asserted on the built node, so the answer is reachable by an engine and not only by a reader. `relatedProgrammes` **2 to 3 of 32**; `<main>` inbound to the Consultants page **13 pages to 14, 6 guides to 7**. **5 of 236 built files differ, the file set is identical, exactly 2 sitemap URLs move, and those 2 are precisely what `indexnow-ping.mjs` maps this one file to.** Five probes, **none of them a new axis**, because this cycle fired before it rebuilt the index - recorded as the process failure it is
+
+**Board state before anything was touched.** HEAD arrived detached at `4fbffdc`, which a `git fetch`
+confirms is `origin/main`'s tip - but **rule 0's trap bit again**: the local `main` ref still pointed at
+`990ccc9`, seven commits behind, so a plain `git checkout main` would have moved the tree backwards while
+reporting itself up to date. `main` was reset onto the arriving HEAD before anything was read. Tree clean
+on arrival and re-checked immediately before the commit. **Deployment state is read from the Actions API,
+because production cannot be read**: `oxfordagentic.com` is refused at CONNECT (HTTP 403) by this sandbox's
+egress proxy, as on every cycle since 12 October, and so are `luma.com` and `googletagmanager.com`. The two
+`Deploy to GitHub Pages` runs for `4fbffdc` both finished **success**, the later at **09:55:19 UTC**, four
+hours before this cycle; `CI` is green on the same SHA; nothing queued and nothing in progress. **Neither
+deploy's `indexnow` job ran** - both were skipped, correctly, because that commit touched `IMPROVEMENTS.md`
+only, which the script maps to no URL. That also means **no `build.txt` poll proves this SHA is live**, and
+the honest statement is that the deploy jobs succeeded rather than that production was observed. **No event
+fact was read or touched**: no date, venue, capacity, price or availability.
+
+**Search Console: unavailable, and unchanged.** The `Search Console export` workflow last ran **green at
+12:35 UTC today and exported nothing**, which is what it does until `GSC_SERVICE_ACCOUNT_KEY` is set.
+`seo-data/search-console-latest.json` and `.md` are absent from the tree. The freshest reading in
+`seo-data/` is still **4 December**. **STATE.md task 4 is the one item that unblocks rule 4.** This cycle
+ran under rule 5. **No number was estimated or carried forward.**
+
+**No guide shipped, and the gate is the reason.** `seo-data/guide-pipeline.md` holds **71 rows after this
+cycle's addition and not one is `READY`** (counted directly, `grep -cE '^\| ?G-[0-9]+'`, and
+`grep -c "READY |"` reads 0). A queue with no `READY` row means no guide ships. Guides published in the
+Monday-Sunday week of 21-27 December, by `publishDate`: **0**. The newest guide on the site still dates
+from **20 October**.
+
+#### What was taken, and why a section rather than a guide
+
+- **The defect is in a page we own, and it is structural rather than cosmetic.** This guide's decision
+  procedure is three questions - whose morning does the task eat, who can change how it is done on Monday,
+  who will build the next one - built to separate two candidates. Run them as an owner-operator and they
+  return the same name three times. The guide had no sentence acknowledging that, so the reader it leaves
+  with nothing is precisely the buyer of the **20 January** day.
+- **The probe that found it is a re-probe, not a find, and that is the honest framing.** The solo-buyer
+  axis has been probed three times before - the freelancer-or-solo-consultant row, the
+  solo-founder-with-no-team row and the one-person-business group-versus-one-to-one row - and came back
+  **No** on all three. This is the **fourth consecutive absence**, against a fourth distinct field
+  (AI-consulting vendors, one site holding three of eighteen slots and another three), with the engine
+  closing *"the search didn't turn up anything written about your exact situation."* What made it
+  actionable this time is the site, not the field.
+- **It does not re-open the 13 September consultancy decision, and that was checked rather than assumed.**
+  The 24 November cycle declined the one-person row *"AI training for a one person business, is a group
+  workshop worth it or should I get one to one help"* because its field's honest answer argues for
+  one-to-one help, which is the consultancy question Drummond reserved. This section argues for neither
+  kind of help: it says which of our two published days fits, and links both.
+- **What may be said was decided by what is already published**, and the mapping was written into the
+  file's frontmatter before the prose:
+
+| clause in the new section | where it comes from |
+|---|---|
+| "the same build-it-yourself day arranged around a different working week" | the Consultants page's "How is this different?" answer |
+| "proposals, clients, pipeline, invoices and posting in your own voice" | that answer, verbatim |
+| "people who run their own practice or a small team and already use AI day to day" | that page's capsule, verbatim |
+| "built for people inside organisations bringing one real task" | the same answer's other half |
+| "Wednesday 20 January 2027 at Oxford North", "09:00 to 17:00" | that day's event file and its "Where and when is it held?" |
+| "what you build is what you use the following week" | its "What do I need to bring?", verbatim |
+
+- **Three things were deliberately left out, and each would have been a new claim.** A group size, because
+  **backlog 215** records that no number and no "small group" is published for this line. Any transfer or
+  cancellation promise, which this site has never published for that day - the same restraint the 07:58
+  cycle exercised this morning on the same line. And anything about what happens after the day, which no
+  programme page on this site publishes for any line (measured: `after the day`, `afterwards`,
+  `follow-up`, `30 days`, `alumni` and `weeks after` all count **0** on the Agentic and Second Brain
+  programme pages).
+
+#### Checks
+
+`npm ci`, then `npm run build` green on the baseline and green again on the change - **exit 0** both
+times. At the final state: **70 pages built**, **3,817 internal links across 72 pages resolve** (3,813
+before; the three new prose links and the new programme card), schema **72 pages valid** with 27 `Event`
+nodes, **26 `FAQPage` nodes**, **157** offset-bearing publication dates, **1,752** resolving graph
+references (1,750 before), 62 breadcrumb trails, all titles and descriptions unique, and **all six date
+assertions pass**. Internal and outbound link checks green.
+
+**The typed-date count moves 5 to 6 on purpose, and the file is named.** `check-dates.mjs` now lists
+`src/content/guides/who-should-take-the-seat.md` among the source files typing "20 January", because its
+new paragraph does. That list exists so the morning sweeper knows where the prose to rewrite lives, so the
+increase is the mechanism working rather than a regression - and the frontmatter says so in one line, for
+whoever sweeps on 21 January.
+
+**The `FAQPage` node was asserted, not assumed.** Parsed out of both built trees: **4 items before, 5
+after**, the four existing question and answer strings byte-identical, and the fifth is
+*"What if there is nobody else to send?"* with the new section's three paragraphs as its `acceptedAnswer`.
+That is the GEO half of this change: an answer-engine can quote it without reading the page.
+
+**Footprint measured, not asserted.** Both trees built and all 236 files hashed: **the file set is
+identical and 5 differ** - the guide page, `guides/index.html`, `llms-full.txt`, `sitemap-0.xml` and
+`sitemap-index.xml`. `guides/index.html` is **byte-identical once its `dateModified` is normalised**, so
+no card, eyebrow or ordering moved on a hub that ranks 32 cards. `llms-full.txt` differs on 11 lines, the
+guide's `Updated:` line and the three new paragraphs. The sitemaps were parsed and compared URL by URL:
+**61 URLs before and after, the set identical, and exactly 2 move** -
+`/guides/who-should-take-the-seat/` (9 Dec 20:00 → 23 Dec 14:00) and `/guides/` (max-of-children,
+23 Dec 08:00 → 23 Dec 14:00).
+
+**The IndexNow submission for this commit is 2 URLs for 2 moved pages, and 212 gains no instance.**
+`scripts/indexnow-ping.mjs --dry-run` on the changed guide returns exactly
+`/guides/who-should-take-the-seat/` and `/guides/`. The other three files in this commit -
+`IMPROVEMENTS.md`, `seo-data/` and `outreach/` - are in the script's never-changed-a-page list.
+
+**Screenshots read rather than merely taken.** Headless Chromium against a local server of the built tree,
+**6 page-width loads** - the guide and `/guides/` at 375, 768 and 1280px: **status 200 everywhere, zero
+document-level and zero element-level horizontal overflow under `<main>`, zero images without `alt`, zero
+links without an accessible name, exactly one `<h1>` in `<main>`, and zero duplicate element `id`s** (the
+axis the 09:00 cycle opened this morning). The only console errors at any width are `googletagmanager.com`
+refused by this session's egress proxy, not the pages. The new section and the "Which bootcamp this leads
+to" block were then read at 2x at 375 and 1280: the heading sets on two lines at 375 without an orphan,
+the two-line link to the Consultants page wraps cleanly, the house spaced hyphen survives the markdown,
+and the card block now carries both days with the Consultants line's own `shortPitch`.
+
+#### Five probes, no new axis, and the process failure is the more useful record
+
+**This cycle chose its questions from the site's own guides and FAQs and fired them before rebuilding the
+axis index, which is the exact failure `geo-citations.md`'s header exists to prevent.** The index was then
+rebuilt and read in full: **1,169 distinct strings, verdicts 1,152 / 30 / 6**, reproducing that file's
+header exactly, the third cycle running to owe it no correction. Checked against it afterwards, **all five
+had been worked already**. It now reads **1,174**, verdicts **1,157 / 30 / 6**: five new strings, zero new
+axes. Recorded rather than tidied away, and the lesson is one line - a re-probe is only worth firing when
+it is *chosen* as one.
+
+- **The passed-Luma pattern reproduces for a fourth cycle, and for the first time on an unbranded query.**
+  Asked plainly for a one-day hands-on AI bootcamp for small business owners in Oxford in January 2027, an
+  engine returned `luma.com/oxfordagentic2` (Cohort 2, passed) and `luma.com/k7c2rm5s` (Cohort 1, passed)
+  as its **top two**, with no URL of this site in eighteen slots. It then described the day accurately off
+  those listings and said *"the search results don't show a January 2027 date for it."* Every earlier
+  reproduction was a buyer who had typed our name; this one had not. Appended to the standing
+  `outreach/review-list.md` ask, which is unchanged.
+- **Three rows declined, each for a stated reason.** Post-training retention: uncited and the field is
+  genuinely blank on the AI-specific version, but the searcher is an L&D buyer and, decisively, **this site
+  publishes nothing about what happens after a day**, so the honest answer would be written from memory -
+  queued as `G-71` with the one input it needs. Proposals in your own voice: uncited over a farm field
+  (eight of eighteen slots one blog re-cut), but it is the intersection of two rows already on file, so it
+  was noted on `G-03` rather than given a row. What to automate first: **closed outright** - a vendor wall
+  seven slots deep, and `how-to-choose-your-first-agentic-task` has answered it well since July. That last
+  one is the week's fifth instance of reach rather than coverage.
+
+#### Backlog movement
+
+**200 moves and stays `todo`.** Its own stated settling condition is "a cycle finding a sentence in another
+guide that genuinely wants that day behind it", and this is the fourth cycle to find one, after
+`when-ai-executive-cohorts-run` (16 Dec) and `where-the-human-goes-in-an-agentic-workflow` (17 Dec) and the
+copy job on `questions-to-ask-before-booking-ai-training` (07:58 today). `<main>` inbound to
+`/bootcamps/agentic-bootcamp-for-consultants/` goes **13 pages to 14, 6 guides to 7**, against **39 and 25**
+for the Agentic page, so the imbalance the item measures is still wide and the item stands. **Its one named
+remainder is unchanged**: the positioning sentence in `what-you-can-build-in-one-day-with-ai`, which four
+cycles have now declined. **215 is cited rather than argued with**, as the 09:00 cycle asked. **212 gains
+nothing**: this submission is 2 URLs for 2 moved pages. **201 and 212's handed-over remainders are already
+done and were checked rather than re-pitched** - `src/lib/llms.ts` and `src/pages/og/[key].png.ts` are both
+in `indexnow-ping.mjs`'s never-changed-a-page list as of 20 December, and the ledger text under those items
+predates it. **222 is unchanged** and still `blocked` on Drummond.
+
+**Two censuses with nothing to report, recorded so the next cycle need not re-derive them.** No sitemap URL
+is an **orphan**: inbound `<main>` links per URL run from **1** (the eight team profiles and `/about/`,
+each correctly reached from its hub) upwards over all 61, so nothing is discoverable by sitemap alone. And
+the **homepage's meta description naming 28 January rather than the nearer 20 January is deliberate**, not a
+staleness bug: `src/pages/index.astro` picks the next *Agentic* cohort on purpose, because the sentence it
+dates is the Agentic day's promise, and the file's own comment argues it at length. Neither is a defect.
+
 ### 23 Dec 2026 (09:00 UTC cycle) - NO SITE CHANGE. Six measurement axes over all 71 built pages, **four of them new to this file**, and every one came back clean: **0 duplicate element `id`s** across 213 page-width loads, **every `<nav>` on every page carrying its own accessible name** (2 to 4 per page, 100% labelled), **one open disclosure and no more on all 16 FAQ pages**, and **158 typographic apostrophes against 2 straight ones**, both of the two on the unlisted voice pages the loop does not touch. The clipped-text and sub-24px target readings reproduce the three deliberate classes already on file and add no fourth. **The one real asymmetry this cycle found - the Consultants line silent on group size on both its surfaces - is backlog 215, raised on 20 December and needing one sentence from Drummond**, and the 07:58 cycle this morning restated the reason in its own commit message 44 minutes before this cycle started. **0 of 236 built files changed, 0 public URLs, 0 IndexNow submissions**
 
 **Board state before anything was touched.** HEAD arrived detached at `6563034`, which the Actions API
