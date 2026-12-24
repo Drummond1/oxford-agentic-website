@@ -11,6 +11,41 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle, and the standing Luma ask reproduces for a sixth consecutive cycle in a form
+  that is worse than a wrong fact: an engine told a buyer how *our* 20 January day is run, off a listing for a
+  day that ran on 16 September.** 24 Dec 2026 (01:58 UTC cycle), from this cycle's targeted probe in
+  `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid for, and no
+  account was made.** `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's egress
+  proxy, so nothing was read on either; this is what one search returned.
+  - **Counting note, so the two records agree.** This is the sixth cycle of the pattern (22 Dec 07:58,
+    22 Dec 19:58, 23 Dec 02:00, 23 Dec 07:58, 23 Dec 19:58, tonight) and the **fifth entry of the series on
+    this list**: the 19:58 cycle of 23 December recorded its reproduction in `IMPROVEMENTS.md` and the
+    citation log and did not open a row here, so the entry below it still reads "fourth".
+  - **What is new.** The five earlier reproductions had an engine take a *fact* off a passed listing - a
+    venue, a date, a spots-remaining figure. Asked how many people are in the room on 20 January and how much
+    individual help a buyer gets, this one took a *characterisation of the day*: *"The listing says the day is
+    run in small groups, with each participant building a working agentic workflow."* True of the September
+    cohort, never said by this site of 20 January. It gave the venue as Worcester College and then St Anne's
+    for a day at **Oxford North**, wrote *"neither result shows the date"*, and closed by sending the buyer to
+    `luma.com/oxfordagentic2` to ask.
+  - **What is being asked for, unchanged:** unpublish or clearly mark the passed Luma listings, Cohort 1 and
+    Cohort 2 (`luma.com/k7c2rm5s` and `luma.com/oxfordagentic2`), or point them at the day on sale. Only
+    Drummond can do it; the loop has no access and would not use it if it had.
+  - **And one thing on our side is genuinely missing, which is new against the last five entries.** On
+    invoicing, venue and availability the answer was published and only the reach failed. Group size is not
+    published anywhere on the Consultants line, on either surface - that is backlog 215, it needs one sentence
+    from Drummond, and tonight is the first time the cost of the silence has been measured on a named day
+    27 days out.
+  - **Surfaced and deliberately not filed as finds:** `hostinger.com`, `godaddy.com`, `names.co.uk`,
+    `siteground.com`, `lcn.com` (hosting vendors, no listing surface for a one-day Oxford course);
+    `happyscribe.com`, `notta.ai`, `fellow.ai`, `bookipi.com` (meeting-tool vendors, same reason). Every other
+    host returned across the four probes - `lilachbullock.com`, `maven.com`, `governmentevents.co.uk`,
+    `aiaware.io`, `brainstation.io`, `generalassemb.ly`, `citylit.ac.uk`, `training.cam.ac.uk`,
+    `globalknowledge.com` - **is already on this list**, checked by name before writing this, so nothing is
+    duplicated. `sbs.ox.ac.uk`, `lifelong-learning.ox.ac.uk`, `conted.ox.ac.uk`, `oerc.ox.ac.uk` and
+    `imperial.ac.uk` are Oxford's and Imperial's own competing programmes, recorded as intelligence rather
+    than as routes.
+
 - **No new host this cycle. The standing Luma ask reaches its fourth consecutive reproduction, and this
   one is the plainest yet: on an *unbranded* query, two listings for cohorts that ran three months ago are
   the top two results and this site is nowhere.** 23 Dec 2026 (14:00 UTC cycle), from this cycle's probes in
