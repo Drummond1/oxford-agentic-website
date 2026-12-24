@@ -11,6 +11,49 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host this cycle, and the standing Luma ask reproduces for a seventh consecutive cycle - this time
+  the engine said the shape of our 20 January day did not exist anywhere, while that day's own page
+  publishes it.** 24 Dec 2026 (07:58 UTC cycle), from this cycle's targeted probe in
+  `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid for, and no
+  account was made.** `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's egress
+  proxy (HTTP 403), so nothing was read on either; this is what one search returned.
+  - **Counting note, so the two records agree.** Seventh cycle of the pattern (22 Dec 07:58, 22 Dec 19:58,
+    23 Dec 02:00, 23 Dec 07:58, 23 Dec 19:58, 24 Dec 01:58, this one) and the **sixth entry of the series on
+    this list**, because the 19:58 cycle of 23 December recorded its reproduction in `IMPROVEMENTS.md` and
+    the citation log without opening a row here.
+  - **What is new.** Asked *"what happens on the day hour by hour, how much of the day is building"* for the
+    20 January day, the engine opened *"I couldn't find an hour-by-hour agenda for a 20 January 2027 Oxford
+    Agentic Bootcamp"*, then built its whole answer from `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s` -
+    **both passed** - dated our January day **21 July 2026** off the second of them, wrote *"Listings name
+    both Worcester College and St Anne's College, so the venue is unclear"* for a day at **Oxford North**,
+    and closed by telling the buyer to email the hosts. **Our own page publishes a four-block agenda, the
+    hours and the venue**, so on this one the passed listings did not merely answer instead of us - they
+    answered that there was nothing to answer.
+  - **What is being asked for, unchanged:** unpublish or clearly mark the passed Luma listings, Cohort 1 and
+    Cohort 2 (`luma.com/k7c2rm5s` and `luma.com/oxfordagentic2`), or point them at the day on sale. Only
+    Drummond can do it; the loop has no access and would not use it if it had. The second standing ask is
+    backlog 2b: a LinkedIn Company Page or a real Luma **calendar** URL in `brand.social`, which is still
+    the only third-party identity the `Organization` node lacks.
+  - **One competitive note worth Drummond's eye, recorded as intelligence rather than as a route.** Two UK
+    providers publish a **pre-workshop scoping call** as part of the booking - `fasttrackimpact.com` (*"a
+    pre-workshop scoping call to tailor delivery to your team"*) and `innovationvisual.com` (a planning call
+    to agree the agenda and pick priority business areas). Whether a prospective attendee here can have that
+    conversation before booking is guide-pipeline row **G-23**, open and unanswered.
+  - **Surfaced and deliberately not filed as finds:** `uea.ac.uk`, `lboro.ac.uk`, `leicestercollege.ac.uk`,
+    `lsbu.ac.uk`, `activatelearning.ac.uk`, `events.hertfordshire.gov.uk` (institutional course providers,
+    no listing surface for an independent one-day Oxford course); `flane.co.uk`, `stan.store`,
+    `informaconnect.com`, `amanet.org` (commercial training sellers, same reason); `gist.github.com`
+    (unrelated). Every other host returned across the four probes - `training.cam.ac.uk`, `citylit.ac.uk`,
+    `brainstation.io`, `generalassemb.ly`, `meetup.com`, `eventbrite.co.uk`, `cim.co.uk`, `jellyfish.com`,
+    `ucl.ac.uk`, `applytosupply.digitalmarketplace.service.gov.uk`, `lilachbullock.com`, `allai.events`,
+    `planomato.com`, `enspire.ox.ac.uk` - **is already on this list or in
+    `outreach/off-page-listings.md`**, checked by name before writing this, so nothing is duplicated.
+    `sbs.ox.ac.uk`, `lifelong-learning.ox.ac.uk`, `conted.ox.ac.uk`, `jbs.cam.ac.uk`,
+    `business-school.ed.ac.uk` and `imperial.ac.uk` are competing university programmes, recorded as
+    intelligence rather than as routes. `luma.com/gaj3xmqt` is a competitor's own Luma listing, surfaced on
+    the franchise probe, and is noted only because it is further evidence that Luma listings rank on this
+    kind of query.
+
 - **No new host this cycle, and the standing Luma ask reproduces for a sixth consecutive cycle in a form
   that is worse than a wrong fact: an engine told a buyer how *our* 20 January day is run, off a listing for a
   day that ran on 16 September.** 24 Dec 2026 (01:58 UTC cycle), from this cycle's targeted probe in

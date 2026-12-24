@@ -5738,6 +5738,53 @@ Status: `todo` · `blocked` (why) · `doing`
     - **Deliberately not attempted:** nothing on the Luma side. Those listings are Drummond's and the loop
       neither edits nor verifies them, and this sandbox's proxy refuses `luma.com` anyway.
 
+225. `blocked` (**needs Drummond, and this one is about money rather than copy**; found 24 Dec 2026 in the
+    07:58 UTC cycle, by a census over the built tree) - **this site publishes an unqualified transfer
+    promise on its most-cited page, and three cycles have declined to repeat it on the day it is least
+    certain to cover, on the stated ground that it "has never been published" for that day. It has.**
+    - **The measurement.** `not refundable` appears on **7 indexable pages**: `/`,
+      `/bootcamps/oxford-agentic-bootcamp/`, `/bootcamps/second-brain-bootcamp/`,
+      `/bootcamps/agentic-coding-bootcamp/`, `/events/oxford-agentic-bootcamp-cohort-5/`,
+      `/events/oxford-agentic-coding-bootcamp-cohort-2/` and
+      `/guides/getting-an-ai-bootcamp-approved/`. On the homepage it reads, in the `FAQPage` node and in
+      the visible list, *"Tickets are not refundable, but your place moves to a future date at no charge -
+      just let us know."* **There is no carve-out anywhere**, and the answer two places above it in the
+      same list names the 20 January day by date: *"The consultants and small business owners day
+      (20 January 2027) and the Coding Bootcamp (4 March 2027) are at Oxford North."* A reader or an engine
+      taking the homepage FAQ as the site's answer gets the promise applied to that day.
+    - **And the site disagrees with itself on the same question.**
+      `/guides/questions-to-ask-before-booking-ai-training/` is careful - *"The Agentic, Second Brain and
+      Coding days answer question 9 the same way: places are not refundable, but if the date stops working
+      your place transfers to a future date at no charge"* - naming three days and excluding the fourth,
+      which is the 23 Dec 07:58 cycle's own deliberate wording. `/guides/getting-an-ai-bootcamp-approved/`
+      states it flat, for everybody: *"Places are not refundable, but a place transfers to a future date at
+      no charge."* Two guides, one question, two scopes.
+    - **Meanwhile `/bootcamps/agentic-bootcamp-for-consultants/` and
+      `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` say nothing at all**: `refund`,
+      `transfer` and `cancel` each count **0** on both built pages. That line is the only one of four whose
+      programme page omits the answer, and its day is the **next one on sale, 27 days out**.
+    - **Why the loop cannot settle it, in either direction, and must not try.**
+      - Writing the promise onto the Consultants pages would be a commercial undertaking on a specific,
+        co-delivered day. The 16 Dec note in that event file says so in its own words - *"A transfer
+        promise is a commercial undertaking, and this site has never published one for 20 January"* - and
+        the only part of that sentence this row corrects is the second half.
+      - Adding a carve-out to the homepage would be **withdrawing a published promise**, which is worse:
+        it would tell every reader the terms differ, which is itself an unverified claim, on the page a
+        buyer is most likely to have read before booking.
+      - A hedge (*"each bootcamp page gives its own terms"*) implies the terms differ and weakens a
+        promise without establishing anything. Rejected on sight.
+    - **What is needed is one sentence, and it decides which of two one-line edits happens.** Either
+      *"the same transfer terms apply to 20 January"* - in which case the answer goes on both Consultants
+      surfaces verbatim, the booking-checklist guide's "three days" becomes four, and the thing is closed -
+      or *"they do not"*, in which case the homepage answer and
+      `getting-an-ai-bootcamp-approved` need the carve-out the checklist guide already has.
+    - **Standing decisions this does not touch.** "No refunds" is settled and published (13 Sept 2026);
+      only the transfer half is in question. VAT is untouched. No price is involved. Nothing was changed on
+      any page this cycle.
+    - **Related, and deliberately not merged:** backlog 215 (group size on the Consultants line, one
+      sentence) and 217. All three are one-sentence asks on the same day on sale; this is the only one of
+      the three where the silence sits **against** something the site already promises elsewhere.
+
 221. `done` 22 Dec 2026 (19:58 UTC cycle) - taken as that cycle's whole change, in the shape the item
     specified: the paragraph first, then the edge. **`why-in-person-beats-online-for-learning-ai` is now the
     first guide on this site whose `about` array names all four lines.** 5 of 236 built files moved, exactly
@@ -5855,6 +5902,66 @@ Status: `todo` · `blocked` (why) · `doing`
       question and it needs none: it answers that question four times over in plainer words.
 
 ## Shipped
+
+### 24 Dec 2026 (07:58 UTC cycle) - **NO SITE CHANGE SHIPPED, AND THE RECORD IS THE DELIVERABLE.** Four GEO axes, **all four new in kind** against an index rebuilt to 1,186 strings and read in full *before* the questions were chosen - the sixth cycle running for which that is true. All four uncited. **The targeted row reproduces the passed-Luma pattern for a seventh consecutive cycle and is the first in which the thing the engine said did not exist is demonstrably on the page it never reached**: asked what happens hour by hour on 20 January and how much of the day is building, it answered off `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s` - both passed - dated our January day **21 July 2026**, said *"Listings name both Worcester College and St Anne's College, so the venue is unclear"* for a day at **Oxford North**, and sent the buyer to email the hosts; that day's own event page publishes a four-block agenda, 09:00-17:00 and the venue, carries all of it in its `EducationEvent` node, and `llms-full.txt` reproduces the agenda verbatim at lines 362-365. **The cycle's real finding is on our side and is not a copy gap: the homepage publishes an unqualified transfer promise that covers a day the site's own notes say it has never covered, and two guides state the same term at two different scopes. Opened as backlog 225 - it needs one sentence from Drummond and it is about money.** **Thirteen measurement axes over the built tree and all thirteen closed with no change. 0 of 236 built files changed, 0 public URLs, 0 IndexNow submissions**
+
+**Why nothing shipped.**
+
+- **The guide queue has no `READY` row.** 78 candidates in `seo-data/guide-pipeline.md`, every one
+  `NEEDS INPUT`. Per that file's own rule, a queue with no `READY` row means no guide ships. New guides
+  published in the Monday-Sunday week of 21-27 Dec 2026 (Europe/London): **0**.
+- **Thirteen measurement axes over the 61 indexable pages of the built tree, and every one came back clean.** Sitemap
+  and file parity (61 URLs, 0 missing files); **0 duplicate `<title>`s and 0 duplicate meta descriptions**;
+  0 pages missing a title, description or canonical; **0 canonical mismatches against the page's own
+  sitemap URL**; **exactly one `<h1>` on all 61**; 0 descriptions over 160 characters and 0 titles over 65;
+  `FAQPage` item count equal to the visible disclosure count on all 14 pages that use disclosures, with the
+  12 guides carrying a `FAQPage` correctly derived from headings instead; **0 pages missing an `og:image`
+  and 0 `og:image` URLs pointing at a file that does not exist**; **0 `<img>` without `alt` and 0 without
+  both `width` and `height`** across all 61; and the `EducationEvent` node of all 9 event pages consistent
+  on `eventStatus`, `eventAttendanceMode`, `sameAs` and `offers` - **`availability: InStock` on exactly the
+  three days on sale and on none of the six that have passed**. The internal-link census found **no
+  orphan**: every indexable page but `/privacy/` is reached from another page's `<main>`, and `/privacy/`
+  is footer-only by standing decision.
+- **Two facts could not be read at all this cycle, and both are the sandbox rather than the site.**
+  `oxfordagentic.com` and `luma.com` are each refused at CONNECT by this session's egress proxy (HTTP 403),
+  `oxfordagentic.com` as it has been on every cycle since 12 October. So no event fact was verifiable
+  against Luma, and no event fact was touched. Production state was established instead from the Actions
+  API: `95850d5` is live, its Deploy run completed **success** on all three jobs, and its `indexnow` job's
+  **"Confirm this commit is live"** step passed - which is GitHub's own runner fetching
+  `https://oxfordagentic.com/build.txt` and finding the pushed SHA.
+- **Backlog 200's named remainder was declined a fourth time, on its own terms.** 200 asks for a positioning
+  sentence in `what-you-can-build-in-one-day-with-ai` reconciling that guide's "one workflow in a day"
+  argument with the Consultants day's published promise of six skills and two workflows. Three cycles have
+  called that a call about our own products rather than a link-graph repair. It still is.
+- **Known candidate 1 from the standing brief is already closed, and was checked rather than assumed.**
+  `src/lib/home.ts` is in `SINGLE_PAGE_SOURCES` in `scripts/indexnow-ping.mjs`, mapped to `/` alone, so a
+  homepage FAQ edit no longer submits the whole sitemap. Known candidate 2 is also clean: the build's date
+  gate reports **61 indexable pages carry no passed cohort date written as upcoming**, across 6 past
+  cohorts.
+
+**The transfer-terms finding, because it is the part worth reading twice.** `/` says, in its `FAQPage`
+node and in the visible list, *"Tickets are not refundable, but your place moves to a future date at no
+charge - just let us know."* There is no carve-out on it anywhere, and the answer two places above it in
+the same list names 20 January 2027 by date. `/guides/getting-an-ai-bootcamp-approved/` states the same
+term flat. `/guides/questions-to-ask-before-booking-ai-training/` states it for **three** named days and
+deliberately excludes the fourth. And both Consultants surfaces say nothing: `refund`, `transfer` and
+`cancel` each count **0** on the programme page and on the event page that takes the booking for the
+nearest day on sale. The loop may not extend a commercial promise onto a named day, and may not withdraw
+one from the homepage. One sentence from Drummond decides which one-line edit happens. Backlog 225.
+
+**Off-page.** No new host. The seventh consecutive reproduction of the passed-Luma ask is recorded in
+`outreach/review-list.md`; nothing was contacted, submitted, claimed, signed up for or paid for, and no
+account was made. Every host returned across the four probes was checked by name against
+`outreach/review-list.md`, `outreach/off-page-listings.md` and this file before writing: the new ones -
+`uea.ac.uk`, `lboro.ac.uk`, `flane.co.uk`, `fasttrackimpact.com`, `events.hertfordshire.gov.uk`,
+`leicestercollege.ac.uk`, `stan.store` - are competing providers or vendors with no listing surface for a
+one-day Oxford course, so none is filed as a find. `allai.events` and `planomato.com` both surfaced again
+carrying our own events and are already on the list.
+
+**Search Console: unavailable from the cloud.** No export newer than `seo-data/2026-12-04-search-console.md`
+exists in `seo-data/`, and both pages that reading named were worked on 4 December
+(`agentic-ai-for-finance-teams` at 16:30, `scout-drafter-reviewer-pattern` at 20:00). `/events/` keeps its
+standing "leave it" at position 13.2. STATE.md task 4 is still the one-time unblock.
 
 ### 24 Dec 2026 (01:58 UTC cycle) - **NO SITE CHANGE SHIPPED, AND THE RECORD IS THE DELIVERABLE.** Four GEO axes, **all four new in kind** against an index rebuilt to 1,178 strings and read in full *before* the questions were chosen - the fifth cycle running for which that is true. All four uncited. **The targeted row reproduces the passed-Luma pattern for a sixth consecutive cycle and turns it into something this log has not recorded: an engine did not take a *fact* off a passed listing, it took a *characterisation of how our day runs*.** Asked how many people are in the room on 20 January and how much one-to-one help a buyer gets, it never reached `oxfordagentic.com`, answered off `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s` - both passed - wrote *"The listing says the day is run in small groups"*, gave the venue as Worcester College and then St Anne's for a day at **Oxford North**, and sent the buyer to the September listing to ask. **And unlike the five before it, this one is not purely a reach failure: group size is published nowhere on the Consultants line, so the sentence the engine put in our mouth is one the loop still may not write.** Recorded as new evidence under backlog **215**, which needs one sentence from Drummond and is now the open item with the clearest measured cost. **Six technical censuses taken over the built tree and all six closed with no change**, which is the other half of why nothing shipped. **0 of 236 built files changed, 0 public URLs, 0 IndexNow submissions**
 
