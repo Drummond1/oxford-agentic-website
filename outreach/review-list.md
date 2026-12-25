@@ -11,6 +11,30 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **The standing Luma ask narrows: for the first time a targeted question about one of our days reached the
+  *live* Luma page, with the hours and address right. The two passed listings are still what the other two
+  days reach.** 25 Dec 2026 (07:58 UTC cycle), from this cycle's two targeted probes in
+  `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid for, and no
+  account was made.** `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's egress
+  proxy (HTTP 403), and `luma.com` does not resolve for the fetch tool either, so nothing was read on either;
+  this is what two web searches returned.
+  - **The good half.** Asked the day's logistics for **28 January** (Agentic, Jesus College), the engine's
+    first result was **`luma.com/oxfordagentic5`**, and it read *"9:00 AM to 5:00 PM"* and *"Turl St, Oxford
+    OX1 3DW"* off it - **both correct**. Every reproduction of the passed-listing pattern since 22 December
+    landed on `luma.com/oxfordagentic2` or `luma.com/k7c2rm5s` instead. So the standing ask is about **those
+    two specific pages**, not about Luma as a surface.
+  - **The ask, unchanged and now better targeted:** unpublish, clearly mark as past, or redirect
+    `luma.com/k7c2rm5s` (Cohort 1) and `luma.com/oxfordagentic2` (Cohort 2). Only Drummond can do it; the loop
+    has no access and would not use it if it had.
+  - **One question for Drummond that is not off-page at all, logged here because it came out of the same two
+    probes.** Asked whether lunch is included on the **20 January** day, the engine found nothing, and it was
+    right - `lunch` appears in no Consultants or Coding file on the site, and `dietary` on exactly one page.
+    The loop may not write it: catering is venue-specific, two of the three days on sale are at Oxford North
+    rather than a college, and nothing could be verified with Luma unreachable. **One sentence per line would
+    close it.** It is backlog 226 in `IMPROVEMENTS.md`, beside 215, 222 and 225.
+  - **No new listing target, host or partner was found this cycle**, and the two third-party listings that
+    appeared again (`experienceoxfordshire.org`, `allai.events`) are already on this list.
+
 - **A competitor is running a one-day AI course on 19 January 2027, the day before ours - and the standing Luma
   ask reproduces again, this time with a third party's joining requirements standing in for ours.**
   25 Dec 2026 (01:58 UTC cycle), from this cycle's probes in `seo-data/geo-citations.md`. **Nothing contacted,

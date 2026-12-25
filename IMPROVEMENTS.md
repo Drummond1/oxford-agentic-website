@@ -5738,6 +5738,37 @@ Status: `todo` · `blocked` (why) · `doing`
     - **Deliberately not attempted:** nothing on the Luma side. Those listings are Drummond's and the loop
       neither edits nor verifies them, and this sandbox's proxy refuses `luma.com` anyway.
 
+226. `blocked` (**needs Drummond, one fact per line**; found 25 Dec 2026 in the 07:58 UTC cycle, by two
+    targeted probes and a census over the built tree) - **lunch is published on the Agentic line and on no
+    other line, and a buyer asking the question of the nearest day on sale gets nothing - from us or from
+    anyone.**
+    - **The measurement.** `lunch` appears in six Agentic-line event files, in
+      `/bootcamps/oxford-agentic-bootcamp/` as a full `FAQPage` entry (*"Yes, lunch and refreshments are
+      provided. We ask about dietary and access needs before the day."*), in three guides, on `/about/` and
+      once in `HomeSections.astro` as a photo filename. It appears in **no Consultants source file and no
+      Coding source file**. `dietary` appears on **exactly one page of the whole site**, the Agentic
+      programme page. The 20 January agenda is four named blocks - Morning, Late morning, Afternoon, Close -
+      with no lunch slot, so there is nothing in the repository to copy from either.
+    - **What the probes showed.** Asked of **28 January** (Agentic, Jesus College), an engine reached the
+      live `luma.com/oxfordagentic5`, read the hours and the street address off it correctly, and still
+      closed *"I found nothing about whether lunch is included in the bootcamp ticket"* - that half is
+      reach, because our own page says it. Asked of **20 January** (Consultants, Oxford North), it said
+      *"The search didn't turn up anything about lunch or dietary requirements or allergies"* and was
+      right.
+    - **Why the loop may not close it.** Catering is venue-specific; two of the three days on sale are at
+      Oxford North rather than a college; `luma.com` is refused at CONNECT by this sandbox and does not
+      resolve for the fetch tool, so nothing could be verified; and the accuracy rules forbid inventing an
+      event fact outright. Copying the Agentic line's answer across would be exactly that.
+    - **What is needed, and it is small.** One sentence per line, from Drummond: whether lunch and
+      refreshments are included on the **Consultants** day and on the **Coding** day, and whether dietary
+      and access needs are asked in advance on those two as they are on the Agentic line. The 13 September
+      standing decision published that promise on the Agentic programme page and said nothing about the
+      others, which is exactly what the tree shows - so this is a scope question, not drift. With the
+      answer, the fix is one FAQ entry on each of the two programme pages, matching the wording already in
+      use. **Related:** 215 (group size on the Consultants line), 222 (how to reach Oxford North and Jesus
+      College), 225 (whether the transfer promise covers 20 January) - the same shape of gap, the same
+      line, and the same owner.
+
 225. `blocked` (**needs Drummond, and this one is about money rather than copy**; found 24 Dec 2026 in the
     07:58 UTC cycle, by a census over the built tree) - **this site publishes an unqualified transfer
     promise on its most-cited page, and three cycles have declined to repeat it on the day it is least
@@ -5902,6 +5933,36 @@ Status: `todo` · `blocked` (why) · `doing`
       question and it needs none: it answers that question four times over in plainer words.
 
 ## Shipped
+
+### 25 Dec 2026 (07:58 UTC cycle) - **NO SITE CHANGE SHIPPED.** Four GEO axes against an index rebuilt to 1,198 strings and read in full *before* the questions were chosen - the tenth cycle running for which that is true. **Two came back cited, the first citations since 22 December, and both are the same kind of near miss: the engine reached us and still could not answer what was asked.** The two targeted rows put the *same* logistics question to the two January days eight days apart, and they fail in opposite ways - which is the cycle's finding, because it separates reach from content on a pattern this ledger has spent a fortnight reading as reach. **Three measurement axes over the built tree, all three new in kind to this file, all three clean.** One pipeline row and one backlog item added. **0 of 236 built files changed, 0 public URLs, 0 IndexNow submissions.** Search Console unavailable from this checkout.
+
+**Deployment and repository state, checked first.** `git fetch` then `git rev-parse`: HEAD == `origin/main` == `cbb7545`, tree clean on arrival - **rule 0's detached-HEAD trap did not bite, and it was checked rather than assumed.** Read through the GitHub API, because production cannot be read from here: **Deploy to GitHub Pages** and **CI** for `cbb7545` are both `completed / success` at 2026-12-25T02:11:34Z, five and three-quarter hours clear of this cycle. Nothing queued, nothing in progress, so rule 2 does not bite.
+
+**The sandbox still cannot reach production, and `luma.com` is now unreachable to the fetch tool as well as to curl.** `oxfordagentic.com:443` is refused at CONNECT by the egress proxy with **HTTP 403**, as on every cycle since 12 October, so `build.txt` could not be polled and no live page was read. `luma.com` is refused the same way *and* returns `ENOTFOUND` to `WebFetch`, which was tried once this cycle on `luma.com/oxfordagentic5` specifically because tonight's probes turned on a Luma-published fact. **So no event fact was verified against Luma, and none was touched** - no date, venue, capacity, price or availability. Every date in this entry came from the repository's own content files and its built tree.
+
+**Search Console: unavailable, and the blocker is unchanged.** `.github/workflows/search-console-export.yml` ran green again on 24 December at 12:43 and wrote nothing, because `GSC_SERVICE_ACCOUNT_KEY` is still unset. The newest reading in `seo-data/` is still **4 December 2026**, whose two rule-4 candidates were both worked that same evening, so there is still no unworked console evidence in this repository. Nothing was fabricated or estimated. Rule 5 governed the cycle.
+
+**The guide queue has no `READY` row, so no guide was in scope.** `grep -cE '^\| G-[0-9]+ \|.*\| READY \|$'` returns **0** across **75** `G-` rows, counted this cycle rather than carried forward. New guides published this week: **0**; none since 19-20 October.
+
+**The finding: the same question, two days, two different failures.**
+
+- **28 January (Agentic, Jesus College) - reach, and the best news in this log for a fortnight.** Asked the day's logistics, an engine returned **`luma.com/oxfordagentic5` first** and read *"9:00 AM to 5:00 PM"* and *"Turl St, Oxford OX1 3DW"* off it, **both correct**. That is the first time in this log's recorded run of the passed-Luma pattern that a targeted ask landed on the **current** listing for the day it asked about; every reproduction since 22 December landed on `luma.com/oxfordagentic2` or `luma.com/k7c2rm5s`, both passed. Our `/guides/when-ai-executive-cohorts-run/` came second. It still closed *"I found nothing about whether lunch is included"* - **and that day's own page says it**, in `assurances` directly under the booking form, with the programme page answering it as a full `FAQPage` entry. Reach, not content.
+- **No Q&A block is earned on that page, and the obvious one is barred by this ledger's own past decision.** `src/content/events/oxford-agentic-bootcamp-cohort-5.md:116-120` records that the FAQ was cut from thirteen to seven on 17 August precisely because lunch, transfers and bringing a colleague were *"restating something the same page already said"*. Checked before proposing anything, which is the only reason it was not re-pitched.
+- **20 January (Consultants, Oxford North) - a real blank, and the loop may not fill it.** The engine said *"The search didn't turn up anything about lunch or dietary requirements or allergies for the 20 January 2027 event"*. It was right: `lunch` counts **0** across every Consultants and Coding source file, `dietary` appears on **exactly one page of the whole site**, and that day's agenda is four named blocks with no lunch slot. Catering is venue-specific, the day is not at a college, and Luma is unreachable - so writing it would be inventing an event fact. **It is backlog 226**, one sentence per line from Drummond, and it sits beside 215, 222 and 225 as the same shape of gap on the same line with the same owner.
+- **The pull-request substitution reproduced and is not new.** The 20 January probe's first result was again **`github.com/Drummond1/oxford-agentic-website` PR #11**, as on 24 December at 07:58. Already on the review list; recorded here only so the count is honest.
+- **The two uncited rows.** *Keeping up with AI without it eating a morning a week* is **queued as `G-75`** - winnable (one sponsored post, one research PDF, seven consultant blogs, no institutional publisher and no platform on its own product) and converting (it sits under the obsolescence objection this log has probed eleven times), needing only Drummond's own routine. *Website chatbot against internal agent* is **declined on both gates**: nine of nine slots are builders selling the thing, and the field's own answer - *"for most UK small businesses the honest answer is not yet"* - points away from a build day, so no pipeline row.
+
+**Three measurement axes over the built tree, all new in kind, all clean.**
+
+1. **Duplicate FAQ content across pages - clean, and the census was refined once before it was believed.** `duplicate question` was blank in this ledger. A first pass over the `FAQPage` nodes of all 236 built files read **103 distinct questions, 19 of them on more than one page**, which looks like boilerplate. It is not: the right measure is question **and answer** together, and that reads **142 distinct pairs, 14 repeated**, every one of them a programme page and its own cohort page, or a line's current and previous cohort. That repetition is deliberate and documented in the source - `src/content/events/oxford-agentic-bootcamp-for-consultants-cohort-1.md:144` says the invoice answer is *"same answer as the programme page, which is where the facts live. Both other days on sale carry it on this surface as well"*. **Recorded because the first number would have justified an edit and the second shows there is nothing to fix.**
+2. **`<h1>` uniqueness across indexable pages - clean. New in kind** (`duplicate h1` was blank in this ledger; title and description uniqueness is gated in the build, `h1` is not). **61 indexable pages, 61 distinct `h1` strings, 0 pages with none and 0 with more than one.**
+3. **`FAQPage` schema against visible copy - clean. New in kind.** Every question in every `FAQPage` node on every indexable page is present in that page's rendered text: **0 schema-only questions**, across 26 `FAQPage` nodes. No page is claiming a rich result for an answer a reader cannot see.
+
+**Checks.** `npm ci` then `npm run build`, **green**: 72 pages schema-valid, 27 `Event` nodes (12 top-level, 15 nested), 26 `FAQPage` nodes, 157 offset-bearing publication dates, 1,752 resolving internal graph references, 62 well-formed breadcrumb trails, all titles and descriptions unique; internal link checker clean; outbound link checker clean; `check:dates` green, carrying its standing non-blocking warning that **6 source files type "20 January"** and three windows go stale at 17:00 on 20 January 2027 - **that sweep is due the same morning, because the gate fails the build and a failing build stops the site publishing at all**. Mobile and desktop inspection: the built tree served locally and loaded in headless Chromium at **375px and 1280px** on `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` - HTTP 200, **0 horizontal overflow at both**, `h1` correct, and the mobile screenshot read by eye. Run to prove the inspection path works from this sandbox, since the standing decision forbids shipping without it; no change needed it. **`scripts/indexnow-ping.mjs` was not run and must never be run by hand.**
+
+**This commit touches four files and no file that builds a page:** this ledger, `seo-data/geo-citations.md`, `seo-data/guide-pipeline.md` and `outreach/review-list.md`. The deploy will submit nothing to IndexNow.
+
+**Why nothing shipped, stated plainly.** The one genuinely new on-page gap this cycle found - lunch and dietary on the Consultants and Coding lines - is a fact about Drummond's events that nothing in this repository holds and no reachable source could verify. Every other gap the probes named is either already answered on a page the engine did not reach, already decided against in this ledger, or barred by a standing rule. All three censuses closed clean. A cycle that correctly declines to publish is a good cycle; what it owes instead is the record, and that is this entry, the four probe rows, `G-75`, backlog 226 and the review-list item.
 
 ### 25 Dec 2026 (01:58 UTC cycle) - **NO SITE CHANGE SHIPPED.** Four GEO axes, **all four new in kind** against an index rebuilt to 1,194 strings and read in full *before* the questions were chosen - the ninth cycle running for which that is true. All four uncited. **The targeted row reproduces the passed-Luma pattern and changes what fills the gap: for the first time the engine answered a logistics question about our day out of *other providers'* courses rather than out of one of our own stale listings.** **Four measurement axes over the built tree, three of them new in kind to this file, and all four closed clean - one of them only after catching its own false positive before it became a change.** **0 of 236 built files changed, 0 public URLs, 0 IndexNow submissions.** Search Console unavailable from this checkout; a competitor running a one-day AI course the day before ours is recorded for Drummond.
 
