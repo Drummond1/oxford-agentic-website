@@ -274,6 +274,16 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
     being made**: it moves this from something an engine said once to something it will keep saying while the
     entry stands. Nothing contacted, submitted, claimed or paid for, and `allai.events` is still refused at
     CONNECT by this sandbox, so the listing itself was not read.
+  - **Reproduced a third time, 25 Dec 2026 (13:58 UTC cycle), and this time beside a correct answer of ours.**
+    A targeted ask about whether the **20 January** Consultants day needs coding returned
+    `oxfordagentic.com/` and the engine quoted our own claim back correctly - *"Oxford Agentic's own site says
+    nothing on the day requires code"* - then said *"I couldn't find a listing for a 20 January 2027 date"* and
+    offered `allai.events/event/the-oxford-agentic-bootcamp---online`, **"Online, Jan 23, 2027"**, as the
+    January option, alongside the correct 28 January listing at `.../the-oxford-agentic-bootcamp-6`. Three
+    reproductions now, three days apart, from three questions sharing almost no words. **The ask is unchanged
+    and no new ask is being made**; what this adds is that the phantom now reaches buyers who have *already*
+    found us and are asking a booking question. Nothing contacted, submitted, claimed or paid for, and
+    `allai.events` is still refused at CONNECT by this sandbox, so the listing itself was not read.
 
 
 - **No new host, and the standing Luma ask is now corroborated three times in one day - the third time on
