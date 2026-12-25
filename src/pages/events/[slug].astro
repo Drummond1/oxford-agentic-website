@@ -1438,7 +1438,23 @@ const metaDescription = (() => {
       padding-block-end: 4.25rem;
     }
   }
+  /* The date is held on one line so "28 January 2027" is never split across
+     two. `nowrap` cannot yield, though: at a large browser default font the
+     date alone is wider than a phone, and because `body` clips its inline
+     overflow the page does not scroll to it - the end of the date is simply
+     cut off, on the page that sells the day. A media query's `em` resolves
+     against the visitor's own default font size rather than this page's, so
+     the rule below drops the nowrap exactly when the viewport cannot hold the
+     date, and at the usual 16px default it cannot match above 288px - no real
+     phone renders any differently. Measured 25 Dec 2026 across 9 event pages,
+     13 widths and 4 default font sizes. */
   .h1-date {
     white-space: nowrap;
+  }
+
+  @media (max-width: 18em) {
+    .h1-date {
+      white-space: normal;
+    }
   }
 </style>

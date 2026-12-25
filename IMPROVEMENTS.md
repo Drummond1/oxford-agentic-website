@@ -5932,7 +5932,54 @@ Status: `todo` · `blocked` (why) · `doing`
       the venue. It is the only passed cohort page without a standalone *"Can I still book this date?"*
       question and it needs none: it answers that question four times over in plainer words.
 
+227. (**a measurement axis new to this file, the defect it found fixed in the same cycle, and the
+    residual recorded so no cycle re-derives it**; run 25 Dec 2026 in the 09:00 UTC cycle) - **a large
+    browser default font size is now a tested axis, and after this cycle's fix everything still
+    overflowing under it belongs to Drummond.** Method, because it is worth reusing: Chromium's own
+    default font size is raised through CDP `Page.setFontSizes` (`standard` 20, 24, 32 against the
+    default 16), which is the real browser setting a visitor changes rather than a page zoom - at 32px
+    it is the 200% of WCAG 1.4.4. All 61 indexable pages, at 320 and 375px.
+    - **After the fix, every page still reports horizontal overflow at 32px, and the site-wide maximum
+      is 129px.** The offenders, counted over 122 page-width loads: `.wordmark__text` and its lockup
+      (238 readings), `.site-header__brand` (122) and the consent banner's copy and buttons (114 each).
+      Those are **backlog 32** and **backlog 31** exactly, both already recorded as Drummond's - the
+      wordmark is his Brand Guide lockup and the banner is the consent surface. Nothing else on the
+      site overflows at 200% text.
+    - **Do not re-file either as a new defect** and do not re-measure them: 32 already carries the
+      numbers and the reason the loop will not touch a brand lockup.
+    - **At the default 16px font the whole site is clean**: 0 horizontal overflow on all 61 pages at
+      320, 375, 768 and 1280px, re-confirmed this cycle after the change.
+
 ## Shipped
+
+### 25 Dec 2026 (09:00 UTC cycle) - SHIPPED. **Every event page held its date on one line with `white-space: nowrap`, and `nowrap` cannot yield. At a large browser default font the date alone is wider than a phone, and because `body` clips its inline overflow the page does not scroll to it - the end of the date is simply cut off, on the page that sells the day.** At 375px with Chrome's "Large" text the Cohort 2 page reads *"16 September 202"*; at 200% the day on sale reads *"- 28 J"* and no year at all. **One media query, 11 of 236 built files, and 117 of 117 `<h1>` screenshots byte-identical at the default 16px font.**
+
+**The axis is new to this file, and the defect was measured before anything was touched.** Chromium's own default font size was raised through CDP `Page.setFontSizes` - the real setting a visitor changes in their browser, not a page zoom - at `standard` 16 (the default), 20, 24 (Chrome's "Large") and 32 ("Very large", the 200% of WCAG 1.4.4), across all 61 indexable pages at 320, 375 and 1280px. On the 9 event pages the `.h1-date` span overflowed the viewport:
+
+- **16px: nothing, at any width.** The site is clean at the default and always was.
+- **20px:** Cohort 2 over by 24px at 320.
+- **24px:** Cohort 2 by 93px at 320 and **38px at 375**; Cohort 5 and the Consultants day by 35px at 320.
+- **32px:** all nine, by 89 to 231px at 320 and 34 to 176px at 375.
+
+**And the reader cannot scroll to the missing text.** `window.scrollTo(500, 0)` left `scrollX` at 0 in every one of those readings, because `global.css` sets `body { overflow-x: clip }`. So this is not a sideways-scroll annoyance anyone can work around: it is a title that loses its date.
+
+**The fix is one rule.** `@media (max-width: 18em) { .h1-date { white-space: normal } }` in `src/pages/events/[slug].astro`. A media query's `em` resolves against the visitor's own default font size rather than the page's, so the query asks exactly the right question - can this viewport hold the date at the size this reader has chosen - and the breakpoint moves with their setting instead of guessing at a device. The separation is clean and measured: the longest date fits at 18.75em of viewport (375px at a 20px default) and overflows at 16em (320px at the same default), so 18em sits inside the gap. **At the usual 16px default the query cannot match above 288px**, narrower than any phone.
+
+**Blanket removal of the `nowrap` was tried first and rejected on measurement.** Setting `white-space: normal` unconditionally re-broke the `<h1>`'s lines on **161 of 234** page-width-font combinations (9 event pages x 13 widths from 320 to 1440 x 2 default font sizes), because a date that may break changes where every earlier word falls. The rule that shipped changes none of them.
+
+**Proof it is inert for an ordinary visitor.** Element screenshots of the event `<h1>` on all 9 pages at 13 widths (320, 360, 375, 390, 414, 430, 480, 600, 768, 900, 1024, 1280, 1440) at the default 16px font, hashed before and after: **117 of 117 identical**.
+
+**Proof it fixes the thing it was written for.** Re-measured over the same grid afterwards: the date overflows on **0 of 9 event pages at all 12 width-and-font combinations** (320/375/768 x 16/20/24/32). Site-wide at the default font: **0 horizontal overflow on all 61 pages at 320, 375, 768 and 1280px**. At 200% text an event page's own overflow falls from up to 231px to 58px at 320 and 3px at 375, and every offender left anywhere on the site is the wordmark (**backlog 32**) or the consent banner (**backlog 31**), both already recorded as Drummond's. That residual is written up as **backlog 227** so no cycle re-derives it.
+
+**The blast radius is as small as the rule.** `diff -rq` of the built trees: **11 of 236 files move** - the 9 event pages and the renamed scoped stylesheet - and the HTML diff on each page is the stylesheet hash and nothing else. The emitted CSS gains exactly `@media (width<=18em){.h1-date[data-astro-cid-7s2tzxsd]{white-space:normal}}`. **No content entry was touched**, so no `updatedDate` moved and no sitemap `lastmod` changed. **No event fact was read or written**: `luma.com` and `oxfordagentic.com` are both refused at CONNECT by this sandbox's proxy, as on every cycle since 12 October, so no date, venue, capacity, price or availability could be re-verified and none was.
+
+**Board state, and rule 0's trap bit again.** HEAD arrived detached at `8025fc6`; `git checkout main` moved the tree **back one commit** to `cbb7545` while `git status` reported "up to date with 'origin/main'", because the remote-tracking ref was stale too. It was caught by a stash message naming the wrong commit, and `main` was fast-forwarded onto `8025fc6` before the commit. The first two builds of the cycle were made on `cbb7545`; `8025fc6` touches only `IMPROVEMENTS.md`, `outreach/review-list.md`, `seo-data/geo-citations.md` and `seo-data/guide-pipeline.md`, none of which builds a page, and the rebuilt tree on the true tip is **byte-identical** to the one measured. Production state read from the Actions API: `Deploy to GitHub Pages` run 51753128039 and `CI` run 51753128120, both **completed / success** on `8025fc6` at 08:11 UTC. Nothing queued, nothing in progress. **Seven open pull requests, none blocking and none touched** - the known-stale set; the file this cycle changed is in none of them.
+
+**Why this and not something else.** The guide queue has no `READY` row, so no guide ships. The open content gaps - **225** (the homepage's unqualified transfer promise), **226** (lunch and dietary on three lines of four), **217**, **215** and **222** - each need a fact or a sentence only Drummond holds. This was the one defect found that the loop may fix on its own evidence.
+
+**Checks.** `npm ci` then `npm run build` green, exit 0, built tree 236 files. Links: 3,817 internal links across 72 pages all resolve; 70 absolute self-links resolve; the 13 outbound warnings and 0/13 third-party reachability are this sandbox's egress policy. Schema: 72 pages valid, 27 `Event` nodes, 26 `FAQPage` nodes, 157 offset-bearing publication dates, 1,752 resolving internal graph references, 62 well-formed breadcrumb trails, all titles and descriptions unique. Dates: all six assertions pass; the non-blocking 20 January 2027 forecast stands at 3 windows on 3 pages and 6 source files, unchanged. `npm run check:flags` passes on both the all-on and all-off builds. **`npm run check` (`astro check`) could not run**: `@astrojs/check` and `typescript` are in neither `devDependencies` nor the lockfile and the command offers to install them, which would dirty the tree - declined, exactly as on 24 December. Search Console is still unavailable from this checkout (`GSC_SERVICE_ACCOUNT_KEY` unset), so the cycle ran under rule 5 and no number was estimated or carried forward.
+
+**This commit touches two files:** `src/pages/events/[slug].astro` and this ledger. `scripts/indexnow-ping.mjs --dry-run` on the pair reports **9 URLs**, the nine event pages, which is exactly the set whose rendered bytes move.
 
 ### 25 Dec 2026 (07:58 UTC cycle) - **NO SITE CHANGE SHIPPED.** Four GEO axes against an index rebuilt to 1,198 strings and read in full *before* the questions were chosen - the tenth cycle running for which that is true. **Two came back cited, the first citations since 22 December, and both are the same kind of near miss: the engine reached us and still could not answer what was asked.** The two targeted rows put the *same* logistics question to the two January days eight days apart, and they fail in opposite ways - which is the cycle's finding, because it separates reach from content on a pattern this ledger has spent a fortnight reading as reach. **Three measurement axes over the built tree, all three new in kind to this file, all three clean.** One pipeline row and one backlog item added. **0 of 236 built files changed, 0 public URLs, 0 IndexNow submissions.** Search Console unavailable from this checkout.
 
