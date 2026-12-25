@@ -11,6 +11,41 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **A competitor is running a one-day AI course on 19 January 2027, the day before ours - and the standing Luma
+  ask reproduces again, this time with a third party's joining requirements standing in for ours.**
+  25 Dec 2026 (01:58 UTC cycle), from this cycle's probes in `seo-data/geo-citations.md`. **Nothing contacted,
+  submitted, claimed, signed up for or paid for, and no account was made.** `oxfordagentic.com`, `luma.com`,
+  `drummond1.github.io` and `liverpool.ac.uk` are all refused or unresolvable from this sandbox, so nothing was
+  read on any of them; everything below is what one web search returned.
+  - **The competitor, for Drummond's eye and marked unverified.** Asked for one-day in-person hands-on AI agent
+    training for a school business manager, the engine's first and best answer was the **University of
+    Liverpool's "Your Personal AI Agent"**, described in the results as a **one-day, on-campus course at £500**
+    running **17 Nov 2026 and 19 Jan 2027**, where participants *"map their recurring administrative workload
+    and identify tasks that could be delegated or coordinated by an agent"*, leading to a *"University of
+    Liverpool Certificate of Engagement"* and including a *"30 day check-in"*. If that is accurate it is the
+    closest comparable yet found: same format, same length, in person, a university brand, a certificate, a
+    follow-up, and a date **one day before** our 20 January day. **No site change is proposed from it** - it
+    touches price, certificate and follow-up, all three of which are Drummond's decisions and two of which this
+    site deliberately says nothing about. Worth ten minutes on their page before the January push.
+  - **What the Luma ask looks like this cycle.** Asked what laptop and software our **4 March 2027** Coding day
+    needs and whether there is pre-work, the engine returned `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s`
+    as its **first two results** - both passed, and both the **Agentic** line, not the Coding one - said
+    *"I couldn't find the laptop, software, or pre-work details for the 4 March 2027 session"*, and then
+    answered the requirements question out of **other providers' courses**: Oxford continuing education's
+    *"you will not be required to instal any software"* and an Edinburgh workshop that *"covers setting up
+    agentic coding tools on your device"*. Our own page answers it plainly, in a `FAQPage` node and in prose.
+    Every earlier reproduction substituted one of our own stale listings; this is the first to substitute a
+    competitor's kit list.
+  - **What is being asked for, unchanged:** unpublish or clearly mark the passed Luma listings, Cohort 1 and
+    Cohort 2 (`luma.com/k7c2rm5s` and `luma.com/oxfordagentic2`), or point them at the day on sale. Only
+    Drummond can do it; the loop has no access and would not use it if it had. The second standing ask is
+    backlog 2b: a LinkedIn Company Page or a real Luma **calendar** URL in `brand.social`, still the only
+    third-party identity the `Organization` node lacks.
+  - **One venue remainder, repeated because a second axis hit it tonight.** The travel probe (Dublin to Oxford)
+    produced nothing to write, but its one unanswerable part was the last mile: the three days on sale are at
+    Oxford North and Jesus College and no page of ours says how to reach either. That is backlog 222 and it
+    needs three or four lines per venue from Drummond.
+
 - **No new host this cycle, and the standing Luma ask reproduces for a seventh consecutive cycle - this time
   the engine said the shape of our 20 January day did not exist anywhere, while that day's own page
   publishes it.** 24 Dec 2026 (07:58 UTC cycle), from this cycle's targeted probe in
