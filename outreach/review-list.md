@@ -11,6 +11,28 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new host, no new ask, and the standing Luma ask reproduces on the day nearest to taking money - this
+  time supplying a venue that day is not at and a date eighteen months behind it.** 25 Dec 2026 (19:58 UTC
+  cycle), from this cycle's targeted probe in `seo-data/geo-citations.md`. **Nothing contacted, submitted,
+  claimed, signed up for or paid for, and no account was made.** `oxfordagentic.com` and `luma.com` are both
+  refused at CONNECT by this sandbox's egress proxy (HTTP 403), so neither the live page nor any Luma listing
+  was read; this is what one web search returned.
+  - **What happened.** Asked whether a consultant may bring confidential client work to the **20 January**
+    day, and whether he would have to show it to the room, the engine reached **no page of ours**. It answered
+    off `luma.com/oxfordagentic2` and `luma.com/k7c2rm5s` - **both passed** - said *"I also couldn't confirm
+    the 20 January 2027 date. The only dated listing I found was for 21 Jul 2026"*, and reported that *"the
+    Luma page lists Worcester College while another listing names St Anne's College, so the details may vary
+    between pages"*. The day is at **Oxford North**. A buyer with a booking objection was given two wrong
+    venues, a date from July 2026, and no answer to his question - which **both** of that day's own pages
+    publish in a `FAQPage` node.
+  - **The ask, unchanged:** unpublish, clearly mark as past, or redirect `luma.com/k7c2rm5s` (Cohort 1) and
+    `luma.com/oxfordagentic2` (Cohort 2). Only Drummond can do it; the loop has no access and would not use it
+    if it had. Every reproduction of this pattern since 22 December has landed on one of those two pages.
+  - **No new listing target, host or partner was found this cycle.** The three third-party hosts that appeared
+    again - `allai.events`, `planomato.com` and `enspire.ox.ac.uk` - are already on this list, and the
+    `allai.events` result this time was the ordinary `the-oxford-agentic-bootcamp` slug, **not** the phantom
+    "Online, Jan 23, 2027" entry recorded above, so that item's reproduction count stands at three.
+
 - **The standing Luma ask narrows: for the first time a targeted question about one of our days reached the
   *live* Luma page, with the hours and address right. The two passed listings are still what the other two
   days reach.** 25 Dec 2026 (07:58 UTC cycle), from this cycle's two targeted probes in
