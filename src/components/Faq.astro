@@ -152,6 +152,17 @@ const { faqs } = Astro.props;
     transform: translateX(-50%) rotate(90deg);
   }
 
+  /* Same reason as the menu button in Header.astro: forced-colour modes drop
+     every author background, and the plus and minus are two painted bars with
+     nothing else behind them. Without this an answer gives no sign that it
+     opens, or that it is already open, on every FAQ on the site. */
+  @media (forced-colors: active) {
+    .faq__icon::before,
+    .faq__icon::after {
+      background: CanvasText;
+    }
+  }
+
   .faq__a {
     padding-block-end: 1.4rem;
     max-width: var(--measure);

@@ -385,6 +385,18 @@ const currentMark = (item: { href: string; section?: string }) => {
     transform: translateY(calc(-0.16rem - 1px)) rotate(-45deg);
   }
 
+  /* Windows High Contrast and other forced-colour modes replace every author
+     background with the system canvas, and these two bars are painted by
+     nothing else. Without this the button is an empty box: the only route into
+     the navigation on a phone or a tablet, with no icon in it. A system colour
+     keyword is the one kind of colour those modes keep, and ButtonText is the
+     foreground the browser is already giving this button's border. */
+  @media (forced-colors: active) {
+    .nav-toggle__bar {
+      background: ButtonText;
+    }
+  }
+
   .mobile-nav {
     border-block-start: 1px solid rgba(212, 175, 55, 0.18);
     padding-block: 1rem 1.5rem;
