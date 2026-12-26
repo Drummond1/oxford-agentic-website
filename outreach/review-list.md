@@ -11,6 +11,35 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new contactable target in four probes, and for once that is a measurement rather than an absence: every
+  domain this cycle surfaced that could be a target is already on this list.** 26 Dec 2026 (13:58 UTC cycle), from
+  the four probes in `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid
+  for, and no account was made.** `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's
+  egress proxy (HTTP 403), so neither the live site nor any Luma listing was read.
+  - **Checked by grep against both outreach files, not by memory**: `lilachbullock.com` (13 mentions here),
+    `meetup.com` (12), `citylit.ac.uk` (9), `innovationvisual.com` (9), `mentorcruise.com` (7) and
+    `excaliburpress.co.uk` (1) are all already recorded. The aftercare row's whole field is therefore known
+    ground.
+  - **One piece of competitor intelligence worth a line, and no action is proposed.** On the aftercare question
+    the field sells a return session as a **named term of sale**, which sharpens what backlog 147 recorded on
+    27 November: `excaliburpress.co.uk` sells a 2-hour one-to-one follow-up at **£95** after its bootcamp,
+    `mentorcruise.com` advertises *"optional follow-up sessions to reinforce what was learned"*, and an online
+    sprint bundles a later follow-up into the price. The engine still concluded *"I didn't find a UK course that
+    matches exactly: a one-day hands-on bootcamp with a return session a few weeks later."* **So the open space is
+    narrower and more specific than it looked**: open-ended aftercare is widely sold, a dated second session after
+    a single day is not. That is a product question for Drummond, not an outreach ask.
+  - **The institutional wall, recorded because it bears on where off-page effort is worth spending.** On a
+    shortlist-of-two comparison naming Saïd Business School's Oxford Generative and Agentic AI Programme against
+    *"a one day hands-on agentic AI bootcamp in Oxford"*, all nineteen sources were one institution's own estate
+    across `sbs.ox.ac.uk`, `coursera.org`, `edx.org`, `simplilearn.com`, `certifications.sbs.ox.ac.uk` and
+    `cs.ox.ac.uk` - and the engine said it could not find any one-day Oxford bootcamp to compare. **No approach to
+    any of those is proposed.** It is here because it is the clearest case yet for the editorial comparison pages
+    already on this list, `augustova.co.uk` and `comparehq.co.uk`: a third-party page that lists us beside the
+    programme is the only route into a query our own pages cannot win.
+  - **Our two passed Luma listings surfaced again**, `luma.com/k7c2rm5s` (July 2026) and `luma.com/oxfordagentic2`
+    (September 2026), this time on a question about booking policy, and neither was used in the answer. The
+    standing ask on this list is unchanged and it is one of Drummond's to make.
+
 - **Two new named comparison-page candidates, and a liability that is ours rather than a third party's: an engine
   quoted a retracted internal note out of our own merged pull request as a warning about the nearest day on sale.**
   26 Dec 2026 (07:58 UTC cycle), from this cycle's four probes in `seo-data/geo-citations.md`. **Nothing contacted,
