@@ -72,9 +72,22 @@ export const homeFaqs = [
     q: `What is ${config.brand.name}?`,
     a: `Hands-on AI training in Oxford for business leaders - four one-day bootcamps, each in a small room. You leave with something you built, and nobody needs to arrive able to code. Nothing is hand-waved either.`,
   },
+  // Audience line widened 26 Dec 2026. The three groups named here were
+  // "senior public-sector staff" alone, while the Agentic programme page's own
+  // `whoFor` has published "Consultants and senior public-sector, NHS and
+  // university staff" since launch, and all five Agentic cohort pages carry
+  // "Consultants, and senior NHS, university and public-sector staff". So two of
+  // the three groups were missing from the one page answer engines actually
+  // reach. Asked that night whether a hands-on agentic AI day suits a university
+  // researcher or research manager, an engine answered "the best match for your
+  // criteria is the Oxford Agentic bootcamp", cited this homepage and nothing
+  // else of ours, and then qualified it - "it is pitched at business leaders
+  // rather than research staff, so check the fit before booking" - and closed by
+  // sending the buyer to a university staff development unit. No new fact: the
+  // words are the programme page's, and nothing else on this page moves.
   {
     q: 'Who are the bootcamps for?',
-    a: 'Senior people who already use AI daily and are still doing the work by hand. Founders, directors, senior public-sector staff, consultants and operations leaders. Engineers are welcome too.',
+    a: 'Senior people who already use AI daily and are still doing the work by hand. Founders, directors, consultants, operations leaders, and senior public-sector, NHS and university staff. Engineers are welcome too.',
   },
   {
     q: 'Who is it not for?',

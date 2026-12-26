@@ -306,6 +306,22 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
     and no new ask is being made**; what this adds is that the phantom now reaches buyers who have *already*
     found us and are asking a booking question. Nothing contacted, submitted, claimed or paid for, and
     `allai.events` is still refused at CONNECT by this sandbox, so the listing itself was not read.
+  - **Reproduced a fourth time, 26 Dec 2026 (01:58 UTC cycle), four days running, from four unrelated
+    questions.** A targeted ask about what support exists **after** the 20 January Consultants day cited
+    `oxfordagentic.com` three times - the homepage and two guides - and still returned
+    `allai.events/event/the-oxford-agentic-bootcamp---online`, **"Online, Jan 23, 2027"**, alongside the
+    correct 28 January listing at `.../the-oxford-agentic-bootcamp-6`. **The ask is unchanged and no new ask
+    is being made.** What this adds is only the count: four reproductions in four days, from questions about
+    coding prerequisites, online-versus-in-person, consultant fit and aftercare, which have almost no words
+    in common. It is not a one-off retrieval accident; it is a listing. The on-site side is closed and was
+    re-checked this cycle: all 80 `Event` nodes carry `OfflineEventAttendanceMode` and `llms.txt` states the
+    days are in person. **One message from Drummond closes it.** Nothing contacted, submitted, claimed or
+    paid for, and `allai.events` is still refused at CONNECT by this sandbox, so the listing was not read.
+  - **Also surfaced this cycle and deliberately not filed as finds**, from a probe on whether a hands-on
+    agentic AI day suits a university researcher: `digitalresearchservices.ed.ac.uk`,
+    `business-school.ed.ac.uk`, `aichemy.ac.uk`, `jbs.cam.ac.uk`, `createwith.com`, `mrs.org.uk` and
+    `nobleprog.co.uk` - university departments and competitors running their own courses, not listing
+    surfaces, and four of the seven events are already past. **No new off-page route exists in that field.**
 
 
 - **No new host, and the standing Luma ask is now corroborated three times in one day - the third time on
