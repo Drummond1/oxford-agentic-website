@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-18T20:00:00+00:00"
+updatedDate: "2026-12-26T19:58:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -138,6 +138,26 @@ faqs:
       Bring work you would be comfortable describing to an external supplier, and leave
       the rest out. Credentials, keys and other people’s personal data never go in. You
       build on your own laptop, in your own accounts.
+  # Added 26 Dec 2026 (19:58). The money question, on the surface that takes the
+  # money. Measured over the built tree: of the 61 indexable pages exactly one -
+  # the homepage - answers what a day costs, and not one of the four pages that
+  # sell a day does. That is the same one-surface-only shape the notes above
+  # record, on the question with the highest commercial intent on the page.
+  #
+  # Found by this cycle's first GEO probe, and it is the first price question
+  # this log has put to an engine. Asked what the 20 January day costs, it
+  # answered from two Luma pages - the first of them Cohort 2's, which ran on
+  # 16 September 2026 - and oxfordagentic.com appeared nowhere in the sixteen
+  # sources it read.
+  #
+  # Verbatim from the homepage FAQ, which is where this answer lives, less its
+  # invoice sentence: that half is answered directly below and in `assurances`,
+  # and a third copy of the address on one page is noise. No price - those stay
+  # on the booking page - no typed date, so nothing here goes stale, and no
+  # claim that an early-bird rate is running: "any" is the homepage's own hedge.
+  - q: How much does it cost?
+    a: >-
+      The price is on the booking page for this day, with any early-bird rate.
   - q: Can my organisation pay by invoice?
     a: >-
       Yes - email hello@oxfordagentic.com and we will arrange it.
