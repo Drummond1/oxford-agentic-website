@@ -83,7 +83,7 @@ const courseNodes = await Promise.all(
 );
 
 /*
- * The meta description names the next cohort's date, and derives it.
+ * The meta description names the upcoming agentic dates, and derives them.
  *
  * This page used `config.brand.description` verbatim, which carries no date.
  * That string still describes the entity - it is the Organization and WebSite
@@ -111,44 +111,62 @@ const courseNodes = await Promise.all(
  * `brand.description`'s own, the date is already in the header and footer of
  * every page, and the promise is that string's second sentence trimmed.
  *
- * The date must come from the Agentic line, not from whichever cohort is
+ * The dates must come from the two agentic lines, not from whichever cohort is
  * soonest.
  *
- * Both prose sentences are the Oxford Agentic Bootcamp's: the lead is
+ * Both prose sentences are about an agentic-workflow day: the lead is
  * `brand.description`'s first sentence and the promise is its second, trimmed.
- * This used `upcoming[0]`, the soonest cohort of any programme, which agreed
- * with them by accident for as long as the Agentic line happened to hold the
- * next date. It stopped agreeing at 17:00 on 19 November 2026, when Cohort 3
- * passed and the soonest cohort became the Coding Bootcamp on 26 November -
- * a different day, for a different reader ("people who have not yet shipped
- * software", where "Claude Code and Codex do the typing"). The description
- * then read "Hands-on agentic AI training ... Next cohort 26 Nov 2026 ... you
- * build and run an agentic AI workflow on your own task", which dates the
- * agentic-workflow day to the coding day and hides 3 December from the field
- * an engine quotes most readily, on the one page a domain-restricted search
- * demonstrably returns.
+ * This used `upcoming[0]`, the soonest cohort of any programme, and at 17:00 on
+ * 19 November 2026 that became the Coding Bootcamp - a different day, for
+ * "people who have not yet shipped software". The description then dated the
+ * agentic-workflow day to the coding day. So the Coding date (and the Second
+ * Brain one) must never be paired with this promise.
  *
- * Both programme pages already pair their own date with their own promise -
- * "Next cohort 3 December 2026. ... a working agentic AI workflow on a real
- * task from your own work" and "Next cohort 26 November 2026. ... have not yet
- * shipped software" - so this is the house pattern, not a new rule. The fix is
- * to the date rather than to the sentences, because the sentences are
- * positioning (the message house of 13 August) and not the loop's to rewrite.
+ * It then named the Agentic Bootcamp's date alone, which went wrong once the
+ * Consultants day (20 January 2027) came before Cohort 5 (28 January 2027):
+ * "Next date 28 Jan 2027" passed over the nearest day the promise is true of
+ * (DRU-36). Both lines are named now, every upcoming date of each, and the
+ * fix is still to the dates rather than to the sentences, because the sentences
+ * are positioning (the message house of 13 August) and not the loop's to
+ * rewrite.
  *
- * Still taken from the page's own `upcoming` set rather than from the
+ * If all the dates do not fit in 160 characters it names the soonest alone, and
+ * only if that does not fit either does it drop the date.
+ *
+ * Still taken from the page's own `upcoming` set rather than from each
  * programme's full set, so the original invariant holds: it cannot name a
- * cohort the cards do not show. If none of the carded cohorts is an
- * Agentic one, the clause empties, exactly as it does between cohorts - no
- * date is weaker than a date, and a date the page does not show would be
- * worse than either. The Coding cohort keeps the header CTA, its own card and
- * its own programme page; nothing is hidden by this, only correctly labelled.
+ * cohort the cards do not show. If none of the carded cohorts is an agentic
+ * one, the clause empties, exactly as it does between cohorts - no date is
+ * weaker than a date, and a date the page does not show would be worse than
+ * either.
  */
 const HOME_LEAD = 'Hands-on agentic AI training in Oxford for business leaders.';
 const HOME_PROMISE = 'In one day you build and run an agentic AI workflow on your own task.';
-const nextCohort = upcoming.find((event) => event.data.programme.id === 'oxford-agentic-bootcamp');
-const dateLine = nextCohort ? ` Next date ${formatShortDate(nextCohort.data.startDate)}.` : '';
-const dated = `${HOME_LEAD}${dateLine} ${HOME_PROMISE}`;
-const description = dated.length <= 160 ? dated : `${HOME_LEAD} ${HOME_PROMISE}`;
+const AGENTIC_LINES = ['oxford-agentic-bootcamp', 'agentic-bootcamp-for-consultants'];
+// Soonest first, as `upcoming` already is. Two lines on one day are one date.
+const agenticDates = [
+  ...new Set(
+    upcoming
+      .filter((event) => AGENTIC_LINES.includes(event.data.programme.id))
+      .map((event) => formatShortDate(event.data.startDate)),
+  ),
+];
+// "20 Jan 2027" and "28 Jan 2027" read "20 and 28 Jan 2027": each date drops the
+// month and year it shares with the one after it.
+const listed = agenticDates.map((date, i) => {
+  const [day, month, year] = date.split(' ');
+  const [, nextMonth, nextYear] = agenticDates[i + 1]?.split(' ') ?? [];
+  if (year !== nextYear) return date;
+  return month === nextMonth ? day : `${day} ${month}`;
+});
+const dateLines = [
+  ...(listed.length > 1 ? [` Next: ${listed.slice(0, -1).join(', ')} and ${listed.at(-1)}.`] : []),
+  ...(agenticDates.length > 0 ? [` Next date ${agenticDates[0]}.`] : []),
+  '',
+];
+// The first that fits; the last has no date, so there is always one.
+const described = dateLines.map((line) => `${HOME_LEAD}${line} ${HOME_PROMISE}`);
+const description = described.find((text) => text.length <= 160) ?? described[described.length - 1];
 ---
 
 {/* HomeSections already ends on the gold "Not ready to book?" band, which
