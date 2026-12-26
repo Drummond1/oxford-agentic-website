@@ -11,6 +11,49 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **Two new named comparison-page candidates, and a liability that is ours rather than a third party's: an engine
+  quoted a retracted internal note out of our own merged pull request as a warning about the nearest day on sale.**
+  26 Dec 2026 (07:58 UTC cycle), from this cycle's four probes in `seo-data/geo-citations.md`. **Nothing contacted,
+  submitted, claimed, signed up for or paid for, and no account was made.** `oxfordagentic.com` and `luma.com` are
+  both refused at CONNECT by this sandbox's egress proxy (HTTP 403), so neither the live site nor any Luma listing
+  was read; this is what four web searches returned.
+  - **Two new listing candidates, both named instances of the "course-roundup and comparison sites" category that
+    `outreach/off-page-listings.md` already holds in the abstract. Neither domain appears anywhere in this file or
+    that one.** Both rank for buyer queries we are absent from, and both are editorial comparison pages rather than
+    paid directories, so the ask would be inclusion, not a listing fee:
+    - **`augustova.co.uk`** - *"AI Training for Business UK: 19 Providers Compared With Prices"*. Nineteen UK
+      providers compared; we are not one of them. It surfaced on the honest-limits query (row 3 this cycle).
+    - **`comparehq.co.uk`** - *"AI Training for Staff Cost in the UK (2027 Prices)"*. A cost guide for the same
+      buyer. Same query.
+    - **The ask, if Drummond wants it:** one email to each asking to be included in the comparison, with the four
+      bootcamp lines, the Oxford location and the booking pages. **Prices are on Luma and this site does not publish
+      them**, so any submission has to either point at the booking page or decline the price column - his call, and
+      the reason this is an ask rather than a draft.
+  - **Two competitors worth knowing about, recorded as intelligence and not as targets.** On the query that is the
+    Consultants day's own published promise - a one-day in-person UK course leaving with Claude connected to your
+    email, calendar, documents and pipeline, in your own accounts - we were **0 of 9**, and the engine named
+    **`earlydart.com`** as *"the closest UK match"* (one day, in person, **£800**, *"your email, your files, your
+    business"*, *"sets Claude up on your own machine with you, so you leave with nothing left to configure"*) and
+    offered **`appliedfutures.io`** (Copenhagen, *"connects Claude to your documents, mail and calendar"*, *"Five
+    things that are live on your own account after the day"*) as *"a useful benchmark for what to ask UK providers"*.
+    **No action is proposed on either.** They are here because two companies are being described to our buyer in our
+    own sentences, one with a price attached.
+  - **The item that is actually ours: `github.com/Drummond1/oxford-agentic-website/pull/11`.** Asked who else will
+    be in the room on 20 January, the engine reached us first - homepage, `/team/`, one guide - and then wrote:
+    *"A developer note on the organiser's GitHub, dated 8 December 2026, says the room was a tentative hold, so
+    venue.confirmed is false and the page says the booking is being finalised. Check that the venue is confirmed
+    before you plan around it."* **The venue has been `confirmed: true` since 10 December**, on Oxford North's own
+    booking email, and the day's page prints it plainly. The pull request is **merged and closed**, so there is
+    nothing to withdraw and **no ask is proposed here**. It is recorded because the three earlier PR-as-source
+    reproductions (24, 25 and 26 December) handed a buyer a stale *fact*, and this one hands him a *retracted
+    internal doubt about the nearest day on sale, dressed as advice*. **The general point, for Drummond rather than
+    for the loop: internal uncertainty written into a public commit outlives the uncertainty, and the repository is
+    public by choice.**
+  - **The standing Luma ask is unchanged and reproduces again**, and so does the `allai.events` phantom -
+    `allai.events/event/the-oxford-agentic-bootcamp---online`, *"Online, Jan 23, 2027"*, a date we do not run in a
+    format we do not run. **Fifth reproduction in five days, from five unrelated questions**, 25 days before the
+    January day it misdirects buyers away from. Both asks are already on this list and neither is repeated here.
+
 - **No new host, no new ask, and the standing Luma ask reproduces on the day nearest to taking money - this
   time supplying a venue that day is not at and a date eighteen months behind it.** 25 Dec 2026 (19:58 UTC
   cycle), from this cycle's targeted probe in `seo-data/geo-citations.md`. **Nothing contacted, submitted,
