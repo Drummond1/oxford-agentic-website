@@ -127,7 +127,7 @@ const bands = {
 
     {
       upcoming.length > 0 ? (
-        <div class:list={['grid', upcoming.length === 4 ? 'grid--2' : 'grid--3']}>
+        <div class:list={['grid', 'next-grid', upcoming.length === 4 ? 'grid--2' : 'grid--3']}>
           {upcoming.map((event, i) => (
             <div data-reveal data-reveal-delay={i * 80}>
               <EventCard event={event} programme={byId.get(event.data.programme.id)!} />
@@ -266,7 +266,7 @@ const bands = {
             More on the <a href={paths.testimonials()}>outcomes page</a>.
           </p>
         </div>
-        <div class="grid grid--2">
+        <div class="grid grid--2 proof-grid">
           {testimonials.slice(0, 3).map((t, i) => (
             <Quote testimonial={t} revealDelay={i * 90} />
           ))}
@@ -347,6 +347,125 @@ const bands = {
 }
 
 <style>
+  /*
+   * ---- What people said ----
+   *
+   * The standfirst's "outcomes page" link is the only sentence on the page that
+   * sends a reader to the proof, and it answered the pointer with nothing: as a
+   * bare paragraph link it inherits the muted colour and has no hover. It now
+   * behaves like every reading link on the site, the underline closing in and
+   * thickening as the colour warms to the accent. Colour at rest is unchanged.
+   */
+  .section-head p a {
+    transition:
+      color 160ms var(--ease),
+      text-decoration-thickness 160ms var(--ease),
+      text-underline-offset 160ms var(--ease);
+  }
+
+  .section-head p a:hover {
+    color: var(--gold);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.12em;
+  }
+
+  :global(.band--cream) .section-head p a:hover {
+    color: var(--rust);
+  }
+
+  /*
+   * Resting on a quote inks its monogram, as if the stamp had just been
+   * pressed: the square fills with the accent and the initials turn to ink.
+   * The cards are not links, so nothing lifts or promises a click; this only
+   * acknowledges attention. The stamp-in delay on reveal is kept for transform
+   * and opacity only, so the fill answers at once. Hover devices only.
+   */
+  .proof-grid :global(.quote__monogram) {
+    transition:
+      transform 320ms var(--ease) 240ms,
+      opacity 320ms var(--ease) 240ms,
+      background-color 220ms var(--ease),
+      color 220ms var(--ease);
+  }
+
+  @media (hover: hover) {
+    .proof-grid :global(.quote--card:hover .quote__monogram) {
+      background-color: var(--gold);
+      color: var(--ink-dark);
+    }
+
+    :global(.band--cream) .proof-grid :global(.quote--card:hover .quote__monogram) {
+      background-color: var(--rust);
+      color: var(--cream);
+    }
+  }
+
+  /*
+   * ---- Next in Oxford: choosing between dates ----
+   *
+   * Four cards side by side read as four equal claims. While the pointer (or
+   * keyboard focus) is on one, the others ease back, so the eye settles on the
+   * date being weighed and comes straight back the moment the pointer leaves.
+   * The card itself is untouched; only its neighbours change. Pointer devices
+   * only for hover, so a tapped card on a phone never leaves the rest dimmed.
+   *
+   * Each card also carries a lamp: a faint wash of the accent that follows the
+   * pointer across it, so the card answers where the hand is, not only that it
+   * is there. The position is written by the script below as two custom
+   * properties; without the script there is no lamp. Hover devices only, and
+   * none of it under reduced motion.
+   *
+   * The `:has()` selectors are written wholly global: Astro passes a
+   * `:global()` nested inside `:has()` through untouched, which the browser
+   * then drops as invalid. `.next-grid` exists only on this page.
+   */
+  .next-grid :global(.event-card) {
+    position: relative;
+    isolation: isolate;
+    transition:
+      transform 260ms var(--ease),
+      border-color 260ms var(--ease),
+      opacity 320ms var(--ease);
+  }
+
+  .next-grid :global(.event-card)::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: radial-gradient(
+      22rem circle at var(--lamp-x, 50%) var(--lamp-y, 50%),
+      color-mix(in srgb, var(--gold) 9%, transparent),
+      transparent 70%
+    );
+    opacity: 0;
+    transition: opacity 320ms var(--ease);
+  }
+
+  :global(.band--cream) .next-grid :global(.event-card)::after {
+    background: radial-gradient(
+      22rem circle at var(--lamp-x, 50%) var(--lamp-y, 50%),
+      color-mix(in srgb, var(--rust) 8%, transparent),
+      transparent 70%
+    );
+  }
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    :global(.next-grid:has(.event-card:hover) .event-card:not(:hover)) {
+      opacity: 0.62;
+    }
+
+    .next-grid :global(.event-card[data-lamp]:hover)::after {
+      opacity: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    :global(.next-grid:has(.event-card:focus-visible) .event-card:not(:focus-visible)) {
+      opacity: 0.62;
+    }
+  }
   /* Sits under the three cards as a single paragraph rather than a fourth card:
      it is a concession and an aside, and giving it equal visual weight to the
      selling points would overstate it. */
@@ -363,6 +482,37 @@ const bands = {
 
   :global(.band--cream) .why__reliability {
     color: var(--muted-on-cream);
+  }
+
+  /*
+   * The line a technical reader forwards on is marked in the margin as it
+   * arrives: a 2px rule in the accent draws down beside it, a beat after the
+   * words land, the way a reader pencils the sentence that matters. It sits in
+   * the gutter, outside the text box, so nothing reflows; the gutter is never
+   * narrower than 1.25rem and the rule needs 0.85rem. With no script, or under
+   * reduced motion, the rule is simply there.
+   */
+  .why__reliability {
+    position: relative;
+  }
+
+  .why__reliability::before {
+    content: '';
+    position: absolute;
+    inset-block: 0.3em;
+    inset-inline-start: -0.85rem;
+    width: 2px;
+    background: var(--gold);
+    transform-origin: top;
+    transition: transform 640ms var(--ease) 260ms;
+  }
+
+  :global(.band--cream) .why__reliability::before {
+    background: var(--rust);
+  }
+
+  :global(.js-motion .why__reliability[data-reveal]:not(.is-revealed))::before {
+    transform: scaleY(0);
   }
 
   /*
@@ -535,6 +685,50 @@ const bands = {
     transform: translateX(5px);
   }
 
+  /*
+   * ---- The gold band: the email route ----
+   *
+   * With no newsletter service connected, the band's ask is one mailto link,
+   * the only capture route on the page, and it answered the pointer with
+   * nothing. It now behaves like a reading link on amber: the underline closes
+   * in and thickens. Ink on gold at rest, as before.
+   *
+   * A mailto does nothing at all on a computer with no mail app set up, which
+   * is a dead end at the one moment someone has decided to ask. So a click also
+   * copies the address, and the link says "copied" for a moment, the same
+   * acknowledgement the guides' heading links give. The mail app still opens
+   * wherever there is one. The note is announced to screen readers through the
+   * band's own live region in the script below.
+   */
+  .capture :global(.signup__fallback a) {
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    transition:
+      text-decoration-thickness 160ms var(--ease),
+      text-underline-offset 160ms var(--ease);
+  }
+
+  .capture :global(.signup__fallback a:hover) {
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.12em;
+  }
+
+  .capture :global(.signup__fallback a[data-copied])::after {
+    content: ' copied';
+    font-family: var(--font-label);
+    font-size: 0.72em;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    animation: capture-copied 240ms var(--ease);
+  }
+
+  @keyframes capture-copied {
+    from {
+      opacity: 0;
+    }
+  }
+
   .capture__inner {
     display: grid;
     gap: clamp(1.75rem, 1rem + 3vw, 3.5rem);
@@ -553,3 +747,57 @@ const bands = {
     color: rgba(5, 24, 23, 0.78);
   }
 </style>
+
+<script>
+  // The lamp on the date cards follows the pointer. One rAF-throttled write of
+  // two custom properties per frame, only on hover devices with motion allowed;
+  // `data-lamp` is set here, so with no script the CSS shows nothing.
+  const fine = window.matchMedia('(hover: hover)').matches;
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (fine && !still) {
+    document.querySelectorAll<HTMLElement>('.next-grid .event-card').forEach((card) => {
+      card.dataset.lamp = '';
+      let frame = 0;
+      let x = 0;
+      let y = 0;
+      card.addEventListener('pointermove', (event) => {
+        x = event.clientX;
+        y = event.clientY;
+        if (frame) return;
+        frame = requestAnimationFrame(() => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty('--lamp-x', `${x - r.left}px`);
+          card.style.setProperty('--lamp-y', `${y - r.top}px`);
+          frame = 0;
+        });
+      });
+    });
+  }
+
+  // The gold band's email link also copies the address, because a mailto is a
+  // silent dead end on a computer with no mail app. The default action is left
+  // alone, so the mail app still opens where there is one.
+  const mail = document.querySelector<HTMLAnchorElement>('.capture .signup__fallback a[href^="mailto:"]');
+  if (mail && navigator.clipboard) {
+    const live = document.createElement('span');
+    live.className = 'visually-hidden';
+    live.setAttribute('role', 'status');
+    mail.after(live);
+    let timer = 0;
+    mail.addEventListener('click', () => {
+      const address = mail.href.replace(/^mailto:/, '').split('?')[0];
+      navigator.clipboard.writeText(decodeURIComponent(address)).then(
+        () => {
+          mail.dataset.copied = '';
+          live.textContent = 'Email address copied';
+          window.clearTimeout(timer);
+          timer = window.setTimeout(() => {
+            delete mail.dataset.copied;
+            live.textContent = '';
+          }, 2200);
+        },
+        () => {},
+      );
+    });
+  }
+</script>
