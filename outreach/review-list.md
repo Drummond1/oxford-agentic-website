@@ -11,6 +11,42 @@ listings. Drafts are in `outreach/submission-drafts.md`. They are not repeated h
 
 ## Open
 
+- **No new contactable target, and the standing ask has grown teeth: the phantom third-party listing of this
+  business is now quoting a price for an event that does not exist.** 27 Dec 2026 (13:58 UTC cycle), from the
+  four probes in `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid
+  for, and no account was made.** `oxfordagentic.com`, `luma.com`, `allai.events` and
+  `experienceoxfordshire.org` are all refused or unresolvable from this sandbox, so nothing was read on any of
+  them; everything below is what the searches returned.
+  - **The one message that would close the longest-running item, and the reason to send it this week.**
+    `allai.events/event/the-oxford-agentic-bootcamp---online` - *"The Oxford Agentic Bootcamp - Online,
+    Jan 23, 2027"* - appeared in **two of this cycle's four fields** and has now reproduced in six cycles in six
+    days from unrelated questions. **What is new is the money**: an engine reported *"A separate online listing
+    for 23 January 2027 gives a fee of £525, but that is a third-party page, so check the official site."*
+    We run **no 23 January day**, **no online day**, and publish **no price on any page** by standing decision.
+    So a figure is being quoted against this brand, for a format we do not sell, 24 days before the real January
+    day the listing pulls buyers away from. Asking `allai.events` to remove or correct it is a single email and
+    it is the clearest off-page action on this list.
+  - **On the hosts that already list us, the three 2027 days are still missing** - reproduced exactly as recorded
+    on 18 December. `experienceoxfordshire.org` returned **twice** on the four-line orientation question, both
+    records ours, both the **passed** 21 October Second Brain day, and the engine concluded from that - correctly -
+    that the Second Brain line has no 2027 session. The 20 January, 28 January and 4 March days appeared from
+    `allai.events` and our own site, not from the county's own destination organisation that already carries us.
+    **Check, and add if absent**, on a host where the relationship, the format and the precedent all exist.
+  - **Our own public pull request is now a top-ranked source for the nearest day we sell, and it contradicts the
+    live page.** `github.com/Drummond1/oxford-agentic-website/pull/11` ranked **first of nine** on the
+    venue-anchored commercial probe for 20 January and second on the orientation probe - fourth reproduction in
+    four days. This time the engine took a superseded sentence from it and warned the buyer: *"the room was a
+    tentative hold and the venue was not yet marked confirmed, so check the venue details before you rely on
+    them."* The event's frontmatter has read `confirmed: true` since 8 December and the page prints Oxford North
+    plainly. **No outreach is proposed and no action is the loop's**: the repository is public by Drummond's
+    choice. It is here because it is an off-page source outranking our own pages on a commercial query.
+  - **Checked by grep against both outreach files rather than from memory.** Already recorded:
+    `allai.events`, `experienceoxfordshire.org`, `aicentreforbusiness.co.uk`, `maven.com`, `getsmarter.com`,
+    `luma.com`, `linkedin.com`. Not recorded and **not filed as finds**: `aibricks.io` (a competing agentic AI
+    bootcamp selling its own course) and six procurement-software vendors - `supplio.co.uk`, `marketdojo.com`,
+    `esourcingdata.com`, `guideflow.com`, `sdpscotland.co.uk`, `supplierdevelopmentportal.app` - none of which
+    has any surface on which an event of ours could be listed.
+
 - **No new contactable target in four probes, and for once that is a measurement rather than an absence: every
   domain this cycle surfaced that could be a target is already on this list.** 26 Dec 2026 (13:58 UTC cycle), from
   the four probes in `seo-data/geo-citations.md`. **Nothing contacted, submitted, claimed, signed up for or paid
