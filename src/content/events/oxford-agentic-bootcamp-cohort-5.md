@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-20T07:58:00+00:00"
+updatedDate: "2026-12-27T01:58:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -263,6 +263,28 @@ faqs:
     a: >-
       Tickets are not refundable, but your place moves to a future date at no charge -
       just let us know.
+  # Added 27 Dec 2026 (01:58). Backlog 233's cheap half, in the shape that item
+  # specified: this is a day rather than a line, so the Consultants day's sentence
+  # carries over unchanged and no new wording is invented. Measured over the built
+  # tree before this edit: of the 61 indexable pages, two answered what a day costs -
+  # the homepage and the Consultants event page - and this one, the second day on
+  # sale and 32 days out, answered it nowhere.
+  #
+  # Probed tonight on this day by name. An engine asked what 28 January costs read
+  # our own `when-ai-executive-cohorts-run` guide, said it "lists the 28 January
+  # 2027 bootcamp at Jesus College but doesn't state a price", and took the number
+  # from Luma's structured data and an allai.events listing instead. So the reach
+  # is there on this day and the answer was not.
+  #
+  # Verbatim from the Consultants event page, which took it verbatim from the
+  # homepage FAQ, less its invoice sentence: that half is answered directly below
+  # and again in `assurances`, and a third copy of the address on one page is
+  # noise. No price - those stay on the booking page by standing decision - no
+  # typed date, so nothing here goes stale, and no claim that an early-bird rate
+  # is running: "any" is the homepage's own hedge.
+  - q: How much does it cost?
+    a: >-
+      The price is on the booking page for this day, with any early-bird rate.
   - q: Can my organisation pay by invoice?
     a: >-
       Yes - email hello@oxfordagentic.com and we will arrange it.
