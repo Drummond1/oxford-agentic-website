@@ -3,7 +3,7 @@ name: The Oxford Agentic Bootcamp
 slug: oxford-agentic-bootcamp
 accent: gold
 order: 1
-updatedDate: "2026-12-15T12:00:00+00:00"
+updatedDate: "2026-12-27T07:58:00+00:00"
 shortPitch: A one-day AI bootcamp in Oxford. Bring one real task from your own work and leave with an agentic AI workflow running on it.
 # `shortPitch` above runs on the hero, the programme cards and in llms.txt, where
 # the next cohort's date is printed directly above it. This page's meta description
@@ -165,6 +165,24 @@ faqs:
       Here is a line that survives being forwarded: a day out to build one working
       agentic workflow on a task we already do by hand every week, and come back able to
       build the next one without help. Pricing sits on each event’s booking page.
+  # The cost question, as its own question. Backlog 233's remaining half: the
+  # homepage has answered "How much does it cost?" all along, both event pages
+  # took that answer in the two cycles before this one, and the two programme
+  # pages - which are the evergreen surfaces for each line and carry the same
+  # booking form - answered it nowhere. This page did say where pricing sits,
+  # but only inside the manager-justification answer above, which an engine
+  # extracting question-and-answer pairs attaches to a different query.
+  # Wording is the homepage FAQ's own sentence, verbatim, less its invoice
+  # sentence: that half is the answer directly below and a second copy of the
+  # address is noise. "each upcoming event's booking page" is the homepage's
+  # phrasing and this page's own ("each event's booking page"), and it is the
+  # right one here because a programme page serves a line rather than one day -
+  # the event pages say "the booking page for this day" and that is wrong here.
+  # No price, no date, and no claim that an early-bird rate is running: "any"
+  # is the homepage's own hedge.
+  - q: How much does it cost?
+    a: >-
+      The price is on each upcoming event’s booking page, with any early-bird rate.
   - q: Can I bring my team, or pay by invoice?
     a: >-
       Yes to both. If two of you come, bring the same task. Email

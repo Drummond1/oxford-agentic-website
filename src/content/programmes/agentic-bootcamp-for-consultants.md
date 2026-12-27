@@ -11,7 +11,7 @@ name: The Oxford Agentic Bootcamp for Consultants and Small Business Owners
 slug: agentic-bootcamp-for-consultants
 accent: gold
 order: 4
-updatedDate: "2026-12-17T08:00:00+00:00"
+updatedDate: "2026-12-27T07:58:00+00:00"
 shortPitch: A one-day bootcamp in Oxford for consultants and small business owners. Build the AI skills and workflows that run your week for you.
 serpTitle: Oxford Agentic Bootcamp for Consultants | One-day course
 metaPitch: A one-day Oxford bootcamp for consultants and small business owners. Build the AI workflows that run your week.
@@ -102,6 +102,13 @@ faqs:
     a: >-
       The 20 January 2027 date is at Oxford North on Thomas White Street, OX2 8GD, from 09:00 to 17:00.
       The event page confirms it.
+  # The cost question, as its own question, and the same sentence as the other
+  # programme page in the same commit - see the comment there for the reasoning.
+  # This page answered the money question nowhere at all: it carries the booking
+  # form for its line and said nothing about where the price lives.
+  - q: How much does it cost?
+    a: >-
+      The price is on each upcoming event’s booking page, with any early-bird rate.
   - q: Can my organisation pay by invoice?
     a: >-
       Yes. Email hello@oxfordagentic.com and we will arrange it.
