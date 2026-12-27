@@ -12,7 +12,7 @@ status: upcoming
 # 4 March is GMT, hence +00:00.
 startDate: "2027-03-04T09:00:00+00:00"
 endDate: "2027-03-04T17:00:00+00:00"
-updatedDate: "2026-12-21T14:10:00+00:00"
+updatedDate: "2026-12-27T09:00:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -133,6 +133,18 @@ faqs:
     a: >-
       Tickets are not refundable, but your place moves to a future date at no charge -
       just let us know.
+  # The cost question, as its own question. Backlog 233 closed on 27 Dec having
+  # counted four selling surfaces; there are six, and this line's two were the
+  # ones it missed. This page carries the booking form for the 4 March day and
+  # said nothing about price anywhere, not even inside the manager answer above.
+  # Wording is the one the other two event pages already carry, verbatim, less
+  # its invoice sentence: that half is the answer directly below and a second
+  # copy of the address is noise. No price - those stay on the booking page by
+  # standing decision - no typed date, so nothing here goes stale, and no claim
+  # that an early-bird rate is running: "any" is the homepage's own hedge.
+  - q: How much does it cost?
+    a: >-
+      The price is on the booking page for this day, with any early-bird rate.
   - q: Can my organisation pay by invoice?
     a: >-
       Yes - email hello@oxfordagentic.com and we will arrange it.

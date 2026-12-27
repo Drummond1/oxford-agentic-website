@@ -3,7 +3,7 @@ name: The Oxford Agentic Coding Bootcamp
 slug: agentic-coding-bootcamp
 accent: gold
 order: 3
-updatedDate: "2026-12-15T14:00:00+00:00"
+updatedDate: "2026-12-27T09:00:00+00:00"
 # Every claim below comes from Drummond's own Luma page (luma.com/agenticcoding,
 # evt-zaLSsbdEhtA1THK), re-read 22 Nov 2026. Its "You'll leave with" is, in full:
 # "A real understanding of how software gets built, and a website you built."
@@ -162,6 +162,16 @@ faqs:
       guided sessions, and to come back with a real understanding of how software gets
       built. No coding or technical background is needed. Pricing sits on each event’s
       booking page.
+  # The cost question, as its own question, and the same sentence the other two
+  # programme pages took on 27 Dec - see the comment on the Agentic one for the
+  # reasoning. This page did say where pricing sits, but only inside the manager
+  # answer above, which an engine extracting question-and-answer pairs attaches
+  # to a different query. "each upcoming event's booking page" is right here
+  # because a programme page serves a line rather than one day. No price, no
+  # date, and no claim that an early-bird rate is running.
+  - q: How much does it cost?
+    a: >-
+      The price is on each upcoming event’s booking page, with any early-bird rate.
   - q: Can I bring my team, or pay by invoice?
     a: >-
       Yes to both - two of you go back understanding how software gets built rather than
