@@ -87,6 +87,15 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
 
 ---
 
+## 🏢 Company training - live but not featured, from 28 Dec 2026 (once its PR is merged)
+
+> **/company-ai-training/** - a leadership day, a company bootcamp and a company workshop, at the client's offices or
+> in Oxford. Indexable and in the sitemap, but linked from nowhere: Drummond asked on 28 Dec not to feature it yet.
+> The daily loop leaves it out of the header, footer, homepage, /bootcamps/, guides and llms files until he says so.
+> "Workshop" is allowed on this page only. No price, client names or company-day results.
+
+---
+
 ## 🎙️ Find your bootcamp - unlisted voice page, since 30 Sept 2026
 
 > **/find-your-bootcamp/** - noindex, out of the sitemap and llms.txt, linked from nowhere.
