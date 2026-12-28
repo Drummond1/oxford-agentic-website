@@ -3,7 +3,7 @@ name: The Oxford Agentic Bootcamp
 slug: oxford-agentic-bootcamp
 accent: gold
 order: 1
-updatedDate: "2026-12-27T07:58:00+00:00"
+updatedDate: "2026-12-28T13:58:00+00:00"
 shortPitch: A one-day AI bootcamp in Oxford. Bring one real task from your own work and leave with an agentic AI workflow running on it.
 # `shortPitch` above runs on the hero, the programme cards and in llms.txt, where
 # the next cohort's date is printed directly above it. This page's meta description
@@ -156,6 +156,35 @@ faqs:
       The next date is at Jesus College on Turl Street, on Thursday 28 January 2027, from
       09:00 to 17:00. Earlier dates were at Worcester College and St Anne’s College, so
       older listings may show those. Each event page confirms its own venue and times.
+  # The format question answered as a negative, which no page of this site has
+  # ever done. Every programme page opens "a one-day, in-person bootcamp" and the
+  # confidential-task answer above already publishes "the day is not recorded", so
+  # the site says at length what the day IS and nowhere says that an online one
+  # does not exist. A GEO probe on 28 December 2026 (13:58 cycle) is why that
+  # gap now costs something: asked what a buyer would have working by the end of
+  # the 20 January day, an engine cited this site three times and then told the
+  # buyer "there is also an online version on January 23, 2027", off a third-party
+  # aggregator listing titled "The Oxford Agentic Bootcamp - Online". No such day
+  # exists on any surface of ours, and we had nothing published that contradicts
+  # it. Index row 246 - "can I attend a one day hands-on AI bootcamp remotely
+  # livestream UK or is it in person only" - has been a worked axis since
+  # September and no page has ever been able to answer it.
+  #
+  # Every clause restates copy already on this page: "one-day, in-person bootcamp
+  # in Oxford" is `capsule` and `metaPitch`, "on your own laptop" is "What do I
+  # need to bring?", "people in the room with you while you build" is "Who runs
+  # it?", and "not recorded" is "What if my task is confidential?". The closing
+  # sentence follows the pattern "Where and when is it held?" already uses for
+  # stale venue listings ("older listings may show those"), and it hedges the same
+  # way, because one aggregator listing is not a claim about every listing. No
+  # price, date, count, capacity or agenda timing, and no event fact: Luma could
+  # not be read from this sandbox and none was needed.
+  - q: Can I attend online?
+    a: >-
+      No. It is a one-day, in-person bootcamp in Oxford: you build on your own laptop, in
+      your own accounts, with people in the room with you while you build. The day is not
+      streamed and it is not recorded. Other listings may show an online date - each event
+      page here confirms the real one.
   - q: How many people are in the room?
     a: >-
       Not many, and it is capped - the day is facilitated, not lectured. The first bootcamp ran

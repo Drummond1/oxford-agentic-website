@@ -4628,11 +4628,36 @@ Status: `todo` · `blocked` (why) · `doing`
       a brand dimension to Drummond. **No copy was written and none should be until he answers.**
 
 
+239. `todo` (added 28 Dec 2026, 13:58 cycle, measured not assumed) - **`scripts/indexnow-ping.mjs` maps a
+    `src/content/programmes/*.md` edit to 27 URLs when 3 public URLs change and 1 changes materially.** Same
+    family as the `src/lib/home.ts` over-ping, which is already fixed. Measured this cycle by building the
+    clean tree and the changed tree and diffing the two: **6 of 236 built files differ** -
+    `/bootcamps/oxford-agentic-bootcamp/` (the real change), `llms-full.txt`, the two sitemaps, and `/` and
+    `/bootcamps/`, whose **only** difference is a `dateModified` timestamp in JSON-LD, 2 changed lines each
+    and nothing a visitor can see. The 24 guide URLs in the submission do not change at all, because a guide
+    does not render a programme's FAQ. **Not fixed here, because one focused change is the rule** and this
+    needs its own look at why a programme file reaches the guides at all.
+
+238. `todo` (added 28 Dec 2026, 13:58 cycle) - **the other three programme pages have the same blank the
+    Oxford Agentic Bootcamp page filled this cycle: none of them says that no online version of the day
+    exists.** `agentic-bootcamp-for-consultants`, `agentic-coding-bootcamp` and `second-brain-bootcamp` all
+    open *"a one-day, in-person course in Oxford"* and none answers the question in the negative. Held back
+    deliberately - one surface is the whole change, and the phantom `allai.events` listing names the Agentic
+    line only - but the buyer who was told about a 23 January online day was asking about the **consultants**
+    day, so that page is the next one if the answer earns its place. Low cost, copy already written.
+
 178. `todo` (**four new axes declined on their merits, and two more declined before a probe was fired;
     recorded so no cycle re-derives any of the six as a gap**; measured 6 Dec 2026 in the 20:00 UTC cycle) -
     **the four full tables and source lists are in `seo-data/geo-citations.md`; this is the index of what
     was closed.**
-    - **(a) Remote and hybrid attendance** - *"can I attend a one day hands-on AI bootcamp remotely online
+    - **(a) Remote and hybrid attendance - REOPENED AND ACTED ON, 28 December 2026 (13:58 cycle). Read the
+      reversal in that day's Shipped entry before re-using the argument below.** The decline rests on
+      *"a machine reading this site cannot conclude the day is remote"*, and on 28 December a machine read this
+      site, cited three of its pages correctly, and told a buyer *"there is also an online version on January 23,
+      2027"*. A positive statement of format is not a denial of a second product, and
+      `OfflineEventAttendanceMode` says only that *this* event is offline. A `Can I attend online?` Q&A shipped on
+      the Oxford Agentic Bootcamp programme page that day. The original text stands below, unedited.
+      - *"can I attend a one day hands-on AI bootcamp remotely online
       livestream UK or is it in person only"*, absent from 20 sources. **Declined because the answer is
       already published twice, in the two forms that matter.** Every programme page's own description opens
       *"a one-day, in-person course in Oxford"*, and every `EducationEvent` node carries
@@ -6249,6 +6274,31 @@ Status: `todo` · `blocked` (why) · `doing`
       and the open ledger is the thing that makes this loop auditable.
 
 ## Shipped
+
+### 28 Dec 2026 (13:58 UTC cycle) - SHIPPED. **An engine cited this site three times, answered the buyer's question correctly off our own pages, and then told him there is an online version of the bootcamp on 23 January. There is not. The site has said "in person" on every surface for months and has never once said that an online day does not exist - and those are different sentences.** One Q&A on one programme page. No new claim, no event fact, 1 content file.
+
+**This overturns backlog 178(a), and that is stated first because the ledger's own rule is never to re-pitch a closed item.** On 6 December 2026 the 20:00 cycle closed the remote-attendance axis - index row 246, *"can I attend a one day hands-on AI bootcamp remotely online livestream UK or is it in person only"* - with this argument: *"Every programme page's own description opens 'a one-day, in-person course in Oxford', and every `EducationEvent` node carries `eventAttendanceMode: OfflineEventAttendanceMode` ... **A machine reading this site cannot conclude the day is remote.** A Q&A here would restate a sentence already on the page and a fact already in the graph."* The 25 December cycle restated it in one line: *"No on-site lever exists."* **The premise is falsified by this cycle's first probe.** A machine read this site, reached three of its pages, quoted the deliverable back correctly, and concluded that an online option exists **alongside** the in-person day. Both can be true of a training provider, and most of the field runs both, which is why a positive statement of format is not a denial of a second product. `OfflineEventAttendanceMode` says *this event* is offline; it says nothing about whether another one is online. The decline reasoned about self-contradiction and the failure is not self-contradiction.
+
+**The evidence, in the order it was taken.** Four axes against an index rebuilt to **1,246** strings and read in full *before* the questions were chosen - the twenty-second cycle running for which that is true. Three new in kind, one a targeted ask on the nearest day on sale. Asked what a buyer would have working by the end of the **20 January 2027** day - the deliverable question, never put to that day before - an engine cited `oxfordagentic.com` three of nine times (`guides/when-ai-executive-cohorts-run/`, `/team/`, the homepage), answered the deliverable accurately off the sister line, and closed with ***"There is also an online version on January 23, 2027."*** That is `allai.events/event/the-oxford-agentic-bootcamp---online`, the phantom this log has now recorded on **six days** and seen used as the answer on at least **five**. The full table and all nine sources are in `seo-data/geo-citations.md`.
+
+**What shipped, and every clause of it is already published on the page it was added to.** A `Can I attend online?` answer on `src/content/programmes/oxford-agentic-bootcamp.md`, placed after *"Where and when is it held?"*: *"No. It is a one-day, in-person bootcamp in Oxford: you build on your own laptop, in your own accounts, with people in the room with you while you build. The day is not streamed and it is not recorded. Other listings may show an online date - each event page here confirms the real one."* Sourcing, clause by clause: *"one-day, in-person bootcamp in Oxford"* is this page's `capsule` and `metaPitch`; *"on your own laptop"* is its *"What do I need to bring?"*; *"people in the room with you while you build"* is its *"Who runs it?"*; *"not recorded"* is its *"What if my task is confidential?"*, published since November. The closing sentence copies the hedge *"Where and when is it held?"* already uses for stale venue listings - *"older listings may show those"* - and hedges the same way, because one wrong aggregator entry is not a claim about every listing. **No price, date, venue, count, capacity, agenda timing, transfer term or support promise**, so nothing here is a commercial undertaking on Drummond's behalf.
+
+**Why this line and not the consultants line the buyer asked about.** The false listing is titled *"The Oxford Agentic Bootcamp - Online"*, which is this line's brand name, and this programme page is the evergreen surface for it - it outlives every cohort, and its FAQ is the largest `FAQPage` node on the site. The other three programme pages have the same blank and are backlog **238** rather than this commit: one surface is the whole change.
+
+**Checks.** `npm ci` then `npm run build` green, **exit 0**. Links: **3,817 internal links across 72 pages all resolve**, 70 absolute self-links resolve; the 13 outbound warnings and 0/13 third-party reachability are this sandbox's egress policy and only warn. Schema: **72 pages valid** - 27 `Event` nodes, **26 `FAQPage` nodes**, 157 offset-bearing publication dates, 1,752 resolving internal graph references, 62 well-formed breadcrumb trails, all titles and descriptions unique. The new answer is in the graph: this page's `FAQPage` node now carries **16 questions**, with *"Can I attend online?"* ninth. All six date assertions pass; the non-blocking 20 January forecast is unchanged at 3 windows on 3 pages and 7 source files typing that date. `npm run check:flags` green on both the all-on and all-off builds. **`npm run check` (`astro check`) still cannot run**: `@astrojs/check` and `typescript` are in neither `devDependencies` nor the lockfile and the command offers to install them, which would dirty the tree - declined, as on every cycle since 24 December.
+
+**Inspected at mobile and desktop, which is the gate that stops a cycle shipping.** Chromium via Playwright against a local server on the built tree, `/bootcamps/oxford-agentic-bootcamp/`, at **375x812** and **1280x900**, consent accepted so the page is in a reader's state: HTTP **200** at both, **0px horizontal overflow** at both, **0 page errors** at both, the question renders in the accordion, and clicking it reveals the full answer at both widths. Screenshots taken at both. `www.googletagmanager.com`, `connect.facebook.net` and `snap.licdn.com` are refused at CONNECT by this sandbox, which is why no analytics script loads in them.
+
+**Board state, checked before anything was touched.** HEAD arrived **detached at `eb55c43`**, which this time **matched** `origin/main` after `git fetch`, so rule 0's trap was checked and absent. Through the Actions API: **Deploy to GitHub Pages** completed `success` on `eb55c43` twice (09:34 and 11:21 UTC) and **CI** completed `success` on the same SHA. Nothing queued, nothing in progress. Tree clean on arrival.
+
+**What could not be read, unchanged since 12 October.** `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's egress proxy (HTTP 403) and both fail to resolve for the page-fetch tool, so `build.txt` could not be polled, **no Luma page was read and no event fact was verified, changed or written** - no date, venue, capacity, price or availability. Search Console is unavailable from this checkout and no reading newer than `seo-data/2026-12-04-search-console.md` exists in `seo-data/`, so the cycle ran under rule 5. **No number was estimated or fabricated.**
+
+**The other three probes, all declined, recorded so no cycle re-derives them.**
+- **The fit objection is the one worth Drummond's eye.** *"I cannot be out of contact all day - can I take a call or step out during a one day in person AI workshop"* was **absent from nine sources**, and no UK provider in that field answers it either: the engine's own advice was to ask the organiser. Winnable and converting, and blocked only on two sentences nobody here can write - whether stepping out is fine and what it costs you, and whether either venue has somewhere quiet. `G-80`, `NEEDS INPUT`, in `seo-data/guide-pipeline.md`.
+- **Appointment reminders and no-shows:** nine of nine sources are vendors describing their own scheduling product, with figures the engine itself flagged as varying widely. Declined on the vendor gate.
+- **Charity Gift Aid and donor letters:** no-code agent vendors and nonprofit blogs, and a usable answer would need HMRC guidance this site does not hold. Declined on both gates, and not a pipeline row, because the missing input is tax guidance rather than anything Drummond saw in a cohort.
+
+**Honest about the upside, and about the limit.** Our page can only answer a buyer who reaches it, and the listing reaches buyers who never do - so this does not retire the standing `allai.events` ask on `outreach/review-list.md`, which is still Drummond's to make. What it does is give every engine that *does* reach us a sentence to weigh against the wrong one, which for six days it has not had.
 
 ### 28 Dec 2026 (09:00 UTC cycle) - SHIPPED. **The back-to-top button is drawn nowhere and still takes a tab stop on all 61 pages, because the consent banner is opaque, full width, pinned to the same bottom edge and one layer above it. Every obscuration sweep this file records dismissed the banner first, so nobody had ever measured the state every first-time visitor is actually in.** One CSS rule, one shared component, 0 pixels of visible change.
 
