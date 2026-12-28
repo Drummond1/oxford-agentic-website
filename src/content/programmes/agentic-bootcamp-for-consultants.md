@@ -11,7 +11,7 @@ name: The Oxford Agentic Bootcamp for Consultants and Small Business Owners
 slug: agentic-bootcamp-for-consultants
 accent: gold
 order: 4
-updatedDate: "2026-12-28T07:58:00+00:00"
+updatedDate: "2026-12-28T19:58:00+00:00"
 shortPitch: A one-day bootcamp in Oxford for consultants and small business owners. Build the AI skills and workflows that run your week for you.
 serpTitle: Oxford Agentic Bootcamp for Consultants | One-day course
 # `metaPitch` carries the format clause that `shortPitch` cannot afford, because
@@ -112,6 +112,31 @@ faqs:
     a: >-
       The 20 January 2027 date is at Oxford North on Thomas White Street, OX2 8GD, from 09:00 to 17:00.
       The event page confirms it.
+  # Added 28 Dec 2026 (19:58 cycle), closing backlog 238. The 13:58 cycle shipped this
+  # answer on the Oxford Agentic Bootcamp page after an engine cited three of our pages,
+  # answered correctly off them, and then told a buyer asking about the 20 JANUARY day
+  # that "there is also an online version on January 23, 2027" - a date we do not run in
+  # a format we do not run, carried by one aggregator listing. The buyer in that probe
+  # was asking about THIS line, and this page answered the format question nowhere in
+  # the negative. Tonight's probe, asked in the remote-joining half on this day
+  # specifically, found oxfordagentic.com absent from all seventeen sources, no
+  # awareness of a 20 January date at all, and the engine sending the buyer to a passed
+  # Cohort 2 Luma page to ask.
+  #
+  # Every clause is already published on this page. "one-day, in-person course in
+  # Oxford" is its own `capsule` and `metaPitch`; "you build on your own laptop, in your
+  # own accounts" is its own "What if my client work is confidential?" answer, verbatim;
+  # the closing hedge copies the one "Where and when is it held?" already uses, because
+  # one wrong aggregator entry is not a claim about every listing.
+  #
+  # DELIBERATELY ABSENT, as in the confidentiality answer above: the sibling page's
+  # "the day is not streamed and it is not recorded" clause. That is not published for
+  # this day and Luma cannot be reached from this sandbox to check it.
+  - q: Can I attend online?
+    a: >-
+      No. It is a one-day, in-person course in Oxford, and you build on your own laptop,
+      in your own accounts. Other listings may show an online date - the event page
+      confirms the real one.
   # The cost question, as its own question, and the same sentence as the other
   # programme page in the same commit - see the comment there for the reasoning.
   # This page answered the money question nowhere at all: it carries the booking
