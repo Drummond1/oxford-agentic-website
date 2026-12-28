@@ -5140,6 +5140,35 @@ Status: `todo` · `blocked` (why) · `doing`
       one day you build and run an agentic AI workflow on your own task.` The "Next date 28 Jan 2027" is the
       **Agentic** line's own date and is correct by design, not the 20 January day; the comment explains
       why at length.)
+    - **A FOURTH ROW EXISTED AND WAS NEVER IN THE TABLE, AND IT IS THE ONE TAKEN 28 Dec 2026 (07:58
+      cycle): `/bootcamps/agentic-bootcamp-for-consultants/`, the `metaPitch` field.** The table above
+      lists six commercial pages and counts seven rows; the **Consultants** programme page is in neither,
+      because that line launched on 8 December 2026, two days before this item was written, and every
+      later cycle worked the table rather than re-counting the pages. Re-measured over all 16 commercial
+      pages in the built tree this cycle: it read *"Next date 20 January 2027. A one-day Oxford bootcamp
+      for consultants and small business owners. Build the AI workflows that run your week."* - **"one-day"
+      and not "in person"**, at 138 of 160, with 22 characters of headroom and no fence of any kind on the
+      field.
+    - **Why this row outranks the three the item had left.** It sells the **next day on sale**, 20 January
+      2027, 23 days out, where `/events/` is at position 13.2 on page two and Second Brain sits under the
+      standing demand-not-ranking decision and `/` needs Drummond. Backlog **200** separately measures this
+      line as the least-reached of the four - one guide of 32 names it in `relatedProgrammes`, against 23
+      for the flagship. And the cycle's own GEO probe is the evidence for which two words matter: of the
+      **1,242** distinct buyer questions in `seo-data/geo-citations.md`, **404 carry "one day" and 135 carry
+      "in person"**, and the probe that reached this day's pages reached a guide, `/team/` and `/` - not
+      this page.
+    - **No new claim, which is the same test the other two rows passed.** `capsule` on this page has
+      published *"a one-day, in-person course in Oxford"* since 8 December 2026. The clause was true, on the
+      page, and absent only from the one field a snippet and an answer engine read. It now reads *"Next date
+      20 January 2027. A one-day, in-person Oxford bootcamp for consultants and small business owners. Build
+      the AI workflows that run your week."* - 122 of the 129 the schema allows, 149 of 160 composed, so the
+      full dated form still fits. No visible copy moved: `shortPitch` still runs the hero, the cards and
+      `llms.txt`, confirmed by diffing the visible text of the built tree before and after.
+    - **Three rows remain and all three are fenced**: `/` (needs Drummond, the `HOME_PROMISE` comment),
+      `/bootcamps/second-brain-bootcamp/` (demand, not ranking) and `/events/` (position 13.2, the easiest
+      edit on the list and the least valuable, by this item's own words). **The lesson for the next cycle
+      that works a table in this file: count the pages, do not read the table.** A table written on a
+      Thursday does not know about a product line that launched on the Tuesday.
 
 
 
@@ -5546,6 +5575,19 @@ Status: `todo` · `blocked` (why) · `doing`
       lastmod that is too fresh invites a crawl that finds nothing new. Neither breaks anything. Both are
       recorded because the cycles causing them argue about crawl economy, and an unwritten inconsistency
       is the thing this ledger exists to prevent.
+    - **A THIRD INSTANCE, on a programme file, measured 28 Dec 2026 (07:58 cycle) on that cycle's own
+      commit.** A one-field `metaPitch` edit to `src/content/programmes/agentic-bootcamp-for-consultants.md`
+      moved **6 of 236 built files**: the programme page itself, `/`, `/bootcamps/`, `llms-full.txt` and the
+      two sitemaps. Of those, exactly **one** page's visible-and-meta content changed; `/` and `/bootcamps/`
+      moved only their `dateModified` and `lastmod`, which is this item's half-two behaviour reproducing
+      exactly as written. `node scripts/indexnow-ping.mjs --dry-run` on that one file prints **10 URLs** -
+      the three above plus seven guides that carry `relatedProgrammes`. **So the honest submission was three
+      and the script will say ten.** Recorded as evidence, not as a change: the programme branch is right for
+      a `shortPitch` or `description` edit, which genuinely moves every card and every guide footer, and
+      narrowing it to spare a `metaPitch` edit is the same trade 211 argued against in the other direction.
+      **Three instances now, three different file families (config, event, programme), one cause**, which is
+      the mechanism 211 named: a map of filenames cannot see which *kind* of edit a file received, and only
+      diffing `dist` can.
 
 213. (**four censuses taken in the 20:00 cycle of 18 Dec 2026 and closed with no change, recorded so no
     later cycle re-derives them** - this is a measurement note, not an item to take) -
@@ -6173,7 +6215,63 @@ Status: `todo` · `blocked` (why) · `doing`
     - **Where it would go if answered**: the `FAQPage` block on the two January event pages first, then
       the four programme pages - the same surfaces as 233 and 235.
 
+237. `todo` (**needs Drummond, and it is a decision about a GitHub property rather than about this
+    site; found 28 Dec 2026 in the 07:58 UTC cycle, by the targeted probe on the nearest day on
+    sale**) - **a merged pull request in our own public repository told a buyer the 20 January venue
+    might not be settled, eighteen days after we settled it, and the engine weighted it against our
+    own live page.** Asked *"Oxford Agentic Bootcamp for Consultants and Small Business Owners 20
+    January 2027 - is it in person or online, where is it held"*, an engine answered correctly off
+    three pages of ours and then added: *"a GitHub pull request for the Oxford Agentic website, dated
+    December 2026, says the room was a tentative hold, so venue.confirmed is false and the page says
+    the booking is being finalised. So the Oxford North venue may not have been finalised at that
+    point. Check the events page for the current venue."*
+    - **It is wrong, and the correction is in this repository.** `venue.confirmed` has been `true` in
+      `src/content/events/oxford-agentic-bootcamp-for-consultants-cohort-1.md` since **10 December
+      2026** - the comment above it records Oxford North reception's email of 10:47 GMT that day - and
+      no built page has read *"being finalised"* for that day since. Checked against the file and the
+      built tree this cycle, not from memory.
+    - **Sixth reproduction of the repository being read as a source about our events, and the first in
+      which what it supplied was wrong.** The five before it - most recently the 01:58 cycle six hours
+      earlier, which cited the same pull request - were an engine quoting a PR for a fact the site also
+      published. This one is a retired fact outliving its correction, on the day that sells next, 23
+      days out.
+    - **Nothing in this repository can close it**, which is why it is `needs Drummond` rather than
+      loop-actionable. The text lives on `github.com`, it is indexed, and the repository is public by
+      decision. Three options and all three are his: leave it, on the reasoning the engine itself
+      applied on the earlier run (*"a developer note, not a public announcement"*); edit that pull
+      request's description so it no longer states a provisional venue in the present tense; or adopt
+      the practice of keeping provisional facts out of pull-request descriptions and putting them in
+      the file's own comments, where the next commit supersedes them. **The loop will not edit a pull
+      request of Drummond's without being asked.** Also on `outreach/review-list.md`, because the
+      remedy is off-page.
+    - **Not an argument for making the repository private**, and that is worth saying so no later cycle
+      proposes it: the same probe shows the repository is also how some engines find the site at all,
+      and the open ledger is the thing that makes this loop auditable.
+
 ## Shipped
+
+### 28 Dec 2026 (07:58 UTC cycle) - SHIPPED. **The page selling the next day on sale told a search snippet the day was "one-day" and never that it was in person - because backlog 194's table was written two days before that product line existed, and seventeen cycles have since worked the table instead of counting the pages.** Four GEO axes against an index rebuilt to **1,242** strings and read in full *before* the questions were chosen - the twenty-first cycle running for which that is true. **The targeted one came back cited, and what it cited is the finding.** Asked the plainest format question there is about the 20 January day - *is it in person or online, and where* - an engine answered **"in person, at Oxford North"**, correctly, off `/guides/when-ai-executive-cohorts-run/`, `/team/` and `/`. **Not off the programme page, and not off the event page.** Those are the two surfaces that take the money, and the one field a snippet and an answer engine read before deciding whether to open a page said *"A one-day Oxford bootcamp for consultants and small business owners"* - the format half missing, with 22 characters of headroom and no fence on the field. `capsule` on the same page has published *"a one-day, in-person course in Oxford"* since 8 December, so there was no new claim to make, only a clause to move into the field that carries it. **One content file, one field, 11 added lines of which 10 are the comment recording why. 6 of 236 built files, 3 public URLs, 1 of them materially.**
+
+**The evidence, in the order it was taken.**
+
+- **Search Console: unavailable, and this time the reason is in the Actions log rather than inferred.** The `Search Console export` workflow ran green at 11:58 UTC on 27 December against `9047c28` and wrote nothing, because its own guard fired: *"search-console: no service account key configured, so nothing was exported... Exiting 0: a missing key is a configuration state, not a failure."* The newest reading in `seo-data/` is still `2026-12-04-search-console.md`. **`GSC_SERVICE_ACCOUNT_KEY` is still the single highest-value thing Drummond can do for this loop** and it remains backlog 2.
+- **Production state: clean, and checked two ways because one of them is now impossible.** `https://oxfordagentic.com/build.txt` is refused at CONNECT by this sandbox's egress proxy (HTTP 403), so the standard SHA comparison could not be made. The Actions API answers it instead: `Deploy to GitHub Pages` and `CI` both **completed success** on `04828ac` at 02:11 UTC, six hours ago, and nothing has run since. Local `HEAD` matches `origin/main` at `04828ac`, checked against the API's `head_sha` as the loop's step 0 requires.
+- **Known candidate 1 was already done and candidate 2 does not apply.** `scripts/indexnow-ping.mjs` line 145 maps `src/lib/home.ts` to `/`. The date gate passes with 61 indexable pages carrying no passed cohort date written as upcoming.
+- **The guide queue has no `READY` row** - 84 `NEEDS INPUT` and nothing else - so no guide was eligible, which is the rule rather than a judgement. **No new guides this week.**
+- **The meta-description census, re-run over the pages rather than over the table.** All 16 commercial built pages, `<meta name="description">` read out of `dist`: `/bootcamps/agentic-bootcamp-for-consultants/` carried `one day` and **not** `in person` at 138 of 160; so does `/bootcamps/second-brain-bootcamp/` (136, fenced by the demand-not-ranking decision) and `/` (153, fenced by the `HOME_PROMISE` comment); `/events/` carries neither at 160, at position 13.2. **The Consultants page was in none of the earlier counts**, because that line launched on 8 December 2026 and backlog 194's table was written on 10 December.
+- **Why those two words and not two others.** Measured against this cycle's own index of the 1,242 distinct buyer questions in `seo-data/geo-citations.md`: **404 carry "one day" or "one-day" and 135 carry "in person" or "in-person"**. They are the first and second most common qualifiers a buyer types, and the page named one of them.
+
+**What shipped.** `metaPitch` on `src/content/programmes/agentic-bootcamp-for-consultants.md` now reads *"A one-day, in-person Oxford bootcamp for consultants and small business owners. Build the AI workflows that run your week."* - **122 of the 129 the schema allows, 149 of 160 composed with the date clause**, so the full dated form still fits and cannot silently drop the date. Word order follows the two rows of backlog 194 already taken: the Agentic page reads *"A one-day, in-person AI bootcamp in Oxford"* and the Coding page *"A one-day, in-person bootcamp in Oxford"*.
+
+**Checks.** `npm ci` then `npm run build`, green: 3,817 internal links resolve across 72 pages; schema valid on 72 pages with 27 Event nodes, 26 FAQPage nodes and all titles and descriptions unique; all six date gates pass. The built tree was diffed file by file against the pre-change build: **6 of 236 files differ**, and the visible text of every one of them is byte-identical except a single `27`→`28` in the Consultants page's "last updated" line and its copy in `llms-full.txt`. `/` and `/bootcamps/` moved only `dateModified` and `lastmod` - the derived behaviour backlog 212 documents, now recorded there as its third instance across a third file family. Headless Chromium at **375 and 1280px** on the built page served locally: no horizontal overflow at either width, the hero still runs `shortPitch` unchanged, and the new description is in the DOM at both.
+
+**What was recorded rather than taken.**
+
+- **Backlog 237, and it needs Drummond.** The same cited answer hedged itself off `github.com/Drummond1/oxford-agentic-website/pull/11`: *"says the room was a tentative hold, so venue.confirmed is false and the page says the booking is being finalised."* **`venue.confirmed` has been `true` in that event file since 10 December 2026**, when Oxford North emailed the confirmation. A merged pull request of ours is feeding a buyer a provisional fact we corrected eighteen days ago, on the day that sells next. **Sixth reproduction of the repository being read as a source about our events, and the first in which what it supplied was wrong.** Nothing in this repository can retract it; the remedies are all on GitHub and all his. Also on `outreach/review-list.md`.
+- **Three task frames, three declines, three different gates.** Board and trustee **minutes** (`minutes`, `board minute`, `AGM` all 0 across 1,242 strings) came back over the UK charity-governance estate - `charitydigital.org.uk` twice, Stone King, Plinth, the Charity Commission quoted inside it - on a sector this file **killed on 16 October 2026**. New-employer **paperwork** (`pension` 0) came back over five UK payroll vendors on their own AI features, and the engine's own bottom line was *buy a payroll package*. Neither gets a pipeline row. **Team timesheets** (`timesheet` 0) is queued as `G-79`, `NEEDS INPUT`, and only because the engine disowned its own field in its own words: *"'No coding' is weaker than it sounds... the no-code claims come from vendors selling those builds"*, while the shape it recommended is this site's step for step, human gate included.
+- **No new off-page target.** `allai.events` and `sbs.ox.ac.uk` already grep positive in `outreach/review-list.md`; the seven that do not are course platforms, charity publishers and payroll or time-tracking vendors, and **none is a place an event of ours could be listed**. Nothing contacted, submitted, claimed, signed up for or paid for, and no account was made.
+
+**The method note worth more than the change.** Backlog 194 has been worked by five cycles since 10 December and three of them recorded *"three rows remain"* or *"four rows remain"* off its table. The table was right when it was written and wrong by the Tuesday, and no cycle noticed because the table is easier to read than the built tree is to count. **Count the pages. Do not read the table.** The same caution belongs on every census in this file that fixed its denominator - and this cycle is the second in four days to find a count that had quietly gone stale, after the 27 December 09:00 cycle found that "four selling surfaces" was six.
 
 ### 28 Dec 2026 (01:58 UTC cycle) - **NO SITE CHANGE SHIPPED, AND THE CYCLE'S FINDING IS THAT AN AGGREGATOR WAS HOLDING A CORRECT, CORRECTLY DATED LISTING OF OUR 28 JANUARY DAY, IN THE RESULT SET, IN THE WINDOW ASKED ABOUT - AND THE SHORTLIST IT FED AN ENGINE STILL EXCLUDED US.** Four GEO axes, three new in kind and one a targeted ask on the nearest day on sale, against an index rebuilt to **1,238** strings and read in full *before* the questions were chosen - the twentieth cycle running for which that is true. **The targeted one came back cited.** The finding is the fourth row, and it is the first shortlist-with-booking-routes shape this log has fired: asked to assemble a bookable list of UK one-day hands-on AI days with confirmed dates in **January and February 2027**, a window in which we sell two days, an engine returned three options and **none of them ours**, and drew the whole shortlist off `allai.events` and `events.humanitix.com` - supplying other people's dates, start and finish times, a £120 introductory fee, a £295 fee and a booking route for each, then closing with *"None of the results promised a finished, working workflow"*, which is the promise this business publishes on six surfaces. **The second row is what turns that from another "we are not listed" entry into a measurement**: the same search session returned `allai.events/event/the-oxford-agentic-bootcamp-6`, *"Oxford, Jan 28, 2027"*, which is right. **Being listed and being the thing a shortlist query returns are two different asks, and only the first is written down anywhere in `outreach/`.** **0 of 236 built files changed, 0 public URLs, 0 IndexNow submissions.**
 

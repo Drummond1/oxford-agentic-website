@@ -11,10 +11,20 @@ name: The Oxford Agentic Bootcamp for Consultants and Small Business Owners
 slug: agentic-bootcamp-for-consultants
 accent: gold
 order: 4
-updatedDate: "2026-12-27T07:58:00+00:00"
+updatedDate: "2026-12-28T07:58:00+00:00"
 shortPitch: A one-day bootcamp in Oxford for consultants and small business owners. Build the AI skills and workflows that run your week for you.
 serpTitle: Oxford Agentic Bootcamp for Consultants | One-day course
-metaPitch: A one-day Oxford bootcamp for consultants and small business owners. Build the AI workflows that run your week.
+# `metaPitch` carries the format clause that `shortPitch` cannot afford, because
+# this is the only field the search snippet and the answer engines read. It said
+# "one-day" and not "in person" until 28 Dec 2026, which is backlog 194's shape -
+# and this page was never in that item's table, because the line launched after
+# it was written. The clause is no new claim: `capsule` below has published
+# "one-day, in-person course in Oxford" on this page since 8 Dec 2026. The
+# evidence for which two words matter is the GEO index: of the 1,242 distinct
+# buyer questions in `seo-data/geo-citations.md`, 404 carry "one day" and 135
+# carry "in person". 122 of the 129 the schema allows; composed with the date
+# clause it is 149 of 160, so the full dated form still fits.
+metaPitch: A one-day, in-person Oxford bootcamp for consultants and small business owners. Build the AI workflows that run your week.
 capsule: >-
   The Oxford Agentic Bootcamp for Consultants and Small Business Owners is a
   one-day, in-person course in Oxford for people who run their own practice or a
