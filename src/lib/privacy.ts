@@ -35,4 +35,4 @@
  * is not dated today: the `/about/`, `/team/` and `/testimonials/` precedents
  * all recorded the prior content-change date instead.
  */
-export const privacyCopyLastmod = '2026-09-29T12:00:00Z';
+export const privacyCopyLastmod = '2026-12-28T12:00:00Z';
