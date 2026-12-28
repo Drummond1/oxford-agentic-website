@@ -90,9 +90,9 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
 ## 🏢 Company training - live but not featured, from 28 Dec 2026 (once its PR is merged)
 
 > **/company-ai-training/** - a leadership day, a company bootcamp and a company workshop, at the client's offices or
-> in Oxford. Indexable and in the sitemap, but linked from nowhere: Drummond asked on 28 Dec not to feature it yet.
-> The daily loop leaves it out of the header, footer, homepage, /bootcamps/, guides and llms files until he says so.
-> "Workshop" is allowed on this page only. No price, client names or company-day results.
+> in Oxford. Indexable and in the sitemap, but not featured: Drummond asked on 28 Dec to hold that. One link only, at the end of the in-house
+> guide, which used to send companies to other providers. The daily loop adds no others - not in the header, footer,
+> homepage, /bootcamps/, other guides or llms files - until he says so. "Workshop" is allowed for company work only. No price, client names or company-day results.
 
 ---
 

@@ -12,7 +12,7 @@ capsule: >-
   a handful of people.
 author: drummond-gilbert
 publishDate: "2026-10-11T07:30:00+01:00"
-updatedDate: "2026-12-02T09:00:00+00:00"
+updatedDate: "2026-12-28T19:00:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
 # This page's first `FAQPage` node. Backlog 75 recorded the problem on 8 November 2026:
@@ -50,7 +50,7 @@ faqFromHeadings: true
 
 If you have been asked to sort out AI training, you will have noticed that almost every provider sells the same shape: they come to you, for a day, for your team. It is a good format. It is also the only one most of them offer, which means the honest comparison with the alternative rarely gets written.
 
-The alternative is sending two or three people to an open cohort and letting what they learn spread from there. Neither is better. They are good at different things, and the choice is usually decided by something other than price.
+The alternative is sending two or three people to an open cohort and letting what they learn spread from there. We sell both. Neither is better. They are good at different things, and the choice is usually decided by something other than price.
 
 ## What an in-house day is good at
 
@@ -92,4 +92,4 @@ On a cohort day, only the people who will build. Every seat is spent on a task t
 
 The [Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) is the open-seat version: one day in Oxford, a small capped room, and everyone builds a working agentic AI workflow against a real task they brought. Teams are welcome. Email hello@oxfordagentic.com and we will arrange it.
 
-If what you need is alignment across a larger team, be honest about that and buy the in-house version from someone who does it well. A cohort seat is the wrong instrument for that job, and you would be back in six months.
+If what you need is alignment across a larger team, a cohort seat is the wrong instrument and you would be back in six months. Bring the day to the team instead. We run [one-day leadership days, bootcamps and workshops for companies](/company-ai-training/), at your offices or in Oxford. Email hello@oxfordagentic.com with how many people you have and where you would like AI to help first.
