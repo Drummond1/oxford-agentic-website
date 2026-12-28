@@ -1,0 +1,674 @@
+---
+/**
+ * One-to-one sessions: what they are, and a short form that says what someone needs.
+ *
+ * Added 28 Dec 2026 at Drummond's request: one- or two-hour one-to-one sessions,
+ * for work or personal life, "likely with me and in the future with the other
+ * coaches". The form is there so he can work out which offer suits each person.
+ *
+ * FLOW: this form -> n8n "One-to-one - Enquiry" -> `oneToOne.nextPath` in
+ * site.config.ts, which is the thank-you page today. When there is a payment
+ * page, point nextPath at it. Nothing here needs to change.
+ *
+ * RULES
+ *  - noindex, out of the sitemap and linked only from the privacy page until Drummond says so.
+ *  - No price here. The FAQ says it comes with the reply.
+ *  - Agentic AI 101 (draft PR #6) is a separate, fixed one-hour paid offer. Do not
+ *    name it or its price on this page.
+ *  - No coach is named here (Drummond, 28 Dec 2026: section removed before launch).
+ *  - The option values below are matched word for word by the n8n workflow, which
+ *    suggests an offer from them. Change both together.
+ */
+import Base from '../../layouts/Base.astro';
+import Hero from '../../components/Hero.astro';
+import Faq from '../../components/Faq.astro';
+import config from '../../../site.config';
+
+const { endpoint, nextPath } = config.oneToOne;
+const email = config.brand.email;
+
+const helps = [
+  {
+    title: 'Get set up',
+    body: 'The right AI tools on your own laptop, connected to what you use, and told enough about your work to be useful.',
+  },
+  {
+    title: 'Automate a job you repeat',
+    body: 'The weekly report, the meeting follow-ups, the inbox that needs sorting. Bring one and we work on it together.',
+  },
+  {
+    title: 'Make it work at your company',
+    body: 'Start from the tools and rules your company already has, and work out what you can do within them.',
+  },
+  {
+    title: 'Take on something personal',
+    body: 'Family admin, planning a trip, a project of your own. It does not have to be about work.',
+  },
+];
+
+const steps = [
+  { title: 'Tell us what you need', body: 'The form below takes about two minutes.' },
+  {
+    title: 'We suggest what would suit you',
+    body: 'One hour or two, what to cover and what to have ready. If something else would suit you better, we will say so.',
+  },
+  { title: 'We work on it together', body: 'One to one, on your own laptop and your own task.' },
+];
+
+const faqs = [
+  { q: 'Do I need to be technical?', a: 'No. No coding is needed, and you can start from scratch.' },
+  {
+    q: 'One hour or two?',
+    a: 'An hour is usually enough to get set up or work out where to start. Two gives us time to build something. If you are not sure, say so on the form and we will suggest one.',
+  },
+  {
+    q: 'What does it cost?',
+    a: 'We will tell you the price when we reply, before you commit to anything.',
+  },
+  {
+    q: 'What if my company limits which AI tools I can use?',
+    a: 'Tell us on the form. We will say what is possible before you book.',
+  },
+];
+
+const purposes = ['My job at a company', 'My own business', 'My team', 'My personal life'];
+const needs = [
+  'Getting set up with AI tools',
+  'Automating a task I repeat',
+  'Connecting AI to my email, calendar or files',
+  'Building an agent or workflow',
+  'Fixing something I have started',
+  'Working out where to start',
+];
+const aiUse = ['Not yet', 'Now and then', 'Most days', 'I build with it'];
+const access = ['Yes', 'No, it is locked down', 'Not sure'];
+const lengths = ['One hour', 'Two hours', 'Not sure yet'];
+const places = ['Online', 'In Oxford', 'Either'];
+
+/** Purposes where a locked-down work laptop could stop the session. */
+const companyPurposes = ['My job at a company', 'My team'];
+---
+
+<Base
+  pageTitle="One-to-one AI sessions"
+  description="One or two hours of one-to-one help with AI, on your own work or something personal. Get set up, automate a job you repeat, or work out where to start."
+  path="/one-to-one/"
+  breadcrumbs={[{ name: 'One-to-one sessions', path: '/one-to-one/' }]}
+  noindex
+  footerSignup={false}
+>
+  <Hero
+    eyebrow="One-to-one sessions"
+    title="One-to-one help with AI, for work or home"
+    subline="An hour or two, just you and someone who builds with these tools. Get set up, automate a job you keep doing by hand, or work out where to start."
+    motif
+  >
+    <p class="hero-cta">
+      <a class="btn btn--primary" href="#tell-us" data-oto-cta="hero">Tell us what you need <span aria-hidden="true">→</span></a>
+    </p>
+    <p class="hero-note">About two minutes. Nothing to pay now.</p>
+  </Hero>
+
+  <section class="band band--cream" aria-labelledby="help-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <hr class="dash" />
+        <h2 id="help-title">What we can help with</h2>
+      </div>
+      <ul class="helps" role="list">
+        {
+          helps.map((h) => (
+            <li class="help" data-reveal>
+              <h3 class="help__title">{h.title}</h3>
+              <p>{h.body}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="band band--dark" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <hr class="dash" />
+        <h2 id="how-title">How it works</h2>
+      </div>
+      <ol class="steps" role="list">
+        {
+          steps.map((s, i) => (
+            <li class="step" data-reveal>
+              <span class="step__num" aria-hidden="true">{i + 1}</span>
+              <div>
+                <h3 class="step__title">{s.title}</h3>
+                <p>{s.body}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+      <p class="limit" data-reveal>
+        An hour or two will not automate your whole job. It is enough to get set up properly, or to get a first piece
+        working.
+      </p>
+    </div>
+  </section>
+
+  <section class="band band--cream" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <hr class="dash" />
+        <h2 id="faq-title">Questions</h2>
+      </div>
+      <Faq faqs={faqs} />
+    </div>
+  </section>
+
+  <section class="band band--dark" aria-labelledby="form-title" id="tell-us">
+    <div class="wrap wrap--narrow">
+      <div class="section-head">
+        <hr class="dash" />
+        <h2 id="form-title">Tell us what you need</h2>
+        <p>Short answers are fine. Please leave out anything confidential.</p>
+      </div>
+
+      <form class="oto" data-endpoint={endpoint} data-next={nextPath} data-email={email} novalidate>
+        {/* Spam trap. Humans never see or fill it. */}
+        <div class="oto__trap" aria-hidden="true">
+          <label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label>
+        </div>
+
+        <fieldset class="group" data-required="purpose" aria-describedby="err-purpose">
+          <legend class="group__legend">What is this for?</legend>
+          <div class="chips">
+            {
+              purposes.map((p) => (
+                <label class="chip">
+                  <input type="radio" name="purpose" value={p} data-company={companyPurposes.includes(p) ? '' : undefined} />
+                  <span>{p}</span>
+                </label>
+              ))
+            }
+          </div>
+          <p class="error" id="err-purpose" hidden>Please choose one.</p>
+        </fieldset>
+
+        <fieldset class="group" data-access hidden>
+          <legend class="group__legend">Can you install software on your work laptop? <span class="hint">(optional)</span></legend>
+          <div class="chips">
+            {
+              access.map((a) => (
+                <label class="chip">
+                  <input type="radio" name="laptop_access" value={a} />
+                  <span>{a}</span>
+                </label>
+              ))
+            }
+          </div>
+        </fieldset>
+
+        <fieldset class="group" data-required="needs" aria-describedby="err-needs">
+          <legend class="group__legend">What would you like help with? <span class="hint">(tick any)</span></legend>
+          <div class="chips">
+            {
+              needs.map((n) => (
+                <label class="chip">
+                  <input type="checkbox" name="needs" value={n} />
+                  <span>{n}</span>
+                </label>
+              ))
+            }
+          </div>
+          <p class="error" id="err-needs" hidden>Please tick at least one.</p>
+        </fieldset>
+
+        <div class="field">
+          <label class="group__legend" for="oto-task">What would you like to have working by the end?</label>
+          <p class="hint" id="hint-task">A line or two. For example: “my Friday sales report, which takes me two hours”.</p>
+          <textarea class="field__input" id="oto-task" name="task" rows="3" maxlength="1000" required aria-describedby="hint-task err-task"></textarea>
+          <p class="error" id="err-task" hidden>Please add a line. “Not sure yet” is fine.</p>
+        </div>
+
+        <fieldset class="group" data-required="ai_use" aria-describedby="err-ai_use">
+          <legend class="group__legend">How much do you use AI now?</legend>
+          <div class="chips">
+            {
+              aiUse.map((a) => (
+                <label class="chip">
+                  <input type="radio" name="ai_use" value={a} />
+                  <span>{a}</span>
+                </label>
+              ))
+            }
+          </div>
+          <p class="error" id="err-ai_use" hidden>Please choose one.</p>
+        </fieldset>
+
+        <div class="two">
+          <fieldset class="group">
+            <legend class="group__legend">How long? <span class="hint">(optional)</span></legend>
+            <div class="chips">
+              {
+                lengths.map((l) => (
+                  <label class="chip">
+                    <input type="radio" name="length" value={l} />
+                    <span>{l}</span>
+                  </label>
+                ))
+              }
+            </div>
+          </fieldset>
+          <fieldset class="group">
+            <legend class="group__legend">Where? <span class="hint">(optional)</span></legend>
+            <div class="chips">
+              {
+                places.map((p) => (
+                  <label class="chip">
+                    <input type="radio" name="place" value={p} />
+                    <span>{p}</span>
+                  </label>
+                ))
+              }
+            </div>
+          </fieldset>
+        </div>
+
+        <div class="two">
+          <div class="field">
+            <label class="field__label" for="oto-name">Your name</label>
+            <input class="field__input" id="oto-name" type="text" name="name" required maxlength="200" autocomplete="name" aria-describedby="err-name" />
+            <p class="error" id="err-name" hidden>Please add your name.</p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="oto-email">Your email</label>
+            <input class="field__input" id="oto-email" type="email" name="email" required maxlength="254" autocomplete="email" aria-describedby="err-email" />
+            <p class="error" id="err-email" hidden>Please check your email address.</p>
+          </div>
+        </div>
+
+        <div>
+          <button type="submit" class="btn btn--primary oto__submit">Send <span aria-hidden="true">→</span></button>
+          <p class="oto__note">
+            We use your answers to reply to you and plan your session, not to add you to a mailing list. More in
+            the <a href="/privacy/#one-to-one">privacy note</a>.
+          </p>
+        </div>
+
+        <p class="oto__status" role="alert" hidden></p>
+      </form>
+
+      <noscript>
+        <p class="oto__note">
+          This form needs JavaScript. You can email <a href={`mailto:${email}?subject=One-to-one%20session`}>{email}</a>
+          instead and tell us what you need.
+        </p>
+      </noscript>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero-cta {
+    margin-block-start: 1.75rem;
+  }
+
+  .hero-note {
+    margin-block-start: 0.85rem;
+    font-family: var(--font-label);
+    font-size: var(--step-xs);
+    letter-spacing: 0.08em;
+    color: var(--muted-on-dark);
+  }
+
+  .helps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  }
+
+  .help {
+    border-block-start: 1px solid var(--ink-hairline);
+    padding-block-start: 1.1rem;
+  }
+
+  .help__title {
+    font-size: var(--step-xl);
+    margin-block-end: 0.5rem;
+  }
+
+  .help p {
+    color: var(--muted-on-cream);
+    max-width: 48ch;
+  }
+
+  .steps {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+  }
+
+  @media (min-width: 56rem) {
+    .steps {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .step {
+    display: grid;
+    grid-template-columns: 2.25rem 1fr;
+    gap: 1rem;
+    align-items: start;
+  }
+
+  .step__num {
+    font-family: var(--font-label);
+    font-size: var(--step-sm);
+    width: 2.25rem;
+    height: 2.25rem;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+  }
+
+  .step__title {
+    font-size: var(--step-lg);
+    margin-block-end: 0.35rem;
+  }
+
+  .step p {
+    color: var(--muted-on-dark);
+  }
+
+  .limit {
+    margin-block-start: clamp(2rem, 1.5rem + 2vw, 3rem);
+    padding-block-start: 1.5rem;
+    border-block-start: 1px solid var(--gold-hairline);
+    font-size: var(--step-lg);
+    max-width: 52ch;
+  }
+
+  /* ---- Form ---- */
+
+  .oto {
+    display: grid;
+    gap: 2.25rem;
+    border: 1px solid var(--gold-hairline);
+    background: var(--deep-card);
+    padding: clamp(1.25rem, 0.8rem + 2.5vw, 2.5rem);
+  }
+
+  .oto__trap {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .oto [hidden] {
+    display: none;
+  }
+
+  .group {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+  }
+
+  .group__legend {
+    font-family: var(--font-title);
+    font-size: var(--step-lg);
+    line-height: 1.35;
+    padding: 0;
+    margin-block-end: 0.75rem;
+  }
+
+  .hint {
+    font-family: var(--font-body);
+    font-size: var(--step-sm);
+    color: var(--muted-on-dark);
+  }
+
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+
+  .chip {
+    position: relative;
+    cursor: pointer;
+  }
+
+  .chip input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  .chip span {
+    display: inline-block;
+    padding: 0.6rem 0.95rem;
+    min-height: 2.75rem;
+    line-height: 1.4;
+    border: 1px solid var(--gold-hairline);
+    font-size: var(--step-sm);
+    transition:
+      background 160ms var(--ease),
+      border-color 160ms var(--ease),
+      color 160ms var(--ease);
+  }
+
+  .chip:hover span {
+    border-color: var(--gold);
+  }
+
+  .chip input:checked + span {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--ink-dark);
+  }
+
+  .chip input:focus-visible + span {
+    outline: 2px solid var(--cream);
+    outline-offset: 2px;
+  }
+
+  .two {
+    display: grid;
+    gap: 1.75rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  }
+
+  .field {
+    display: grid;
+    align-content: start;
+    gap: 0.4rem;
+  }
+
+  .field .group__legend {
+    margin-block-end: 0;
+  }
+
+  .field__label {
+    font-size: var(--step-sm);
+    color: var(--muted-on-dark);
+  }
+
+  .field__input {
+    width: 100%;
+    background: var(--ink-dark);
+    border: 1px solid var(--gold-hairline);
+    color: var(--cream);
+    padding: 0.8rem 0.9rem;
+    min-height: 3rem;
+    font: inherit;
+    font-size: 1rem;
+    border-radius: 0;
+  }
+
+  .field__input:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+
+  .field__input[aria-invalid='true'] {
+    border-color: #e08a6b;
+  }
+
+  .error {
+    margin-block-start: 0.5rem;
+    font-size: var(--step-sm);
+    color: #f0a98f;
+  }
+
+  .oto__submit {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .oto__note {
+    margin-block-start: 1rem;
+    font-size: var(--step-sm);
+    color: var(--muted-on-dark);
+  }
+
+  .oto__status {
+    padding: 0.85rem 1rem;
+    border: 1px solid #e08a6b;
+    font-size: var(--step-sm);
+  }
+
+  .oto__note a,
+  .oto__status :global(a) {
+    color: var(--gold);
+  }
+</style>
+
+<script>
+  import { track } from '../../lib/track';
+
+  const form = document.querySelector<HTMLFormElement>('form.oto');
+
+  if (form) {
+    const { endpoint = '', next = '/one-to-one/thank-you/', email: contact = '' } = form.dataset;
+    const status = form.querySelector<HTMLElement>('.oto__status')!;
+    const button = form.querySelector<HTMLButtonElement>('.oto__submit')!;
+    const access = form.querySelector<HTMLElement>('[data-access]')!;
+
+    const text = (name: string) => {
+      const el = form.elements.namedItem(name);
+      return el && 'value' in el ? String(el.value).trim() : '';
+    };
+    const picked = (name: string) =>
+      Array.from(form.querySelectorAll<HTMLInputElement>(`input[name="${name}"]:checked`)).map((i) => i.value);
+
+    // ---- Analytics: that it happened, never what was typed ----
+    document.querySelectorAll<HTMLElement>('[data-oto-cta]').forEach((el) =>
+      el.addEventListener('click', () => track('one_to_one_cta_click', { where: el.dataset.otoCta ?? '' })),
+    );
+    form.addEventListener('focusin', () => track('one_to_one_start'), { once: true });
+
+    // ---- The laptop question only matters for company work ----
+    const syncAccess = () => {
+      const isCompany = !!form.querySelector('input[name="purpose"][data-company]:checked');
+      access.hidden = !isCompany;
+      if (!isCompany) access.querySelectorAll<HTMLInputElement>('input').forEach((i) => (i.checked = false));
+    };
+    syncAccess(); // The browser can restore answers on the back button.
+    window.addEventListener('pageshow', syncAccess);
+
+    // ---- Validation ----
+    const setError = (name: string, on: boolean) => {
+      const error = document.getElementById(`err-${name}`);
+      if (error) error.hidden = !on;
+      const el = form.elements.namedItem(name);
+      if (el instanceof HTMLInputElement || el instanceof HTMLTextAreaElement) {
+        if (el.type !== 'radio' && el.type !== 'checkbox') el.setAttribute('aria-invalid', String(on));
+      }
+    };
+    const checks: Array<[string, () => boolean]> = [
+      ['purpose', () => picked('purpose').length > 0],
+      ['needs', () => picked('needs').length > 0],
+      ['task', () => text('task').length > 0],
+      ['ai_use', () => picked('ai_use').length > 0],
+      ['name', () => text('name').length > 0],
+      ['email', () => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(text('email'))],
+    ];
+    const validate = () => {
+      const failed = checks.filter(([name, ok]) => {
+        const bad = !ok();
+        setError(name, bad);
+        return bad;
+      });
+      if (failed.length === 0) return true;
+      form.querySelector<HTMLElement>(`[name="${failed[0][0]}"]`)?.focus();
+      return false;
+    };
+
+    form.addEventListener('input', (event) => {
+      const name = (event.target as HTMLInputElement).name;
+      if (name === 'purpose') syncAccess();
+      if (name) setError(name, false);
+    });
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      status.hidden = true;
+      if (!validate()) return;
+
+      const label = button.innerHTML;
+      button.disabled = true;
+      button.textContent = 'Sending';
+
+      const query = new URLSearchParams(window.location.search);
+      const utm = Object.fromEntries(
+        ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].map((k) => [k, query.get(k) ?? '']),
+      );
+
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            _gotcha: text('_gotcha'),
+            purpose: picked('purpose')[0] ?? '',
+            laptop_access: picked('laptop_access')[0] ?? '',
+            needs: picked('needs'),
+            task: text('task'),
+            ai_use: picked('ai_use')[0] ?? '',
+            length: picked('length')[0] ?? '',
+            place: picked('place')[0] ?? '',
+            name: text('name'),
+            email: text('email'),
+            referrer: document.referrer,
+            ...utm,
+          }),
+          signal: AbortSignal.timeout(20000),
+        });
+        if (!response.ok) throw new Error(String(response.status));
+      } catch {
+        button.disabled = false;
+        button.innerHTML = label;
+        status.innerHTML = `That did not send. Your answers are still here, so please try again, or email <a href="mailto:${contact}?subject=One-to-one%20session">${contact}</a>.`;
+        status.hidden = false;
+        return;
+      }
+
+      track('one_to_one_submit', { source: utm.utm_source || 'direct' });
+      // No personal details in the address.
+      window.location.assign(next);
+    });
+  }
+</script>

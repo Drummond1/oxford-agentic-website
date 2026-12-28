@@ -17,6 +17,7 @@ export interface SiteConfig {
   newsletter: Newsletter;
   applications: Applications;
   secondBrainInterest: SecondBrainInterest;
+  oneToOne: OneToOne;
   firstWorkflowPicker: FirstWorkflowPicker;
   ceoRoundtable: CeoRoundtable;
   assistant: Assistant;
@@ -167,6 +168,19 @@ export interface SecondBrainInterest {
    * to the owner on every stage. Empty = the form shows its email fallback.
    */
   endpoint: string;
+}
+
+export interface OneToOne {
+  /**
+   * n8n production webhook behind /one-to-one/ (workflow "One-to-one - Enquiry").
+   * It saves the answers and emails the owner a suggested offer.
+   */
+  endpoint: string;
+  /**
+   * Where the visitor goes once the form is accepted. The thank-you page today;
+   * change it to a payment page when there is one.
+   */
+  nextPath: string;
 }
 
 export interface FirstWorkflowPicker {
@@ -464,6 +478,12 @@ const config: SiteConfig = {
   // n8n workflow "Second Brain Bootcamp - Register Interest" (L7nyyL4vnCC5TW5b).
   secondBrainInterest: {
     endpoint: 'https://drummondgilbert.app.n8n.cloud/webhook/second-brain-register-interest',
+  },
+
+  // 28 Dec 2026: one-to-one sessions, a page and a short diagnostic form (noindex, unlinked).
+  oneToOne: {
+    endpoint: 'https://drummondgilbert.app.n8n.cloud/webhook/one-to-one-enquiry',
+    nextPath: '/one-to-one/thank-you/',
   },
 
   // 9 Nov 2026: lead-gen pilot, ad-only guide page at /first-workflow-picker/ (noindex, unlinked).

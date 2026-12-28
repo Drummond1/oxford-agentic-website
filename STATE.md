@@ -96,6 +96,19 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
 
 ---
 
+## 🤝 One-to-one sessions - unlinked page and form, since 28 Dec 2026
+
+> **/one-to-one/** and **/one-to-one/thank-you/** - noindex, out of the sitemap, linked only from the privacy page until Drummond says so.
+
+- One- or two-hour sessions, most likely with Drummond, later with other coaches. The page names no coach and no price.
+- The form posts to n8n "One-to-one - Enquiry" (`vawD249SRXTZjZXa`), which saves to the "One-to-one Enquiries"
+  data table and emails Drummond a suggested offer. Published 28 Dec 2026.
+- The form's option wording is matched word for word in the workflow. Change both together.
+- **To add a payment page:** change `oneToOne.nextPath` in `site.config.ts`.
+- Separate from Agentic AI 101 (draft PR #6), the fixed one-hour paid offer. Do not name it or its price here.
+
+---
+
 ## 🎙️ Find your bootcamp - unlisted voice page, since 30 Sept 2026
 
 > **/find-your-bootcamp/** - noindex, out of the sitemap and llms.txt, linked from nowhere.
