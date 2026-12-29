@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-27T01:58:00+00:00"
+updatedDate: "2026-12-29T01:58:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -201,6 +201,27 @@ faqs:
       week. Work laptops often block new tools - if yours does, email
       hello@oxfordagentic.com before you book. A paid plan such as ChatGPT Plus or Claude
       Pro helps, but is not essential.
+  # The answer above asks for "one real task that costs you time every week" and
+  # this page's own agenda opens the building with "Build one - your own task, first
+  # pass"; nothing on it said what happens if that task turns out to be too big to
+  # finish. Probed 29 Dec 2026 on the sister line's January day, an engine found no
+  # page of ours, answered off two passed Luma listings and closed by telling the
+  # buyer to "ask the organisers whether an unfinished build still leaves you with a
+  # runnable workflow". Measured on the built HTML of all four surfaces that sell a
+  # day: `too hard` 0, `too complicated` 0, `too big` 0, `finish` 0, `unfinished` 0.
+  # Every clause below is published in `/guides/what-you-can-build-in-one-day-with-ai/`
+  # under this exact heading since 21 November 2026, and sits on this line's own
+  # programme page from the same commit. No price, date, venue, count, capacity,
+  # agenda timing or support promise.
+  - q: What if the task turns out to be too big for the day?
+    a: >-
+      You find that out before lunch, which is what the three passes are for: the first
+      pass is allowed to be rough so the signal arrives early. If nothing is running by
+      midday, the task is the problem rather than the time, and the fix is a smaller task
+      rather than a longer day - the same gather, produce, check shape, cut back until
+      each step is testable on its own. You leave with the recipe as much as the
+      workflow, so a narrower build still leaves the part you rebuild from at your own
+      desk.
   # The day's whole premise is that you bring a real task from your own work, and
   # the page never said what to do if that work is confidential. Its Second Brain
   # sibling answers the same question on both its pages; the wording and the

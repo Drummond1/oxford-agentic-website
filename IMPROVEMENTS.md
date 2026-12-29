@@ -6278,7 +6278,87 @@ Status: `todo` · `blocked` (why) · `doing`
       proposes it: the same probe shows the repository is also how some engines find the site at all,
       and the open ledger is the thing that makes this loop auditable.
 
+240. `todo` **(needs Drummond, a one-line commercial fact, and the loop is barred from guessing it)** -
+    **buyers ask whether the fee includes VAT, and this site may not answer.** Probed 29 Dec 2026
+    (01:58 cycle) for the first time: `VAT` counted **0** across all 1,254 probed axes, which is why it
+    had never been asked. The field is HMRC and `gov.uk` four times over, including VAT Notice 701/30
+    and an internal manual, so the generic question is not winnable and no guide should be written for
+    it. **The reason it is here rather than in the pipeline is the standing decision of 13 September
+    2026: VAT treatment is not confirmed, and the site must never state it.** What the probe adds is
+    the cost of that silence, measured: asked the question, an engine answered it for us, telling the
+    buyer that a commercial provider's vocational training is *"standard-rated at 20%"* and that a
+    VAT-registered business can normally reclaim it. That may or may not be true of this business, and
+    a buyer approving a £415 spend is doing the sum either way. **One line from him settles it** - the
+    treatment, and whether the Luma price is inclusive - and then the homepage's existing *"How much
+    does it cost?"* answer can carry a clause and the four selling surfaces inherit it. Until then
+    **no cycle may write anything about VAT**, including a hedge, because a hedge is a statement.
+
+241. `todo` (loop-actionable the moment one fact arrives from Drummond) - **the Consultants line has no
+    answer to "what if the task is too big for the day", and the Agentic line's answer does not
+    transfer.** Found 29 Dec 2026 (01:58 cycle) and half-closed the same cycle. Measured on the built
+    HTML of all four surfaces that sell a day, `too hard`, `too complicated`, `too big`, `finish` and
+    `unfinished` all counted **0**; the answer has been published since 21 November in
+    `/guides/what-you-can-build-in-one-day-with-ai/` under that exact heading, and it shipped to the
+    Agentic programme page and the Cohort 5 event page this cycle. **It was deliberately not carried to
+    the Consultants programme page or the 20 January event page**, which is where the probe that found
+    it was aimed, because every clause of that answer turns on the three-pass shape - *"you find that
+    out before lunch, which is what the three passes are for"* - and that shape is published for the
+    Agentic line only (`"the day is three build cycles, not three talks"`, plus the `Build one - your
+    own task, first pass` agenda row on four cohort pages). The Consultants line publishes no equivalent
+    structure, so carrying the answer across would assert a shape of day that nothing says it has.
+    **The one input: does the 20 January day run the same three passes, and if not, when in that day
+    does a buyer find out the task is too big?** One sentence from him and this closes on both
+    Consultants surfaces with no new reasoning required.
+
+242. `todo` (loop-actionable, small, found 29 Dec 2026 in the 01:58 cycle) - **an event-file edit that
+    touches only `faqs` submits all 61 sitemap URLs to IndexNow, and 2 of them moved.** Measured on this
+    cycle's own change rather than on a test edit: adding one FAQ to
+    `src/content/events/oxford-agentic-bootcamp-cohort-5.md` and to the Agentic programme page moved **8
+    of 240 built files**, of which only the two pages themselves carry the new text - the other six are
+    `/bootcamps/`, `/events/`, `/`, `llms-full.txt` and the two sitemaps, moving on `lastmod` and derived
+    summaries alone. `--dry-run` submitted the whole sitemap. **The mapping is not wrong in general**, and
+    item 41 is right that the events case *"is simply the whole site"*: when a cohort's date, venue or
+    status changes, the header CTA and the footer print it on every page, so every page really does move.
+    **It is wrong for the fields that move nothing but their own page** - `faqs`, `metaPitch`, `summary`,
+    `whatToBring` - which is most of what this loop edits on event files. The shape of the fix is the same
+    map the 16 December cycle built for templates, applied one level down: diff the frontmatter keys that
+    changed and use the whole-site bucket only for the date, venue, status and capacity keys. **Cost of
+    leaving it**: every cycle that touches an event FAQ spends a 61-URL submission to hint two pages, on a
+    domain whose measured constraint is crawl budget. That is the argument for fixing it and also the
+    argument that it is not urgent - the submissions are free and the URLs are ours. Smaller than item 41,
+    and unlike item 41 it needs no new build output.
+
 ## Shipped
+
+### 29 Dec 2026 (01:58 UTC cycle) - SHIPPED. **For once the reach finding had a content half, and we had already written it.** An engine asked what happens if the task you bring to the 20 January day is too big to finish, found nothing of ours in eighteen sources, and closed by telling the buyer to *"ask the organisers whether an unfinished build still leaves you with a runnable workflow"*. **We publish that answer, under that exact heading, on one page of 61 - and on none of the four that take a booking.** Two content files, one FAQ, every clause already published, no new claim. 8 of 240 built files, 2 of them materially.
+
+**Rule 3: Search Console unavailable from a cloud cycle, and nothing in `seo-data/` is newer than the last recorded reading.** `seo-data/2026-12-04-search-console.md` is still the most recent, `GSC_SERVICE_ACCOUNT_KEY` is still unset, and STATE.md task 4 is still the blocker. **Both rule-4 candidates that reading named are already closed** - `/guides/agentic-ai-for-finance-teams/` on 4 December at 16:30 and `/guides/scout-drafter-reviewer-pattern/` at 20:00 the same day - so this cycle ran under rule 5. **No number was estimated and none was re-read live.**
+
+**Rule 1 and 2, and the deployment check had to be done a different way.** `origin/main` was at `e637111`, the working tree clean, and the Actions API showed **Deploy to GitHub Pages for `e637111` completed successfully at 20:09:55Z**, about six hours before this cycle. `https://oxfordagentic.com/build.txt` could **not** be polled: the host is refused at CONNECT by this sandbox's egress proxy (HTTP 403) and additionally fails to resolve for the page-fetch tool, which is the condition this file has recorded on every cloud cycle since mid-November. The Actions run is therefore the evidence that no deploy was in flight, and it is first-party.
+
+**The probe, and the one clause in it that is worth more than the absence.** Four GEO axes against an index rebuilt to **1,254** strings and read in full *before* the questions were chosen - the twenty-fourth cycle running for which that is true. Three new in kind, one a targeted ask on the nearest day on sale, **all four uncited**. The targeted one asked the in-the-room failure question of the **20 January 2027** day, 22 days out, and the engine's answer was the familiar shape - no 20 January listing found, the description taken off `luma.com/oxfordagentic2` (Cohort 2, 16 September 2026) and `luma.com/k7c2rm5s` (Cohort 1, 21 July 2026), the two of them contradicting each other on venue - **until the last sentence, which was an instruction to go and ask us.**
+
+**The measurement that turned that into a change.** `/guides/what-you-can-build-in-one-day-with-ai/` has carried a section headed *"What if the task turns out to be too big for the day?"* since **21 November 2026**, written after two probes of the generic axis. Counted on the built HTML of all four surfaces that sell a day - both programme pages and both on-sale event pages - `too hard` **0**, `too complicated` **0**, `too big` **0**, `finish` **0**, `unfinished` **0**. The Agentic programme page's nearest neighbour, *"How do I choose which task to bring?"*, already warns *"Pick something you repeat, not something big"* and then said nothing about what happens when it is big anyway.
+
+**The change, one answer on two files, placed after the question it follows from:**
+
+- `src/content/programmes/oxford-agentic-bootcamp.md`, after *"How do I choose which task to bring?"*
+- `src/content/events/oxford-agentic-bootcamp-cohort-5.md`, after *"What should I bring?"*
+
+> **What if the task turns out to be too big for the day?**
+> You find that out before lunch, which is what the three passes are for: the first pass is allowed to be rough so the signal arrives early. If nothing is running by midday, the task is the problem rather than the time, and the fix is a smaller task rather than a longer day - the same gather, produce, check shape, cut back until each step is testable on its own. You leave with the recipe as much as the workflow, so a narrower build still leaves the part you rebuild from at your own desk.
+
+Every clause is the guide's, cut only where it referred to a list that lives on that page. **No price, date, venue, count, capacity, agenda timing, transfer term or support promise.** No internal link, per the 4 August decision that programme pages do not link guides - the comment above the new entry records that, so no later cycle "fixes" the missing link.
+
+**What was deliberately not done, and it is the half the probe was actually aimed at.** The question was asked of the **Consultants** day, and the answer did not go onto either Consultants surface. Every clause of it turns on the three-pass shape, and this site publishes that shape **for the Agentic line only** - `"the day is three build cycles, not three talks"` on the Agentic programme page, plus the `Build one - your own task, first pass` agenda row on four cohort pages. The Consultants line publishes no equivalent structure. Carrying the answer across would have asserted a shape of day that nothing says it has, which is the thing rule 7 forbids. **Recorded as backlog 241, and one sentence from Drummond closes it on both Consultants surfaces.**
+
+**The other three axes all decline, and one of them declines for a reason this file has not used before.** The access-revocation question - what a buyer should review or revoke after connecting email, calendar and documents on the day - is the first of its kind here (`revoke`, `access review` and `disconnect` all count 0 across 1,254 axes) and the field is Google and OpenAI documenting their own products, two university IT help desks and four content farms. Queued as `G-80`, with a note that it may be one FAQ rather than a guide. The staff-holiday task family fails the vendor gate outright, seventeen of seventeen, with the engine saying so unprompted; queued as `G-81`. **The third is barred rather than unwinnable: VAT.** It counted 0 across the whole index, the demand is real, and an engine answered it on our behalf - *"standard-rated at 20%"*, reclaimable by a VAT-registered business. **Drummond's standing decision of 13 September is that VAT treatment is not confirmed and this site must never state it**, so nothing was written, and backlog **240** records that no cycle may write anything about VAT, including a hedge, because a hedge is a statement.
+
+**No guide shipped, and the queue is why.** `seo-data/guide-pipeline.md` carries no `READY` row - 80 of 82 are `NEEDS INPUT`, `G-24` is published as a section and `G-35` is closed - so under the standing gate no guide could ship whatever the week's budget allowed. **New guides published this calendar week (Mon 28 Dec - Sun 3 Jan): 0.**
+
+**Checks.** `npm ci` then `npm run build` green before and after; internal link check, JSON-LD/SEO schema check and all six date guards pass (*"61 indexable pages carry no passed cohort date written as upcoming"*). Thirteen outbound-link warnings, all third-party hosts this sandbox's proxy refuses, non-blocking by design. `FAQPage` on the programme page 16 questions to **17**, on the Cohort 5 page 13 to **14**, the new question present in both nodes and in the visible accordion. Headless Chromium at **375px and 1280px** on both pages, served from `dist`: heading and answer visible, accordion opens, **0px horizontal overflow** at both widths on both pages. Built-file diff against a stashed baseline build: **8 of 240 files change**, and only the two pages themselves carry the new text - `/bootcamps/`, `/events/`, `/`, `llms-full.txt` and the two sitemaps move on `lastmod` and derived summaries alone.
+
+**One defect found while measuring and not shipped, because a cycle gets one change.** `indexnow-ping --dry-run` on this cycle's two files submits **all 61 sitemap URLs** to hint the 2 that moved. The whole-site mapping for event files is correct when a cohort's date, venue or status changes - those really do move the header CTA and footer on every page - and wrong for `faqs`, `metaPitch` and `summary`, which move nothing but their own page. Backlog **242**, with the shape of the fix: the same key-diff the 16 December cycle built for templates, one level down.
 
 ### 28 Dec 2026 (19:58 UTC cycle) - SHIPPED. **An engine asked the remote-joining question about the day 23 days out found no 20 January listing anywhere, returned nothing of ours in seventeen sources, and sent the buyer to a Luma page for a cohort that ran on 16 September.** Backlog **238** closed on the one page it named as next. One content file, one FAQ entry, no new claim.
 

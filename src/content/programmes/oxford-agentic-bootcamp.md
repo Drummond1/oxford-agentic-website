@@ -3,7 +3,7 @@ name: The Oxford Agentic Bootcamp
 slug: oxford-agentic-bootcamp
 accent: gold
 order: 1
-updatedDate: "2026-12-28T13:58:00+00:00"
+updatedDate: "2026-12-29T01:58:00+00:00"
 shortPitch: A one-day AI bootcamp in Oxford. Bring one real task from your own work and leave with an agentic AI workflow running on it.
 # `shortPitch` above runs on the hero, the programme cards and in llms.txt, where
 # the next cohort's date is printed directly above it. This page's meta description
@@ -121,6 +121,27 @@ faqs:
       week. You should know at a glance whether the output is right, and a mistake should
       cost a correction, not a client. Leave alone the writing where doing it is the
       thinking.
+  # The answer above warns against bringing something big; nothing on this page said
+  # what happens if the task turns out to be big anyway. Probed 29 Dec 2026 on the
+  # Consultants day, an engine found no page of ours, answered off two passed Luma
+  # listings and closed by telling the buyer to "ask the organisers whether an
+  # unfinished build still leaves you with a runnable workflow". Measured on the
+  # built HTML of all four surfaces that sell a day: `too hard` 0, `too complicated`
+  # 0, `too big` 0, `finish` 0, `unfinished` 0. Every clause below is published in
+  # `/guides/what-you-can-build-in-one-day-with-ai/`, under this exact heading,
+  # since 21 November 2026, and the three-pass shape it turns on is this page's own
+  # ("the day is three build cycles, not three talks"). Not linked, per the 4 Aug
+  # decision that programme pages do not link guides. No price, date, venue, count,
+  # capacity, agenda timing or support promise.
+  - q: What if the task turns out to be too big for the day?
+    a: >-
+      You find that out before lunch, which is what the three passes are for: the first
+      pass is allowed to be rough so the signal arrives early. If nothing is running by
+      midday, the task is the problem rather than the time, and the fix is a smaller task
+      rather than a longer day - the same gather, produce, check shape, cut back until
+      each step is testable on its own. You leave with the recipe as much as the
+      workflow, so a narrower build still leaves the part you rebuild from at your own
+      desk.
   # The day's whole premise is that you bring a real task from your own work, and
   # the page never said what to do if that work is confidential. Its Second Brain
   # sibling answers the same question on both its pages; the wording and the
