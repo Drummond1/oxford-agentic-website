@@ -6310,7 +6310,55 @@ Status: `todo` · `blocked` (why) · `doing`
     does a buyer find out the task is too big?** One sentence from him and this closes on both
     Consultants surfaces with no new reasoning required.
 
-242. `todo` (loop-actionable, small, found 29 Dec 2026 in the 01:58 cycle) - **an event-file edit that
+243. `blocked` (**needs Drummond, one sentence, and it is a prerequisite rather than a term of sale;
+    found 29 Dec 2026 in the 07:58 UTC cycle, in a probe that CITED us**) - **the site tells a buyer to ask
+    whether a paid AI subscription is needed, and then answers it nowhere.** Asked whether a paid Claude or
+    ChatGPT plan is required for the **20 January 2027** day and which accounts must be set up beforehand, an
+    engine cited `oxfordagentic.com` twice of nine sources, read the date, the audience and Oxford North
+    correctly off our own pages, and then said *"No result says whether one is required for the 20 January
+    day."* It filled the gap from `allai.events/event/the-oxford-agentic-bootcamp---online` - the phantom 23
+    January listing, on its seventh appearance - and reported from it that attendees need *"a laptop with
+    internet access, the ability to install tools, and preferably a subscription to the Claude AI platform
+    with the Claude desktop app"*, honestly flagged as a different event. **Measured on the built site:
+    `subscription` appears on 2 of 61 pages, both of them guides, and on none of the six surfaces that sell
+    a day.** One of those two is `/guides/questions-to-ask-before-booking-ai-training/`, which publishes
+    *"Two things worth knowing early: whether you need a paid AI subscription, and whether any setup is
+    expected before you arrive. Neither is unreasonable. Both are annoying to discover the night before."*
+    So this site raises the question in a guide and leaves it open on every page that takes a booking, while
+    the index holds **14 generic subscription axes and not one that names a day of ours**. **Not shippable by
+    the loop**, and the bar is the accuracy rule rather than the backlog: the answer turns on a fact this site
+    has never published, and `luma.com` is refused at CONNECT by this sandbox (HTTP 403) and fails to resolve
+    for the page-fetch tool, so the one source that would settle it cannot be read from a cloud cycle.
+    **What is needed is one sentence**: whether a paid plan is required, recommended or neither, and whether
+    anything must be installed before the day. It would go on all four programme pages' `What do I need to
+    bring?` answer, where the laptop already is. **The same sentence closes a second probe from this cycle**,
+    which asked whether the day still works when the work lives in a client's system the buyer has no login
+    for: absent from ten sources, in a field where nine UK competitors do not answer it either, and blocked on
+    the same missing statement about what has to be reachable from the room.
+
+242. `done` 29 Dec 2026 (07:58 UTC cycle) - **fixed, and one of the four keys this item named was wrong.**
+    `scripts/indexnow-ping.mjs` now reads the push's own diff for an event file and keeps the whole-site
+    bucket only when a changed line belongs to a field that reaches another page. Measured one key at a time
+    on the Cohort 5 file against a sha256 snapshot of all 240 built files: `faqs` moves **2 files** (the
+    event page and llms-full.txt, which is not a sitemap URL), `metaPitch` **1** (the event page alone),
+    `agenda` **2**, and `updatedDate` adds `/`, `/events/`, `/bootcamps/` and the two sitemaps - all three
+    pages **byte-identical once the timestamp is normalised**, so the only difference is a `dateModified` in
+    JSON-LD. The loop's own commonest edit, one FAQ plus the `updatedDate` bump, therefore moves 7 of 240
+    files and 4 sitemap URLs, and now submits **4 instead of 61**. Verified on the 01:58 cycle's real commit,
+    the one that exposed this: it resolves to 4 on the event half and **29 instead of 61** across both files,
+    the other 25 being item 239's programme fan-out, which is untouched. **The correction: `summary` is NOT
+    page-local and this item said it was.** Measured the same way it moves 7 files and moves them
+    materially - the event page, `/`, `/events/`, `/bootcamps/oxford-agentic-bootcamp/`, `/404.html`,
+    `/home-photos/` and llms.txt - because it is the card text every surface that lists a cohort prints. It
+    is left out of the whitelist, and so is `whatToBring`, which is not an event key at all. Every path that
+    cannot answer the question falls to the whole site: no git, a shallow checkout with no `HEAD^`, a file
+    this push added or deleted, body prose, or a changed line belonging to no key. All eleven cases were
+    tested on a scratch branch - postcode, `startDate`, `summary`, body prose and `faqs`+`status` each
+    returned 61; `faqs`, `metaPitch`, `agenda`, `updatedDate` and `faqs`+`updatedDate` each returned 4; a
+    newly added file, a deleted file, `git` off the PATH and a `--depth 1` clone each returned 61. **0 of 240
+    built files change**, because this is a deploy-time script and renders nothing.
+
+242. (original, kept for the measurement) `todo` - **an event-file edit that
     touches only `faqs` submits all 61 sitemap URLs to IndexNow, and 2 of them moved.** Measured on this
     cycle's own change rather than on a test edit: adding one FAQ to
     `src/content/events/oxford-agentic-bootcamp-cohort-5.md` and to the Agentic programme page moved **8
@@ -6329,6 +6377,41 @@ Status: `todo` · `blocked` (why) · `doing`
     and unlike item 41 it needs no new build output.
 
 ## Shipped
+
+### 29 Dec 2026 (07:58 UTC cycle) - SHIPPED. **Every cycle that edits an event FAQ submits all 61 sitemap URLs to IndexNow to hint pages that moved by two. The 01:58 cycle found that on its own commit six hours ago and left it; this one measured it key by key, fixed it, and found that one of the four keys it named was wrong.** One script, no site output: **0 of 240 built files change**.
+
+**Rule 3: Search Console unavailable from a cloud cycle, and nothing in `seo-data/` is newer than the last recorded reading.** `seo-data/2026-12-04-search-console.md` is still the most recent file there, `GSC_SERVICE_ACCOUNT_KEY` is still unset, and STATE.md task 4 is still the blocker. **Both rule-4 candidates that reading named are closed** - `/guides/agentic-ai-for-finance-teams/` on 4 December at 16:30 and `/guides/scout-drafter-reviewer-pattern/` at 20:00 the same day - so this cycle ran under **rule 5**. **No number was estimated, fabricated or re-read live.**
+
+**Rules 1 and 2, and the board was clean.** HEAD arrived detached at `0f78dd1`, which **matched** `origin/main` after `git fetch`, so rule 0's trap was checked and absent; the tree was clean on arrival. Through the Actions API: **Deploy to GitHub Pages and CI both `completed / success` on `0f78dd1` at 02:11:52Z**, about six hours before this cycle, with nothing queued and nothing in progress. `https://oxfordagentic.com/build.txt` could **not** be polled - the host is refused at CONNECT by this sandbox's egress proxy (HTTP 403) and additionally fails to resolve for the page-fetch tool, the condition this file has recorded on every cloud cycle since mid-November - so the Actions run is the evidence, and it is first-party.
+
+**The probe, and two of four came back cited, which has not happened since 25 December.** Four GEO axes against an index rebuilt to **1,258** strings and read in full *before* the questions were chosen - the twenty-fifth cycle running for which that is true. Two new in kind, one a stated re-shape, one a stated re-ask on the day it had never been fired at. Full tables and all four source lists are in `seo-data/geo-citations.md`; the index now reads **1,262** distinct strings and the strict verdict record **1,233 `No` / 41 `Yes` / 7 `YES` across 1,281 rows**, recounted rather than carried forward, and for the first time in three cycles **neither figure needed a correction**.
+
+**The clean one first, because this file has spent three weeks recording the opposite.** Asked whether the **28 January 2027** day at Jesus College is still available and how to book, an engine cited the homepage and the `when-ai-executive-cohorts-run` guide, found `luma.com/oxfordagentic5`, and returned the right date, the right venue on Turl Street, the right 09:00-17:00 hours and a live ticket state - then reproduced three published site answers verbatim: book on the event page or the Luma listing, invoice via hello@oxfordagentic.com, non-refundable with a free transfer to a future cohort. **No stale cohort in the answer and no phantom listing.** The `allai.events` entry it did surface for that day is the accurate one. That is the first dated commercial ask on an Agentic day to come back clean since 22 December, and it is recorded as the counter-example to the stale-Luma pattern this file has logged on three dates: the pattern is about *which* Luma page an engine reaches, not about what the site says.
+
+**The finding sits inside the other citation, and it is Drummond's to close.** Asked whether a paid Claude or ChatGPT plan is needed for the **20 January 2027** day and which accounts must be set up beforehand, an engine cited `oxfordagentic.com` twice of nine, read the date, the audience and **Oxford North** correctly off our pages, and then said of the actual question: *"No result says whether one is required for the 20 January day."* It filled the gap from **the phantom 23 January online listing, on its seventh appearance**, and reported from it that attendees need *"a laptop with internet access, the ability to install tools, and preferably a subscription to the Claude AI platform with the Claude desktop app"* - flagging honestly that this is a different event. **Measured on the built site: `subscription` is on 2 of 61 pages, both guides, and on none of the six surfaces that sell a day.** One of those two guides tells the buyer *"Two things worth knowing early: whether you need a paid AI subscription, and whether any setup is expected before you arrive"* - **so the site raises the question and answers it nowhere.** Against 14 generic subscription axes in the index, **none of which has ever named a day of ours**. **Nothing shipped on it, and the bar is the accuracy rule rather than the backlog**: the answer turns on a fact this site has never published, and `luma.com` is refused at CONNECT here, so the one source that would settle it cannot be read from a cloud cycle. Backlog **243**, one sentence. The same sentence closes the cycle's second probe, which asked whether the day still works when the work lives in a client's system the buyer has no login for - absent from ten sources, in a field where nine UK competitors do not answer it either.
+
+**The change, and the measurement that earned it.** `scripts/indexnow-ping.mjs` maps any `src/content/events/*.md` edit to the whole sitemap. That is **right** for a date, a venue or a status - the header CTA and the footer print the next cohort's date on every page, measured 22 Oct 2026 at 61 of 63 - and wrong for the fields this loop actually edits. Measured this cycle one key at a time on the Cohort 5 file, rebuilding against a sha256 snapshot of all 240 built files:
+
+- `faqs` - **2 files**: the event page and `llms-full.txt`, which is not a sitemap URL. Neither sitemap moved.
+- `metaPitch` - **1 file**: the event page alone.
+- `agenda` - **2 files**: the event page and `llms-full.txt`.
+- `updatedDate` - adds `/`, `/events/`, `/bootcamps/` and the two sitemaps. **All three pages are byte-identical once the timestamp is normalised**, so the only difference is a `dateModified` in JSON-LD, nothing a reader can see.
+
+So the loop's commonest edit - one FAQ plus the `updatedDate` bump that travels with it - moves **7 of 240 files and 4 sitemap URLs**, and submitted 61. The script now reads the push's own diff (`git diff --unified=0 HEAD^ HEAD`, which the deploy workflow has because it checks out at `fetch-depth: 2`), maps every changed line to its owning top-level frontmatter key, and keeps the whole-site bucket unless every one of them is on a measured page-local list. **4 instead of 61.**
+
+**One of backlog 242's four named keys was wrong, and that is stated plainly because this file's rule is that a measurement overturns a claim rather than joining it.** `summary` is **not** page-local. Measured the same way it moves **7 files and moves them materially** - the event page, `/`, `/events/`, `/bootcamps/oxford-agentic-bootcamp/`, `/404.html`, `/home-photos/` and `llms.txt` - because it is the card text every surface that lists a cohort prints. It is left off the whitelist, and so is `whatToBring`, which the item also named and which **is not an event key at all**. Nothing goes on that list that has not been measured one key at a time: the cost of a wrong entry is silent under-submission, which every comment in that file forbids.
+
+**Every path that cannot answer the question falls to the whole site, and all eleven were tested.** On a scratch branch, with a real commit behind each: a postcode change, a `startDate` change, a `summary` change, a body-prose change and `faqs`+`status` each returned **61**; `faqs`, `metaPitch`, `agenda`, `updatedDate` and `faqs`+`updatedDate` each returned **4**; a newly added event file, a deleted event file, `git` off the PATH and a `--depth 1` clone with no `HEAD^` each returned **61**. The branch was deleted and the tree restored to `0f78dd1` with one modified file. **Verified on the real commit that exposed this**: the 01:58 cycle's own push resolves to 4 on its event half and **29 instead of 61** across both its content files, the remaining 25 being item **239**'s programme-to-guides fan-out, which this change does not touch and which stays `todo`.
+
+**Checks.** `npm ci` then `npm run build` green before and after, **exit 0** both times. Links: all internal links across 74 pages resolve, absolute self-links resolve; the 13 outbound warnings and 0/13 third-party reachability are this sandbox's egress policy and only warn. Schema valid on every page, and all six date guards pass. **The built tree is byte-identical to the baseline: 0 of 240 files differ**, which is the right answer for a deploy-time script and was verified by sha256 rather than asserted. `node --check` clean.
+
+**Inspected at mobile and desktop, which is the gate that stops a cycle shipping, and run even though no page changed.** Chromium via Playwright against a local server on the built tree, at **375x812** and **1280x900**, consent accepted so the pages are in a reader's state: `/events/oxford-agentic-bootcamp-cohort-5/` and `/bootcamps/agentic-bootcamp-for-consultants/` - the two surfaces the measurement and the probes touched - both HTTP **200**, **0px horizontal overflow**, **0 page errors**, correct `h1`, and 14 and 10 accordion items respectively at both widths. Screenshots taken at both. `www.googletagmanager.com`, `connect.facebook.net`, `snap.licdn.com` and `luma.com` are refused at CONNECT by this sandbox, which is the egress policy and not the pages.
+
+**What could not be read, unchanged since 12 October.** `oxfordagentic.com`, `luma.com` and this cycle's one new candidate `aisa.to` are all refused at CONNECT by the egress proxy and fail to resolve for the page-fetch tool. So `build.txt` could not be polled, **no Luma page was read and no event fact was verified, changed or written** - no date, venue, capacity, price or availability.
+
+**No guide shipped, and the queue is why.** `seo-data/guide-pipeline.md` carries **no `READY` row** - 83 of 85 are `NEEDS INPUT`, `G-24` is published as a section and `G-35` is closed - so under the standing gate no guide could ship whatever the week's budget allowed. `G-82` was added for the insurance-claim task family, which declined on the vendor gate after the engine disowned its own field. **New guides published this calendar week (Mon 28 Dec - Sun 3 Jan): 0.**
+
+**Off-page.** One new candidate and it could not be checked from here: `aisa.to`, surfaced as *"AI Events in London: every upcoming workshop, meetup and talk"*, which is the first unrecorded **event aggregator** any cycle has turned up in weeks - grepped against all three outreach files at 0 mentions. Filed on `outreach/review-list.md` as a candidate for Drummond to look at rather than as a find, because the host is refused here, so whether it takes submissions, whether listing is free and whether it reaches beyond London are all unverified. **Nothing was contacted, submitted, claimed, signed up for or paid for, and no account was made.**
 
 ### 29 Dec 2026 (01:58 UTC cycle) - SHIPPED. **For once the reach finding had a content half, and we had already written it.** An engine asked what happens if the task you bring to the 20 January day is too big to finish, found nothing of ours in eighteen sources, and closed by telling the buyer to *"ask the organisers whether an unfinished build still leaves you with a runnable workflow"*. **We publish that answer, under that exact heading, on one page of 61 - and on none of the four that take a booking.** Two content files, one FAQ, every clause already published, no new claim. 8 of 240 built files, 2 of them materially.
 

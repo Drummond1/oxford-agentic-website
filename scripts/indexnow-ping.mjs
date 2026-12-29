@@ -9,7 +9,10 @@
  *   src/content/guides/x.md      -> /guides/<slug>/ and /guides/
  *   src/content/events/x.md      -> every URL in the sitemap, because the header
  *                                   CTA and the footer print the next cohort's
- *                                   date on every page
+ *                                   date on every page; but /events/<slug>/,
+ *                                   /events/, /bootcamps/ and / alone when the
+ *                                   push changed only fields that render on that
+ *                                   event's own page (see EVENT_PAGE_LOCAL_KEYS)
  *   src/content/programmes/x.md  -> /bootcamps/<slug>/, /bootcamps/, / and every
  *                                   guide naming it in `relatedProgrammes`
  *   src/content/team/x.md        -> /team/<slug>/ and /team/, plus /about/ if
@@ -35,6 +38,7 @@
  * Usage: node scripts/indexnow-ping.mjs <changed-file>...
  *        (no args: submit the full sitemap, used for manual runs)
  */
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -84,6 +88,120 @@ function programmeOf(file) {
   } catch {
     return null;
   }
+}
+
+/**
+ * The frontmatter keys of an event file that render NOWHERE but that event's own
+ * page, each one measured rather than reasoned about. An event edit confined to
+ * these is the only case in which the whole-site bucket below is wrong.
+ *
+ * Measured 29 December 2026 by editing one key at a time on
+ * `src/content/events/oxford-agentic-bootcamp-cohort-5.md` and rebuilding against
+ * a sha256 snapshot of all 240 built files:
+ *
+ *   faqs        2 files - the event page and llms-full.txt, which is not a
+ *               sitemap URL. Nothing else moved, either sitemap included.
+ *   metaPitch   1 file  - the event page alone. It is that page's own meta
+ *               description and nothing else reads it.
+ *   agenda      2 files - the event page and llms-full.txt, as `faqs`.
+ *   updatedDate 5 files - adds `/`, `/events/`, `/bootcamps/` and the two
+ *               sitemaps to whichever of the above moved. All three pages are
+ *               byte-identical once the timestamp is normalised: the only
+ *               difference is a `dateModified` in JSON-LD, nothing a reader can
+ *               see. Those three are submitted anyway, on the same reasoning the
+ *               `/team/` branch below gives - a hint for a page that barely moved
+ *               costs nothing - and they are the whole reason this list carries a
+ *               key that renders no copy.
+ *
+ * `summary` is deliberately NOT here, and backlog 242 named it as page-local in
+ * error. Measured the same way it moves 7 files and moves them materially: the
+ * event page, `/`, `/events/`, `/bootcamps/oxford-agentic-bootcamp/`, `/404.html`,
+ * `/home-photos/` and llms.txt - it is the card text every surface that lists a
+ * cohort prints. Nothing goes on this list that has not been measured one key at
+ * a time, because the cost of a wrong entry is silent under-submission, which is
+ * the failure every comment in this file forbids.
+ */
+const EVENT_PAGE_LOCAL_KEYS = new Set(['faqs', 'metaPitch', 'agenda', 'updatedDate']);
+
+/** The top-level frontmatter key each line of a content file belongs to. */
+function keyByLine(text) {
+  const lines = text.split('\n');
+  const keys = [];
+  let inFrontmatter = false;
+  let current = null;
+  for (const line of lines) {
+    if (/^---\s*$/.test(line)) {
+      if (!inFrontmatter) inFrontmatter = true;
+      else inFrontmatter = false;
+      keys.push(null);
+      continue;
+    }
+    if (inFrontmatter) {
+      const key = line.match(/^([A-Za-z][A-Za-z0-9_]*):/);
+      if (key) current = key[1];
+      keys.push(current);
+    } else {
+      // Body prose, and anything after the closing `---`. Not a frontmatter key,
+      // so it never satisfies the whitelist and falls to the whole-site bucket.
+      keys.push(null);
+    }
+  }
+  return keys;
+}
+
+/**
+ * Whether every line this push changed in `file` belongs to a frontmatter key in
+ * `allowed`. Reads the push's own diff, which the deploy workflow has: it checks
+ * out with `fetch-depth: 2` precisely so `git diff HEAD^ HEAD` resolves.
+ *
+ * Returns false - the whole-site answer - whenever the question cannot be
+ * answered: no git, a shallow checkout with no `HEAD^`, a file added or deleted
+ * by this push, an unparseable diff, or a changed line that belongs to no key.
+ * Every one of those is the safe direction, the same direction a route renamed
+ * without touching `ROUTE_PREFIXES` falls in.
+ */
+function changesConfinedTo(file, allowed) {
+  let diff;
+  let before;
+  let after;
+  try {
+    diff = execFileSync('git', ['diff', '--unified=0', 'HEAD^', 'HEAD', '--', file], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    });
+    before = execFileSync('git', ['show', `HEAD^:${file}`], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    });
+    after = fs.readFileSync(file, 'utf8');
+  } catch {
+    return false;
+  }
+  if (!diff.trim()) return false;
+  const beforeKeys = keyByLine(before);
+  const afterKeys = keyByLine(after);
+  let sawHunk = false;
+  for (const line of diff.split('\n')) {
+    const hunk = line.match(/^@@ -(\d+)(?:,(\d+))? \+(\d+)(?:,(\d+))? @@/);
+    if (!hunk) continue;
+    sawHunk = true;
+    const oldStart = Number(hunk[1]);
+    const oldCount = hunk[2] === undefined ? 1 : Number(hunk[2]);
+    const newStart = Number(hunk[3]);
+    const newCount = hunk[4] === undefined ? 1 : Number(hunk[4]);
+    // `--unified=0` gives the changed lines and nothing else. A pure insertion
+    // reports oldCount 0 and a pure deletion newCount 0, so each side is checked
+    // against the file it exists in.
+    for (let i = 0; i < oldCount; i += 1) {
+      const key = beforeKeys[oldStart - 1 + i];
+      if (!key || !allowed.has(key)) return false;
+    }
+    for (let i = 0; i < newCount; i += 1) {
+      const key = afterKeys[newStart - 1 + i];
+      if (!key || !allowed.has(key)) return false;
+    }
+  }
+  return sawHunk;
 }
 
 /**
@@ -294,7 +412,28 @@ for (const file of changed) {
     // plus llms.txt, llms-full.txt and the sitemap. This branch submitted three
     // - the event, /events/ and / - so a date change, a venue change or a
     // past-tense sweep left 58 changed pages with no hint that they had moved.
-    wholeSite = true;
+    //
+    // UNLESS the push touched none of the fields that reach another page. The
+    // paragraph above is right about a date, a venue or a status, and wrong about
+    // `faqs` - which is most of what the improvement loop edits on an event file,
+    // and which moves the event page and nothing else a reader can see. Measured
+    // 29 December 2026 on a one-FAQ edit to the Cohort 5 file: 2 of 240 built
+    // files differ, 1 of them a sitemap URL, against 61 submitted. Adding the
+    // `updatedDate` bump that always travels with it: 7 of 240, of which 4 are
+    // sitemap URLs and 3 of those 4 differ only by a JSON-LD timestamp. The keys
+    // this covers, each measured one at a time, are listed on
+    // `EVENT_PAGE_LOCAL_KEYS` above; anything else, this file's own body prose
+    // included, falls through to the whole site.
+    if (slug && changesConfinedTo(file, EVENT_PAGE_LOCAL_KEYS)) {
+      pageCandidates.add(`https://${HOST}/events/${slug}/`);
+      // The three index pages whose `lastmod` and `dateModified` move with
+      // `updatedDate`. See the note on `EVENT_PAGE_LOCAL_KEYS`.
+      pageCandidates.add(`https://${HOST}/events/`);
+      pageCandidates.add(`https://${HOST}/bootcamps/`);
+      pageCandidates.add(`https://${HOST}/`);
+    } else {
+      wholeSite = true;
+    }
   } else if (kind === 'programmes') {
     if (slug) urls.add(`https://${HOST}/bootcamps/${slug}/`);
     // /bootcamps/ prints every programme's name, shortPitch and next cohort
