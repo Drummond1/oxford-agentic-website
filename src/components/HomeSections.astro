@@ -224,11 +224,26 @@ const bands = {
               data-reveal
               data-reveal-delay={i * 90}
             >
+              {/*
+               * `sizes` has to describe the box the grid above actually paints,
+               * or the browser picks a source narrower than the frame and the
+               * photograph is drawn upscaled. Below 52rem every figure is the
+               * full band. At and above it the lead spans `1 / -1`, so it is the
+               * whole wrap (~94vw until the 1180px cap, 69rem after it), and the
+               * two beneath are half of that less the 1rem gap (~46vw, 34rem).
+               * Measured, not estimated: the earlier 60vw/30vw described a layout
+               * this grid has never had, and at 1280px drew the lead from an 800w
+               * source into a 1090px frame.
+               */}
               <Image
                 src={photo.data.file}
                 alt={photo.data.alt}
                 widths={[480, 800, 1400]}
-                sizes={i === 0 ? '(max-width: 52rem) 100vw, 60vw' : '(max-width: 52rem) 100vw, 30vw'}
+                sizes={
+                  i === 0
+                    ? '(min-width: 73.75rem) 69rem, (min-width: 52rem) 94vw, 100vw'
+                    : '(min-width: 73.75rem) 34rem, (min-width: 52rem) 46vw, 100vw'
+                }
                 loading="lazy"
               />
             </figure>

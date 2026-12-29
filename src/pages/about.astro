@@ -188,11 +188,23 @@ const bands = {
           <div class:list={['setting', `setting--${venuePhotos.length}`]}>
             {venuePhotos.map((photo, i) => (
               <figure class:list={['photo', i === 0 && 'photo--lead']} data-reveal data-reveal-delay={i * 80}>
+                {/*
+                 * The setting grid splits at 48rem, and `max-width: 48rem` in a
+                 * `sizes` query is true at 768px too, so at exactly that width
+                 * the browser was told 100vw for a frame already half the band.
+                 * Stated as the layout states it: full width below 48rem, then
+                 * the 0.95fr / 1fr columns as a share of the viewport until the
+                 * 1180px wrap cap.
+                 */}
                 <Image
                   src={photo.data.file}
                   alt={photo.data.alt}
                   widths={[480, 800, 1200]}
-                  sizes={i === 0 ? '(max-width: 48rem) 100vw, 34rem' : '(max-width: 48rem) 100vw, 36rem'}
+                  sizes={
+                    i === 0
+                      ? '(min-width: 73.75rem) 33rem, (min-width: 48rem) 45vw, 100vw'
+                      : '(min-width: 73.75rem) 34.5rem, (min-width: 48rem) 47vw, 100vw'
+                  }
                   loading="lazy"
                 />
               </figure>

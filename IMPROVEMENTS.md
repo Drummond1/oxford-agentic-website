@@ -6376,7 +6376,66 @@ Status: `todo` · `blocked` (why) · `doing`
     argument that it is not urgent - the submissions are free and the URLs are ours. Smaller than item 41,
     and unlike item 41 it needs no new build output.
 
+244. `todo` **(needs Drummond, one file from the Cohort 2 Drive folder)** - **the courtyard
+    group photograph on the homepage has no source big enough to draw it sharp, and the
+    29 December `sizes` fix is what exposed that.** `src/content/photos/cohort-2-worcester-group-wave.jpeg`
+    is **800 x 450**, the smallest original on the site by a wide margin; every other room
+    photograph is 1086 to 2048 wide. Astro can only build the candidates a source can fill, so
+    its `srcset` stops at 800w while the three neighbouring photographs reach 1200w to 1600w.
+    Measured on the built page: the frame it sits in is **536px** at a 1280px window, so a
+    standard desktop is now served the 800w file and is correct, but a **retina** desktop asks
+    for 1072px and there is nothing above 800 to give it. The other two frames in that band
+    reach 1086w and 1400w and are sharp at both densities. The fix is not code: it is the
+    original of that one frame, house-graded like the rest, at 1400px or wider. Until then the
+    band is sharp on two frames of three on a retina screen. **Nothing is wrong on the site as
+    it stands** and no cycle should spend another measurement on it.
+
+
 ## Shipped
+
+### 29 Dec 2026 (09:00 UTC cycle) - SHIPPED. **The three photographs under "This is what the day looks like" on the homepage are drawn from sources narrower than the frames they fill, because `sizes` says 60vw and 30vw while the grid paints the lead at the full wrap and the other two at half of it. At a 1280px window the lead is an 800w file stretched across 1090px.** Five `sizes` declarations in three files, no markup, no stylesheet, no copy; **5 of 240 built files change and the only difference in any of them is one attribute**.
+
+**The defect, measured on every photograph on the site at 14 viewport widths and two pixel densities.** For an `<img>` with a `w`-descriptor `srcset`, `naturalWidth` reports the width `sizes` resolved to, so declared-against-painted is directly readable. Across 238 readings at dpr 1 the ratio ran from **0.65x to 2.30x**. The low end is the finding: on `/` and `/home-photos/` the room band declared **60vw** for the lead and **30vw** for the two beneath it at every width from 900px up, while the measured frames are **829, 947, 1090 and 1082px** for the lead and **406, 464, 536 and 532px** for the others. The lead is `grid-column: 1 / -1` at 52rem and up - the whole wrap, not three fifths of the viewport - and the two beneath are half of it less a 1rem gap. At 1280px the browser was therefore told 768px, chose the **800w** file, and painted it across **1090px**: a **1.36x upscale on the most important page on the site**, with a 1400w candidate sitting unused in the same `srcset`. The two supporting frames were upscaled 1.12x from 480w files that had 800w and 1086w siblings. Element screenshots before and after at 1280px show the difference plainly in the faces, the flipchart and the laptop screens.
+
+**Why it was there, and it is not a regression anyone introduced carelessly.** The room band came to `/` on 15 December with the Cohort 2 photographs, following the `/home-photos/` design. The `60vw` / `30vw` pair describes a two-column grid with the lead in one column. The grid in `HomeSections.astro` has never been that: its own comment says *"one wide plate of the room across the top, two supporting frames beneath"*, and the lead has spanned `1 / -1` since it was written. The declaration was never checked against the layout it shipped with.
+
+**The same class of error in the other direction, on three more surfaces, measured the same way.**
+- **Event pages, "On the day".** `sizes` said `(max-width: 48rem) 100vw`, but `.grid--2` goes to one column at **44rem**, not 48rem. Between **704 and 768px** the frames were already half a row while the declaration claimed the whole viewport: **2.26x** at 720px. Above 768px the fixed `46rem` (736px) described the `.proof__photos` container rather than the full-wrap grid, overstating every desktop frame by 1.4x to 2.1x.
+- **Event pages, the predecessor pair.** The `22rem` above the breakpoint is exactly right - the measured frame is 352 to 356px - so only the 704 to 768px band was wrong.
+- **`/about/`, "The setting".** The layout splits at `min-width: 48rem` and the declaration said `max-width: 48rem`. **Both queries are true at exactly 768px**, the single commonest tablet width there is, so at that width alone the browser was told 100vw for a frame of 334px: **2.30x**, the worst reading in the sweep.
+
+**The change: every `sizes` on the site now states the frame the layout paints, in the same terms the layout states it.**
+
+| Where | Before | After |
+|---|---|---|
+| `HomeSections.astro` lead | `(max-width: 52rem) 100vw, 60vw` | `(min-width: 73.75rem) 69rem, (min-width: 52rem) 94vw, 100vw` |
+| `HomeSections.astro` others | `(max-width: 52rem) 100vw, 30vw` | `(min-width: 73.75rem) 34rem, (min-width: 52rem) 46vw, 100vw` |
+| `about.astro` lead | `(max-width: 48rem) 100vw, 34rem` | `(min-width: 73.75rem) 33rem, (min-width: 48rem) 45vw, 100vw` |
+| `about.astro` others | `(max-width: 48rem) 100vw, 36rem` | `(min-width: 73.75rem) 34.5rem, (min-width: 48rem) 47vw, 100vw` |
+| `events/[slug].astro` on-the-day | `(max-width: 48rem) 100vw, 46rem` | `(max-width: 44rem) 100vw, (min-width: 73.75rem) 33.5rem, 46vw` |
+| `events/[slug].astro` predecessor | `(max-width: 48rem) 100vw, 22rem` | `(max-width: 44rem) 100vw, (max-width: 56rem) 46vw, 22rem` |
+
+73.75rem is 1180px, where `--max-width` caps the wrap and the frames stop growing with the viewport. The hero's `100vw` is untouched: it is full-bleed, it is the LCP element, and it was already right.
+
+**Verified by re-running the identical sweep on the rebuilt tree.** 238 readings at dpr 1 and 238 at dpr 2, 24 pages, 14 widths. The ratio now runs **0.99x to 1.14x** at both densities, against 0.65x to 2.30x before. **Nothing is under-declared and nothing is over-declared by more than 14%.** The eleven residual 0.99x readings are all the untouched hero at `sizes="100vw"`, which a full-bleed frame overhangs by about 1%; they read the same before the change.
+
+**What each surface now downloads, computed from the built files rather than estimated.** `/` at 1280px and dpr 1 goes from 256KB of photographs to 421KB, because the lead moves from the 800w file to the 1400w one and the two beneath move from 480w to 800w - the cost of not upscaling, on three images that are all `loading="lazy"` and below the fold. In the other direction: the Cohort 1 event page sheds **138KB** at every width from 720 to 1024px and **198KB** at dpr 2, `/about/` sheds **112KB** between 768 and 900px and **147KB** at dpr 2, Cohort 5 sheds 50 to 77KB, and `/` itself sheds **211KB** at 832px. No LCP element changed.
+
+**Visual quality checked both ways, because a smaller source is a risk and a bigger one is a claim.** Element screenshots of the changed grids at 768 and 1280px on both builds: the homepage room band is visibly sharper at 1280px; the Cohort 1 grid at 768px, which now takes the 480w file instead of the 800w one, is indistinguishable, as it should be when the source is still 1.4x the frame.
+
+**Checks.** `npm ci` then `npm run build` green, exit 0 - **3,913 internal links across 74 pages resolve**, 72 absolute self-links resolve, schema valid on 74 pages with 27 Event and 26 FAQPage nodes and all titles and descriptions unique, and all six date gates pass. The 13 outbound warnings and 0/13 third-party reachability are this sandbox's egress policy and only warn. `npm run check:flags` green on both the all-on and all-off builds. Built-tree diff against a stashed baseline: **5 of 240 files differ** - `/`, `/home-photos/`, `/about/` and the Cohort 1 and Cohort 5 event pages - and in every one of them the only changed bytes are the `sizes` attribute on 12 `<img>` elements. **No sitemap, no `lastmod`, no `llms` file, no JSON-LD, no `updatedDate` and no content entry moved**, which is why no IndexNow submission is owed. **`npm run check` (`astro check`) still cannot run**: `@astrojs/check` and `typescript` are in neither `devDependencies` nor the lockfile and the command offers to install them, which would dirty the tree - declined, as on every cycle since 24 December.
+
+**Inspected at mobile, tablet and desktop, which is the gate that stops a cycle shipping.** Chromium via Playwright against a local server on each build, at **375, 768 and 1280px**, consent accepted so the pages are in a reader's state. Full-page heights are **identical before and after on all four changed pages at all three widths** (the one exception is a 1px reading on the Cohort 5 page at 768px, which reproduces as noise between two runs of the same build, because `luma.com` is refused here and its embed falls back). **0px horizontal overflow on 12 of 12 loads, 0 page errors.** A full-page pixel diff was taken and then **discarded as an instrument rather than reported as a result**: two screenshots of the *same* build differ by up to 4.81%, because the hero runs `drift 68s linear infinite` and the reveal transitions and the Luma fallback are not deterministic. Recorded so no later cycle reads a whole-page pixel diff on this site as evidence of anything.
+
+**The wider sweep that found it, and the eleven axes that closed clean.** All 61 indexable pages at 375, 768 and 1280px, 183 page loads: **0 horizontal overflow, 0 `<img>` without `alt`, 0 form controls without a label or accessible name, 0 links or buttons without an accessible name, 0 duplicate element `id`s, 0 `iframe` without a title, 0 positive `tabindex`, 0 empty headings, 0 `target="_blank"` without `noopener`, 0 page errors, 61/61 HTTP 200.** Two axes returned readings and both are false positives, written down so they are not re-derived: the 108 "same link text, different href" hits are the guides' `#` heading anchors, which carry `aria-label="Link to section: ..."` and are therefore distinct to a screen reader (the check read visible text, not the accessible name); and the team headshots measure 1.82x their frame at every width because they have **no `srcset` at all** - one fixed file sized for a retina screen, which is correct at dpr 2 and is a deliberate choice, not a `sizes` fault.
+
+**Board state, checked before anything was touched.** HEAD arrived **detached at `4c4076f`**, which **matched** `origin/main` after `git fetch`, so rule 0's trap was checked and absent; the tree was clean on arrival. Through the Actions API: **Deploy to GitHub Pages** (`52479791083`) and **CI** (`52479791488`) both `completed / success` on `4c4076f` at **08:15 UTC**, 45 minutes before this cycle, with nothing queued and nothing in progress. **Nine open pull requests, none of them this loop's and none touched** - #1, #3, #5, #6, #13, #17, #24, #25 and #26, the long-standing parked set awaiting Drummond.
+
+**What could not be read, unchanged since 12 October.** `oxfordagentic.com` and `luma.com` are both refused at CONNECT by this sandbox's egress proxy (HTTP 403), so production could not be fetched and the before/after comparison is a local build of `4c4076f` against a local build of the changed tree. **No Luma page was read and no event fact was verified, changed or written** - no date, venue, capacity, price or availability. `www.googletagmanager.com` is refused the same way, which is why no analytics script loads in any screenshot. Search Console is unavailable from this checkout (`GSC_SERVICE_ACCOUNT_KEY` still unset, STATE.md task 4), nothing in `seo-data/` is newer than `2026-12-04-search-console.md`, and **no number was estimated or fabricated**.
+
+**What this does not fix, and it is one file from Drummond.** `cohort-2-worcester-group-wave.jpeg` is **800 x 450** at source, so its `srcset` stops at 800w while its two neighbours reach 1086w and 1400w. A standard desktop is now served correctly; a retina desktop asks that frame for 1072px and nothing above 800 exists. **Backlog 244**, one replacement original.
+
+**Honest about the upside.** Nobody fails to book because a photograph is soft, and the homepage is now heavier on a desktop than it was this morning. The defensible claim is the narrow one: the band whose whole job is to show the room and the people in it was showing them upscaled, on every desktop width, and now is not - while the three surfaces that had the same error in the opposite direction stopped sending tablets twice the photograph they can display.
 
 ### 29 Dec 2026 (07:58 UTC cycle) - SHIPPED. **Every cycle that edits an event FAQ submits all 61 sitemap URLs to IndexNow to hint pages that moved by two. The 01:58 cycle found that on its own commit six hours ago and left it; this one measured it key by key, fixed it, and found that one of the four keys it named was wrong.** One script, no site output: **0 of 240 built files change**.
 
