@@ -3,7 +3,7 @@ name: The Oxford Agentic Bootcamp
 slug: oxford-agentic-bootcamp
 accent: gold
 order: 1
-updatedDate: "2026-12-29T01:58:00+00:00"
+updatedDate: "2026-12-29T19:58:00+00:00"
 shortPitch: A one-day AI bootcamp in Oxford. Bring one real task from your own work and leave with an agentic AI workflow running on it.
 # `shortPitch` above runs on the hero, the programme cards and in llms.txt, where
 # the next cohort's date is printed directly above it. This page's meta description
@@ -206,6 +206,38 @@ faqs:
       your own accounts, with people in the room with you while you build. The day is not
       streamed and it is not recorded. Other listings may show an online date - each event
       page here confirms the real one.
+  # The other half of the format question, asked the way the week gets in the
+  # way rather than the way the room does. "Can I attend online?" above answers
+  # where the day happens; nothing on this site has ever answered *when in the
+  # week* it happens, and the two are different objections. `weekend` appears on
+  # one built page of 62 (a Second Brain guide, about building a second brain at
+  # a weekend), `Saturday` on none and `midweek` on none.
+  #
+  # A GEO probe on 29 December 2026 (19:58 cycle) is why the gap costs
+  # something: asked for a weekend or evening hands-on AI agent course in the UK
+  # by someone who cannot take a weekday out of the business, an engine returned
+  # nothing of ours in eighteen sources and recommended a Saturday-plus-Tuesday-
+  # evening course, a weekend course and a single evening session - two of them
+  # Oxford-branded and none of them ours. This is the same class of gap as the
+  # online one: when the site does not say, an engine answers for us off someone
+  # else's timetable, and on 28 December one invented an online date of ours.
+  #
+  # Every clause is already on this page. "midweek, 09:00 to 17:00" is "Where
+  # and when is it held?" ("Thursday 28 January 2027, from 09:00 to 17:00"),
+  # checked against all nine event files in the repository - 21 July, 16
+  # September, 19 November, 3 December, 28 January, 20 January, 26 November,
+  # 4 March and 21 October are Tuesday, Wednesday or Thursday without exception.
+  # The three build cycles are this page's own body copy, verbatim. The closing
+  # sentence is the one "Where and when is it held?" and "Can I attend online?"
+  # both already end on. No price, no capacity, no new date, and no event fact:
+  # oxfordagentic.com and luma.com are both refused at CONNECT by this sandbox's
+  # egress proxy (HTTP 403), so nothing was read on either and none was needed.
+  - q: Do you run the day at a weekend or in the evening?
+    a: >-
+      No. Every date runs midweek, 09:00 to 17:00, and the day is not split into shorter
+      evening sessions - it is three build cycles rather than three talks: a rough working
+      pass before the first break, a review step before lunch, and the afternoon on the task
+      you came with. Each event page confirms its own date and times.
   - q: How many people are in the room?
     a: >-
       Not many, and it is capped - the day is facilitated, not lectured. The first bootcamp ran
