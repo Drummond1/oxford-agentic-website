@@ -120,6 +120,33 @@ faqs:
     a: >-
       A laptop and your real business. Everything is set up in your own accounts, so
       what you build is what you use the next morning.
+  # Added 29 Dec 2026 (13:58 cycle). The format question, on the surface that takes
+  # the money. This page's own programme page has answered it since 28 Dec (19:58),
+  # closing backlog 238, and its answer ends by sending the buyer here: "the event
+  # page confirms the real one". Measured on the built HTML of this page the same
+  # morning, `online` counted 0, and the same is true of both other days on sale. So
+  # the published answer points at a page that does not carry it.
+  #
+  # The reason it matters on this day in particular is recorded in
+  # outreach/review-list.md: `allai.events/event/the-oxford-agentic-bootcamp---online`,
+  # "Online, Jan 23, 2027", a date we do not run in a format we do not run, has now
+  # appeared in eight probes, and on 28 Dec (13:58) an engine offered it to a buyer
+  # asking about THIS day. Today it attached a price to it as well.
+  #
+  # Verbatim from this day's own programme page, which is where the facts live, with
+  # one word changed: that answer's closing clause points at the event page, and this
+  # is the event page. No new fact - "one-day, in-person course in Oxford" is this
+  # page's own capsule, and "your own laptop, in your own accounts" is the
+  # confidentiality answer below. No price, date, count, capacity or agenda timing,
+  # and no event fact: Luma cannot be read from this sandbox and none was needed.
+  #
+  # DELIBERATELY ABSENT, as on the programme page: the Agentic line's "the day is not
+  # streamed and it is not recorded" clause, which is not published for this day.
+  - q: Can I attend online?
+    a: >-
+      No. It is a one-day, in-person course in Oxford, and you build on your own laptop,
+      in your own accounts. Other listings may show an online date - this page carries
+      the real one.
   # Added 18 Dec 2026. The objection that gates this booking, and this page is the
   # one taking it. The day is built around your real business, and for an
   # independent consultant most of that material belongs to a client. The

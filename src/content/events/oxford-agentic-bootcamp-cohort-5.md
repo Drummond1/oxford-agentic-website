@@ -201,6 +201,28 @@ faqs:
       week. Work laptops often block new tools - if yours does, email
       hello@oxfordagentic.com before you book. A paid plan such as ChatGPT Plus or Claude
       Pro helps, but is not essential.
+  # Added 29 Dec 2026 (13:58 cycle), the same answer and the same morning as the
+  # sister line's January day. No date is typed in this comment: `check:dates`
+  # counts the source files that type one, and a sweep should not be sent to a YAML
+  # comment that renders nowhere.
+  # The format question is answered on this line's programme page
+  # (28 Dec, 13:58) and that answer closes by sending the buyer to the event page -
+  # "each event page here confirms the real one" - while `online` counted 0 in the
+  # built HTML of every one of the three days on sale. The listing the denial exists
+  # for carries this line's brand name: `allai.events`, "The Oxford Agentic Bootcamp -
+  # Online, Jan 23, 2027", eight probes now and a price attached to it today.
+  #
+  # Verbatim from this line's programme page, with the closing clause pointed at this
+  # page rather than at event pages in general. No new fact: "not streamed and not
+  # recorded" is published on that page for this line, and "your own laptop, in your
+  # own accounts" restates the answer above. No price, date, count or capacity, and no
+  # event fact - Luma cannot be read from this sandbox and none was needed.
+  - q: Can I attend online?
+    a: >-
+      No. It is a one-day, in-person bootcamp in Oxford: you build on your own laptop,
+      in your own accounts, with people in the room with you while you build. The day is
+      not streamed and it is not recorded. Other listings may show an online date - this
+      page carries the real one.
   # The answer above asks for "one real task that costs you time every week" and
   # this page's own agenda opens the building with "Build one - your own task, first
   # pass"; nothing on it said what happens if that task turns out to be too big to

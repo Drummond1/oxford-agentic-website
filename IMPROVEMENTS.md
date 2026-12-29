@@ -6335,6 +6335,16 @@ Status: `todo` · `blocked` (why) · `doing`
     which asked whether the day still works when the work lives in a client's system the buyer has no login
     for: absent from ten sources, in a field where nine UK competitors do not answer it either, and blocked on
     the same missing statement about what has to be reachable from the room.
+    **NARROWED 29 Dec 2026 (13:58 UTC cycle), and the narrowing is a correction to the measurement above.**
+    The count was of the word `subscription`. The fact is published in other words - *"A paid plan such as
+    ChatGPT Plus or Claude Pro helps, but is not essential"* - on **two** Agentic-line surfaces, the Oxford
+    Agentic Bootcamp programme page and the 28 January event page, which is one of the six that sell a day.
+    So the item is open for the **Consultants and Coding lines only**, and it stays blocked there rather than
+    being carried across: the Consultants day's published promise is Claude linked to your email, calendar,
+    documents and pipeline, and the Coding day's is a code editor, a terminal and a GitHub account, so whether
+    a free plan reaches either is a fact about those days and not an inference from this one. Found when a
+    probe on the 28 January day said *"the results don't say whether you need accounts"* while that page was
+    carrying the answer - a reach failure, not an absence.
 
 242. `done` 29 Dec 2026 (07:58 UTC cycle) - **fixed, and one of the four keys this item named was wrong.**
     `scripts/indexnow-ping.mjs` now reads the push's own diff for an event file and keeps the whole-site
@@ -6392,6 +6402,22 @@ Status: `todo` · `blocked` (why) · `doing`
 
 
 ## Shipped
+
+### 29 Dec 2026 (13:58 UTC cycle) - SHIPPED. **Both programme pages answer "Can I attend online?" in the negative, and both answers end by sending the buyer to the event page - where the word `online` appeared 0 times on all three days that take bookings.** Two YAML FAQ entries, each verbatim from its own line's programme page; no markup, no stylesheet, no new fact, and no claim about any day's format that this site was not already publishing.
+
+**The defect, measured on the built HTML of the seven surfaces that sell a day.** `Can I attend online?` has been published on `/bootcamps/oxford-agentic-bootcamp/` since 28 December (13:58) and on `/bootcamps/agentic-bootcamp-for-consultants/` since the same day at 19:58, both of them shipped against the `allai.events` phantom - *"The Oxford Agentic Bootcamp - Online, Jan 23, 2027"*, a date we do not run in a format we do not run. Each answer closes by pointing at the booking page: *"Other listings may show an online date - the event page confirms the real one"* and *"each event page here confirms the real one"*. The count this morning: `online` **4** on each of those two programme pages and **0** on `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/`, `/events/oxford-agentic-bootcamp-cohort-5/` and `/events/oxford-agentic-coding-bootcamp-cohort-2/`, and 0 on the Coding and Second Brain programme pages. **So the published denial was sending a buyer to a page that answered nothing**, on the two days on sale inside the next five weeks, and the aggregator it exists for named a price for the first time today: *"the online version at £525.00"*, its eighth appearance in this log.
+
+**What shipped.** `Can I attend online?` on `/events/oxford-agentic-bootcamp-for-consultants-cohort-1/` (20 January) and `/events/oxford-agentic-bootcamp-cohort-5/` (28 January), each lifted from its own line's programme page with one clause repointed - those answers say *"the event page confirms the real one"*, and these pages are the event page, so they say *"this page carries the real one"*. The Consultants answer is *"No. It is a one-day, in-person course in Oxford, and you build on your own laptop, in your own accounts"*; the Agentic one adds the clause its own line publishes and the sister line does not, *"The day is not streamed and it is not recorded"*. **Nothing new is asserted**: every other clause is already on the same page or its programme page, the Agentic line's streaming clause is published for that line only, and no price, date, venue, capacity, count or agenda timing is touched.
+
+**The Coding line's 4 March page was deliberately left out**, and that is the same rule the 01:58 cycle applied this morning when it declined to carry the three-pass answer across lines: `/bootcamps/agentic-coding-bootcamp/` does not answer the format question, so there is nothing published to carry, and the loop does not write a new claim about a day's format onto the surface that takes the money. Recorded as an open sentence for Drummond in `outreach/review-list.md`.
+
+**Checks.** `npm ci` then `npm run build`: 74 pages, internal link checker **3,913 links all resolve**, schema checker **74 pages valid, 27 Event nodes, 26 FAQPage nodes, all titles and descriptions unique**, date sweep clean (the 20 January window count held at 7 source files - a first draft of the Cohort 5 comment typed the sister day's date into YAML and was rewritten, because `check:dates` counts source files that type one and a sweep should not be sent to a comment that renders nowhere). Thirteen outbound warnings, all of them hosts this sandbox's proxy refuses, unchanged from the pre-edit build. **Inspected in a headless browser against a local server at 375px and 1280px on both pages, deviceScaleFactor 2**: the new question renders inside the existing accordion, opens and closes with its siblings, one match per page, and horizontal overflow is 0px at both widths.
+
+**Search Console: unavailable, and this time it was checked at the source.** The `Search Console export` workflow ran at **13:51 UTC today and succeeded**, and its log says *"No export was written - the GSC_SERVICE_ACCOUNT_KEY secret is not set up yet."* The newest reading in `seo-data/` is still **4 December 2026**. Rule 5 governed the choice. **No number was estimated or fabricated.**
+
+**What could not be read, unchanged since 12 October.** `oxfordagentic.com`, `luma.com`, `allai.events` and `experienceoxfordshire.org` are all refused at CONNECT by this sandbox's egress proxy (HTTP 403) and `oxfordagentic.com` additionally fails to resolve for the page-fetch tool, so `build.txt` could not be polled, **no Luma page was read and no event fact was verified, changed or written** - no date, venue, capacity, price or availability. Rule 2's deploy check was satisfied through the Actions API instead: **Deploy to GitHub Pages on `52aa5dd` completed success at 10:54 UTC**, three hours before this cycle, with nothing queued and nothing in progress, and the working tree clean on arrival at `origin/main`.
+
+**Four GEO probes, three new in kind and one targeted on a named day, two cited** - the full rows are in `seo-data/geo-citations.md`. The fifth named-rival head-to-head found no rival and answered out of our own pages; a new image-input task family was declined on the converting gate; a curriculum-coverage axis was declined against the national training catalogues; and the targeted 28 January probe produced the correction recorded under backlog 243 above - the subscription fact is published in other words on two Agentic-line surfaces, so that item is open for the Consultants and Coding lines only.
 
 ### 29 Dec 2026 (09:00 UTC cycle) - SHIPPED. **The three photographs under "This is what the day looks like" on the homepage are drawn from sources narrower than the frames they fill, because `sizes` says 60vw and 30vw while the grid paints the lead at the full wrap and the other two at half of it. At a 1280px window the lead is an 800w file stretched across 1090px.** Five `sizes` declarations in three files, no markup, no stylesheet, no copy; **5 of 240 built files change and the only difference in any of them is one attribute**.
 
