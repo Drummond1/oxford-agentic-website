@@ -125,4 +125,25 @@ export const homeFaqs = [
     q: 'How much does it cost?',
     a: 'The price is on each upcoming event’s booking page, with any early-bird rate. To pay by invoice, email hello@oxfordagentic.com.',
   },
+  // Added 30 December 2026 (19:58 cycle). `hello@oxfordagentic.com` is published
+  // 27 times across this site and every one of those is attached to a specific
+  // transaction - bringing colleagues, paying by invoice, a locked-down laptop,
+  // dietary and access needs. Not one page answers the plainest question on the
+  // booking path: I have a question, who do I ask? Two probes measured it the
+  // same night. Asked how to put a question to a provider before booking a UK
+  // one-day AI course, an engine returned nine sources, none of them ours, and
+  // every provider in that field led with an enquiry route - events@, enquiries@,
+  // sales@, a form, "call a learning adviser". The sharper half came from the
+  // probe that cited us: asked about transferring a place on the 4 March day, the
+  // engine answered correctly off this very page - "tickets are not refundable,
+  // but a booking can be moved to a future cohort without a charge" - then closed
+  // by telling the buyer to "confirm the transfer terms directly with Oxford
+  // Agentic", on a page carrying the address twice without ever saying it is
+  // there to be written to. No new fact: the address is published, the three
+  // clauses below are each already answered somewhere on the site, and nothing
+  // here promises a phone number (there is none) or a reply by any date.
+  {
+    q: 'Can I ask a question before I book?',
+    a: 'Yes - email hello@oxfordagentic.com. Whether the day suits the work you have in mind, what you need on your laptop, or how your organisation pays, ask before you book.',
+  },
 ];
