@@ -241,44 +241,59 @@ const timings = ['Weekday daytime and dinner', 'Evening only', 'Either'];
     </div>
   </section>
 
-  <section class:list={['band', `band--${bands.how}`]} aria-labelledby="topics-title">
+  {
+    /* Two topics, two h2s, one band. The band's single `aria-labelledby` named the
+       whole region after the first heading, so "How it works" - the half that
+       answers what actually happens - sat inside a region announced as "What we
+       expect the room to bring", and never appeared in the landmark list. Each
+       half now carries its own name on its own `section`; the band keeps the
+       element for the background and drops the label. The two wrappers add no box
+       of their own: `.wrap` lays its children out in normal flow and every gap
+       here comes from `.section-head`, `.section-head--spaced`, `.topics` and
+       `.steps`, which are unchanged. */
+  }
+  <section class:list={['band', `band--${bands.how}`]}>
     <div class="wrap">
-      <div class="section-head" data-reveal>
-        <hr class="dash" />
-        <h2 id="topics-title">What we expect the room to bring</h2>
-        <p class="lede">
-          Six questions senior leaders get stuck on. Your answers in the application decide which ones we put at the
-          centre of the table.
-        </p>
-      </div>
-      <ul class="topics" role="list">
-        {
-          topics.map((t) => (
-            <li class="topic" data-reveal>
-              <h3 class="topic__title">{t.title}</h3>
-              <p>{t.body}</p>
-            </li>
-          ))
-        }
-      </ul>
+      <section aria-labelledby="topics-title">
+        <div class="section-head" data-reveal>
+          <hr class="dash" />
+          <h2 id="topics-title">What we expect the room to bring</h2>
+          <p class="lede">
+            Six questions senior leaders get stuck on. Your answers in the application decide which ones we put at the
+            centre of the table.
+          </p>
+        </div>
+        <ul class="topics" role="list">
+          {
+            topics.map((t) => (
+              <li class="topic" data-reveal>
+                <h3 class="topic__title">{t.title}</h3>
+                <p>{t.body}</p>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
 
-      <div class="section-head section-head--spaced" data-reveal>
-        <hr class="dash" />
-        <h2>How it works</h2>
-      </div>
-      <ol class="steps" role="list">
-        {
-          steps.map((s, i) => (
-            <li class="step" data-reveal>
-              <span class="step__num">{i + 1}</span>
-              <div>
-                <h3 class="step__title">{s.title}</h3>
-                <p>{s.body}</p>
-              </div>
-            </li>
-          ))
-        }
-      </ol>
+      <section aria-labelledby="how-title">
+        <div class="section-head section-head--spaced" data-reveal>
+          <hr class="dash" />
+          <h2 id="how-title">How it works</h2>
+        </div>
+        <ol class="steps" role="list">
+          {
+            steps.map((s, i) => (
+              <li class="step" data-reveal>
+                <span class="step__num">{i + 1}</span>
+                <div>
+                  <h3 class="step__title">{s.title}</h3>
+                  <p>{s.body}</p>
+                </div>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
     </div>
   </section>
 

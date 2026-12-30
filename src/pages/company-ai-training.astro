@@ -153,9 +153,21 @@ const showQuote = quote && quote.data.consentGiven;
     </div>
   </section>
 
-  <section class="band band--cream" aria-labelledby="company-bootcamp">
+  {
+    /* Each half of a `pair` band is its own topic with its own h2, so each half
+       is its own region. The band carried one `aria-labelledby` for the pair,
+       which named the region after the left-hand heading and left the right-hand
+       one - "The company workshop", one of the three days this page exists to
+       choose between, and "Who leads the leadership day" - inside a region
+       announced as something else, and absent from the landmark list every other
+       topic on this page appears in. The band keeps the `section` element for the
+       background and loses the label, so it is no longer exposed as a region; the
+       two halves carry the names instead. `.pair` is a bare grid with no
+       element-type selectors, so `section` sits where `div` did and nothing moves. */
+  }
+  <section class="band band--cream">
     <div class="wrap pair">
-      <div data-reveal>
+      <section data-reveal aria-labelledby="company-bootcamp">
         <div class="section-head">
           <hr class="dash" />
           <h2 id="company-bootcamp">The company bootcamp</h2>
@@ -171,8 +183,8 @@ const showQuote = quote && quote.data.consentGiven;
             cannot do damage. Because everyone is from one company, you can also agree one way of working.
           </p>
         </div>
-      </div>
-      <div data-reveal data-reveal-delay="80">
+      </section>
+      <section data-reveal data-reveal-delay="80" aria-labelledby="company-workshop">
         <div class="section-head">
           <hr class="dash" />
           <h2 id="company-workshop">The company workshop</h2>
@@ -183,13 +195,13 @@ const showQuote = quote && quote.data.consentGiven;
             leave with before we plan the day.
           </p>
         </div>
-      </div>
+      </section>
     </div>
   </section>
 
-  <section class="band band--dark" aria-labelledby="leave-alone">
+  <section class="band band--dark">
     <div class="wrap pair">
-      <div data-reveal>
+      <section data-reveal aria-labelledby="leave-alone">
         <div class="section-head">
           <hr class="dash" />
           <h2 id="leave-alone">Part of the day is working out what to leave alone</h2>
@@ -197,8 +209,8 @@ const showQuote = quote && quote.data.consentGiven;
         <p class="copy">
           Not every task is worth automating, and some should not be. Knowing the difference is most of the skill.
         </p>
-      </div>
-      <div data-reveal data-reveal-delay="80">
+      </section>
+      <section data-reveal data-reveal-delay="80" aria-labelledby="who-leads">
         <div class="section-head">
           <hr class="dash" />
           <h2 id="who-leads">Who leads the leadership day</h2>
@@ -213,7 +225,7 @@ const showQuote = quote && quote.data.consentGiven;
             Engineering.
           </p>
         </div>
-      </div>
+      </section>
     </div>
   </section>
 
