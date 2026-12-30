@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-26T19:58:00+00:00"
+updatedDate: "2026-12-30T13:58:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -165,6 +165,24 @@ faqs:
       Bring work you would be comfortable describing to an external supplier, and leave
       the rest out. Credentials, keys and other people’s personal data never go in. You
       build on your own laptop, in your own accounts.
+  # Added 30 Dec 2026 (13:58 cycle), with the same answer on this day's own programme
+  # page in the same commit. The transfer answer, on the surface that takes the money,
+  # and this line was the only one of four publishing it on neither surface. Measured
+  # on the built tree this cycle: `refundable` and `cannot make the date` each count 2
+  # on both other days on sale - Cohort 5 on 28 January and Coding Cohort 2 on 4 March
+  # - and on all three sibling programme pages, and 0 here. This is the nearest of the
+  # three days on sale, so it is the surface where the gap costs most.
+  #
+  # Verbatim, which is the whole point of the change: it is the policy Drummond settled
+  # on 13 September 2026, published on nine built pages including the homepage, and
+  # company policy rather than anything particular to a line. No new fact, no refund
+  # terms beyond the published ones, no price, no availability, no typed date to go
+  # stale, and nothing read from Luma - the ordering follows Cohort 5's own FAQ, where
+  # this answer sits immediately before the cost question.
+  - q: What if I book but cannot make the date?
+    a: >-
+      Tickets are not refundable, but your place moves to a future date at no charge -
+      just let us know.
   # Added 26 Dec 2026 (19:58). The money question, on the surface that takes the
   # money. Measured over the built tree: of the 61 indexable pages exactly one -
   # the homepage - answers what a day costs, and not one of the four pages that

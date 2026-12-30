@@ -11,7 +11,7 @@ name: The Oxford Agentic Bootcamp for Consultants and Small Business Owners
 slug: agentic-bootcamp-for-consultants
 accent: gold
 order: 4
-updatedDate: "2026-12-28T19:58:00+00:00"
+updatedDate: "2026-12-30T13:58:00+00:00"
 shortPitch: A one-day bootcamp in Oxford for consultants and small business owners. Build the AI skills and workflows that run your week for you.
 serpTitle: Oxford Agentic Bootcamp for Consultants | One-day course
 # `metaPitch` carries the format clause that `shortPitch` cannot afford, because
@@ -147,6 +147,27 @@ faqs:
   - q: Can my organisation pay by invoice?
     a: >-
       Yes. Email hello@oxfordagentic.com and we will arrange it.
+  # Added 30 Dec 2026 (13:58 cycle). The transfer answer, and this is the only one of
+  # the four product lines that publishes it on neither of its surfaces. Measured on
+  # the built tree this cycle: `refundable` and `cannot make the date` each count 2 on
+  # all three sibling programme pages and on both other days on sale - Cohort 5 on
+  # 28 January and Coding Cohort 2 on 4 March - and 0 on this page and on the 20
+  # January event page, which is the nearest day on sale of the three. Nine built pages
+  # carry the sentence, the homepage and two guides among them; the two Consultants
+  # surfaces are the only selling surfaces without it.
+  #
+  # It is the published policy Drummond settled on 13 September 2026 - tickets are not
+  # refundable and the place moves - so it is company policy rather than anything
+  # particular to a line, which is why the sentence is carried word for word rather
+  # than rewritten. Nothing here is new: no refund terms, no price, no availability, no
+  # typed date to go stale, and no claim about which future date.
+  #
+  # Both Consultants surfaces move in one commit, on the 12 Nov 2026 lesson this page's
+  # own notes keep recording: fixing one surface leaves the asymmetry on the other.
+  - q: What if I book but cannot make the date?
+    a: >-
+      Tickets are not refundable, but your place moves to a future date at no charge -
+      just let us know.
   - q: Who runs it?
     a: >-
       Dr Emine Gokce Phillips (Novaria, AI Centre for Business), together with Drummond
