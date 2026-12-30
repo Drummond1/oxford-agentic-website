@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-29T01:58:00+00:00"
+updatedDate: "2026-12-30T07:58:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -335,6 +335,38 @@ faqs:
     a: >-
       Anyone after an overview of AI or a vendor pitch - this is a build day, and you
       need a real task to bring.
+  # Added 30 Dec 2026 (07:58 cycle). The one asymmetry this ledger has been
+  # carrying as "recorded for a later cycle" since 18 December, and the instruction
+  # it was parked with is followed to the letter: copy the sentence exactly, and do
+  # not let "we ask about access needs" grow into a claim that the venue is
+  # accessible. It does not grow here.
+  #
+  # Measured on the source tree this morning, not assumed: `dietar` appears
+  # exactly ONCE in the whole of src/content and src/lib - in the Agentic
+  # programme page's "Is lunch included?" answer - and on none of the nine event
+  # pages. This page carries the lunch half in `assurances` ("Lunch and
+  # refreshments are included") and has never carried the other half, so the day
+  # on sale on 28 January answers nothing about dietary or access needs on the
+  # surface that takes the booking.
+  #
+  # Why it is this page and no other. The fact is published for the Agentic line,
+  # so it travels to the Agentic line's own booking page and nowhere else. The
+  # Consultants and Coding lines publish nothing on lunch, dietary needs or access
+  # anywhere, and the 13 September standing decision records dietary and access
+  # needs as asked in advance for the Agentic programme - extending either clause
+  # onto another line would be a product claim about a different day, which is
+  # backlog 217 and Drummond's, not the loop's. It is also NOT an `assurances`
+  # line: that field's own contract is that every line restates a fact the same
+  # page states elsewhere, and this page states this one nowhere.
+  #
+  # The second sentence is the page's own published contact route, in the form the
+  # invoice answer below and `assurances` already print it. No claim about the
+  # venue, the room, step-free access, catering or what can be accommodated - the
+  # answer says only that the question gets asked, which is the published fact.
+  - q: Do you ask about dietary and access needs?
+    a: >-
+      Yes - we ask about dietary and access needs before the day. If there is something
+      we should know sooner, email hello@oxfordagentic.com.
   # Same answer as the programme page, which is where the facts live. This line
   # answered it on neither surface before this entry. Names unlinked, and the
   # guest speakers stay unnamed.
