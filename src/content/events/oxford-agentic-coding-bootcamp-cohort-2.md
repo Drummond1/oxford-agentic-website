@@ -12,7 +12,7 @@ status: upcoming
 # 4 March is GMT, hence +00:00.
 startDate: "2027-03-04T09:00:00+00:00"
 endDate: "2027-03-04T17:00:00+00:00"
-updatedDate: "2026-12-27T09:00:00+00:00"
+updatedDate: "2026-12-30T01:58:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -125,6 +125,20 @@ faqs:
       A laptop you can install software on. You set up a code editor, a terminal and a
       GitHub account, which work laptops often block - if yours is locked down, email
       hello@oxfordagentic.com before you book.
+  # The format question, 30 Dec 2026 (01:58). This page carries the booking form for
+  # this line's only day on sale and the word `online` appeared on it 0 times, while
+  # both Agentic booking surfaces have answered the question in the negative since
+  # 29 December. Copied from src/content/programmes/agentic-coding-bootcamp.md, in that
+  # page's own position, so the two surfaces cannot drift and no new claim is made -
+  # see the comment there for the probe that produced it, and for the aggregator
+  # listing of a 23 January "Oxford Agentic Bootcamp - Online" that does not exist.
+  # The closing clause points at this page rather than at "each event page", as on the
+  # two sibling event pages, because this is the page the buyer is already on.
+  - q: Can I attend online?
+    a: >-
+      No. It is a one-day, in-person course in Oxford, and you build on your own laptop
+      with facilitators in the room. Other listings may show an online date - this page
+      carries the real one.
   - q: How do I justify this to my manager?
     a: >-
       Try this: a day to build a website in guided sessions, and come back with a real
