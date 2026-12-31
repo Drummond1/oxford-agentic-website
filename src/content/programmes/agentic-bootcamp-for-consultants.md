@@ -11,7 +11,7 @@ name: The Oxford Agentic Bootcamp for Consultants and Small Business Owners
 slug: agentic-bootcamp-for-consultants
 accent: gold
 order: 4
-updatedDate: "2026-12-30T13:58:00+00:00"
+updatedDate: "2026-12-31T01:58:00+00:00"
 shortPitch: A one-day bootcamp in Oxford for consultants and small business owners. Build the AI skills and workflows that run your week for you.
 serpTitle: Oxford Agentic Bootcamp for Consultants | One-day course
 # `metaPitch` carries the format clause that `shortPitch` cannot afford, because
@@ -84,6 +84,41 @@ faqs:
       Bring work you would be comfortable describing to an external supplier, and leave
       the rest out. Credentials, keys and other people’s personal data never go in. You
       build on your own laptop, in your own accounts.
+  # Added 31 Dec 2026 (01:58 cycle), with the same answer on the 20 January event page
+  # in the same commit. The room-size question, and this is the only one of the three
+  # lines on sale that answers it on neither of its surfaces: measured on the built
+  # tree, `how many people` counts 2 on the Oxford Agentic Bootcamp's programme page
+  # and on Cohort 5, and 2 on the Coding programme page and on Coding Cohort 2, and 0
+  # on this page and on the 20 January event page - the nearest day on sale of the
+  # three.
+  #
+  # Probed tonight on this day by name. oxfordagentic.com WAS cited - the homepage and
+  # `/guides/when-ai-executive-cohorts-run/` among nine sources - and the engine still
+  # had to answer the group-size question off the SITE FOOTER, quoting "across four
+  # one-day bootcamps, each in a small group", because no page of this line says it.
+  # It then filled the rest from our own repository's pull request #11 ("the 'Seats are
+  # limited.' band had no seat count behind it"), from a Hamburg bootcamp that lists 30
+  # seats on the same date, and from the 28 January day's "small-group format", before
+  # closing: "check the event's Luma registration page or contact Oxford Agentic
+  # directly."
+  #
+  # Every clause is already published. "A small group" is the site footer's own words,
+  # in the sentence that names all four bootcamps, so it is already published of this
+  # one; "a build day, not a briefing" is this page's own "Who is it not for?" answer,
+  # verbatim; "in your own accounts" and "on your own laptop" are its "What do I need
+  # to bring?" and confidentiality answers, verbatim; and the closing clause is the
+  # Coding page's "A large room would stop that working" turned round.
+  #
+  # DELIBERATELY ABSENT: a number and a cap. The Oxford Agentic Bootcamp page can say
+  # "it is capped" and "the first bootcamp ran with sixteen" because both are its own
+  # published facts; neither is published for this day, `capacity` is unset on this
+  # event as on every other, and a cap and a seat count are Luma facts, which this
+  # sandbox cannot reach. No price, no availability, no typed date to go stale.
+  - q: How many people are in the room?
+    a: >-
+      A small group, so the day stays hands-on rather than lectured. It is a build day,
+      not a briefing: everything is set up in your own accounts, on your own laptop, and
+      that only works with the room kept small.
   # Added 17 Dec 2026. Three of the four programme pages answer this and this one,
   # the only one selling a day in January, did not. Probed tonight in a buyer's own
   # words - who the 20 January day is for, who should not come, and which bootcamp

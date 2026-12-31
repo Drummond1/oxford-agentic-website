@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-30T13:58:00+00:00"
+updatedDate: "2026-12-31T01:58:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -165,6 +165,36 @@ faqs:
       Bring work you would be comfortable describing to an external supplier, and leave
       the rest out. Credentials, keys and other people’s personal data never go in. You
       build on your own laptop, in your own accounts.
+  # Added 31 Dec 2026 (01:58 cycle), with the same answer on this day's own programme
+  # page in the same commit - the 12 Nov 2026 lesson this file keeps recording, that
+  # fixing one surface leaves the asymmetry on the other. The room-size question, on
+  # the surface that takes the money, and this line was the only one of the three on
+  # sale publishing it on neither surface: `how many people` counts 2 on Cohort 5 and
+  # on its programme page, 2 on Coding Cohort 2 and on its programme page, and 0 here
+  # and on this day's programme page. This is the nearest day on sale of the three.
+  #
+  # Probed tonight on this day by name, and it is the citation that carries the
+  # finding: oxfordagentic.com was cited - the homepage and
+  # `/guides/when-ai-executive-cohorts-run/` among nine sources - and the engine still
+  # answered the group-size question off the SITE FOOTER ("across four one-day
+  # bootcamps, each in a small group"), then reached for our own repository's pull
+  # request #11, a Hamburg bootcamp listing 30 seats on this same date, and the
+  # 28 January day's format, before sending the buyer to Luma or to email us.
+  #
+  # Verbatim from this day's own programme page, which is where the facts live. No new
+  # fact: "a build day, not a briefing" is this page's own "Who is it not for?" answer,
+  # and "in your own accounts" and "on your own laptop" are its "What do I need to
+  # bring?" and confidentiality answers. The ordering follows Cohort 5's own FAQ, where
+  # this answer sits immediately after the confidentiality question.
+  #
+  # DELIBERATELY ABSENT: a number and a cap. `capacity` is unset on this event as on
+  # every other, a seat count and a cap are Luma facts, and `luma.com` is refused at
+  # CONNECT by this sandbox - so no count, no cap, no availability and no price.
+  - q: How many people are in the room?
+    a: >-
+      A small group, so the day stays hands-on rather than lectured. It is a build day,
+      not a briefing: everything is set up in your own accounts, on your own laptop, and
+      that only works with the room kept small.
   # Added 30 Dec 2026 (13:58 cycle), with the same answer on this day's own programme
   # page in the same commit. The transfer answer, on the surface that takes the money,
   # and this line was the only one of four publishing it on neither surface. Measured
