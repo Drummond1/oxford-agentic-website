@@ -249,7 +249,15 @@ function profileDescription(name: string, role: string, company: string | undefi
         <div class="wrap wrap--narrow">
           <div class="profile">
             {speaker.data.photo && speaker.data.photoAlt ? (
-              <Image class="profile__photo" src={speaker.data.photo} alt={speaker.data.photoAlt} width={320} height={320} loading="eager" />
+              /* `densities` is what makes the headshot sharp on a phone. Without it
+                 Astro emits one 320px file and no srcset, so a 2x screen gets 320
+                 device pixels into a box it paints at 352 - the only photographs on
+                 the site that were under-resolved, because every other `<Image>`
+                 here passes `widths` and `sizes`. Every source in
+                 `src/content/team/photos/` is 640 x 640, so the 2x candidate is the
+                 original size and nothing is upscaled. 1x screens are unchanged:
+                 the browser keeps picking the 320. */
+              <Image class="profile__photo" src={speaker.data.photo} alt={speaker.data.photoAlt} width={320} height={320} densities={[1, 2]} loading="eager" />
             ) : (
               <span class="profile__initials" aria-hidden="true">
                 {initials(speaker.data.name)}
@@ -346,7 +354,12 @@ function profileDescription(name: string, role: string, company: string | undefi
               {people.map((person, i) => (
                 <a href={paths.teamMember(person.data.slug)} class="card person" data-reveal data-reveal-delay={i * 80}>
                   {person.data.photo && person.data.photoAlt ? (
-                    <Image class="person__photo" src={person.data.photo} alt={person.data.photoAlt} width={320} height={320} loading="lazy" />
+                    /* Same `densities` as the profile photo above, and this grid is
+                       where it shows most: the card paints the headshot at 285 CSS px
+                       on a 375px phone, so a 2x screen was getting 320 device pixels
+                       into a 570-pixel box. Lazy, so the extra weight is below the
+                       fold and a 1x screen downloads exactly what it did before. */
+                    <Image class="person__photo" src={person.data.photo} alt={person.data.photoAlt} width={320} height={320} densities={[1, 2]} loading="lazy" />
                   ) : (
                     <span class="person__initials" aria-hidden="true">
                       {initials(person.data.name)}
