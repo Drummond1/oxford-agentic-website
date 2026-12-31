@@ -35,7 +35,7 @@ import config from '../../site.config';
  * constant out of the config, and a homepage-copy commit hints at `/` and
  * nothing else.
  */
-export const homepageCopyLastmod = '2026-12-15T12:00:00Z';
+export const homepageCopyLastmod = '2026-12-31T19:58:00Z';
 
 /**
  * The homepage headline, set verbatim by the message house of 13 August 2026.
@@ -100,6 +100,40 @@ export const homeFaqs = [
   {
     q: 'What do I need to bring?',
     a: 'A laptop you can install software on - work laptops often block this, so it is worth checking first. Each bootcamp page says what else to bring.',
+  },
+  // Added 31 December 2026 (19:58 cycle). This page makes the promise the whole
+  // business turns on - "one real task from your own work" renders four times on
+  // it - and answered nothing about whether that work may be real. Measured on the
+  // built tree tonight: `confidential` counted 0 on `/`, against 1 on
+  // /bootcamps/oxford-agentic-bootcamp/, 1 on Cohort 5, 1 on
+  // /bootcamps/agentic-bootcamp-for-consultants/ and 1 on the 20 January event
+  // page, and the Second Brain programme page answers it too. Three of the four
+  // lines publish the answer and the page every answer engine actually reads did
+  // not.
+  //
+  // That last clause is this cycle's evidence rather than a guess. Four GEO probes
+  // were put to an engine tonight and `/` was cited in three of them; no event page
+  // and no programme page was cited in any. The probe that asked directly - may I
+  // bring confidential client work to the 28 January day, and must I show it to the
+  // room - returned nine sources including our Luma page, our cohorts guide and this
+  // homepage, got the date, the college, the hours, the small group and the
+  // bring-a-real-task brief right off them, and then said: "the search didn't turn
+  // up anything on confidentiality, so I can't tell you whether you can bring client
+  // work". It advised the buyer to ask us, and to bring a sanitised version. Cohort
+  // 5 has answered this since 1 November; the engine never reached it.
+  //
+  // No new fact. Every clause is verbatim from
+  // /bootcamps/agentic-bootcamp-for-consultants/ and the 20 January event page,
+  // which carry the site's line-neutral version of this answer: "work" rather than
+  // "client work", and without the Agentic line's "the day is not recorded", which
+  // is published for that line only. "On your own laptop" is also this page's own
+  // "What do I need to bring?" answer, and "in your own accounts" is published on
+  // the Agentic and Consultants programme pages. Nothing is promised about the
+  // showcase, an NDA, or what we keep afterwards - none of those is published
+  // site-wide, and backlog 50 is still open on the last of them.
+  {
+    q: 'What if the work I bring is confidential?',
+    a: 'Bring work you would be comfortable describing to an external supplier, and leave the rest out. Credentials, keys and other people\u2019s personal data never go in. You build on your own laptop, in your own accounts.',
   },
   {
     q: 'Where in Oxford are the events held?',
