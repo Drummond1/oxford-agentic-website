@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-30T07:58:00+00:00"
+updatedDate: "2026-12-31T13:58:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -201,6 +201,34 @@ faqs:
       week. Work laptops often block new tools - if yours does, email
       hello@oxfordagentic.com before you book. A paid plan such as ChatGPT Plus or Claude
       Pro helps, but is not essential.
+  # Added 31 Dec 2026 (13:58 cycle). The answer above asks for "one real task that
+  # costs you time every week" and this page never said how to pick it. The sister
+  # line's two surfaces were given this answer in the 07:58 cycle this morning, from
+  # the finding that an engine asked which process to bring to the 20 January day
+  # announced that we publish no selection criteria and then wrote its own - and the
+  # same question put to THIS day this afternoon reproduced it exactly: the engine
+  # cited `/guides/when-ai-executive-cohorts-run/`, got 28 January, Jesus College,
+  # Turl Street, the hours, the small group and the no-coding floor right off us, and
+  # then said "None of the results gives selection criteria" and
+  # "my own suggestion rather than something from the sources". Measured on the source
+  # tree the same hour: "choose which task" appeared on this line's programme page and
+  # on both Consultants surfaces, and on no event page of this line - so the only
+  # Agentic day on sale was the surface without it.
+  #
+  # Verbatim from this line's own programme page, which is where the facts live and
+  # which has carried it since 20 December. Every clause is published: the
+  # eats-a-morning test is that page's own `description`, and the at-a-glance test,
+  # "a correction, not a client" and the writing-where-doing-it-is-the-thinking
+  # exception are `/guides/how-to-choose-your-first-agentic-task/`'s. Not linked, per
+  # the 4 Aug decision that selling surfaces do not link guides. No price, date,
+  # venue, count, capacity, agenda timing or support promise, and no event fact -
+  # Luma cannot be read from this sandbox and none was needed.
+  - q: How do I choose which task to bring?
+    a: >-
+      Pick something you repeat, not something big - the thing that eats a morning every
+      week. You should know at a glance whether the output is right, and a mistake should
+      cost a correction, not a client. Leave alone the writing where doing it is the
+      thinking.
   # Added 29 Dec 2026 (13:58 cycle), the same answer and the same morning as the
   # sister line's January day. No date is typed in this comment: `check:dates`
   # counts the source files that type one, and a sweep should not be sent to a YAML
