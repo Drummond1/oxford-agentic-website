@@ -11,7 +11,7 @@ name: The Oxford Agentic Bootcamp for Consultants and Small Business Owners
 slug: agentic-bootcamp-for-consultants
 accent: gold
 order: 4
-updatedDate: "2026-12-31T01:58:00+00:00"
+updatedDate: "2026-12-31T07:58:00+00:00"
 shortPitch: A one-day bootcamp in Oxford for consultants and small business owners. Build the AI skills and workflows that run your week for you.
 serpTitle: Oxford Agentic Bootcamp for Consultants | One-day course
 # `metaPitch` carries the format clause that `shortPitch` cannot afford, because
@@ -68,6 +68,43 @@ faqs:
     a: >-
       A laptop and your real business - the accounts, tasks and material you work with.
       What you build is what you use the following week.
+  # Added 31 Dec 2026 (07:58 cycle). The answer above says what to bring and this
+  # page has never said how to pick it, on a day whose own `outcomes` promise "two
+  # workflows of your choice". That is the only deliverable on this site the buyer
+  # has to choose, and the choice decides whether he leaves with something running.
+  #
+  # Probed this morning on this day by name - which of my processes should I bring,
+  # how do I choose the task. oxfordagentic.com WAS cited: the homepage,
+  # `/guides/when-ai-executive-cohorts-run/` and `/team/` among nine sources, and the
+  # engine got the day, the audience and the venue right off them. It then wrote
+  # "the results don't say whether a task must be repeatable, have a particular size,
+  # or involve client data, so check those points with the organisers", followed by
+  # "the search results don't give selection criteria, so this is my own suggestion"
+  # - and invented four tests of its own. We publish four, and they are not the same
+  # four: the invented set tells a consultant to pick "a proposal section, a client
+  # report, or an intake or research step" and says nothing about the cost of a
+  # mistake, which is the one test written for this audience.
+  #
+  # Measured on the source tree before this entry: the selection tests appeared in
+  # exactly two files of this repository - the guide that argues them and the Oxford
+  # Agentic Bootcamp's programme page - and in a question a buyer would actually ask
+  # on only the second. This line, the nearest day on sale of the three, answered it
+  # on neither of its surfaces.
+  #
+  # Every clause is published. "You build two workflows of your choice" is this page's
+  # own `outcomes` line; the repeat test, the at-a-glance test, "a correction, not a
+  # client" and leaving alone the writing where doing it is the thinking are
+  # `/guides/how-to-choose-your-first-agentic-task/`'s four, in the form the Oxford
+  # Agentic Bootcamp's programme page has published them since 20 December 2026. No link,
+  # per the 4 Aug decision that programme pages do not link guides. No price, date,
+  # venue, count, capacity, agenda timing or support promise, and no event fact.
+  - q: How do I choose which tasks to bring?
+    a: >-
+      You build two workflows of your choice, so bring work you repeat rather than the
+      biggest thing on your list - the parts of the week that eat a morning every time.
+      You should know at a glance whether the output is right, and a mistake should
+      cost a correction, not a client. Leave alone the writing where doing it is the
+      thinking.
   # The day is built around your real business, and for an independent consultant
   # most of that material belongs to a client. It is the objection that gates this
   # booking and the one question this line answered on neither surface, while both

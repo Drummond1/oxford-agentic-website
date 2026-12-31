@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-31T01:58:00+00:00"
+updatedDate: "2026-12-31T07:58:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -120,6 +120,24 @@ faqs:
     a: >-
       A laptop and your real business. Everything is set up in your own accounts, so
       what you build is what you use the next morning.
+  # Added 31 Dec 2026 (07:58 cycle), with the same answer on this day's programme page
+  # in the same commit, where the reasoning and the measurement are recorded in full.
+  # Short version: this day promises "two workflows of your choice" and neither of its
+  # two surfaces said how to choose them. Probed this morning on this day by name, an
+  # engine cited the homepage, `/guides/when-ai-executive-cohorts-run/` and `/team/`,
+  # got the day right off them, then said "the search results don't give selection
+  # criteria, so this is my own suggestion" and invented four tests that are not ours.
+  #
+  # Verbatim from this day's own programme page, which is where the facts live. No new
+  # fact, no typed date, no price, no capacity and no event fact: Luma cannot be read
+  # from this sandbox and none was needed.
+  - q: How do I choose which tasks to bring?
+    a: >-
+      You build two workflows of your choice, so bring work you repeat rather than the
+      biggest thing on your list - the parts of the week that eat a morning every time.
+      You should know at a glance whether the output is right, and a mistake should
+      cost a correction, not a client. Leave alone the writing where doing it is the
+      thinking.
   # Added 29 Dec 2026 (13:58 cycle). The format question, on the surface that takes
   # the money. This page's own programme page has answered it since 28 Dec (19:58),
   # closing backlog 238, and its answer ends by sending the buyer here: "the event
