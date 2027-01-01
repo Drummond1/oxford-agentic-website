@@ -8,7 +8,15 @@ import { getEventsForIndex, getProgrammes, paths } from '../lib/site';
 const { upcoming } = await getEventsForIndex();
 const programmes = await getProgrammes();
 const byId = new Map(programmes.map((p) => [p.id, p]));
-const next = upcoming.slice(0, 2);
+/**
+ * Every day on sale, not the first two. This band renders into `grid--3`, so a
+ * two-item slice left the third column empty while the footer on the same page
+ * listed three upcoming days - and the day it dropped was the soonest Coding
+ * one, so a whole programme went missing from the band. The grid class mirrors
+ * `HomeSections.astro`, which shows the same set and picks 2-up at four so the
+ * cards never leave a hole.
+ */
+const next = upcoming;
 
 /**
  * A 404 takes organic traffic from dead and mistyped links, and it is the one
@@ -55,7 +63,7 @@ const routes = [
             <hr class="dash" />
             <h2 id="next">Next dates</h2>
           </div>
-          <div class="grid grid--3">
+          <div class:list={['grid', next.length === 4 ? 'grid--2' : 'grid--3']}>
             {next.map((event) => (
               <EventCard event={event} programme={byId.get(event.data.programme.id)!} />
             ))}
