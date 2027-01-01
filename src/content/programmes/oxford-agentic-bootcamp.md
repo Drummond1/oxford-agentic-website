@@ -3,7 +3,7 @@ name: The Oxford Agentic Bootcamp
 slug: oxford-agentic-bootcamp
 accent: gold
 order: 1
-updatedDate: "2026-12-29T19:58:00+00:00"
+updatedDate: "2027-01-01T13:58:00+00:00"
 shortPitch: A one-day AI bootcamp in Oxford. Bring one real task from your own work and leave with an agentic AI workflow running on it.
 # `shortPitch` above runs on the hero, the programme cards and in llms.txt, where
 # the next cohort's date is printed directly above it. This page's meta description
@@ -146,10 +146,28 @@ faqs:
   # the page never said what to do if that work is confidential. Its Second Brain
   # sibling answers the same question on both its pages; the wording and the
   # external-supplier test are that answer's, adapted from material to task.
+  #
+  # 1 Jan 2027 (13:58 cycle): the showcase clause, carried from Cohort 5, where it
+  # was added on 2 Dec 2026 for this exact reason. That cycle's argument applies
+  # word for word to this page, which is the line's own hub and had only the
+  # weaker half: the answer reassured on the two risks a buyer can see (the tooling
+  # and a recording) and said nothing about the one the line publishes in its own
+  # agenda - everyone describes their task and runs what they built in front of the
+  # room. "You build on your own machine, and the day is not recorded" reads as a
+  # promise the task stays private, and the buyer is surprised in the afternoon.
+  # A GEO probe this cycle, fired at the 28 January day, asked whether a buyer
+  # would have to demo or present to the room and whether the work stays private:
+  # the engine cited /guides/when-ai-executive-cohorts-run/ of 9 sources, found
+  # neither answer, and told the buyer to email and ask. No new fact is asserted -
+  # Cohorts 2, 3, 4 and 5 all publish the showcase, and
+  # /guides/what-is-an-agentic-bootcamp/ publishes it twice at length ("everyone
+  # runs what they made and says what they will use it for"). No agenda timing, in
+  # keeping with the rest of this page: the 15:30 on the event pages stays there.
   - q: What if my task is confidential?
     a: >-
       Bring one you would be comfortable describing to an external supplier, and leave
-      the rest out. Credentials and other people’s personal data never go in. You build
+      the rest out. The day closes with a showcase where you describe that task to the
+      room. Credentials and other people’s personal data never go in. You build
       on your own machine, and the day is not recorded.
   # Two colleges as of 15 Nov 2026, so this answer stopped being a single
   # address. Cohorts 4 and 5 went on sale that evening and Cohort 5 is at Jesus
