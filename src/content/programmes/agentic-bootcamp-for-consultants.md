@@ -11,7 +11,7 @@ name: The Oxford Agentic Bootcamp for Consultants and Small Business Owners
 slug: agentic-bootcamp-for-consultants
 accent: gold
 order: 4
-updatedDate: "2026-12-31T07:58:00+00:00"
+updatedDate: "2027-01-01T19:58:00+00:00"
 shortPitch: A one-day bootcamp in Oxford for consultants and small business owners. Build the AI skills and workflows that run your week for you.
 serpTitle: Oxford Agentic Bootcamp for Consultants | One-day course
 # `metaPitch` carries the format clause that `shortPitch` cannot afford, because
@@ -180,6 +180,40 @@ faqs:
       Anyone after an overview of AI - this is a build day, not a briefing. You need
       your real business - the accounts, tasks and material you work with - and no tool
       is being sold.
+  # Added 1 Jan 2027 (19:58 cycle). The obsolescence objection, and this site answers
+  # it well in exactly one place: `/guides/scout-drafter-reviewer-pattern/` carries
+  # "Does what I learn go out of date in six months?", "If the models keep getting
+  # better, will one prompt not just do it?" and "Should I wait until the tools settle
+  # down?". Measured on the source tree tonight: `out of date` counts 0 on all four
+  # programme pages and all nine event pages, and 3 across the guides. The family is the
+  # most-probed generic one in `seo-data/geo-citations.md` - fourteen strings - and it
+  # had been fired at the 28 January day once and never at this one.
+  #
+  # Probed tonight on this day by name, asking whether what you learn is still useful in
+  # a year. oxfordagentic.com WAS cited - the homepage and
+  # `/guides/when-ai-executive-cohorts-run/` - and the engine still wrote
+  # "The sources don't address this ... that part is my own reasoning", then supplied its
+  # own answer (tool-specific parts date fastest, habits carry over) and told the buyer
+  # to "ask the organiser which tools and versions the day covers before booking". Its
+  # reasoning happens to match ours; the next engine's may not.
+  #
+  # Every clause restates published copy. "Some of it will date, and it is the part that
+  # matters least", the button and the menu, and "A day built around a product dates when
+  # the product does" are the guide's own sentences; "how you tell at a glance whether
+  # its output is right" is this page's "How do I choose which tasks to bring?"; "your own
+  # accounts" is `capsule` and "Do I need to be able to code?"; "no tool is being sold" is
+  # "Who is it not for?", directly above. No link, per the 4 Aug decision that programme
+  # pages do not link guides. DELIBERATELY ABSENT: the Agentic line's "you leave with the
+  # recipe as much as the workflow", which is not published for this line, and any claim
+  # about what a buyer will be able to do afterwards, which is backlog 257's ground.
+  - q: Will what I learn still be useful when the tools change?
+    a: >-
+      Some of it will date, and it is the part that matters least - which screen a button
+      sat on, what a menu was called last year. What does not date is the shape of the
+      work: what a workflow is for, what it is allowed to touch, and how you tell at a
+      glance whether its output is right. A day built around a product dates when the
+      product does. This one is built around your own practice, in your own accounts, and
+      no tool is being sold on it.
   - q: Where and when is it held?
     a: >-
       The 20 January 2027 date is at Oxford North on Thomas White Street, OX2 8GD, from 09:00 to 17:00.
