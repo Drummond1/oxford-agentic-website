@@ -3,7 +3,7 @@ name: The Oxford Agentic Bootcamp
 slug: oxford-agentic-bootcamp
 accent: gold
 order: 1
-updatedDate: "2026-12-15T12:00:00+00:00"
+updatedDate: "2026-12-29T19:58:00+00:00"
 shortPitch: A one-day AI bootcamp in Oxford. Bring one real task from your own work and leave with an agentic AI workflow running on it.
 # `shortPitch` above runs on the hero, the programme cards and in llms.txt, where
 # the next cohort's date is printed directly above it. This page's meta description
@@ -121,6 +121,27 @@ faqs:
       week. You should know at a glance whether the output is right, and a mistake should
       cost a correction, not a client. Leave alone the writing where doing it is the
       thinking.
+  # The answer above warns against bringing something big; nothing on this page said
+  # what happens if the task turns out to be big anyway. Probed 29 Dec 2026 on the
+  # Consultants day, an engine found no page of ours, answered off two passed Luma
+  # listings and closed by telling the buyer to "ask the organisers whether an
+  # unfinished build still leaves you with a runnable workflow". Measured on the
+  # built HTML of all four surfaces that sell a day: `too hard` 0, `too complicated`
+  # 0, `too big` 0, `finish` 0, `unfinished` 0. Every clause below is published in
+  # `/guides/what-you-can-build-in-one-day-with-ai/`, under this exact heading,
+  # since 21 November 2026, and the three-pass shape it turns on is this page's own
+  # ("the day is three build cycles, not three talks"). Not linked, per the 4 Aug
+  # decision that programme pages do not link guides. No price, date, venue, count,
+  # capacity, agenda timing or support promise.
+  - q: What if the task turns out to be too big for the day?
+    a: >-
+      You find that out before lunch, which is what the three passes are for: the first
+      pass is allowed to be rough so the signal arrives early. If nothing is running by
+      midday, the task is the problem rather than the time, and the fix is a smaller task
+      rather than a longer day - the same gather, produce, check shape, cut back until
+      each step is testable on its own. You leave with the recipe as much as the
+      workflow, so a narrower build still leaves the part you rebuild from at your own
+      desk.
   # The day's whole premise is that you bring a real task from your own work, and
   # the page never said what to do if that work is confidential. Its Second Brain
   # sibling answers the same question on both its pages; the wording and the
@@ -156,6 +177,67 @@ faqs:
       The next date is at Jesus College on Turl Street, on Thursday 28 January 2027, from
       09:00 to 17:00. Earlier dates were at Worcester College and St Anne’s College, so
       older listings may show those. Each event page confirms its own venue and times.
+  # The format question answered as a negative, which no page of this site has
+  # ever done. Every programme page opens "a one-day, in-person bootcamp" and the
+  # confidential-task answer above already publishes "the day is not recorded", so
+  # the site says at length what the day IS and nowhere says that an online one
+  # does not exist. A GEO probe on 28 December 2026 (13:58 cycle) is why that
+  # gap now costs something: asked what a buyer would have working by the end of
+  # the 20 January day, an engine cited this site three times and then told the
+  # buyer "there is also an online version on January 23, 2027", off a third-party
+  # aggregator listing titled "The Oxford Agentic Bootcamp - Online". No such day
+  # exists on any surface of ours, and we had nothing published that contradicts
+  # it. Index row 246 - "can I attend a one day hands-on AI bootcamp remotely
+  # livestream UK or is it in person only" - has been a worked axis since
+  # September and no page has ever been able to answer it.
+  #
+  # Every clause restates copy already on this page: "one-day, in-person bootcamp
+  # in Oxford" is `capsule` and `metaPitch`, "on your own laptop" is "What do I
+  # need to bring?", "people in the room with you while you build" is "Who runs
+  # it?", and "not recorded" is "What if my task is confidential?". The closing
+  # sentence follows the pattern "Where and when is it held?" already uses for
+  # stale venue listings ("older listings may show those"), and it hedges the same
+  # way, because one aggregator listing is not a claim about every listing. No
+  # price, date, count, capacity or agenda timing, and no event fact: Luma could
+  # not be read from this sandbox and none was needed.
+  - q: Can I attend online?
+    a: >-
+      No. It is a one-day, in-person bootcamp in Oxford: you build on your own laptop, in
+      your own accounts, with people in the room with you while you build. The day is not
+      streamed and it is not recorded. Other listings may show an online date - each event
+      page here confirms the real one.
+  # The other half of the format question, asked the way the week gets in the
+  # way rather than the way the room does. "Can I attend online?" above answers
+  # where the day happens; nothing on this site has ever answered *when in the
+  # week* it happens, and the two are different objections. `weekend` appears on
+  # one built page of 62 (a Second Brain guide, about building a second brain at
+  # a weekend), `Saturday` on none and `midweek` on none.
+  #
+  # A GEO probe on 29 December 2026 (19:58 cycle) is why the gap costs
+  # something: asked for a weekend or evening hands-on AI agent course in the UK
+  # by someone who cannot take a weekday out of the business, an engine returned
+  # nothing of ours in eighteen sources and recommended a Saturday-plus-Tuesday-
+  # evening course, a weekend course and a single evening session - two of them
+  # Oxford-branded and none of them ours. This is the same class of gap as the
+  # online one: when the site does not say, an engine answers for us off someone
+  # else's timetable, and on 28 December one invented an online date of ours.
+  #
+  # Every clause is already on this page. "midweek, 09:00 to 17:00" is "Where
+  # and when is it held?" ("Thursday 28 January 2027, from 09:00 to 17:00"),
+  # checked against all nine event files in the repository - 21 July, 16
+  # September, 19 November, 3 December, 28 January, 20 January, 26 November,
+  # 4 March and 21 October are Tuesday, Wednesday or Thursday without exception.
+  # The three build cycles are this page's own body copy, verbatim. The closing
+  # sentence is the one "Where and when is it held?" and "Can I attend online?"
+  # both already end on. No price, no capacity, no new date, and no event fact:
+  # oxfordagentic.com and luma.com are both refused at CONNECT by this sandbox's
+  # egress proxy (HTTP 403), so nothing was read on either and none was needed.
+  - q: Do you run the day at a weekend or in the evening?
+    a: >-
+      No. Every date runs midweek, 09:00 to 17:00, and the day is not split into shorter
+      evening sessions - it is three build cycles rather than three talks: a rough working
+      pass before the first break, a review step before lunch, and the afternoon on the task
+      you came with. Each event page confirms its own date and times.
   - q: How many people are in the room?
     a: >-
       Not many, and it is capped - the day is facilitated, not lectured. The first bootcamp ran
@@ -165,6 +247,24 @@ faqs:
       Here is a line that survives being forwarded: a day out to build one working
       agentic workflow on a task we already do by hand every week, and come back able to
       build the next one without help. Pricing sits on each event’s booking page.
+  # The cost question, as its own question. Backlog 233's remaining half: the
+  # homepage has answered "How much does it cost?" all along, both event pages
+  # took that answer in the two cycles before this one, and the two programme
+  # pages - which are the evergreen surfaces for each line and carry the same
+  # booking form - answered it nowhere. This page did say where pricing sits,
+  # but only inside the manager-justification answer above, which an engine
+  # extracting question-and-answer pairs attaches to a different query.
+  # Wording is the homepage FAQ's own sentence, verbatim, less its invoice
+  # sentence: that half is the answer directly below and a second copy of the
+  # address is noise. "each upcoming event's booking page" is the homepage's
+  # phrasing and this page's own ("each event's booking page"), and it is the
+  # right one here because a programme page serves a line rather than one day -
+  # the event pages say "the booking page for this day" and that is wrong here.
+  # No price, no date, and no claim that an early-bird rate is running: "any"
+  # is the homepage's own hedge.
+  - q: How much does it cost?
+    a: >-
+      The price is on each upcoming event’s booking page, with any early-bird rate.
   - q: Can I bring my team, or pay by invoice?
     a: >-
       Yes to both. If two of you come, bring the same task. Email

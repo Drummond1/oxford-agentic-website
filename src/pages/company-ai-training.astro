@@ -1,0 +1,366 @@
+---
+/**
+ * Company offers: a leadership day, a company bootcamp and a company workshop.
+ *
+ * Added 28 Dec 2026 at Drummond's request ("create this as a page on the website,
+ * don't feature it prominently yet"). So it is indexable and in the sitemap, but
+ * deliberately absent from the header, footer, homepage, /bootcamps/ and the llms
+ * files. Its one inbound link is at the end of the in-house guide. Do not link or
+ * promote it from anywhere else without his yes.
+ *
+ * "Workshop" is allowed here: the message house (section 13, 28 Dec
+ * 2026) permits it for company work and never for an open bootcamp. No price, no
+ * client names and no company-day results.
+ */
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Faq from '../components/Faq.astro';
+import Quote from '../components/Quote.astro';
+import EmailAddress from '../components/EmailAddress.astro';
+import config from '../../site.config';
+import { paths } from '../lib/site';
+import { faqSchema } from '../lib/schema';
+
+const path = '/company-ai-training/';
+const mailto = `mailto:${config.brand.email}?subject=${encodeURIComponent('AI training for our company')}`;
+
+const days = [
+  {
+    id: 'leadership-day',
+    name: 'Leadership day',
+    bestWhen: 'Each department has its own AI ideas and nobody has agreed the order.',
+    who: 'Up to 10 leaders or heads of department',
+    leaveWith: 'An AI roadmap your leaders agree on',
+  },
+  {
+    id: 'company-bootcamp',
+    name: 'Company bootcamp',
+    bestWhen: 'People already use AI and still do the work by hand.',
+    who: 'The people who will build',
+    leaveWith: 'Agentic workflows built on your own tasks',
+  },
+  {
+    id: 'company-workshop',
+    name: 'Company workshop',
+    bestWhen: 'You have a particular need the other two do not cover.',
+    who: 'The team that needs it',
+    leaveWith: 'An outcome we agree with you beforehand',
+  },
+];
+
+const faqs = [
+  { q: 'Can you come to our offices?', a: 'Yes. We can run the day at your offices or in Oxford.' },
+  {
+    q: 'Does our team need to be technical?',
+    a: 'No, and no coding is needed on the leadership day or the bootcamp. For a workshop, it depends on what you want to cover.',
+  },
+  {
+    q: 'What if we can only use certain AI tools?',
+    a: 'Tell us which tools your company has approved when you get in touch. We will say what is possible before you commit to a date.',
+  },
+  {
+    q: 'What does it cost?',
+    a: 'We quote once we know the size of your team, the kind of day and where you would like to hold it.',
+  },
+  {
+    q: 'We only want to send one or two people. What should we do?',
+    a: 'Book them on an open bootcamp in Oxford instead. A company day makes sense when a team needs to agree how it works.',
+  },
+  {
+    q: 'Is this a University of Oxford programme?',
+    a: 'No. Oxford Agentic is an independent company in Oxford, with no affiliation with the University or its colleges.',
+  },
+];
+
+const quote = await getEntry('testimonials', 'kirsten-samuel');
+const showQuote = quote && quote.data.consentGiven;
+---
+
+<Base
+  pageTitle="AI training for companies in Oxfordshire"
+  description="One-day AI training for leadership teams and company teams, at your offices or in Oxford. Tailored to your own work and led by practitioners."
+  path={path}
+  schemaNodes={[faqSchema(faqs, path)]}
+  breadcrumbs={[{ name: 'Company training', path }]}
+>
+  <Hero
+    eyebrow="For companies"
+    title="AI training for your company, at your offices or in Oxford"
+    subline="One day with your team, on your own work. Choose a leadership day to agree where AI comes first, a bootcamp to build with it, or a workshop shaped around what you need."
+  >
+    <p class="btn-row hero-cta">
+      <a href={mailto} class="btn btn--primary">Tell us about your team <span aria-hidden="true">→</span></a>
+    </p>
+  </Hero>
+
+  <section class="band band--cream" aria-labelledby="which">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <hr class="dash" />
+        <h2 id="which">Which day fits your team?</h2>
+      </div>
+      <div class="grid grid--3">
+        {
+          days.map((day, i) => (
+            <div class="card day" data-reveal data-reveal-delay={i * 80}>
+              <h3 class="day__name"><a href={`#${day.id}`}>{day.name}</a></h3>
+              <dl class="day__facts">
+                <dt>Best when</dt>
+                <dd>{day.bestWhen}</dd>
+                <dt>Who comes</dt>
+                <dd>{day.who}</dd>
+                <dt>You leave with</dt>
+                <dd>{day.leaveWith}</dd>
+              </dl>
+            </div>
+          ))
+        }
+      </div>
+      <p class="aside" data-reveal>
+        Only one or two people to send? Look at our <a href={paths.programmes()}>open bootcamps in Oxford</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="band band--dark" aria-labelledby="leadership-day">
+    <div class="wrap wrap--narrow">
+      <div class="section-head" data-reveal>
+        <hr class="dash" />
+        <h2 id="leadership-day">The leadership day</h2>
+        <p>One day. An AI roadmap your leaders agree on.</p>
+      </div>
+      <div class="prose copy" data-reveal>
+        <p>
+          Before the day, every head of department fills in a short online form about their work, what slows it down
+          and what matters most. We build the exercises from that.
+        </p>
+        <p>
+          In the morning, leaders use AI on their own tasks and cover guardrails and accountability. In the afternoon,
+          they score where AI could help, map the work that crosses departments and agree what comes first.
+        </p>
+      </div>
+      <div class="leave" data-reveal>
+        <h3 class="eyebrow">You leave with</h3>
+        <ul class="squares">
+          <li><span><strong>An AI roadmap for each department</strong>, with first steps and named owners.</span></li>
+          <li><span><strong>A live dashboard</strong> of the jobs, scores and ideas behind it.</span></li>
+          <li><span><strong>Hands-on practice</strong> each leader can use on their own work the next day.</span></li>
+          <li><span><strong>A 90-day challenge</strong> each leader writes for their own area.</span></li>
+        </ul>
+        <p class="after">An online follow-up session afterwards checks how the roadmap is going.</p>
+      </div>
+    </div>
+  </section>
+
+  {
+    /* Each half of a `pair` band is its own topic with its own h2, so each half
+       is its own region. The band carried one `aria-labelledby` for the pair,
+       which named the region after the left-hand heading and left the right-hand
+       one - "The company workshop", one of the three days this page exists to
+       choose between, and "Who leads the leadership day" - inside a region
+       announced as something else, and absent from the landmark list every other
+       topic on this page appears in. The band keeps the `section` element for the
+       background and loses the label, so it is no longer exposed as a region; the
+       two halves carry the names instead. `.pair` is a bare grid with no
+       element-type selectors, so `section` sits where `div` did and nothing moves. */
+  }
+  <section class="band band--cream">
+    <div class="wrap pair">
+      <section data-reveal aria-labelledby="company-bootcamp">
+        <div class="section-head">
+          <hr class="dash" />
+          <h2 id="company-bootcamp">The company bootcamp</h2>
+        </div>
+        <div class="prose copy">
+          <p>
+            This is <a href={paths.programme('oxford-agentic-bootcamp')}>the Oxford Agentic Bootcamp</a>, run for one
+            company. Each person brings a real task they already do by hand and builds an agentic workflow for it. No
+            coding is needed. The hours you get back go on the work only your people can do.
+          </p>
+          <p>
+            Part of the day covers how these workflows go wrong, how you would notice, and what to limit so a bad run
+            cannot do damage. Because everyone is from one company, you can also agree one way of working.
+          </p>
+        </div>
+      </section>
+      <section data-reveal data-reveal-delay="80" aria-labelledby="company-workshop">
+        <div class="section-head">
+          <hr class="dash" />
+          <h2 id="company-workshop">The company workshop</h2>
+        </div>
+        <div class="prose copy">
+          <p>
+            Tell us the problem and who has it, and we will shape a full day around it. We agree what your team should
+            leave with before we plan the day.
+          </p>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section class="band band--dark">
+    <div class="wrap pair">
+      <section data-reveal aria-labelledby="leave-alone">
+        <div class="section-head">
+          <hr class="dash" />
+          <h2 id="leave-alone">Part of the day is working out what to leave alone</h2>
+        </div>
+        <p class="copy">
+          Not every task is worth automating, and some should not be. Knowing the difference is most of the skill.
+        </p>
+      </section>
+      <section data-reveal data-reveal-delay="80" aria-labelledby="who-leads">
+        <div class="section-head">
+          <hr class="dash" />
+          <h2 id="who-leads">Who leads the leadership day</h2>
+        </div>
+        <div class="prose copy">
+          <p>
+            <strong>Drummond Gilbert</strong> runs the Oxford Agentic bootcamps and tutors in AI in Management at Saïd
+            Business School.
+          </p>
+          <p>
+            <strong>Dr Emine Gokce Phillips</strong> is co-founder and CEO of Novaria and has a PhD in Software
+            Engineering.
+          </p>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  {
+    showQuote && (
+      <section class="band band--cream" aria-labelledby="said">
+        <div class="wrap wrap--narrow">
+          <h2 id="said" class="eyebrow said">From the open Oxford Agentic Bootcamp</h2>
+          <Quote testimonial={quote} variant="lead" />
+        </div>
+      </section>
+    )
+  }
+
+  <section class:list={['band', showQuote ? 'band--dark' : 'band--cream']} aria-labelledby="questions">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <hr class="dash" />
+        <h2 id="questions">Questions companies ask first</h2>
+      </div>
+      <Faq faqs={faqs} />
+    </div>
+  </section>
+
+  <section class="band band--gold" aria-labelledby="contact">
+    <div class="wrap contact">
+      <div>
+        <h2 id="contact" class="contact__title">Tell us about your team</h2>
+        <p class="contact__copy">
+          A few lines is plenty: how many people and what they do, where you would like AI to help first, your offices or
+          Oxford, and a rough month.
+        </p>
+      </div>
+      <a href={mailto} class="btn btn--onGold"><EmailAddress /></a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero-cta {
+    margin-block-start: 1.8rem;
+  }
+
+  .day__name {
+    font-size: var(--step-xl);
+  }
+
+  .day__name a {
+    color: inherit;
+  }
+
+  .day__facts {
+    margin: 1.2rem 0 0;
+  }
+
+  .day__facts dt {
+    font-family: var(--font-label);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: var(--step-xs);
+    color: var(--rust);
+  }
+
+  .day__facts dd {
+    margin: 0.3rem 0 0;
+  }
+
+  .day__facts dd + dt {
+    margin-block-start: 1rem;
+  }
+
+  .aside {
+    margin-block-start: 1.8rem;
+  }
+
+  :global(.band--cream) .copy {
+    color: var(--muted-on-cream);
+  }
+
+  :global(.band--dark) .copy {
+    color: var(--muted-on-dark);
+  }
+
+  .copy :global(p + p) {
+    margin-block-start: 1.1rem;
+  }
+
+  .leave {
+    margin-block-start: 2rem;
+  }
+
+  .leave .squares {
+    margin-block-start: 1rem;
+  }
+
+  .after {
+    margin-block-start: 1.4rem;
+    color: var(--muted-on-dark);
+  }
+
+  .pair {
+    display: grid;
+    gap: clamp(2.5rem, 2rem + 3vw, 4.5rem);
+  }
+
+  @media (min-width: 56rem) {
+    .pair {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .said {
+    margin-block-end: 2.2rem;
+  }
+
+  .contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+  }
+
+  .contact > div {
+    max-width: 38rem;
+  }
+
+  .contact__title {
+    font-size: var(--step-2xl);
+    color: var(--ink-dark);
+  }
+
+  .contact__copy {
+    margin-block-start: 0.7rem;
+    color: rgba(5, 24, 23, 0.78);
+  }
+</style>

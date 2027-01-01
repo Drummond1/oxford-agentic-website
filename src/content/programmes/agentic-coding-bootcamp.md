@@ -3,7 +3,7 @@ name: The Oxford Agentic Coding Bootcamp
 slug: agentic-coding-bootcamp
 accent: gold
 order: 3
-updatedDate: "2026-12-15T14:00:00+00:00"
+updatedDate: "2026-12-30T01:58:00+00:00"
 # Every claim below comes from Drummond's own Luma page (luma.com/agenticcoding,
 # evt-zaLSsbdEhtA1THK), re-read 22 Nov 2026. Its "You'll leave with" is, in full:
 # "A real understanding of how software gets built, and a website you built."
@@ -144,6 +144,39 @@ faqs:
     a: >-
       The next date is at Oxford North on Thomas White Street, OX2 8GD, on Thursday 4 March
       2027, from 09:00 to 17:00. Each event page confirms its own venue and times.
+  # The format question answered in the negative, which this line answered on neither
+  # of its two surfaces. Both sibling programme pages took this answer on 28 and 29
+  # December and both event pages for the Agentic and Consultants days took it on
+  # 29 December; measured on this page and on the 4 March event page tonight, `online`
+  # counted 2 here (both of them in comments, not copy) and 0 there, on the page that
+  # carries the booking form for this line's only day on sale.
+  #
+  # The 30 December 01:58 probe is why the gap costs something, and it names the
+  # source the ledger has been guessing at since 28 December. Asked whether there is
+  # an online version of the bootcamp to join on 23 January, a search returned
+  # `allai.events/event/the-oxford-agentic-bootcamp---online` - a live third-party
+  # listing titled "The Oxford Agentic Bootcamp - Online", 23 January 2027, 09:00-17:00
+  # London, with a price on it, and describing itself as the first time the bootcamp
+  # will be available in an online format. No such day exists on any surface of ours.
+  # The same result set carried `allai.events/events/type/workshops/ai-coding`, so the
+  # aggregator holding the phantom indexes this line too. Our own guide was cited and
+  # held the line; the two Agentic booking surfaces now rebut it in their own words,
+  # and this line's two said nothing.
+  #
+  # Every clause restates copy already on this page: "a one-day, in-person course in
+  # Oxford" is `capsule`, "you build it on your own laptop" and "facilitators moving
+  # between tables" are "How many people are in the room?", and "with facilitators in
+  # the room" is "Who runs it?". The closing hedge is the sibling pages' own, because
+  # one wrong aggregator entry is not a claim about every listing.
+  #
+  # DELIBERATELY ABSENT, as on the Consultants pages: the Agentic line's "the day is
+  # not streamed and it is not recorded" clause. That is not published for this day,
+  # and luma.com cannot be reached from this sandbox to check it.
+  - q: Can I attend online?
+    a: >-
+      No. It is a one-day, in-person course in Oxford, and you build on your own laptop
+      with facilitators in the room. Other listings may show an online date - each event
+      page here confirms the real one.
   # The approval answer, and the asymmetry is this line's own. The Agentic line
   # answers "how do I justify this to my manager?" on its programme page and on all
   # three on-sale event pages; this line answered it on neither of its two surfaces,
@@ -162,6 +195,16 @@ faqs:
       guided sessions, and to come back with a real understanding of how software gets
       built. No coding or technical background is needed. Pricing sits on each event’s
       booking page.
+  # The cost question, as its own question, and the same sentence the other two
+  # programme pages took on 27 Dec - see the comment on the Agentic one for the
+  # reasoning. This page did say where pricing sits, but only inside the manager
+  # answer above, which an engine extracting question-and-answer pairs attaches
+  # to a different query. "each upcoming event's booking page" is right here
+  # because a programme page serves a line rather than one day. No price, no
+  # date, and no claim that an early-bird rate is running.
+  - q: How much does it cost?
+    a: >-
+      The price is on each upcoming event’s booking page, with any early-bird rate.
   - q: Can I bring my team, or pay by invoice?
     a: >-
       Yes to both - two of you go back understanding how software gets built rather than

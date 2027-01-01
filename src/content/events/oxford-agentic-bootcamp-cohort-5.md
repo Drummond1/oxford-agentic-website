@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-20T07:58:00+00:00"
+updatedDate: "2026-12-31T13:58:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -201,6 +201,77 @@ faqs:
       week. Work laptops often block new tools - if yours does, email
       hello@oxfordagentic.com before you book. A paid plan such as ChatGPT Plus or Claude
       Pro helps, but is not essential.
+  # Added 31 Dec 2026 (13:58 cycle). The answer above asks for "one real task that
+  # costs you time every week" and this page never said how to pick it. The sister
+  # line's two surfaces were given this answer in the 07:58 cycle this morning, from
+  # the finding that an engine asked which process to bring to the 20 January day
+  # announced that we publish no selection criteria and then wrote its own - and the
+  # same question put to THIS day this afternoon reproduced it exactly: the engine
+  # cited `/guides/when-ai-executive-cohorts-run/`, got 28 January, Jesus College,
+  # Turl Street, the hours, the small group and the no-coding floor right off us, and
+  # then said "None of the results gives selection criteria" and
+  # "my own suggestion rather than something from the sources". Measured on the source
+  # tree the same hour: "choose which task" appeared on this line's programme page and
+  # on both Consultants surfaces, and on no event page of this line - so the only
+  # Agentic day on sale was the surface without it.
+  #
+  # Verbatim from this line's own programme page, which is where the facts live and
+  # which has carried it since 20 December. Every clause is published: the
+  # eats-a-morning test is that page's own `description`, and the at-a-glance test,
+  # "a correction, not a client" and the writing-where-doing-it-is-the-thinking
+  # exception are `/guides/how-to-choose-your-first-agentic-task/`'s. Not linked, per
+  # the 4 Aug decision that selling surfaces do not link guides. No price, date,
+  # venue, count, capacity, agenda timing or support promise, and no event fact -
+  # Luma cannot be read from this sandbox and none was needed.
+  - q: How do I choose which task to bring?
+    a: >-
+      Pick something you repeat, not something big - the thing that eats a morning every
+      week. You should know at a glance whether the output is right, and a mistake should
+      cost a correction, not a client. Leave alone the writing where doing it is the
+      thinking.
+  # Added 29 Dec 2026 (13:58 cycle), the same answer and the same morning as the
+  # sister line's January day. No date is typed in this comment: `check:dates`
+  # counts the source files that type one, and a sweep should not be sent to a YAML
+  # comment that renders nowhere.
+  # The format question is answered on this line's programme page
+  # (28 Dec, 13:58) and that answer closes by sending the buyer to the event page -
+  # "each event page here confirms the real one" - while `online` counted 0 in the
+  # built HTML of every one of the three days on sale. The listing the denial exists
+  # for carries this line's brand name: `allai.events`, "The Oxford Agentic Bootcamp -
+  # Online, Jan 23, 2027", eight probes now and a price attached to it today.
+  #
+  # Verbatim from this line's programme page, with the closing clause pointed at this
+  # page rather than at event pages in general. No new fact: "not streamed and not
+  # recorded" is published on that page for this line, and "your own laptop, in your
+  # own accounts" restates the answer above. No price, date, count or capacity, and no
+  # event fact - Luma cannot be read from this sandbox and none was needed.
+  - q: Can I attend online?
+    a: >-
+      No. It is a one-day, in-person bootcamp in Oxford: you build on your own laptop,
+      in your own accounts, with people in the room with you while you build. The day is
+      not streamed and it is not recorded. Other listings may show an online date - this
+      page carries the real one.
+  # The answer above asks for "one real task that costs you time every week" and
+  # this page's own agenda opens the building with "Build one - your own task, first
+  # pass"; nothing on it said what happens if that task turns out to be too big to
+  # finish. Probed 29 Dec 2026 on the sister line's January day, an engine found no
+  # page of ours, answered off two passed Luma listings and closed by telling the
+  # buyer to "ask the organisers whether an unfinished build still leaves you with a
+  # runnable workflow". Measured on the built HTML of all four surfaces that sell a
+  # day: `too hard` 0, `too complicated` 0, `too big` 0, `finish` 0, `unfinished` 0.
+  # Every clause below is published in `/guides/what-you-can-build-in-one-day-with-ai/`
+  # under this exact heading since 21 November 2026, and sits on this line's own
+  # programme page from the same commit. No price, date, venue, count, capacity,
+  # agenda timing or support promise.
+  - q: What if the task turns out to be too big for the day?
+    a: >-
+      You find that out before lunch, which is what the three passes are for: the first
+      pass is allowed to be rough so the signal arrives early. If nothing is running by
+      midday, the task is the problem rather than the time, and the fix is a smaller task
+      rather than a longer day - the same gather, produce, check shape, cut back until
+      each step is testable on its own. You leave with the recipe as much as the
+      workflow, so a narrower build still leaves the part you rebuild from at your own
+      desk.
   # The day's whole premise is that you bring a real task from your own work, and
   # the page never said what to do if that work is confidential. Its Second Brain
   # sibling answers the same question on both its pages; the wording and the
@@ -263,6 +334,28 @@ faqs:
     a: >-
       Tickets are not refundable, but your place moves to a future date at no charge -
       just let us know.
+  # Added 27 Dec 2026 (01:58). Backlog 233's cheap half, in the shape that item
+  # specified: this is a day rather than a line, so the Consultants day's sentence
+  # carries over unchanged and no new wording is invented. Measured over the built
+  # tree before this edit: of the 61 indexable pages, two answered what a day costs -
+  # the homepage and the Consultants event page - and this one, the second day on
+  # sale and 32 days out, answered it nowhere.
+  #
+  # Probed tonight on this day by name. An engine asked what 28 January costs read
+  # our own `when-ai-executive-cohorts-run` guide, said it "lists the 28 January
+  # 2027 bootcamp at Jesus College but doesn't state a price", and took the number
+  # from Luma's structured data and an allai.events listing instead. So the reach
+  # is there on this day and the answer was not.
+  #
+  # Verbatim from the Consultants event page, which took it verbatim from the
+  # homepage FAQ, less its invoice sentence: that half is answered directly below
+  # and again in `assurances`, and a third copy of the address on one page is
+  # noise. No price - those stay on the booking page by standing decision - no
+  # typed date, so nothing here goes stale, and no claim that an early-bird rate
+  # is running: "any" is the homepage's own hedge.
+  - q: How much does it cost?
+    a: >-
+      The price is on the booking page for this day, with any early-bird rate.
   - q: Can my organisation pay by invoice?
     a: >-
       Yes - email hello@oxfordagentic.com and we will arrange it.
@@ -270,6 +363,38 @@ faqs:
     a: >-
       Anyone after an overview of AI or a vendor pitch - this is a build day, and you
       need a real task to bring.
+  # Added 30 Dec 2026 (07:58 cycle). The one asymmetry this ledger has been
+  # carrying as "recorded for a later cycle" since 18 December, and the instruction
+  # it was parked with is followed to the letter: copy the sentence exactly, and do
+  # not let "we ask about access needs" grow into a claim that the venue is
+  # accessible. It does not grow here.
+  #
+  # Measured on the source tree this morning, not assumed: `dietar` appears
+  # exactly ONCE in the whole of src/content and src/lib - in the Agentic
+  # programme page's "Is lunch included?" answer - and on none of the nine event
+  # pages. This page carries the lunch half in `assurances` ("Lunch and
+  # refreshments are included") and has never carried the other half, so the day
+  # on sale on 28 January answers nothing about dietary or access needs on the
+  # surface that takes the booking.
+  #
+  # Why it is this page and no other. The fact is published for the Agentic line,
+  # so it travels to the Agentic line's own booking page and nowhere else. The
+  # Consultants and Coding lines publish nothing on lunch, dietary needs or access
+  # anywhere, and the 13 September standing decision records dietary and access
+  # needs as asked in advance for the Agentic programme - extending either clause
+  # onto another line would be a product claim about a different day, which is
+  # backlog 217 and Drummond's, not the loop's. It is also NOT an `assurances`
+  # line: that field's own contract is that every line restates a fact the same
+  # page states elsewhere, and this page states this one nowhere.
+  #
+  # The second sentence is the page's own published contact route, in the form the
+  # invoice answer below and `assurances` already print it. No claim about the
+  # venue, the room, step-free access, catering or what can be accommodated - the
+  # answer says only that the question gets asked, which is the published fact.
+  - q: Do you ask about dietary and access needs?
+    a: >-
+      Yes - we ask about dietary and access needs before the day. If there is something
+      we should know sooner, email hello@oxfordagentic.com.
   # Same answer as the programme page, which is where the facts live. This line
   # answered it on neither surface before this entry. Names unlinked, and the
   # guest speakers stay unnamed.

@@ -659,11 +659,17 @@ const metaDescription = (() => {
             <div class="grid grid--2 proof__photos">
               {predecessorPhotos.slice(0, 2).map((photo, i) => (
                 <figure class="photo" data-reveal data-reveal-delay={i * 80}>
+                  {/*
+                   * `.grid--2` goes to one column at 44rem, not 48rem, so
+                   * between 704 and 768px these frames were already half the
+                   * row while `sizes` still claimed the whole viewport. Above
+                   * 56rem the 46rem container caps them at 22rem.
+                   */}
                   <Image
                     src={photo.data.file}
                     alt={photo.data.alt}
                     widths={[480, 800, 1200]}
-                    sizes="(max-width: 48rem) 100vw, 22rem"
+                    sizes="(max-width: 44rem) 100vw, (max-width: 56rem) 46vw, 22rem"
                     loading="lazy"
                   />
                 </figure>
@@ -867,7 +873,16 @@ const metaDescription = (() => {
           <div class="grid grid--2">
             {photos.map((photo, i) => (
               <figure class="photo" data-reveal data-reveal-delay={i * 80}>
-                <Image src={photo.data.file} alt={photo.data.alt} widths={[480, 800, 1200]} sizes="(max-width: 48rem) 100vw, 46rem" loading="lazy" />
+                {/* Two columns from 44rem up (see `.grid--2`), each half the
+                    wrap less the gap: ~46vw until the 1180px cap, 33.5rem after
+                    it. The old 48rem/46rem pair described neither. */}
+                <Image
+                  src={photo.data.file}
+                  alt={photo.data.alt}
+                  widths={[480, 800, 1200]}
+                  sizes="(max-width: 44rem) 100vw, (min-width: 73.75rem) 33.5rem, 46vw"
+                  loading="lazy"
+                />
               </figure>
             ))}
           </div>

@@ -1,0 +1,44 @@
+---
+/**
+ * One-to-one sessions: thank-you page (noindex, unlinked).
+ *
+ * Reached only after the /one-to-one/ form has been accepted. It gets no personal
+ * data in its URL. When a payment page exists, `oneToOne.nextPath` in
+ * site.config.ts points there instead.
+ */
+import Base from '../../layouts/Base.astro';
+import Hero from '../../components/Hero.astro';
+import { paths } from '../../lib/site';
+---
+
+<Base
+  pageTitle="Thank you - one-to-one sessions"
+  description="Thank you. We have your answers and will reply by email shortly."
+  path="/one-to-one/thank-you/"
+  noindex
+  footerSignup={false}
+>
+  <Hero
+    eyebrow="One-to-one sessions"
+    title="Thank you - we have your answers"
+    subline="We will read them and reply by email shortly, with what we think would suit you, the price and how to book."
+    motif
+  >
+    <p class="next">There is nothing to pay and nothing else to do for now. If you do not see a reply, please check your junk folder.</p>
+    <p class="btn-row">
+      <a class="btn btn--ghost" href={paths.programmes()}>See the bootcamps <span aria-hidden="true">→</span></a>
+    </p>
+  </Hero>
+</Base>
+
+<style>
+  .next {
+    margin-block-start: 1.25rem;
+    max-width: 52ch;
+    color: var(--muted-on-dark);
+  }
+
+  .btn-row {
+    margin-block-start: 1.75rem;
+  }
+</style>

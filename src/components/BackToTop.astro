@@ -12,7 +12,9 @@
  * Sits below the consent banner in the stack rather than beside it. The banner
  * is dismissed once and this is permanent, so the overlap is brief and the
  * alternative — reserving space for a banner most visitors have already
- * dismissed — would leave a gap on every page forever.
+ * dismissed — would leave a gap on every page forever. That holds for where
+ * the button is drawn; what it missed is that a button drawn nowhere was
+ * still taking a tab stop. See the rule at the end of the stylesheet.
  *
  * The booking bar is the other way round. It is permanent on the two pages
  * that take a booking, it lives in the same corner, and at z-index 60 against
@@ -175,6 +177,30 @@
     :global(body.has-sticky-bar) .to-top {
       inset-block-end: calc(4.25rem + env(safe-area-inset-bottom, 0px) + 0.5rem);
     }
+  }
+
+  /* The consent banner is the other bottom-edge neighbour, and unlike the
+     booking bar it is on every page. It is fixed to the bottom edge, full
+     width, fully opaque (`--ink-dark`) and at z-index 60 against this
+     button's 50, so while it is up this button is painted nowhere at all -
+     and yet it stayed focusable. Measured on all 61 indexable pages at 320,
+     375, 768 and 1280px: the button was fully covered on every page at every
+     width, and still took a tab stop on every one. On a guide at 375px it is
+     stop 46 of 49, one before the banner's own controls, and focusing it puts
+     a ring on screen nowhere. That is WCAG 2.4.11 Focus Not Obscured
+     (Minimum), AA.
+
+     Earlier cycles measured obscuration with the banner already dismissed, so
+     this never showed up. The two obvious repairs are both already rejected
+     and neither is needed: reserving space is the comment at the top of this
+     file, and raising the z-index was declined on 3 Nov because it would put
+     a 44px button on top of someone else's control - here, on top of Accept.
+     While the banner is up the button is simply not in the page. Nothing a
+     visitor can see changes, because there was nothing to see; it stops being
+     a stop the keyboard can reach and a target a press can land on. The
+     consent surface itself is untouched (backlog 31 and 165). */
+  :global(body:has([data-consent-banner]:not([hidden]))) .to-top {
+    display: none;
   }
 
   @media (prefers-reduced-motion: reduce) {

@@ -87,6 +87,28 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
 
 ---
 
+## 🏢 Company training - live but not featured, from 28 Dec 2026 (once its PR is merged)
+
+> **/company-ai-training/** - a leadership day, a company bootcamp and a company workshop, at the client's offices or
+> in Oxford. Indexable and in the sitemap, but not featured: Drummond asked on 28 Dec to hold that. One link only, at the end of the in-house
+> guide, which used to send companies to other providers. The daily loop adds no others - not in the header, footer,
+> homepage, /bootcamps/, other guides or llms files (llms-full.txt carries that guide link) - until he says so. "Workshop" is allowed for company work only. No price, client names or company-day results.
+
+---
+
+## 🤝 One-to-one sessions - unlinked page and form, since 28 Dec 2026
+
+> **/one-to-one/** and **/one-to-one/thank-you/** - noindex, out of the sitemap, linked only from the privacy page until Drummond says so.
+
+- One- or two-hour sessions, most likely with Drummond, later with other coaches. The page names no coach and no price.
+- The form posts to n8n "One-to-one - Enquiry" (`vawD249SRXTZjZXa`), which saves to the "One-to-one Enquiries"
+  data table and emails Drummond a suggested offer. Published 28 Dec 2026.
+- The form's option wording is matched word for word in the workflow. Change both together.
+- **To add a payment page:** change `oneToOne.nextPath` in `site.config.ts`.
+- Separate from Agentic AI 101 (draft PR #6), the fixed one-hour paid offer. Do not name it or its price here.
+
+---
+
 ## 🎙️ Find your bootcamp - unlisted voice page, since 30 Sept 2026
 
 > **/find-your-bootcamp/** - noindex, out of the sitemap and llms.txt, linked from nowhere.

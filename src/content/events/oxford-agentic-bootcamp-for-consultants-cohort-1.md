@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-18T20:00:00+00:00"
+updatedDate: "2026-12-31T07:58:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -120,6 +120,51 @@ faqs:
     a: >-
       A laptop and your real business. Everything is set up in your own accounts, so
       what you build is what you use the next morning.
+  # Added 31 Dec 2026 (07:58 cycle), with the same answer on this day's programme page
+  # in the same commit, where the reasoning and the measurement are recorded in full.
+  # Short version: this day promises "two workflows of your choice" and neither of its
+  # two surfaces said how to choose them. Probed this morning on this day by name, an
+  # engine cited the homepage, `/guides/when-ai-executive-cohorts-run/` and `/team/`,
+  # got the day right off them, then said "the search results don't give selection
+  # criteria, so this is my own suggestion" and invented four tests that are not ours.
+  #
+  # Verbatim from this day's own programme page, which is where the facts live. No new
+  # fact, no typed date, no price, no capacity and no event fact: Luma cannot be read
+  # from this sandbox and none was needed.
+  - q: How do I choose which tasks to bring?
+    a: >-
+      You build two workflows of your choice, so bring work you repeat rather than the
+      biggest thing on your list - the parts of the week that eat a morning every time.
+      You should know at a glance whether the output is right, and a mistake should
+      cost a correction, not a client. Leave alone the writing where doing it is the
+      thinking.
+  # Added 29 Dec 2026 (13:58 cycle). The format question, on the surface that takes
+  # the money. This page's own programme page has answered it since 28 Dec (19:58),
+  # closing backlog 238, and its answer ends by sending the buyer here: "the event
+  # page confirms the real one". Measured on the built HTML of this page the same
+  # morning, `online` counted 0, and the same is true of both other days on sale. So
+  # the published answer points at a page that does not carry it.
+  #
+  # The reason it matters on this day in particular is recorded in
+  # outreach/review-list.md: `allai.events/event/the-oxford-agentic-bootcamp---online`,
+  # "Online, Jan 23, 2027", a date we do not run in a format we do not run, has now
+  # appeared in eight probes, and on 28 Dec (13:58) an engine offered it to a buyer
+  # asking about THIS day. Today it attached a price to it as well.
+  #
+  # Verbatim from this day's own programme page, which is where the facts live, with
+  # one word changed: that answer's closing clause points at the event page, and this
+  # is the event page. No new fact - "one-day, in-person course in Oxford" is this
+  # page's own capsule, and "your own laptop, in your own accounts" is the
+  # confidentiality answer below. No price, date, count, capacity or agenda timing,
+  # and no event fact: Luma cannot be read from this sandbox and none was needed.
+  #
+  # DELIBERATELY ABSENT, as on the programme page: the Agentic line's "the day is not
+  # streamed and it is not recorded" clause, which is not published for this day.
+  - q: Can I attend online?
+    a: >-
+      No. It is a one-day, in-person course in Oxford, and you build on your own laptop,
+      in your own accounts. Other listings may show an online date - this page carries
+      the real one.
   # Added 18 Dec 2026. The objection that gates this booking, and this page is the
   # one taking it. The day is built around your real business, and for an
   # independent consultant most of that material belongs to a client. The
@@ -138,6 +183,74 @@ faqs:
       Bring work you would be comfortable describing to an external supplier, and leave
       the rest out. Credentials, keys and other people’s personal data never go in. You
       build on your own laptop, in your own accounts.
+  # Added 31 Dec 2026 (01:58 cycle), with the same answer on this day's own programme
+  # page in the same commit - the 12 Nov 2026 lesson this file keeps recording, that
+  # fixing one surface leaves the asymmetry on the other. The room-size question, on
+  # the surface that takes the money, and this line was the only one of the three on
+  # sale publishing it on neither surface: `how many people` counts 2 on Cohort 5 and
+  # on its programme page, 2 on Coding Cohort 2 and on its programme page, and 0 here
+  # and on this day's programme page. This is the nearest day on sale of the three.
+  #
+  # Probed tonight on this day by name, and it is the citation that carries the
+  # finding: oxfordagentic.com was cited - the homepage and
+  # `/guides/when-ai-executive-cohorts-run/` among nine sources - and the engine still
+  # answered the group-size question off the SITE FOOTER ("across four one-day
+  # bootcamps, each in a small group"), then reached for our own repository's pull
+  # request #11, a Hamburg bootcamp listing 30 seats on this same date, and the
+  # 28 January day's format, before sending the buyer to Luma or to email us.
+  #
+  # Verbatim from this day's own programme page, which is where the facts live. No new
+  # fact: "a build day, not a briefing" is this page's own "Who is it not for?" answer,
+  # and "in your own accounts" and "on your own laptop" are its "What do I need to
+  # bring?" and confidentiality answers. The ordering follows Cohort 5's own FAQ, where
+  # this answer sits immediately after the confidentiality question.
+  #
+  # DELIBERATELY ABSENT: a number and a cap. `capacity` is unset on this event as on
+  # every other, a seat count and a cap are Luma facts, and `luma.com` is refused at
+  # CONNECT by this sandbox - so no count, no cap, no availability and no price.
+  - q: How many people are in the room?
+    a: >-
+      A small group, so the day stays hands-on rather than lectured. It is a build day,
+      not a briefing: everything is set up in your own accounts, on your own laptop, and
+      that only works with the room kept small.
+  # Added 30 Dec 2026 (13:58 cycle), with the same answer on this day's own programme
+  # page in the same commit. The transfer answer, on the surface that takes the money,
+  # and this line was the only one of four publishing it on neither surface. Measured
+  # on the built tree this cycle: `refundable` and `cannot make the date` each count 2
+  # on both other days on sale - Cohort 5 on 28 January and Coding Cohort 2 on 4 March
+  # - and on all three sibling programme pages, and 0 here. This is the nearest of the
+  # three days on sale, so it is the surface where the gap costs most.
+  #
+  # Verbatim, which is the whole point of the change: it is the policy Drummond settled
+  # on 13 September 2026, published on nine built pages including the homepage, and
+  # company policy rather than anything particular to a line. No new fact, no refund
+  # terms beyond the published ones, no price, no availability, no typed date to go
+  # stale, and nothing read from Luma - the ordering follows Cohort 5's own FAQ, where
+  # this answer sits immediately before the cost question.
+  - q: What if I book but cannot make the date?
+    a: >-
+      Tickets are not refundable, but your place moves to a future date at no charge -
+      just let us know.
+  # Added 26 Dec 2026 (19:58). The money question, on the surface that takes the
+  # money. Measured over the built tree: of the 61 indexable pages exactly one -
+  # the homepage - answers what a day costs, and not one of the four pages that
+  # sell a day does. That is the same one-surface-only shape the notes above
+  # record, on the question with the highest commercial intent on the page.
+  #
+  # Found by this cycle's first GEO probe, and it is the first price question
+  # this log has put to an engine. Asked what the 20 January day costs, it
+  # answered from two Luma pages - the first of them Cohort 2's, which ran on
+  # 16 September 2026 - and oxfordagentic.com appeared nowhere in the sixteen
+  # sources it read.
+  #
+  # Verbatim from the homepage FAQ, which is where this answer lives, less its
+  # invoice sentence: that half is answered directly below and in `assurances`,
+  # and a third copy of the address on one page is noise. No price - those stay
+  # on the booking page - no typed date, so nothing here goes stale, and no
+  # claim that an early-bird rate is running: "any" is the homepage's own hedge.
+  - q: How much does it cost?
+    a: >-
+      The price is on the booking page for this day, with any early-bird rate.
   - q: Can my organisation pay by invoice?
     a: >-
       Yes - email hello@oxfordagentic.com and we will arrange it.
