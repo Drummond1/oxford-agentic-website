@@ -11,7 +11,7 @@ capsule: >-
   understand, then build, then bring it back.
 author: drummond-gilbert
 publishDate: "2026-08-25T09:00:00+01:00"
-updatedDate: "2026-12-19T14:00:00+00:00"
+updatedDate: "2027-01-01T08:00:00+00:00"
 relatedProgrammes:
   - oxford-agentic-bootcamp
   - agentic-bootcamp-for-consultants
@@ -26,7 +26,7 @@ Online programmes repeat. Oxford's own generative and agentic AI programme runs 
 
 In-person days are the exception, and they are scheduled one date at a time rather than in a season. Ours were set that way, individually, which is why the 2026 sequence is as uneven as it is. The Oxford Agentic Bootcamp ran on [16 September](/events/oxford-agentic-bootcamp-cohort-2/), again on [19 November](/events/oxford-agentic-bootcamp-cohort-3/) and a fourth time on [3 December](/events/oxford-agentic-bootcamp-cohort-4/), the Second Brain Bootcamp ran on [21 October](/events/oxford-second-brain-bootcamp-cohort-1/) at the Pitt Rivers Museum, and the first Coding Bootcamp ran on [26 November](/events/oxford-agentic-coding-bootcamp-cohort-1/). Three 2027 days are on sale: [20 January 2027](/events/oxford-agentic-bootcamp-for-consultants-cohort-1/) for consultants and small business owners at Oxford North, [28 January 2027](/events/oxford-agentic-bootcamp-cohort-5/) for the Agentic Bootcamp at Jesus College, and [4 March 2027](/events/oxford-agentic-coding-bootcamp-cohort-2/) for the second Coding Bootcamp, also at Oxford North. Those Agentic and Coding days in 2026 were all at Worcester College, and [the events page](/events/) is the list that stays current. Our September day and that online programme happened to begin on the same date, which made the choice a clean one: four weeks online, or one day in a room with your own work in front of you.
 
-If the agentic day and the coding day both look plausible, they are different questions rather than different levels. The agentic day builds a workflow around a task you already repeat. The coding day is for people who understand the concepts and have not yet shipped something of their own, and the agents do the typing.
+If the agentic day and the coding day both look plausible, they are different questions rather than different levels. The agentic day builds a workflow around a task you already repeat. The coding day is for people who understand the concepts and have not yet shipped something of their own, and the agents do the typing. The two agentic lines are the closer pair: the same build-it-yourself day arranged around a different working week. [The Oxford Agentic Bootcamp](/bootcamps/oxford-agentic-bootcamp/) is for people inside organisations bringing one real task. [The day for consultants and small business owners](/bootcamps/agentic-bootcamp-for-consultants/) is built around proposals, clients, pipeline, invoices and posting in your own voice, and you build two workflows of your choice rather than one.
 
 So the practical advice is dull but true: check the provider's page rather than waiting for a season that no longer exists. If you are looking at an online programme and the next cohort is two months out, there is very likely another one after it.
 
