@@ -44,12 +44,10 @@ const sets = {
   'cohort-1': {
     hero: 'cohort-1-seminar-room-working',
     room: ['cohort-1-room-and-cohort', 'cohort-1-flipchart-group', 'cohort-1-st-annes-registration-desk'],
-    caption: '21 July 2026, at St Anne’s College.',
   },
   'cohort-2': {
     hero: 'cohort-2-worcester-session',
     room: ['cohort-2-worcester-working', 'cohort-2-worcester-group-wave', 'cohort-2-worcester-hall-lunch'],
-    caption: '16 September 2026, at Worcester College.',
   },
 } as const;
 const set = sets[photoSet];
@@ -153,11 +151,6 @@ const bands = {
     <div class="section-head" data-reveal>
       <hr class="dash" />
       <h2 id="why">Not another AI talk</h2>
-      {/* The ladder, all three rungs and in order (message house s2). */}
-      <p>
-        You automate the routine work that eats your week, you get hours back, and you spend them on the
-        work only you can do. That last part is the point.
-      </p>
     </div>
 
     <div class="grid grid--3">
@@ -214,7 +207,6 @@ const bands = {
         <div class="section-head" data-reveal>
           <hr class="dash" />
           <h2 id="room">This is what the day looks like</h2>
-          <p>{set.caption} Laptops open, one task each, and somebody on their feet the whole day.</p>
         </div>
 
         <div class="room__grid">
