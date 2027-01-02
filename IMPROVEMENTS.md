@@ -1019,6 +1019,21 @@ Status: `todo` · `blocked` (why) · `doing`
     and it changes the first thing a visitor sees in the homepage's programme chooser, which the
     loop's own rules put on him. One line from him picks one. (The 09:00 cycle measured all of
     the above and shipped only the wrapping fix, which is independent of it.)
+    **Re-measured 2 January 2027 (09:00 cycle): it is worse than recorded, on a third page, and
+    it now starts at 175% rather than 200% text.** Measured with CDP `Page.setFontSizes`, which
+    is the only way to move the value a media query's `em` and `rem` resolve against. At 375px
+    the site is clean at a 16, 18, 20 and 24px browser default; at **28px** `/`, `/bootcamps/`
+    **and `/ceo-roundtable/`** reach `scrollWidth` **393** against 375, and at **32px**, **449** -
+    the same 449 at 320, 360, 390, 412 and 430px, because the card's minimum is content-driven.
+    The widest element past the edge is still the card, at `right: 449`, with its arrow at
+    `right: 403`, so the arrow is wholly off-screen. At 320px a 24px default now overflows too,
+    at 337. Against the 1 November reading of 42-45px at 375px and 97-100px at 320px, it is now
+    **74px and 129px**. **The cause is the fourth line, added in December.** In the row heading at
+    a 32px default, `Bootcamp` sets a 188px minimum and **`Consultants` sets 221px**, so the row
+    needs 44.8 + 221 + 48 + 49 + 44.8 = **407.6px**, which is the 409px it renders - and `.rows`
+    is a one-column grid, so **the widest row sizes all four cards**, including three whose own
+    minimum is 375px. Letting the long word break is not a substitute: at that default the text
+    column is 108px, about two characters a line. Nothing here changes who closes it.
 
 56. `todo` **(needs Drummond, and it is the most consequential thing on this list: a published
     claim the site's own timetable contradicts)** - **"no block longer than twenty-five minutes
@@ -1920,8 +1935,8 @@ Status: `todo` · `blocked` (why) · `doing`
     `astro.config.mjs`'s own standard for these derived dates is that they be *"verifiably
     accurate"*, and a `lastmod` on a byte-identical page is not.
 
-84. `todo` (loop-actionable, **the better fix declined on scope** by the 10 Nov 2026 09:00 cycle,
-    which shipped the cheaper one) - **`subgrid` would align every row across a row of event
+84. `todo` (**needs Drummond since 2 Jan 2027, a card-layout call**; was loop-actionable, the
+    better fix declined on scope by the 10 Nov 2026 09:00 cycle, which shipped the cheaper one) - **`subgrid` would align every row across a row of event
     cards without reserving anything.** That cycle fixed the eyebrow row with
     `min-block-size: 2lh`, which works because no programme name has ever needed a third line,
     but it is a reservation rather than an alignment: it costs one line of air at roughly
@@ -1939,6 +1954,24 @@ Status: `todo` · `blocked` (why) · `doing`
     **If it is taken**, the `2lh` reservation comes out in the same commit, and the check is the
     same one that found the fault: full-page screenshots at 320, 375, 414, 704, 768, 900, 1024,
     1280 and 1440px with motion disabled, expecting byte-identical below 705px.
+    **The premise under the cheaper fix is false, and has been since the Consultants line shipped
+    in December (found 2 January 2027, 09:00 cycle).** `EventCard.astro` says *"No name has ever
+    needed a third line - checked at every width from 706 to 1920"*. Re-checked at the default
+    text size, every even width from 706 to 1920, 608 of them, on `/` and `/events/`: **The Oxford
+    Agentic Bootcamp for Consultants and Small Business Owners takes three lines**, so `2lh`
+    reserves one line too few and aligns nothing. The `.event-card__meta` rows are a line apart on
+    **596 of 608 widths on `/`** - every width except 970 to 992 - and **531 of 608 on `/events/`**.
+    At 1280px on `/`: eyebrows of 3, 2 and 2 lines (55px against the 36px reserved), dates of 2, 1
+    and 1, meta tops of **1177, 1130, 1130**, a **47px** stagger carried by the venue line and the
+    standfirst. The call to action still aligns, because the standfirst holds `flex: 1`.
+    **`3lh` was built and measured rather than assumed and it is not the fix**: the stagger falls
+    only to **29px**, because the date row then sets it, and every card whose name fits in one or
+    two lines gains 19px of air. **Why it is now his.** With the rows shared by `subgrid`, a card
+    whose eyebrow and date take two lines against its neighbour's five either hangs its label at
+    the top of a five-line row over a hole, or floats it down beside its date. Which of those is
+    right is a look rather than a bug, and it is the first thing a visitor sees in the homepage's
+    next-dates module - the same ground backlog 55 reserves. One line from him picks one, and the
+    `2lh` reservation comes out in the same commit.
 
 85. `todo` (loop-actionable, **low value, recorded so it is not re-derived**; found 10 Nov 2026
     in the 09:00 cycle, measured on that cycle's own change) - **a change to one
@@ -6440,6 +6473,20 @@ Status: `todo` · `blocked` (why) · `doing`
 
 
 ## Shipped
+
+### 2 Jan 2027 (09:00 UTC cycle) - NO CHANGE TO THE SITE. **The quality sweep found one new defect class, and it is two instances of one cause: the fourth line's name is the longest on the site, and it has quietly undone two layout fixes that were measured against the old names.** Both remedies are design calls already reserved for Drummond, so nothing in `src/` was edited. Ledger and backlog only; the built tree is byte-identical to `e563f45`.
+
+**What was swept, and it came back clean.** All **75 built pages** in headless Chromium against a local `astro preview` of this build. **Horizontal overflow at the default text size: none**, at 320, 375, 768 and 1280px, on every page. **Accessibility basics: none**, on every page - no missing `alt`, no unlabelled form control, no link or button without an accessible name, exactly one `<h1>` a page, no heading-level skip, no empty heading, no duplicate `id`, no `aria-labelledby`, `aria-describedby` or `aria-controls` pointing at nothing, no table without a `th`, no untitled `iframe`, `lang="en-GB"` throughout. Computed contrast over all 75 pages returns **one** failing pair, bronze `#9A7B23` on cream `#FFF9EC` at **3.83:1** - **backlog 21**, Drummond's token, re-read and not re-pitched. Keyboard: the skip link leads the order, the house ring is `2px solid #D4AF37` at `3px` offset, and the desktop submenu opens on `:focus-within` as well as hover. The reveal animation is gated on `.js-motion`, so no content depends on JavaScript to be visible. The `#` heading anchors carry a real `aria-label` and are `pointer-events: none` until hover or focus, so they are not a 17px tap target.
+
+**Finding 1 - backlog 55 is bigger than it was recorded, on a third page, and from a lower text size.** Measured in headless Chromium with CDP `Page.setFontSizes`, which is the only way to move the value a media query's `em` and `rem` resolve against; a `:root { font-size }` override does not, and reading it that way invents failures the 25 December `h1-date` fix already prevents. At 375px the site is clean at a 16, 18, 20 and 24px browser default. At **28px** `/`, `/bootcamps/` and `/ceo-roundtable/` reach `scrollWidth` **393** against 375; at **32px**, **449** - and the same 449 at 320, 360, 390, 412 and 430px, because the card's minimum is content-driven rather than viewport-driven. The widest element past the edge is the card, `A.card.programme-row` on `/` and `/ceo-roundtable/` and `A.card.row` on `/bootcamps/`, at `right: 449`, with its arrow at `right: 403` - so the arrow is wholly off-screen and `body` clips rather than scrolls. At 320px the 24px default now overflows too, at **337**. **The 1 November entry measured 42-45px past the edge at 375px and 97-100px at 320px, at 200% only. It is now 74px and 129px, and it starts at 175%.** The cause is measurable and it is the December line: in the row heading at a 32px default, `Bootcamp` sets a 188px minimum and **`Consultants` sets 221px**, so the row needs 44.8 padding + 221 text + 48 gap + 49 arrow + 44.8 padding = **407.6px**, which is the 409px it renders. `.rows` is a one-column grid, so **the widest row sizes all four cards** - rows 1 to 3 render 409px wide although their own minimum is 375. Letting the word break is not the fix: at that default the text column is 108px, which is two characters a line. The remedy is the one backlog 55 already names - wrap the row, drop the arrow below a width, or shrink the gap - and it is still his.
+
+**Finding 2 - backlog 84's stated premise is false, and has been since the Consultants line shipped.** `min-block-size: 2lh` on `.event-card__programme` (10 November 2026) rests on the comment in `EventCard.astro`: *"No name has ever needed a third line - checked at every width from 706 to 1920"*. Re-checked this cycle at the default text size, every even width from 706 to 1920, 608 of them, on `/` and `/events/`: **The Oxford Agentic Bootcamp for Consultants and Small Business Owners takes three lines**, so the reservation no longer holds the rows in step. The `.event-card__meta` rows are one line apart on **596 of 608 widths on `/`** - every width except 970 to 992 - and on **531 of 608 on `/events/`**. At 1280px on `/`: eyebrows of **3, 2 and 2** lines (55px against the 36px reserved), dates of **2, 1 and 1**, and meta tops of **1177, 1130, 1130** - a **47px** stagger carried by the venue line and the standfirst. The call to action still aligns, because the standfirst holds `flex: 1`. **`3lh` was built and measured rather than assumed**, and it is not the fix: the stagger falls from 47px to **29px**, because the date row then sets it, and every card whose name fits in one or two lines gains 19px of air. The honest fix is the `subgrid` rewire backlog 84 already describes, and it now carries a judgement the loop may not make - with the rows shared, a card whose eyebrow and date take two lines against its neighbour's five either hangs its label at the top over a hole or floats it down next to its date. That is a look, not a bug, so **backlog 84 moves to needs Drummond**.
+
+**Why nothing shipped.** Every other failing measurement on the site belongs to an item already reserved for him and was re-read rather than re-pitched: **21** (bronze at 3.83:1), **31** (the consent banner's Accept reaching `right: 491` in a 375px window at a 32px default - reproduced exactly as recorded on 20 October), **32** (`.wordmark__text` at `right: 378`), **55** and now **84**. The one thing the loop could have written - a word-break rule on the row heading - would trade a clipped card for an unreadable one. There was no change left that was both truthful and an improvement, and the schedule is not a reason to invent one.
+
+**Checks.** `npm ci` then `npm run build` green: **3,968 internal links across 75 pages all resolve**; schema **75 pages valid, 27 `Event` nodes, 27 `FAQPage` nodes, 1,786 resolving graph references, all titles and descriptions unique**; all five date gates pass, with the standing non-blocking 20 January staleness warning unchanged at 3 windows on 3 pages and 8 source files. `npm run check:flags` green on the all-on and all-off builds. The 13 outbound warnings are the egress proxy refusing every third-party host (backlog 246), not broken links. `npm run check` (`astro check`) **could not be run**: `@astrojs/check` crashes in this sandbox against every TypeScript version it will install, in `safeConvertToTSX`. It is not a gate this cycle needs - the diff is one markdown file and no `.astro`, `.ts` or content file moves - and `package.json` and the lockfile are untouched.
+
+**Deploy state.** `oxfordagentic.com` is refused at CONNECT by this session's egress proxy (backlog 246), so production was not fetched and the inspection was done against a local `astro preview` of this build. Deploy state was read from the Actions API instead: the latest `Deploy to GitHub Pages` and `CI` runs are both for `e563f45`, **completed, success, 08:13 UTC**, nothing queued and nothing in progress, and `origin/main` is `e563f45` after a successful fetch. The eight open pull requests are all Drummond's own and all predate this cycle; none is loop work in flight.
 
 ### 2 Jan 2027 (07:58 UTC cycle) - SHIPPED. **Twelve hours ago a cycle found that this site answers the obsolescence objection nowhere on a selling surface, wrote the answer for the line whose day sells soonest, and shipped it to one of that line's two surfaces. The surface it missed is the one carrying that day's booking form.** One FAQ carried word for word from that line's own programme page onto its own event page, no new fact and no event fact; **7 of 248 built files change, 3 of them in nothing but a JSON-LD `dateModified` and 2 of them sitemaps**, measured by building `origin/main` in a detached worktree and diffing the trees rather than inferred.
 
