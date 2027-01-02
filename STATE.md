@@ -10,6 +10,12 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
 > its own. Source: `OxfordAgenticMessageHouse.md` in Drummond's Google Docs. The site
 > was swept against it over cycles 65–69; the packs in `outreach/` were refreshed on
 > 17 August. Anything written before 13 August is suspect.
+>
+> **Promise line changed (Drummond, 2 Jan 2027).** Under the headline it is now, verbatim: "Get much better at AI in
+> a day. Learn from people who build with it every day, and build something for your own work." Never write "a
+> workflow that runs by the time you leave", "leave with a workflow running" or similar for the Oxford Agentic
+> Bootcamp: he dislikes it, and some people do not finish on the day. The homepage was changed first; other
+> pages and guides still carry the old wording until he says so.
 
 - **Live:** https://oxfordagentic.com — 37 pages, HTTPS enforced, Lighthouse
   100/100/100/100 (event pages accept best-practices ≥75: Luma's iframe sets
