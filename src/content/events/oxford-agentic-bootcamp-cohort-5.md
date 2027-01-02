@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-31T13:58:00+00:00"
+updatedDate: "2027-01-02T17:50:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -112,7 +112,6 @@ speakers:
   - drummond-gilbert
   - nicolai-thomson
   - emine-gokce-phillips
-  - jonathan-waddingham
 # Cut from thirteen to seven on 17 Aug. Six answers were restating something the
 # same page already said: the date and venue (hero and facts card, twice),
 # transfers, lunch and recording, bringing a colleague (all three now sit in
@@ -408,7 +407,6 @@ faqs:
   - q: Who runs it?
     a: >-
       Drummond Gilbert, who tutors in AI in Management at Saïd Business School and runs
-      Oxford’s Practical AI meetup, with Nicolai Thomson (founder, Jenesys AI), Emine
-      Gokce Phillips (co-founder and CEO, Novaria) and Jonathan Waddingham (product
-      consultant). Each runs part of the day, and there are people in the room with you while you build.
+      Oxford’s Practical AI meetup, with Nicolai Thomson (founder, Jenesys AI) and Emine
+      Gokce Phillips (co-founder and CEO, Novaria). Each runs part of the day, and there are people in the room with you while you build.
 ---

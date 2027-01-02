@@ -1,0 +1,1409 @@
+---
+/**
+ * The homepage below its header, from the January 2027 redesign.
+ *
+ * The idea is one decision: which day. The reader picks it in the hero and
+ * every booking button on the page then names that day and books it.
+ *
+ * It renders in full without JavaScript, with the flagship day picked and the
+ * first demo finished. The script at the end only adds the switching.
+ *
+ * To go back to the old homepage, render `<HomeSections>` in `index.astro`
+ * again. That component still draws /home-photos/ and /home-original/.
+ */
+import '../styles/homepage.css';
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import Faq from './Faq.astro';
+import NewsletterForm from './NewsletterForm.astro';
+import { config, getPhotos, getTestimonials, paths } from '../lib/site';
+import { homeHeadline } from '../lib/home';
+import {
+  FLAGSHIP,
+  getHomeDays,
+  homeHours,
+  homeJobs,
+  homepageFaqs,
+  hostLines,
+  managerNote,
+} from '../lib/homepage';
+
+const { days, choices, picked } = await getHomeDays();
+const faqs = homepageFaqs(days);
+
+// Photographs and quotes both come through their consent gates, so flipping one
+// flag in the content takes either off this page.
+const photos = new Map((await getPhotos()).map((p) => [p.id, p.data]));
+const hall = photos.get('cohort-2-worcester-hall-lunch');
+const room = ['cohort-2-worcester-working', 'cohort-2-worcester-group-wave', 'cohort-2-worcester-session']
+  .map((id) => photos.get(id))
+  .filter((p) => p !== undefined);
+
+const quotes = new Map(
+  (await getTestimonials(undefined, { includeOutcomesOnly: true })).map((t) => [t.id, t.data]),
+);
+const lead = quotes.get('kirsten-samuel');
+const said = ['zeynep-hizir', 'fei-gan', 'lu-yan-schedule-ready'].map((id) => quotes.get(id)).filter((q) => q !== undefined);
+
+const flagship = days.find((day) => day.programme === FLAGSHIP);
+const team = await getCollection('team');
+const hosts = (flagship?.hostSlugs ?? Object.keys(hostLines))
+  .map((slug) => team.find((member) => member.id === slug)?.data)
+  .filter((member) => member?.photo !== undefined);
+
+const job = homeJobs[0];
+const by = (person: { role: string; company?: string }) => [person.role, person.company].filter(Boolean).join(', ');
+// Inside a <script>, `<` is the only character that could end it early.
+const jobsJson = JSON.stringify(homeJobs).replace(/</g, '\\u003c');
+---
+
+<div class="home">
+  {/* ---- Hero and booking bar ---- */}
+  <section class="wrap hero" aria-labelledby="home-title">
+    <div class="hero__text">
+      <p class="hero__eyebrow">One-day bootcamps in Oxford for founders, consultants and business leaders</p>
+      <h1 id="home-title">{homeHeadline}</h1>
+      <p class="hero__sub">
+        Get much better at AI in a day. Learn from people who build with it every day, and build something for your
+        own work.
+      </p>
+    </div>
+
+    {
+      lead && (
+        <figure class="hero__quote">
+          <blockquote>“{lead.quote}”</blockquote>
+          <figcaption>
+            {lead.name}, {by(lead)}
+          </figcaption>
+        </figure>
+      )
+    }
+
+    {
+      hall && (
+        <div class="hero__photo">
+          <Image
+            src={hall.file}
+            alt={hall.alt}
+            widths={[420, 640, 860, 1086]}
+            sizes="(min-width: 60rem) 540px, 92vw"
+            loading="eager"
+            fetchpriority="high"
+          />
+        </div>
+      )
+    }
+
+    {
+      picked ? (
+        <div class="bar" style={`--choices: ${choices.length}`}>
+          <fieldset class="bar__days">
+            <legend class="visually-hidden">Choose your day, {picked.year}</legend>
+            {choices.map((day) => (
+              <label class="bar__day">
+                <input
+                  type="radio"
+                  name="day"
+                  value={day.id}
+                  checked={day === picked}
+                  data-day={JSON.stringify({
+                    id: day.id,
+                    slug: day.slug,
+                    url: day.bookUrl,
+                    short: day.short,
+                    date: day.date,
+                    place: day.place,
+                  })}
+                />
+                <span class="bar__text">
+                  <span class="bar__small">{day.who}</span>
+                  <span class="bar__date">{day.date}</span>
+                  <span class="bar__small">{day.place}</span>
+                </span>
+              </label>
+            ))}
+          </fieldset>
+          <a class="bar__book" href={picked.bookUrl} data-book data-analytics-slug={picked.slug}>
+            <span data-book-label>Book {picked.short}</span>
+          </a>
+        </div>
+      ) : (
+        <div class="hero__wait">
+          <NewsletterForm label="Tell me when the next date opens" />
+        </div>
+      )
+    }
+
+    <div class="hero__notes small">
+      <p>In person, 09:00 to 17:00. Can’t make it after all? Your place moves to a future date, free.</p>
+      {hall && <p>Photo: lunch at Worcester College, September 2026</p>}
+    </div>
+  </section>
+
+  {/* ---- What people build ---- */}
+  <section id="build" class="wrap section" aria-labelledby="build-title">
+    <h2 id="build-title">What would you hand over?</h2>
+    <p class="intro">
+      Pick a job you do by hand and see how an agent would take it on. People have built versions of all five with us.
+    </p>
+
+    <div class="jobs" role="group" aria-label="Jobs to hand over" data-needs-js>
+      {
+        homeJobs.map((item, i) => (
+          <button type="button" class="jobs__job" aria-pressed={i === 0 ? 'true' : 'false'} data-job={i}>
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+              <path d={item.icon} />
+            </svg>
+            <span>{item.name}</span>
+          </button>
+        ))
+      }
+    </div>
+
+    <div class="demo" data-demo>
+      <div>
+        <p class="small">You ask, in plain English</p>
+        <p class="demo__ask">
+          <span data-typed>{job.ask}</span><span class="demo__rest" data-rest aria-hidden="true"></span>
+        </p>
+        <ol class="demo__steps">
+          {job.steps.map((step) => <li class="is-done" data-step>{step}</li>)}
+        </ol>
+      </div>
+      <div class="demo__card" data-card>
+        <p class="small">What comes back</p>
+        <h3 data-title>{job.title}</h3>
+        <dl>
+          {
+            job.rows.map(([label, value]) => (
+              <div data-row>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
+              </div>
+            ))
+          }
+        </dl>
+        <div class="demo__approve">
+          <button type="button" class="home-btn" aria-pressed="false" data-approve data-needs-js>Approve</button>
+          <span class="small" aria-live="polite" data-note>Nothing goes out until you say so.</span>
+        </div>
+      </div>
+    </div>
+    <p class="caption">An illustration with sample content. On the day you bring a job of your own.</p>
+    <script type="application/json" id="home-jobs" is:inline set:html={jobsJson} />
+  </section>
+
+  {/* ---- The day ---- */}
+  <section id="day" class="wrap section" aria-labelledby="day-title">
+    <h2 id="day-title">You do the building</h2>
+    <p class="intro">
+      At the Oxford Agentic Bootcamp you build the same workflow three times in a day, on your own task. No coding, and
+      nothing hand-waved: we cover where workflows break and how you’d notice.
+    </p>
+    {
+      room.length === 3 && (
+        <Fragment>
+          <div class="room">
+            {room.map((photo, i) => (
+              <Image
+                src={photo.file}
+                alt={photo.alt}
+                widths={i === 0 ? [480, 760, 1100, 1600] : [360, 560, 800]}
+                sizes={i === 0 ? '(min-width: 48rem) 720px, 92vw' : '(min-width: 48rem) 360px, 46vw'}
+                loading="lazy"
+              />
+            ))}
+          </div>
+          <p class="caption">Our September day at Worcester College, 2026.</p>
+        </Fragment>
+      )
+    }
+    <ol class="hours">
+      {
+        homeHours.map((hour) => (
+          <li>
+            <span class="hours__at">{hour.at}</span>
+            <span class="hours__what">{hour.what}</span>
+            <span class="hours__how">{hour.how}</span>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  {/* ---- Who teaches ---- */}
+  <section id="teachers" class="wrap section section--last" aria-labelledby="teachers-title">
+    <h2 id="teachers-title">They build with AI every day</h2>
+    <p class="intro">
+      {flagship && `Your hosts on ${flagship.weekday} ${flagship.short}. `}They work the room, so there’s someone to ask
+      when you get stuck.
+    </p>
+    <div class="hosts">
+      {
+        hosts.map((host) => (
+          <div class="host">
+            <Image
+              src={host!.photo!}
+              alt={host!.photoAlt ?? `Portrait of ${host!.name}`}
+              widths={[240, 400, 640]}
+              sizes="(min-width: 48rem) 350px, 116px"
+              loading="lazy"
+            />
+            <div>
+              <h3>
+                {config.features.team ? <a href={paths.teamMember(host!.slug)}>{host!.name}</a> : host!.name}
+              </h3>
+              <p>{hostLines[host!.slug] ?? by(host!)}</p>
+            </div>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  {/* ---- What people say ---- */}
+  {
+    said.length > 0 && (
+      <section class="said" aria-labelledby="said-title">
+        <div class="wrap">
+          <h2 id="said-title">What people say afterwards</h2>
+          <div class="said__quotes">
+            {said.map((quote) => (
+              <figure>
+                <blockquote>“{quote.quote}”</blockquote>
+                <figcaption>
+                  <strong>{quote.name}</strong>
+                  {by(quote)}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+          <div class="said__room">
+            <p class="small">In the room the first time</p>
+            <p>
+              A head of software engineering from a clinical AI company. A partnerships lead from Google. A COO. Three
+              founders.
+            </p>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {/* ---- Is it for you ---- */}
+  <section class="wrap section" aria-labelledby="fit-title">
+    <h2 id="fit-title">Is it for you?</h2>
+    <div class="fit">
+      <div>
+        <h3>Come if</h3>
+        <ul>
+          <li>There’s a job you do by hand most weeks, and you’d like it off your desk.</li>
+          <li>You want to build it yourself and know how to build the next one.</li>
+          <li>You use ChatGPT or Claude most days and suspect there’s a lot more in it.</li>
+        </ul>
+      </div>
+      <div class="fit__no">
+        <h3>Give it a miss if</h3>
+        <ul>
+          <li>You’d like someone to build it for you.</li>
+          <li>You want a day of talks about where AI is heading.</li>
+          <li>You can’t bring a laptop you’re allowed to install software on.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {/* ---- Dates ---- */}
+  {
+    days.length > 0 && (
+      <section id="dates" class="wrap section" aria-labelledby="dates-title">
+        <h2 id="dates-title">Pick your day</h2>
+        <div class="cards">
+          {days.map((day) => (
+            <article class:list={['date-card', day === picked && 'is-picked']} data-card-for={day.id}>
+              <p class="date-card__who">{day.who}</p>
+              <p class="date-card__when">
+                <time datetime={day.iso}>
+                  <span class="date-card__num">{day.num}</span>
+                  <span class="date-card__month">
+                    {day.month} {day.year}
+                    <span>{day.weekday}</span>
+                  </span>
+                </time>
+              </p>
+              <h3>
+                <a href={day.pageUrl}>{day.title}</a>
+              </h3>
+              <p class="date-card__place">
+                {day.place}
+                {day.hosts && (
+                  <Fragment>
+                    <br />
+                    With {day.hosts}
+                  </Fragment>
+                )}
+              </p>
+              {day.soldOut ? (
+                <a class="home-btn" href={day.pageUrl}>
+                  Sold out - see the day
+                </a>
+              ) : (
+                <a class="home-btn" href={day.bookUrl} data-analytics-slug={day.slug}>
+                  Book {day.short}
+                </a>
+              )}
+            </article>
+          ))}
+        </div>
+
+        <div class="terms">
+          <div>
+            <h3>If your plans change</h3>
+            <p>Places aren’t refundable, but yours moves to a future date at no cost. Just tell us.</p>
+          </div>
+          <div>
+            <h3>What to bring</h3>
+            <p>A laptop you can install software on, and one real job from your week.</p>
+          </div>
+          <div>
+            <h3>If work is paying</h3>
+            <p>
+              Email <a href={`mailto:${config.brand.email}`}>{config.brand.email}</a> for an invoice, and send your
+              manager the note below.
+            </p>
+          </div>
+        </div>
+        <div class="note">
+          <p data-manager-note>“{managerNote}”</p>
+          <button type="button" class="home-btn" data-copy-note data-needs-js>
+            <span aria-live="polite">Copy the note</span>
+          </button>
+        </div>
+      </section>
+    )
+  }
+
+  {/* ---- Questions ---- */}
+  <section class="band--cream wrap section section--last questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">Questions</h2>
+    <div>
+      <Faq faqs={faqs} />
+      <p class="caption">
+        {config.brand.name} is independent and is not affiliated with the University of Oxford or any of its colleges.
+      </p>
+    </div>
+  </section>
+</div>
+
+{
+  picked && (
+    <div class="phone-bar">
+      <p>
+        <span data-picked-date>{picked.date}</span>
+        <span class="small" data-picked-place>
+          {picked.place}
+        </span>
+      </p>
+      <a
+        class="home-btn home-btn--gold"
+        href={picked.bookUrl}
+        data-book
+        data-analytics-slug={picked.slug}
+      >
+        Book<span class="visually-hidden" data-picked-short>{` ${picked.short}`}</span>
+      </a>
+    </div>
+  )
+}
+
+<noscript>
+  <style is:inline>
+    [data-needs-js] {
+      display: none !important;
+    }
+  </style>
+</noscript>
+
+<script>
+  import { track } from '../lib/track';
+
+  const all = <T extends HTMLElement>(selector: string) => [...document.querySelectorAll<T>(selector)];
+  const one = <T extends HTMLElement>(selector: string) => document.querySelector<T>(selector);
+
+  /* ---- The day picked in the hero sets every booking button ---- */
+  const radios = all<HTMLInputElement>('input[name="day"]');
+
+  function showPicked() {
+    const radio = radios.find((r) => r.checked);
+    if (!radio?.dataset.day) return;
+    const day = JSON.parse(radio.dataset.day) as Record<'id' | 'slug' | 'url' | 'short' | 'date' | 'place', string>;
+    all<HTMLAnchorElement>('[data-book]').forEach((link) => {
+      link.href = day.url;
+      link.dataset.analyticsSlug = day.slug;
+    });
+    all('[data-book-label]').forEach((el) => (el.textContent = `Book ${day.short}`));
+    all('[data-picked-short]').forEach((el) => (el.textContent = ` ${day.short}`));
+    all('[data-picked-date]').forEach((el) => (el.textContent = day.date));
+    all('[data-picked-place]').forEach((el) => (el.textContent = day.place));
+    all('[data-card-for]').forEach((card) => card.classList.toggle('is-picked', card.dataset.cardFor === day.id));
+  }
+
+  radios.forEach((radio) =>
+    radio.addEventListener('change', () => {
+      showPicked();
+      track('home_day_picked', { event_slug: one('[data-book]')?.dataset.analyticsSlug ?? '' });
+    }),
+  );
+  // A browser can restore an earlier choice on reload or on the way back from Luma.
+  showPicked();
+  window.addEventListener('pageshow', showPicked);
+
+  /* ---- What would you hand over? ---- */
+  type Job = { ask: string; steps: string[]; title: string; rows: string[][]; done: string; name: string };
+  const source = document.getElementById('home-jobs');
+  const jobs: Job[] = source?.textContent ? JSON.parse(source.textContent) : [];
+  const tabs = all<HTMLButtonElement>('[data-job]');
+  const typed = one('[data-typed]');
+  const rest = one('[data-rest]');
+  const card = one('[data-card]');
+  const approve = one<HTMLButtonElement>('[data-approve]');
+  const note = one('[data-note]');
+  const steps = all('[data-step]');
+  const rows = all('[data-row]');
+  const waiting = note?.textContent ?? '';
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let current = 0;
+  let timer = 0;
+
+  if (jobs.length && typed && rest && card && approve && note) {
+    const progress = (letters: number, done: number) => {
+      const { ask } = jobs[current];
+      typed.textContent = ask.slice(0, letters);
+      rest.textContent = ask.slice(letters);
+      steps.forEach((step, i) => step.classList.toggle('is-done', i < done));
+      const ready = done > steps.length;
+      card.classList.toggle('is-waiting', !ready);
+      approve.disabled = !ready;
+    };
+
+    const setApproved = (yes: boolean) => {
+      approve.setAttribute('aria-pressed', String(yes));
+      approve.textContent = yes ? 'Approved' : 'Approve';
+      note.textContent = yes ? jobs[current].done : waiting;
+    };
+
+    const play = (index: number) => {
+      window.clearInterval(timer);
+      current = index;
+      const job = jobs[index];
+      tabs.forEach((tab, i) => tab.setAttribute('aria-pressed', String(i === index)));
+      steps.forEach((step, i) => (step.textContent = job.steps[i]));
+      one('[data-title]')!.textContent = job.title;
+      rows.forEach((row, i) => {
+        row.querySelector('dt')!.textContent = job.rows[i][0];
+        row.querySelector('dd')!.textContent = job.rows[i][1];
+      });
+      setApproved(false);
+
+      const end = job.ask.length;
+      if (calm.matches) {
+        progress(end, steps.length + 1);
+        return;
+      }
+      let letters = 0;
+      let ticks = 0;
+      progress(0, 0);
+      timer = window.setInterval(() => {
+        if (letters < end) letters = Math.min(end, letters + 3);
+        else ticks += 1;
+        const done = Math.floor(ticks / 12);
+        progress(letters, done);
+        if (done > steps.length) window.clearInterval(timer);
+      }, 30);
+    };
+
+    tabs.forEach((tab, i) =>
+      tab.addEventListener('click', () => {
+        play(i);
+        track('home_demo_played', { job: jobs[i].name });
+      }),
+    );
+    approve.addEventListener('click', () => setApproved(approve.getAttribute('aria-pressed') !== 'true'));
+  }
+
+  /* ---- Copy the note for a manager ---- */
+  one('[data-copy-note]')?.addEventListener('click', async (event) => {
+    const label = (event.currentTarget as HTMLElement).querySelector('span')!;
+    const text = one('[data-manager-note]')?.textContent?.replace(/[“”]/g, '').trim() ?? '';
+    try {
+      await navigator.clipboard.writeText(text);
+      label.textContent = 'Copied';
+    } catch {
+      label.textContent = 'Select the text to copy it';
+    }
+  });
+</script>
+
+<style>
+  .home {
+    background: var(--cream);
+    color: var(--ink-dark);
+  }
+
+  .home h2 {
+    font-size: clamp(2.125rem, 1.5rem + 1.9vw, 3rem);
+  }
+
+  .home h3 {
+    font-size: 1.625rem;
+  }
+
+  .home blockquote {
+    margin: 0;
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+    line-height: 1.36;
+  }
+
+  .small,
+  .caption {
+    font-size: var(--step-sm);
+    line-height: 1.5;
+    color: var(--muted-on-cream);
+  }
+
+  .caption {
+    margin-block-start: 0.75rem;
+  }
+
+  .intro {
+    margin-block-start: 0.9rem;
+    max-width: 36em;
+  }
+
+  .section {
+    padding-block-start: clamp(4.5rem, 8vw, 7.5rem);
+  }
+
+  .section--last {
+    padding-block-end: clamp(4.5rem, 8vw, 7.5rem);
+  }
+
+  /* ---- Hero ---- */
+  .hero {
+    display: grid;
+    gap: 1.75rem;
+    padding-block-start: clamp(1.5rem, 2.6vw, 2.25rem);
+  }
+
+  .hero__eyebrow {
+    font-size: 1.0625rem;
+    line-height: 1.45;
+    color: var(--home-bronze-text);
+    text-wrap: balance;
+  }
+
+  .hero h1 {
+    margin-block-start: 1.1rem;
+    font-size: clamp(2.375rem, 1.4rem + 3.4vw, 4.25rem);
+    line-height: 1.04;
+  }
+
+  .hero__sub {
+    margin-block-start: 1.25rem;
+    max-width: 30em;
+    font-size: clamp(1.125rem, 1rem + 0.4vw, 1.3125rem);
+    line-height: 1.5;
+  }
+
+  .hero__quote {
+    order: 5;
+    margin: 0;
+    padding-block-start: 1.5rem;
+    border-block-start: 1px solid var(--hairline-cream);
+  }
+
+  .hero__quote blockquote {
+    font-size: 1.4375rem;
+  }
+
+  .hero__quote figcaption {
+    margin-block-start: 0.6rem;
+    font-size: var(--step-sm);
+    color: var(--muted-on-cream);
+  }
+
+  .hero__photo {
+    position: relative;
+    min-height: clamp(18.75rem, 46vw, 30rem);
+  }
+
+  .hero__photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 72%;
+  }
+
+  .hero__notes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.4rem 2rem;
+    margin-block-start: -0.9rem;
+  }
+
+  .bar {
+    margin-block-start: -1.75rem;
+    background: var(--ink-dark);
+    color: var(--cream);
+  }
+
+  .bar__days {
+    display: grid;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .bar__day {
+    display: flex;
+    gap: 0.75rem;
+    min-width: 0;
+    padding: 1.35rem 1rem 1.3rem 1.1rem;
+    border-block-end: 1px solid var(--home-ink-line);
+    cursor: pointer;
+    transition: background-color 160ms var(--ease);
+  }
+
+  .bar__day:hover,
+  .bar__day:has(:checked) {
+    background: var(--deep-card);
+  }
+
+  .bar__day:has(:checked) {
+    box-shadow: inset 0 5px 0 var(--gold);
+  }
+
+  .bar__day:has(:focus-visible) {
+    outline: 2px solid var(--gold);
+    outline-offset: -4px;
+  }
+
+  /* The radio is the brand mark: an outlined square whose centre turns gold. */
+  .bar__day input {
+    appearance: none;
+    flex: none;
+    width: 1.1rem;
+    height: 1.1rem;
+    margin: 0.2rem 0 0;
+    border: 2px solid var(--muted-on-dark-dim);
+    outline: none;
+    cursor: pointer;
+  }
+
+  .bar__day input:checked {
+    border-color: var(--cream);
+    background: linear-gradient(var(--gold), var(--gold)) center / 0.4rem 0.4rem no-repeat;
+  }
+
+  @media (forced-colors: active) {
+    .bar__day input {
+      appearance: auto;
+    }
+  }
+
+  .bar__text,
+  .bar__small,
+  .bar__date {
+    display: block;
+    min-width: 0;
+  }
+
+  .bar__small {
+    font-size: var(--step-sm);
+    line-height: 1.4;
+    color: var(--muted-on-dark);
+  }
+
+  .bar__date {
+    margin-block: 0.4rem;
+    font-family: var(--font-title);
+    font-size: clamp(1.3125rem, 0.9rem + 0.9vw, 1.5625rem);
+    line-height: 1.15;
+  }
+
+  .bar__book {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 4rem;
+    padding: 0.75rem;
+    background: var(--gold);
+    color: var(--ink-dark);
+    font-size: 1.1875rem;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 160ms var(--ease);
+  }
+
+  .bar__book:hover {
+    background: var(--cream);
+  }
+
+  @media (min-width: 48rem) {
+    .bar__days {
+      grid-template-columns: repeat(var(--choices), minmax(0, 1fr));
+    }
+
+    .bar__day + .bar__day {
+      border-inline-start: 1px solid var(--home-ink-line);
+    }
+  }
+
+  @media (min-width: 60rem) {
+    .hero {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: clamp(2rem, 4.4vw, 4rem);
+    }
+
+    .hero__text {
+      align-self: end;
+    }
+
+    .hero__quote {
+      order: 0;
+      grid-column: 1;
+      align-self: start;
+      margin-block-start: 0.5rem;
+      margin-block-end: 6.5rem;
+      max-width: 34rem;
+    }
+
+    .hero__photo {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      /* Short laptop screens keep the booking bar in the first view. */
+      min-height: clamp(24rem, calc(100svh - 11.5rem), 40rem);
+    }
+
+    .bar,
+    .hero__wait,
+    .hero__notes {
+      grid-column: 1 / -1;
+    }
+
+    .bar {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 1fr);
+      position: relative;
+      margin-block-start: -6.25rem;
+    }
+
+    .bar__day {
+      border-block-end: 0;
+    }
+  }
+
+  @media (min-width: 60rem) and (max-height: 50rem) {
+    .hero h1 {
+      font-size: 3.25rem;
+    }
+
+    .hero__sub {
+      margin-block-start: 0.9rem;
+      font-size: 1.125rem;
+    }
+
+    .hero__quote {
+      margin-block: 0 5.75rem;
+      padding-block-start: 1.1rem;
+    }
+
+    .hero__quote blockquote {
+      font-size: 1.25rem;
+    }
+  }
+
+  /* ---- What people build ---- */
+  .jobs {
+    display: flex;
+    gap: 0.25rem;
+    margin-block-start: 1.75rem;
+    overflow-x: auto;
+    border-block-end: 1px solid var(--hairline-cream);
+  }
+
+  .jobs__job {
+    flex: 1 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 7.75rem;
+    padding: 0.9rem 0.75rem;
+    border: 0;
+    border-block-end: 3px solid transparent;
+    background: transparent;
+    color: var(--muted-on-cream);
+    font-size: var(--step-sm);
+    font-weight: 600;
+    line-height: 1.3;
+    cursor: pointer;
+  }
+
+  .jobs__job:hover,
+  .jobs__job[aria-pressed='true'] {
+    color: var(--ink-dark);
+  }
+
+  .jobs__job[aria-pressed='true'] {
+    border-block-end-color: var(--ink-dark);
+  }
+
+  .jobs__job:focus-visible {
+    outline-offset: -4px;
+  }
+
+  .jobs__job svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+  }
+
+  .demo {
+    display: grid;
+    gap: clamp(1.75rem, 4vw, 3.5rem);
+    padding: clamp(1.5rem, 4vw, 3.5rem);
+    background: var(--ink-dark);
+    color: var(--cream);
+  }
+
+  .demo > div:first-child .small {
+    color: var(--muted-on-dark);
+  }
+
+  .demo__ask {
+    /* Room for the longest request, so the page holds still between jobs. */
+    min-height: 8em;
+    margin-block-start: 0.6rem;
+    font-family: var(--font-title);
+    font-size: clamp(1.4375rem, 1.2rem + 0.75vw, 1.8125rem);
+    line-height: 1.32;
+  }
+
+  .demo__rest {
+    color: color-mix(in srgb, var(--cream) 20%, var(--ink-dark));
+  }
+
+  .demo__steps {
+    margin-block-start: 1.5rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .demo__steps li {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding-block: 0.7rem;
+    border-block-start: 1px solid var(--home-ink-line);
+    font-size: 1.0625rem;
+    line-height: 1.4;
+    color: var(--muted-on-dark-dim);
+  }
+
+  .demo__steps li::before {
+    content: '';
+    flex: none;
+    width: 1rem;
+    height: 1rem;
+    border: 2px solid var(--muted-on-dark-dim);
+  }
+
+  .demo__steps li.is-done {
+    color: var(--cream);
+  }
+
+  .demo__steps li.is-done::before {
+    border-color: var(--cream);
+    background: linear-gradient(var(--gold), var(--gold)) center / 0.36rem 0.36rem no-repeat;
+  }
+
+  .demo__card {
+    align-self: center;
+    padding: clamp(1.4rem, 2.6vw, 2.25rem);
+    background: var(--cream);
+    color: var(--ink-dark);
+    transition: opacity 400ms var(--ease);
+  }
+
+  .demo__card.is-waiting {
+    opacity: 0.14;
+  }
+
+  .demo__card h3 {
+    margin-block: 0.25rem 1rem;
+  }
+
+  .demo__card dl,
+  .demo__card dd {
+    margin: 0;
+  }
+
+  .demo__card dl > div {
+    padding-block: 0.8rem;
+    border-block-start: 1px solid var(--hairline-cream);
+    line-height: 1.45;
+  }
+
+  .demo__card dt {
+    font-size: var(--step-sm);
+    color: var(--home-bronze-text);
+  }
+
+  .demo__card dd {
+    font-size: 1.0625rem;
+  }
+
+  .demo__approve {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1.1rem;
+    padding-block-start: 1.1rem;
+    border-block-start: 1px solid var(--hairline-cream);
+  }
+
+  .demo__approve [aria-pressed='true'] {
+    background: var(--ink-dark);
+    color: var(--cream);
+  }
+
+  @media (min-width: 36rem) {
+    .demo__ask {
+      min-height: 4em;
+    }
+  }
+
+  @media (min-width: 52rem) {
+    .demo {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    }
+
+    .demo__ask {
+      min-height: 5.4em;
+    }
+  }
+
+  /* ---- The day ---- */
+  .room {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 15.625rem 9.375rem;
+    gap: 0.75rem;
+    margin-block-start: 2rem;
+  }
+
+  .room img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .room img:first-child {
+    grid-column: 1 / -1;
+    object-position: 30% 50%;
+  }
+
+  .hours {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 1.5rem;
+    margin-block-start: 2.5rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .hours li {
+    padding-block-start: 0.9rem;
+    border-block-start: 1px solid var(--ink-dark);
+  }
+
+  .hours span {
+    display: block;
+  }
+
+  .hours__at {
+    font-family: var(--font-label);
+    font-size: 0.875rem;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--home-bronze-text);
+  }
+
+  .hours__what {
+    margin-block-start: 0.4rem;
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  .hours__how {
+    margin-block-start: 0.4rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--muted-on-cream);
+  }
+
+  @media (min-width: 36rem) {
+    .hours {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 48rem) {
+    .room {
+      grid-template-columns: 2fr 1fr;
+      grid-template-rows: repeat(2, clamp(9rem, 20vw, 16.5rem));
+    }
+
+    .room img:first-child {
+      grid-column: 1;
+      grid-row: 1 / -1;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .hours {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+  }
+
+  /* ---- Who teaches ---- */
+  .hosts {
+    display: grid;
+    gap: 2rem 1.5rem;
+    margin-block-start: 2rem;
+  }
+
+  .host {
+    display: grid;
+    grid-template-columns: 7.25rem minmax(0, 1fr);
+    gap: 1rem;
+    align-content: start;
+  }
+
+  .host img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    filter: grayscale(1) sepia(0.32);
+  }
+
+  .host h3 a,
+  .date-card h3 a {
+    text-decoration: none;
+  }
+
+  .host h3 a:hover,
+  .date-card h3 a:hover {
+    text-decoration: underline;
+  }
+
+  .host p {
+    margin-block-start: 0.4rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--muted-on-cream);
+  }
+
+  @media (min-width: 48rem) {
+    .hosts {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .host {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  /* ---- What people say ---- */
+  .said {
+    padding-block: clamp(4rem, 7.4vw, 7rem);
+    background: var(--ink-dark);
+    color: var(--cream);
+  }
+
+  .said__quotes {
+    display: grid;
+    gap: 2.5rem clamp(1.75rem, 4vw, 3.5rem);
+    margin-block-start: 2.5rem;
+  }
+
+  .said figure {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 0;
+  }
+
+  .said figcaption {
+    margin-block-start: auto;
+    font-size: var(--step-sm);
+    line-height: 1.45;
+    color: var(--muted-on-dark);
+  }
+
+  .said figcaption strong {
+    display: block;
+    font-weight: 600;
+    color: var(--cream);
+  }
+
+  .said__room {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem 2.5rem;
+    margin-block-start: 3.5rem;
+    padding-block-start: 1.75rem;
+    border-block-start: 1px solid var(--home-ink-line);
+  }
+
+  .said__room .small {
+    color: var(--muted-on-dark);
+  }
+
+  .said__room p:last-child {
+    flex: 1 1 20rem;
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+    line-height: 1.36;
+    text-wrap: balance;
+  }
+
+  @media (min-width: 56rem) {
+    .said__quotes {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  /* ---- Is it for you ---- */
+  .fit {
+    display: grid;
+    gap: 2.5rem clamp(2rem, 6vw, 5.5rem);
+    margin-block-start: 1.75rem;
+  }
+
+  .home .fit h3,
+  .home .terms h3,
+  .home .date-card h3 {
+    font-family: var(--font-body);
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
+
+  .fit ul {
+    margin: 0.4rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .fit li {
+    padding-block: 0.9rem;
+    border-block-start: 1px solid var(--hairline-cream);
+  }
+
+  .fit__no ul {
+    color: var(--muted-on-cream);
+  }
+
+  @media (min-width: 48rem) {
+    .fit {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  /* ---- Dates ---- */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(13.5rem, 100%), 1fr));
+    gap: 1.25rem;
+    margin-block-start: 2rem;
+  }
+
+  .date-card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.6rem 1.75rem 1.75rem;
+    border: 1px solid var(--hairline-cream);
+    border-block-start-width: 7px;
+  }
+
+  .date-card.is-picked {
+    border-color: var(--ink-dark);
+    border-block-start-color: var(--gold);
+  }
+
+  .date-card.is-picked .home-btn:not(:hover) {
+    border-color: var(--gold);
+    background: var(--gold);
+  }
+
+  .date-card__who,
+  .date-card__place {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: var(--muted-on-cream);
+  }
+
+  .date-card__when time {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin-block-start: 1.25rem;
+    font-family: var(--font-title);
+  }
+
+  .date-card__num {
+    font-size: 4.5rem;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+  }
+
+  .date-card__month {
+    font-size: 1.5rem;
+    line-height: 1.15;
+  }
+
+  .date-card__month span {
+    display: block;
+    font-size: 1.125rem;
+    color: var(--muted-on-cream);
+  }
+
+  .date-card h3 {
+    margin-block-start: 1.25rem;
+  }
+
+  .date-card__place {
+    margin-block: 0.5rem 1.4rem;
+  }
+
+  .date-card .home-btn {
+    margin-block-start: auto;
+  }
+
+  .terms {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(12.5rem, 100%), 1fr));
+    gap: 1.75rem 2.5rem;
+    margin-block-start: 3rem;
+    padding-block-start: 2rem;
+    border-block-start: 1px solid var(--hairline-cream);
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .terms p {
+    margin-block-start: 0.4rem;
+    color: var(--muted-on-cream);
+  }
+
+  .terms a {
+    color: var(--home-bronze-text);
+  }
+
+  .note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 2rem;
+    margin-block-start: 1.75rem;
+    padding: 1.5rem clamp(1.25rem, 2.6vw, 2.25rem);
+    background: var(--home-sand);
+  }
+
+  .note p {
+    flex: 1 1 20rem;
+    font-family: var(--font-title);
+    font-size: 1.3125rem;
+    line-height: 1.4;
+  }
+
+  /* ---- Questions ---- */
+  .questions {
+    display: grid;
+    gap: 1.25rem 3.5rem;
+  }
+
+  /* The accordion's bronze is 3.8:1 at this size. */
+  .home .questions :global(.faq__item[open] .faq__q),
+  .home .questions :global(.faq__q:hover) {
+    color: var(--home-bronze-text);
+  }
+
+  .questions .caption {
+    margin-block-start: 2rem;
+  }
+
+  @media (min-width: 60rem) {
+    .questions {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    }
+  }
+
+  /* ---- The phone's booking bar ---- */
+  .phone-bar {
+    display: none;
+  }
+
+  @media (max-width: 47.99rem) {
+    .phone-bar {
+      position: fixed;
+      inset-inline: 0;
+      inset-block-end: 0;
+      z-index: 55;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem var(--gutter) calc(0.75rem + env(safe-area-inset-bottom, 0px));
+      border-block-start: 1px solid var(--ink-dark);
+      background: var(--cream);
+      color: var(--ink-dark);
+    }
+
+    .phone-bar p span {
+      display: block;
+      line-height: 1.3;
+    }
+
+    .phone-bar p > span:first-child {
+      font-family: var(--font-title);
+      font-size: 1.25rem;
+    }
+
+    .phone-bar .home-btn {
+      flex: none;
+      padding: 0.85rem 1.5rem;
+      font-size: 1.0625rem;
+    }
+
+    /* Keeps the footer clear of the bar. */
+    :global(body.has-sticky-bar) {
+      padding-block-end: 4.75rem;
+    }
+  }
+</style>

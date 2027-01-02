@@ -8,16 +8,17 @@ import config from '../../site.config';
  * copy it timestamps, rather than in the config - a date recorded in the file
  * you are already editing is one you can see while you edit it.
  *
- * It covers the homepage's own three sources: this file, `src/pages/index.astro`
- * and `src/components/HomeSections.astro`. Those three have no `updatedDate`
+ * It covers the homepage's own sources: this file, `src/lib/homepage.ts`,
+ * `src/pages/index.astro`, `src/components/Homepage.astro` and
+ * `src/components/HomeHeader.astro`. They have no `updatedDate`
  * because they are code, not content, and CI clones at depth 1 so git cannot
  * supply a per-file date either. Recorded by hand, exactly as `updatedDate` is
  * on the 40 content files.
  *
- * **Bump it in the same commit whenever you change the copy in one of those
- * three.** The copy is what it dates, so this constant is not itself copy: moving
- * it, or rewriting this comment, is not a reason to move the date. If you forget
- * a real copy change, the homepage's lastmod understates, which is the safe
+ * **Bump it in the same commit whenever you change the copy in one of those.**
+ * The copy is what it dates, so this constant is not itself copy: moving it, or
+ * rewriting this comment, is not a reason to move the date. If you forget a real
+ * copy change, the homepage's lastmod understates, which is the safe
  * direction: a crawler is told less recently than the truth, never more.
  *
  * Deliberately NOT covering the components the homepage shares with every other
@@ -35,7 +36,7 @@ import config from '../../site.config';
  * constant out of the config, and a homepage-copy commit hints at `/` and
  * nothing else.
  */
-export const homepageCopyLastmod = '2026-12-31T19:58:00Z';
+export const homepageCopyLastmod = '2027-01-02T17:30:00Z';
 
 /**
  * The homepage headline, set verbatim by the message house of 13 August 2026.

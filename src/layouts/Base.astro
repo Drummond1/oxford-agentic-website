@@ -89,7 +89,8 @@ const nodes = hidden ? [] : [...schemaNodes, trail.length > 1 ? breadcrumbSchema
       )
     }
     <a href="#main" class="skip-link">Skip to content</a>
-    <Header />
+    {/* The homepage passes its own header here. Every other page gets the shared one. */}
+    <slot name="header"><Header /></slot>
     <main id="main">
       {trail.length > 1 && <Breadcrumbs trail={trail} />}
       <slot />
