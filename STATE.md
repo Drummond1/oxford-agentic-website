@@ -481,6 +481,12 @@ length and the positioning is the same edit, done once, in three places.
   endpoint (Formspree, Basin, a Zapier hook) into that field and it posts directly instead.
   The privacy page's `#applications` paragraph describes it; change both together.
 
+- **Search work must not clutter the homepage (Drummond, 2 Jan 2027).** Our way of holding that, not his numbers:
+  `npm run check:homepage` fails the build above 13 questions, 7 section headings or 1,100 words. Replace, don't add;
+  ask him before raising a limit.
+- **Search growth loop (Drummond asked for it, 2 Jan 2027).** Working rules, ours: weekly, by pull request; daily runs
+  improve existing pages, but don't start new topics or retitle a page the loop changed in the last six weeks.
+  First: `/bootcamps/agentic-coding-bootcamp/`.
 - **Pricing never appears on the site.** It lives on Luma (PRD §18), which also keeps
   commercially sensitive numbers off an indexed page.
 - **Testimonials and photos are consent-gated in code.** A quote needs `consentGiven: true`;
