@@ -1,0 +1,44 @@
+/*
+ * Shared by the homepage and its header, and loaded on `/` only.
+ * Colours come from the tokens in global.css, mixed where a tone is missing.
+ */
+:root {
+  /* Bronze is 3.9:1 on paper, too light for small text. This is 6.9:1. */
+  --home-bronze-text: color-mix(in srgb, var(--rust) 62%, var(--ink-dark));
+  --home-ink-line: color-mix(in srgb, var(--cream) 16%, var(--ink-dark));
+  --home-sand: color-mix(in srgb, var(--hairline-cream) 42%, var(--cream));
+}
+
+.home-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--ink-dark);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--ink-dark);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 160ms var(--ease), color 160ms var(--ease);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.home-btn:hover {
+  background: var(--ink-dark);
+  color: var(--cream);
+}
+
+.home-btn--gold {
+  border-color: var(--gold);
+  background: var(--gold);
+}
+
+.home-btn--gold:hover {
+  border-color: var(--ink-dark);
+}

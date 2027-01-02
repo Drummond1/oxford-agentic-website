@@ -262,6 +262,9 @@ const pageCandidates = new Set();
 const SINGLE_PAGE_SOURCES = new Map([
   ['src/lib/home.ts', '/'],
   ['src/components/HomeSections.astro', '/'],
+  ['src/components/Homepage.astro', '/'],
+  ['src/components/HomeHeader.astro', '/'],
+  ['src/lib/homepage.ts', '/'],
   // The About page's own `lastmod` constant, added 25 Nov 2026. It is a module
   // of its own precisely so this line can exist: the contract is to bump it in
   // the same commit as an About-copy edit, and `src/pages/about.astro` already

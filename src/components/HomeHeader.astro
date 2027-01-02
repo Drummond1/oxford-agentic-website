@@ -1,0 +1,126 @@
+---
+/**
+ * The homepage's header: light, three links down the page and one booking
+ * button that names a date and follows the day picked in the hero.
+ *
+ * Every other page keeps `Header.astro`. The full site map stays in the footer.
+ */
+import '../styles/homepage.css';
+import Wordmark from './Wordmark.astro';
+import { config, paths } from '../lib/site';
+import { getHomeDays } from '../lib/homepage';
+
+const { picked } = await getHomeDays();
+---
+
+<header class="home-header">
+  <div class="wrap home-header__inner">
+    <a href={paths.home()} class="home-header__brand" aria-label={`${config.brand.name}, home`}>
+      <Wordmark />
+    </a>
+    <nav class="home-header__nav" aria-label="Primary">
+      <a href="#build" class="home-header__link home-header__link--wide">What people build</a>
+      <a href="#teachers" class="home-header__link home-header__link--wide">Who teaches</a>
+      <a href={picked ? '#dates' : paths.events()} class="home-header__link">Dates</a>
+      {
+        picked && (
+          <a
+            href={picked.bookUrl}
+            class="home-btn home-btn--gold home-header__book"
+            data-book
+            data-analytics-event="next_event_cta_click"
+            data-analytics-slug={picked.slug}
+          >
+            <span data-book-label>Book {picked.short}</span>
+          </a>
+        )
+      }
+    </nav>
+  </div>
+</header>
+
+<style>
+  .home-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--cream);
+    color: var(--ink-dark);
+    border-block-end: 1px solid var(--hairline-cream);
+    view-transition-name: site-header;
+  }
+
+  .home-header__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.25rem 1.5rem;
+    padding-block: 0.75rem;
+  }
+
+  .home-header__brand {
+    display: flex;
+    align-items: center;
+    min-height: 2.75rem;
+    text-decoration: none;
+  }
+
+  .home-header__nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    font-size: 1rem;
+  }
+
+  .home-header__link {
+    padding-block: 0.55rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .home-header__link:hover {
+    text-decoration: underline;
+  }
+
+  .home-header__book {
+    padding: 0.85rem 1.25rem;
+    font-size: 1rem;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 55.99rem) {
+    .home-header__link--wide {
+      display: none;
+    }
+  }
+
+  @media (max-width: 47.99rem) {
+    .home-header__inner {
+      column-gap: 0.5rem;
+    }
+
+    .home-header__link {
+      text-decoration: underline;
+    }
+
+    .home-header__book {
+      display: none;
+      padding: 0.75rem 0.7rem;
+      font-size: 0.875rem;
+    }
+  }
+
+  /* The bar at the foot of the screen books on a phone. While the cookie notice
+     covers it, the button takes the place of "Dates" up here, so there is always
+     one in view. The narrowest phones have no room for it. */
+  @media (min-width: 22.5rem) and (max-width: 47.99rem) {
+    :global(body:has([data-consent-banner]:not([hidden]))) .home-header__link {
+      display: none;
+    }
+
+    :global(body:has([data-consent-banner]:not([hidden]))) .home-header__book {
+      display: inline-flex;
+    }
+  }
+</style>

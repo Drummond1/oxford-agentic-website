@@ -1,8 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
-import HomeSections from '../components/HomeSections.astro';
+import HomeHeader from '../components/HomeHeader.astro';
+import Homepage from '../components/Homepage.astro';
 import config from '../../site.config';
-import { homeFaqs } from '../lib/home';
+import { getHomeDays, homepageFaqs } from '../lib/homepage';
 import { courseSchema, eventListingItem, faqSchema } from '../lib/schema';
 import {
   absoluteUrl,
@@ -52,6 +53,7 @@ import { lastmodFor } from '../lib/lastmod';
  * entities.
  */
 const upcoming = await getHomeUpcoming();
+const { days, picked } = await getHomeDays();
 const eventNodes = upcoming.map((event) =>
   eventListingItem(event, absoluteUrl(ogPathFor(paths.event(event.data.slug)))),
 );
@@ -151,11 +153,6 @@ const dated = `${HOME_LEAD}${dateLine} ${HOME_PROMISE}`;
 const description = dated.length <= 160 ? dated : `${HOME_LEAD} ${HOME_PROMISE}`;
 ---
 
-{/* HomeSections already ends on the gold "Not ready to book?" band, which
-    renders the same NewsletterForm with the same label and, with no
-    newsletter endpoint set, the same fallback sentence. Two identical asks a
-    screen apart read as a template fault rather than a second chance, so the
-    footer's copy stands down here (footerSignup={false}). */}
 <Base
   pageTitle={config.brand.tagline}
   titleOverride={`${config.brand.name} - ${config.brand.tagline}`}
@@ -167,12 +164,12 @@ const description = dated.length <= 160 ? dated : `${HOME_LEAD} ${HOME_PROMISE}`
       they cannot disagree. */}
   modifiedTime={lastmodFor(paths.home())}
   ogImage={ogPathFor('/')}
-  schemaNodes={[faqSchema(homeFaqs, '/'), ...eventNodes, ...courseNodes]}
-  footerSignup={false}
+  schemaNodes={[faqSchema(homepageFaqs(days), '/'), ...eventNodes, ...courseNodes]}
+  bodyClass={picked ? 'has-sticky-bar' : ''}
 >
-  {/* Drummond's call (28 Jul) made `/` typographic. Superseded on 15 Dec at his
-      request: `/` follows the /home-photos/ design (the room behind the headline,
-      photographs lower down) but with Cohort 2's Worcester College photos, which
-      have permission. To go back to pure typography, set withPhotos={false}. */}
-  <HomeSections withPhotos={true} photoSet="cohort-2" />
+  <HomeHeader slot="header" />
+  {/* The January 2027 redesign. To go back to the December homepage, render
+      <HomeSections withPhotos={true} photoSet="cohort-2" /> here instead, drop
+      the header slot, and hand `homeFaqs` back to the schema. */}
+  <Homepage />
 </Base>
