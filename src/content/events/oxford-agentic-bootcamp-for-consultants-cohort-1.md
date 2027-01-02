@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2027-01-02T01:58:00+00:00"
+updatedDate: "2027-01-02T07:58:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -274,6 +274,28 @@ faqs:
       Anyone after an overview of AI - this is a build day, not a briefing. You need
       your real business - the accounts, tasks and material you work with - and no tool
       is being sold.
+  # Added 2 Jan 2027 (07:58 cycle), finishing the pair the 1 Jan 19:58 cycle started.
+  # That cycle shipped this answer, word for word, to this line's programme page after
+  # an engine fired the obsolescence objection at THIS day by name and wrote "the
+  # sources don't address this" before answering it itself. It shipped to one file.
+  # Measured on the built tree this hour: "tools change" and "still be useful" count
+  # 2 and 2 on /bootcamps/agentic-bootcamp-for-consultants/ and 0 and 0 here - on the
+  # surface that carries this day's booking form, 18 days before it runs. That is the
+  # 12 Nov 2026 lesson this page already records three answers above: fixing one
+  # surface leaves the asymmetry on the other.
+  #
+  # Verbatim from this line's own programme page. Nothing is asserted that page does
+  # not already assert, no tool or version is named, no outcome is promised, and no
+  # guide is linked, per the 4 August decision. Obsolescence is the most-probed
+  # generic family in the GEO index - fourteen strings.
+  - q: Will what I learn still be useful when the tools change?
+    a: >-
+      Some of it will date, and it is the part that matters least - which screen a button
+      sat on, what a menu was called last year. What does not date is the shape of the
+      work: what a workflow is for, what it is allowed to touch, and how you tell at a
+      glance whether its output is right. A day built around a product dates when the
+      product does. This one is built around your own practice, in your own accounts, and
+      no tool is being sold on it.
   # Added 17 Dec 2026. Both the other days on sale answer this on their own event
   # page and this one, the nearest, did not - so an engine asked who teaches it
   # answers off third-party listings instead. Probed tonight: oxfordagentic.com was
