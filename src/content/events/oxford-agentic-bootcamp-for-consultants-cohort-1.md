@@ -8,7 +8,7 @@ programme: agentic-bootcamp-for-consultants
 status: upcoming
 startDate: "2027-01-20T09:00:00+00:00"
 endDate: "2027-01-20T17:00:00+00:00"
-updatedDate: "2026-12-31T07:58:00+00:00"
+updatedDate: "2027-01-02T01:58:00+00:00"
 venue:
   name: Oxford North
   street: Thomas White Street
@@ -119,7 +119,18 @@ faqs:
   - q: What do I need to bring?
     a: >-
       A laptop and your real business. Everything is set up in your own accounts, so
-      what you build is what you use the next morning.
+      what you build is what you use the next morning. Work laptops often block new
+      tools - if yours is locked down, email hello@oxfordagentic.com before you book.
+  # Last clause added 2 Jan 2027 (01:58 cycle), with the same clause on this day's
+  # programme page in the same commit, where the measurement is recorded in full.
+  # Short version: `install` and `block` each count 0 on both surfaces of this line,
+  # against 1 and 1 on the Oxford Agentic Bootcamp programme page and on Cohort 5,
+  # 1 and 1 on the Second Brain programme page, and 2/3 and 2/1 on the two Coding
+  # surfaces. Three of the four lines warn that a corporate laptop can stop the day
+  # working; the line selling in 18 days asked for a laptop and said nothing about it.
+  # The wording is Cohort 5's own and the address is already on this page. The
+  # sibling's paid-plan clause was deliberately left out - see the programme page.
+  #
   # Added 31 Dec 2026 (07:58 cycle), with the same answer on this day's programme page
   # in the same commit, where the reasoning and the measurement are recorded in full.
   # Short version: this day promises "two workflows of your choice" and neither of its

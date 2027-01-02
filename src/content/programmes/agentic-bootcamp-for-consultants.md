@@ -11,7 +11,7 @@ name: The Oxford Agentic Bootcamp for Consultants and Small Business Owners
 slug: agentic-bootcamp-for-consultants
 accent: gold
 order: 4
-updatedDate: "2027-01-01T19:58:00+00:00"
+updatedDate: "2027-01-02T01:58:00+00:00"
 shortPitch: A one-day bootcamp in Oxford for consultants and small business owners. Build the AI skills and workflows that run your week for you.
 serpTitle: Oxford Agentic Bootcamp for Consultants | One-day course
 # `metaPitch` carries the format clause that `shortPitch` cannot afford, because
@@ -67,7 +67,32 @@ faqs:
   - q: What do I need to bring?
     a: >-
       A laptop and your real business - the accounts, tasks and material you work with.
-      What you build is what you use the following week.
+      What you build is what you use the following week. Work laptops often block new
+      tools - if yours is locked down, email hello@oxfordagentic.com before you book.
+  # Last clause added 2 Jan 2027 (01:58 cycle), with the same clause on this day's
+  # event page in the same commit. Measured on the source tree rather than taken from
+  # backlog 194's table: `install` and `block` each count 0 on both surfaces of this
+  # line, against `install` 1 / `block` 1 on the Oxford Agentic Bootcamp programme
+  # page and on Cohort 5, `install` 1 / `block` 1 on the Second Brain programme page,
+  # and `install` 2 / `block` 3 and `install` 2 / `block` 1 on the two Coding
+  # surfaces. So the locked-down-laptop warning is published on three of the four
+  # lines and on both other days on sale, and on neither surface of the line whose
+  # day sells in 18 days - the one that asks for a laptop in the same breath and
+  # never says which laptop will not do.
+  #
+  # No new fact. The wording is Cohort 5's own ("Work laptops often block new tools -
+  # if yours does, email hello@oxfordagentic.com before you book"), "locked down" is
+  # the Coding line's own word for it, and this page already publishes that it is the
+  # "same build-it-yourself day" as the Oxford Agentic Bootcamp and that everything is
+  # "built and running in your own accounts". The address is published 27 times across
+  # the site and twice on this line already.
+  #
+  # Deliberately NOT carried across: the sibling answer's second clause, "a paid plan
+  # such as ChatGPT Plus or Claude Pro helps, but is not essential". Whether a paid
+  # tier is needed on a day built around connecting Claude to your own email, calendar,
+  # documents and pipeline is a technical fact about how THIS day runs, and "not
+  # essential" is an assertion about the product. Logged as backlog instead.
+  #
   # Added 31 Dec 2026 (07:58 cycle). The answer above says what to bring and this
   # page has never said how to pick it, on a day whose own `outcomes` promise "two
   # workflows of your choice". That is the only deliverable on this site the buyer
