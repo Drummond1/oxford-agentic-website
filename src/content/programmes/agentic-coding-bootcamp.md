@@ -47,6 +47,12 @@ shortPitch: >-
 metaPitch: >-
   A one-day, in-person bootcamp in Oxford for people who have not yet shipped
   software. Claude Code and Codex do the typing.
+# Search-result title only; the page heading is still `name`. Buyers search "claude
+# code course" (480 a month in the UK) and "claude code training" (170), against
+# almost nothing for this line's own name (Google Ads averages, 2 Jan 2027). Both
+# halves are already published here: `capsule` says "one-day, in-person course in
+# Oxford" and that Claude Code does the typing.
+serpTitle: "One-day Claude Code course in Oxford | Oxford Agentic"
 capsule: >-
   The Oxford Agentic Coding Bootcamp is a one-day, in-person course in Oxford for
   people who understand the concepts but have not yet built and shipped something of

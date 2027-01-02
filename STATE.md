@@ -481,6 +481,12 @@ length and the positioning is the same edit, done once, in three places.
   endpoint (Formspree, Basin, a Zapier hook) into that field and it posts directly instead.
   The privacy page's `#applications` paragraph describes it; change both together.
 
+- **The homepage does not grow (Drummond, 2 Jan 2027).** Search work must not clutter it. `npm run check:homepage`
+  fails the build above 13 questions, 7 section headings or 1,100 words. To add something, take something away.
+  Only Drummond raises a limit.
+- **New search topics come from the weekly search growth loop (Drummond, 2 Jan 2027),** by pull request. The daily
+  runs keep improving and correcting the pages that exist; they do not start new topics or retitle a page the loop
+  has changed in the last six weeks. First one: `/bootcamps/agentic-coding-bootcamp/`, title set for "claude code course".
 - **Pricing never appears on the site.** It lives on Luma (PRD §18), which also keeps
   commercially sensitive numbers off an indexed page.
 - **Testimonials and photos are consent-gated in code.** A quote needs `consentGiven: true`;
