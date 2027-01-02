@@ -10,8 +10,9 @@ import { lumaEmbedSrc, lumaBookingUrl, showSection, type EventEntry } from '../l
  * default #bfcbda88.
  *
  * Three things are deliberate here:
- * - The fallback link is ALWAYS visible, not a JS-detected error state. If
- *    third-party content is blocked the visitor still has a way through.
+ * - The "Register on Luma" button is ALWAYS visible (above the frame, so it
+ *    never moves the embed), not a JS-detected error state. If third-party
+ *    content is blocked the visitor still has a way through.
  * - The iframe is lazy-loaded and given fixed dimensions, so it neither
  *    blocks LCP nor shifts layout when it paints.
  * - Every fact inside the embed also exists in the page's own HTML (the key
@@ -43,10 +44,24 @@ const canNotify = showSection('newsletter');
         {canNotify && <NewsletterForm label="Tell me when registration opens" cta="Notify me" />}
       </div>
     ) : (
+      <>
+        {fallbackHref && (
+          <p class="register__direct">
+            <a
+              class="btn btn--ghost"
+              href={fallbackHref}
+              rel="noopener"
+              data-analytics-event="luma_outbound_click"
+              data-analytics-slug={slug}
+            >
+              Register on Luma
+            </a>
+          </p>
+        )}
       <div class="register__frame" data-embed-frame>
         {/* Sits behind the iframe so the booking area is never an empty box while
             Luma loads. Removed on the iframe's load event; if that never fires,
-            the fallback link below is always present. */}
+            the button above the frame is always present. */}
         <p class="register__loading" data-embed-loading>Loading the booking form…</p>
         <iframe
           data-embed-iframe
@@ -59,31 +74,17 @@ const canNotify = showSection('newsletter');
           allow="fullscreen; payment"
         />
       </div>
+      </>
     )
   }
 
-  {
-    fallbackHref && (
-      <p class="register__fallback">
-        Having trouble?{' '}
-        <a
-          href={fallbackHref}
-          rel="noopener"
-          data-analytics-event="luma_outbound_click"
-          data-analytics-slug={slug}
-        >
-          Register on Luma →
-        </a>
-      </p>
-    )
-  }
 </div>
 
 <script>
   // The embed is lazy-loaded, so this can be a real wait on the conversion path.
   // The placeholder goes as soon as Luma paints; if the load event never fires
   // (blocked third-party content), it is cleared anyway after a few seconds so
-  // the visitor is pushed to the always-visible fallback link rather than a
+  // the visitor is pushed to the always-visible button rather than a
   // stuck "loading" message.
   document.querySelectorAll<HTMLElement>('[data-embed-frame]').forEach((frame) => {
     const iframe = frame.querySelector<HTMLIFrameElement>('[data-embed-iframe]');
@@ -215,13 +216,11 @@ const canNotify = showSection('newsletter');
     max-width: var(--measure);
   }
 
-  .register__fallback {
-    margin-block-start: 1.1rem;
-    font-size: var(--step-sm);
-    color: var(--muted-on-dark);
+  /* Sits above the frame at its natural height, so the embed's reserved box
+     below is unchanged (no layout shift). The look is the site's secondary
+     (ghost) button from global.css. */
+  .register__direct {
+    margin-block: 1rem 1.1rem;
   }
 
-  .register__fallback a {
-    color: var(--gold);
-  }
 </style>
