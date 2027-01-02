@@ -43,7 +43,7 @@ const quotes = new Map(
   (await getTestimonials(undefined, { includeOutcomesOnly: true })).map((t) => [t.id, t.data]),
 );
 const lead = quotes.get('kirsten-samuel');
-const said = ['zeynep-hizir', 'fei-gan', 'lu-yan'].map((id) => quotes.get(id)).filter((q) => q !== undefined);
+const said = ['zeynep-hizir', 'fei-gan', 'lu-yan-schedule-ready'].map((id) => quotes.get(id)).filter((q) => q !== undefined);
 
 const flagship = days.find((day) => day.programme === FLAGSHIP);
 const team = await getCollection('team');
@@ -198,8 +198,8 @@ const jobsJson = JSON.stringify(homeJobs).replace(/</g, '\\u003c');
   <section id="day" class="wrap section" aria-labelledby="day-title">
     <h2 id="day-title">You do the building</h2>
     <p class="intro">
-      You build the same workflow three times in a day, on your own task, and it gets better each time. No coding, and
-      nothing hand-waved.
+      At the Oxford Agentic Bootcamp you build the same workflow three times in a day, on your own task. No coding, and
+      nothing hand-waved: we cover where workflows break and how you’d notice.
     </p>
     {
       room.length === 3 && (
@@ -300,7 +300,7 @@ const jobsJson = JSON.stringify(homeJobs).replace(/</g, '\\u003c');
         <ul>
           <li>There’s a job you do by hand most weeks, and you’d like it off your desk.</li>
           <li>You want to build it yourself and know how to build the next one.</li>
-          <li>You use ChatGPT or Claude a little and suspect there’s a lot more in it.</li>
+          <li>You use ChatGPT or Claude most days and suspect there’s a lot more in it.</li>
         </ul>
       </div>
       <div class="fit__no">

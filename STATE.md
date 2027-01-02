@@ -30,8 +30,7 @@ Written 25 July 2026; last updated 19 August 2026 (cycle 79).
   phone booking buttons then name that day and go to its Luma page. **No price on the page, by
   his choice.** Dates, venues, hosts and links come from the events collection. Photos are the
   four cleared Cohort 2 files below. Six questions instead of thirteen; `homeFaqs` still feeds
-  the llms files with all thirteen. **Left off until he says so:** faces beside the quotes and the
-  online day on 23 January. Where an event file and Luma list different hosts, it follows Luma.
+  the llms files with all thirteen.
   `HomeSections.astro` now draws only `/home-photos/` and `/home-original/`; the note in
   `index.astro` says how to put it back on `/`.
 - **Homepage photos (Drummond, 15 Dec 2026) - supersedes the 28 Jul line below for `/`

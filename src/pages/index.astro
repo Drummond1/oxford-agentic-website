@@ -146,7 +146,7 @@ const courseNodes = await Promise.all(
  * its own programme page; nothing is hidden by this, only correctly labelled.
  */
 const HOME_LEAD = 'Hands-on agentic AI training in Oxford for business leaders.';
-const HOME_PROMISE = 'In one day you build and run an agentic AI workflow on your own task.';
+const HOME_PROMISE = 'In one day you build an agentic AI workflow on your own task.';
 const nextCohort = upcoming.find((event) => event.data.programme.id === 'oxford-agentic-bootcamp');
 const dateLine = nextCohort ? ` Next date ${formatShortDate(nextCohort.data.startDate)}.` : '';
 const dated = `${HOME_LEAD}${dateLine} ${HOME_PROMISE}`;

@@ -45,14 +45,6 @@ const AUDIENCE: Record<string, { who: string; title: string; answer: string }> =
 
 export const FLAGSHIP = 'oxford-agentic-bootcamp';
 
-/**
- * Where an event's file and its Luma page list different hosts, the homepage
- * follows Luma. Delete the line once the two agree.
- */
-const NOT_ON_LUMA: Record<string, string[]> = {
-  'oxford-agentic-bootcamp-cohort-5': ['jonathan-waddingham'],
-};
-
 /** One line per host. Anyone not listed here shows their role and company. */
 export const hostLines: Record<string, string> = {
   'drummond-gilbert':
@@ -101,7 +93,6 @@ function toDay(event: EventEntry, hosts: Array<{ name: string; slug: string }>):
   const num = part({ day: 'numeric' });
   const month = part({ month: 'long' });
   const audience = AUDIENCE[data.programme.id];
-  const shown = hosts.filter((h) => !NOT_ON_LUMA[event.id]?.includes(h.slug));
   return {
     id: event.id,
     slug: data.slug,
@@ -116,8 +107,8 @@ function toDay(event: EventEntry, hosts: Array<{ name: string; slug: string }>):
     weekday: part({ weekday: 'long' }),
     year: part({ year: 'numeric' }),
     place: data.venue.name.includes('Oxford') ? data.venue.name : venueLine(data.venue),
-    hosts: list(shown.map((h) => firstName(h.name))),
-    hostSlugs: shown.map((h) => h.slug),
+    hosts: list(hosts.map((h) => firstName(h.name))),
+    hostSlugs: hosts.map((h) => h.slug),
     bookUrl: data.lumaUrl ? lumaBookingUrl(data.lumaUrl) : `${paths.event(data.slug)}#register`,
     pageUrl: paths.event(data.slug),
     soldOut: data.status === 'soldout',
@@ -151,11 +142,11 @@ export function homepageFaqs(days: HomeDay[]) {
     },
     {
       q: 'What if I’ve barely used AI?',
-      a: 'You’ll be fine. You describe what you want in plain English, start with a rough version and improve it twice, with someone to ask at each step.',
+      a: 'The Oxford Agentic Bootcamp and the consultants’ day assume you already use AI day to day. You don’t need to code. You describe what you want in plain English, with someone to ask at each step.',
     },
     {
       q: 'Is my work data safe?',
-      a: 'Bring work you’d be happy to describe to an outside supplier. Leave out passwords and personal data. We’ll talk you through which tools suit more sensitive work.',
+      a: 'Bring work you’d be happy to describe to an outside supplier. Leave out passwords and personal data. You build on your own laptop, in your own accounts.',
     },
     {
       q: 'Do I need a paid AI plan?',
