@@ -141,11 +141,32 @@ faqs:
   # laptop and the own accounts are this page's own two answers above. The Agentic
   # answer's "the day is not recorded" clause is deliberately not carried across -
   # it is not published for this day, and this cycle could not reach Luma to check.
+  #
+  # Final clause added 2 January 2027 (13:58 cycle), with the same clause on the
+  # 20 January event page in the same commit. Two of that cycle's four probes
+  # independently closed by telling the buyer to use "anonymised or dummy data" and
+  # "sanitised or dummy data" in the session - the first of them while citing three
+  # pages of ours - which reads as a compromise to a day sold on bringing real work.
+  # It is not a compromise, and this site publishes why, in the same two sentences
+  # on `how-to-choose-your-first-agentic-task` ("What if the task is fine but the
+  # data is sensitive?") and on `agentic-ai-for-finance-teams`. Measured on the
+  # built tree: in published copy `redact` counts 0 on all four programme pages and
+  # all three on-sale event pages - the 1 that greps on every page of the site is
+  # `ads_data_redaction` in the Google Ads snippet, not copy. So the answer was
+  # published on two guides and on no selling surface at all.
+  #
+  # No new fact and no event fact: the clause is that guide's sentence, which ends
+  # "because what you are building on the day is the pipeline rather than any one
+  # output". No operational promise about how the day is run, no number, no price,
+  # no availability and no typed date to go stale.
   - q: What if my client work is confidential?
     a: >-
       Bring work you would be comfortable describing to an external supplier, and leave
       the rest out. Credentials, keys and other people’s personal data never go in. You
-      build on your own laptop, in your own accounts.
+      build on your own laptop, in your own accounts. Where the task is the right one but
+      the data is sensitive, build against a redacted or representative extract and point
+      the workflow at the real source afterwards, once it is back inside your own
+      controls - what you build on the day is the pipeline rather than any one output.
   # Added 31 Dec 2026 (01:58 cycle), with the same answer on the 20 January event page
   # in the same commit. The room-size question, and this is the only one of the three
   # lines on sale that answers it on neither of its surfaces: measured on the built

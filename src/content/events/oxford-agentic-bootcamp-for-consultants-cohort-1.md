@@ -189,11 +189,31 @@ faqs:
   # No new fact: the external-supplier test and the credentials rule come from
   # `how-to-choose-your-first-agentic-task`, and the laptop and the own accounts
   # are this page's own "What do I need to bring?" answer directly above.
+  #
+  # Final clause added 2 January 2027 (13:58 cycle), with the same clause on this
+  # day's own programme page in the same commit - the 12 Nov 2026 lesson this file
+  # keeps recording, that fixing one surface leaves the asymmetry on the other, and
+  # this is the surface carrying the booking form for the day that sells in 18 days.
+  # Two of that cycle's four probes independently closed by telling the buyer to use
+  # "anonymised or dummy data" and "sanitised or dummy data" in the session, the
+  # first of them while citing three pages of ours. Measured on the built tree: in
+  # published copy `redact` counts 0 on all four programme pages and all three
+  # on-sale event pages (the 1 that greps site-wide is `ads_data_redaction` in the
+  # Google Ads snippet, not copy), so the answer was published on two guides and on
+  # no selling surface.
+  #
+  # Verbatim from `how-to-choose-your-first-agentic-task` ("What if the task is fine
+  # but the data is sensitive?"), which is also where the external-supplier test and
+  # the credentials rule above come from. No new fact, no event fact, no operational
+  # promise, no number, no price, no availability.
   - q: What if my client work is confidential?
     a: >-
       Bring work you would be comfortable describing to an external supplier, and leave
       the rest out. Credentials, keys and other people’s personal data never go in. You
-      build on your own laptop, in your own accounts.
+      build on your own laptop, in your own accounts. Where the task is the right one but
+      the data is sensitive, build against a redacted or representative extract and point
+      the workflow at the real source afterwards, once it is back inside your own
+      controls - what you build on the day is the pipeline rather than any one output.
   # Added 31 Dec 2026 (01:58 cycle), with the same answer on this day's own programme
   # page in the same commit - the 12 Nov 2026 lesson this file keeps recording, that
   # fixing one surface leaves the asymmetry on the other. The room-size question, on
