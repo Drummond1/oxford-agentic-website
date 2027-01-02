@@ -14,7 +14,7 @@ import Faq from './Faq.astro';
 import GoldDivider from './GoldDivider.astro';
 import NewsletterForm from './NewsletterForm.astro';
 import Quote from './Quote.astro';
-import { createRhythm, getHomeUpcoming, getPhotos, getProgrammes, getTestimonials, paths, showSection } from '../lib/site';
+import { createRhythm, formatDate, getHomeUpcoming, getPhotos, getProgrammes, getTestimonials, paths, showSection } from '../lib/site';
 import { homeFaqs, homeHeadline } from '../lib/home';
 
 interface Props {
@@ -98,7 +98,7 @@ const bands = {
           data-analytics-event="next_event_cta_click"
           data-analytics-slug={heroEvent.data.slug}
         >
-          Book the next date
+          Book {formatDate(heroEvent.data.startDate, { weekday: undefined, year: undefined })}
         </a>
       ) : (
         <a href={paths.events()} class="btn btn--primary">
