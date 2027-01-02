@@ -3,8 +3,8 @@ name: The Oxford Agentic Bootcamp
 slug: oxford-agentic-bootcamp
 accent: gold
 order: 1
-updatedDate: "2027-01-01T13:58:00+00:00"
-shortPitch: A one-day AI bootcamp in Oxford. Bring one real task from your own work and leave with an agentic AI workflow running on it.
+updatedDate: "2027-01-02T16:35:00+00:00"
+shortPitch: A one-day AI bootcamp in Oxford. Bring one real task from your own work and build an agentic AI workflow for it.
 # `shortPitch` above runs on the hero, the programme cards and in llms.txt, where
 # the next cohort's date is printed directly above it. This page's meta description
 # has no line above it, so the page composes its own from the date and the pitch -

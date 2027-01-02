@@ -8,7 +8,7 @@ programme: oxford-agentic-bootcamp
 status: upcoming
 startDate: "2027-01-28T09:00:00+00:00"
 endDate: "2027-01-28T17:00:00+00:00"
-updatedDate: "2026-12-31T13:58:00+00:00"
+updatedDate: "2027-01-02T16:35:00+00:00"
 venue:
   name: Jesus College
   street: Turl Street
@@ -23,7 +23,7 @@ lumaUrl: https://luma.com/oxfordagentic5
 # the line directly above this one, so the summary opens on the promise instead.
 # (12 Oct 2026: it used to open "Thursday 19 November at Worcester College,
 # Oxford", which was the line above repeated word for word.)
-summary: Bring one real task from your own work and leave with an agentic workflow running against it.
+summary: Bring one real task from your own work and spend the day building an agentic workflow for it.
 promise: Bring one real task from your own work. Leave with a working agentic AI workflow running against it.
 # 10 Dec 2026: "runs on" became "runs for one day, in person, on". Measured on the
 # built site first: this page - the only day on sale, and the page that takes the
